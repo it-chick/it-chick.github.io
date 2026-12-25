@@ -1294,15 +1294,15 @@ ICA.addUnit({
      "answer": 20,
      "tol": 0,
      "unit": "seconds",
-     "why": "8 × 3 = 24 beats. A minute has 72 beats, and 24 is a third of 72. A third of a minute is 20 seconds.",
+     "why": "The tune has 8 × 3 = 24 beats. A minute has 72 beats, and 24 is a third of 72. A third of a minute is 20 seconds.",
      "wrongs": [
       {
        "v": 24,
-       "why": "That’s the number of beats. At 72 a minute, each beat is a little shorter than a second."
+       "why": "You found the number of beats. At 72 beats a minute, each beat is a little shorter than a second."
       },
       {
        "v": 27,
-       "why": "That’s about right for four beats in a bar. This tune has three."
+       "why": "You’d get about 27 seconds with four beats in a bar, but this tune has three."
       }
      ],
      "hint2": "First count all the beats. What part of 72 is that?"
@@ -1419,20 +1419,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "The speed",
-       "why": "Tap along: the beat is the same in both."
+       "why": "Tap along with both. The beat is the same."
       },
       {
        "t": "The sound",
-       "why": "It’s a flute both times."
+       "why": "You hear a flute both times."
       },
       {
        "t": "The home note",
        "ok": true,
-       "why": "Every note moved up by the same distance. Home went from C to F."
+       "why": "Home went from C to F, so every note moved up by the same distance."
       },
       {
        "t": "The number of beats in a bar",
-       "why": "Both have four, and the rhythm is the same."
+       "why": "Both have four beats in a bar, and the rhythm is the same."
       }
      ]
     },
@@ -1496,7 +1496,7 @@ ICA.addUnit({
       ],
       "done": "Two skips and three steps. No half step anywhere."
      },
-     "why": "The five notes leave out F and B. In C major, those are the notes that make half steps: E–F and B–C."
+     "why": "The five-note scale leaves out F and B. In C major, those are the notes that make half steps: E–F and B–C."
     },
     {
      "id": "m1u7-l1-x4",
@@ -1835,12 +1835,12 @@ ICA.addUnit({
      "options": [
       {
        "t": "Sound A",
-       "why": "Low drum, hiss, low drum, clap: that’s four, and then it starts again."
+       "why": "You hear low drum, hiss, low drum, clap. That makes four beats before the pattern starts again."
       },
       {
        "t": "Sound B",
        "ok": true,
-       "why": "Low drum, hiss, hiss: one, two, three, and then it starts again."
+       "why": "You hear low drum, hiss, hiss. That makes three beats before the pattern starts again."
       },
       {
        "t": "Both",
@@ -1857,27 +1857,27 @@ ICA.addUnit({
       [
        "Speed",
        "How quickly the beats follow each other",
-       "That’s the tempo."
+       "How fast the beats go is called the tempo."
       ],
       [
        "Home note",
        "How high or low the whole tune is",
-       "All the notes move together."
+       "When you change the home note, all the notes move together."
       ],
       [
        "Notes",
        "Which notes the tune can choose from",
-       "That’s the scale."
+       "The group of notes that a tune can choose from is called a scale."
       ],
       [
        "Beats in a bar",
        "How the beats are grouped",
-       "You see it as the time signature."
+       "On a printed page, the time signature shows how many beats are in a bar."
       ],
       [
        "Sound",
        "Which “instrument” you hear",
-       "That’s the sound color."
+       "Each instrument has its own sound color."
       ]
      ]
     },
@@ -1891,25 +1891,25 @@ ICA.addUnit({
       {
        "t": "My five notes are C, D, E, G and A.",
        "flag": false,
-       "why": "Those are the five notes with home C."
+       "why": "With home C, the five notes are C, D, E, G and A, so your friend is right."
       },
       " ",
       {
        "t": "I chose three beats in a bar, so each bar has room for four quarter notes.",
        "flag": true,
-       "why": "With three beats, there’s room for three quarter notes."
+       "why": "A quarter note lasts one beat, so a bar with three beats has room for three quarter notes."
       },
       " ",
       {
        "t": "At 60 beats a minute, each beat lasts one second.",
        "flag": false,
-       "why": "A minute has 60 seconds."
+       "why": "A minute has 60 seconds, so 60 beats a minute means one beat each second."
       },
       " ",
       {
        "t": "If I move the home note up, the rhythm changes, too.",
        "flag": true,
-       "why": "Only the height changes. The rhythm stays the same."
+       "why": "The tune only gets higher. The rhythm stays the same."
       }
      ]
     }
@@ -2893,7 +2893,7 @@ ICA.addUnit({
       ],
       "done": "Now once more, with the rhythm: 1, 2 *and*, 3, 4."
      },
-     "why": "E is on the bottom line. G and A are quick, and the last G lasts two beats."
+     "why": "E is on the bottom line. G and A are quick notes, and the last G lasts two beats."
     },
     {
      "id": "m1u7-l2-x2",
@@ -2983,16 +2983,16 @@ ICA.addUnit({
      "options": [
       {
        "t": "Sound A",
-       "why": "The notes are the same: C, E, D. But the first two are twice as quick."
+       "why": "You hear the same notes, C, E and D, but the first two are twice as quick."
       },
       {
        "t": "Sound B",
        "ok": true,
-       "why": "Short, short, long, as in the idea. The notes are new: F, A, G."
+       "why": "The rhythm is short, short, long, as in the idea. The notes are new: F, A, G."
       },
       {
        "t": "Neither of them",
-       "why": "Tap the rhythm of the idea on the table. One of the sounds fits it exactly."
+       "why": "Tap the rhythm of the idea on the table. It fits one of the two sounds."
       }
      ]
     },
@@ -3009,32 +3009,32 @@ ICA.addUnit({
       {
        "t": "E up to G",
        "b": 1,
-       "why": "It jumps over F."
+       "why": "From E to G, you jump over F."
       },
       {
        "t": "G up to A",
        "b": 0,
-       "why": "They’re neighbors."
+       "why": "G and A are neighbors."
       },
       {
        "t": "A up to C",
        "b": 1,
-       "why": "It jumps over B."
+       "why": "From A to C, you jump over B."
       },
       {
        "t": "A down to G",
        "b": 0,
-       "why": "They’re neighbors."
+       "why": "A and G are next to each other, so you move by one step."
       },
       {
        "t": "E down to D",
        "b": 0,
-       "why": "They’re neighbors."
+       "why": "E and D are neighbors in the scale."
       },
       {
        "t": "G down to E",
        "b": 1,
-       "why": "It jumps over F."
+       "why": "From G down to E, you jump over F."
       }
      ]
     },
@@ -3046,7 +3046,7 @@ ICA.addUnit({
      "tap": "M:4/4\nL:1/8\nK:C clef=perc stafflines=1\nB2 BB B4 | B2 BB B4 | B2 B2 B2 B2 | B4 z4 |]",
      "scoreAlt": "Four bars. Bars 1 and 2: a quarter note, two eighth notes, a half note. Bar 3: four quarter notes. Bar 4: a half note and a half rest.",
      "bpm": 76,
-     "why": "Bars 1 and 2 have the same rhythm. That’s the motif. Bar 3 walks, and bar 4 breathes."
+     "why": "Bars 1 and 2 have the rhythm of the motif. Bar 3 walks in even notes, and bar 4 leaves room to breathe."
     },
     {
      "id": "m1u7-l2-x5",
@@ -3056,19 +3056,19 @@ ICA.addUnit({
      "answer": 1.5,
      "tol": 0,
      "unit": "beats",
-     "why": "2 + ½ = 2½. A full bar has 4 beats, so 1½ are left.",
+     "why": "The two notes fill 2 + ½ = 2½ beats. A full bar has 4 beats, so 1½ are left.",
      "wrongs": [
       {
        "v": 2.5,
-       "why": "That’s how many beats you’ve filled."
+       "why": "You found the beats that are already filled. Now take them away from 4."
       },
       {
        "v": 2,
-       "why": "Don’t forget the half beat."
+       "why": "You forgot the half beat. Take it away too."
       },
       {
        "v": 0.5,
-       "why": "That would be right for a bar of three beats."
+       "why": "Half a beat would be left in a bar of three beats, but this bar has four."
       }
      ],
      "hint2": "Fill the bar on your fingers: how far do 2 and ½ take you?"
@@ -3092,11 +3092,11 @@ ICA.addUnit({
       {
        "t": "The last note",
        "ok": true,
-       "why": "C in bar 1, D in bar 2. The rest is the same."
+       "why": "Bar 1 ends on C, and bar 2 ends on D. The rest is the same."
       },
       {
        "t": "All the notes",
-       "why": "G and E come back."
+       "why": "G and E are in both bars, so not all the notes are different."
       }
      ]
     },
@@ -4082,15 +4082,15 @@ ICA.addUnit({
       {
        "t": "Sound A",
        "ok": true,
-       "why": "It rests on C, the home note."
+       "why": "The last note is C, the home note, so the tune can rest there."
       },
       {
        "t": "Sound B",
-       "why": "It stops on D, one step above home. That’s a question."
+       "why": "The phrase stops on D, one step above home, so it sounds like a question."
       },
       {
        "t": "Both",
-       "why": "The first four notes are the same. Listen only to the last one."
+       "why": "The first four notes are the same in both. Listen only to the last one."
       }
      ]
     },
@@ -4103,22 +4103,22 @@ ICA.addUnit({
       [
        "Bar 5",
        "A copy of bar 1",
-       "E, G, A, G."
+       "Both bars have the notes E, G, A, G."
       ],
       [
        "Bar 6",
        "Starts like bar 2, and ends higher",
-       "The last note is the high E."
+       "Bar 6 starts like bar 2, but its last note is the high E."
       ],
       [
        "Bar 7",
        "New notes in the rhythm of the motif",
-       "D, C, D, B: long, short, short, long."
+       "The notes are D, C, D, B, and the rhythm is long, short, short, long, as in the motif."
       ],
       [
        "Bar 8",
        "One note, at home",
-       "C for four beats."
+       "You hear only C, and it lasts four beats."
       ]
      ]
     },
@@ -4176,7 +4176,7 @@ ICA.addUnit({
       ],
       "done": "B to C, the smallest step, and you’re home."
      },
-     "why": "D, C, D, B, C. All of them are in the upper half of the staff. The last move is a half step."
+     "why": "The notes are D, C, D, B, C, and they’re all in the upper half of the staff. The last move, from B to C, is a half step."
     },
     {
      "id": "m1u7-l3-x4",
@@ -4188,20 +4188,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "C",
-       "why": "With one sharp, home isn’t C. C major has no sharps."
+       "why": "The key signature has one sharp, but C major has no sharps. Home isn’t C here."
       },
       {
        "t": "A",
-       "why": "A is already the note before. The phrase would stop one step above home."
+       "why": "The note before is already an A. The phrase would stop one step above home."
       },
       {
        "t": "G",
        "ok": true,
-       "why": "One sharp, and a tune that begins on G: this is G major. From A, home is one step down."
+       "why": "The key signature has one sharp and the tune begins on G, so this is G major. From A, you go one step down to get home."
       },
       {
        "t": "D",
-       "why": "D is in the G major scale, but it isn’t home."
+       "why": "D is in the G major scale, but it isn’t the home note."
       }
      ]
     },
@@ -4333,16 +4333,16 @@ ICA.addUnit({
      "options": [
       {
        "t": "Sound A",
-       "why": "It comes home, but its first bar is new."
+       "why": "This answer comes home, but its first bar is new."
       },
       {
        "t": "Sound B",
        "ok": true,
-       "why": "Its first bar is the first bar of the question. Only the last note is different, and it’s home."
+       "why": "The first bar is the same as in the question. Only the last note is different, and it’s the home note."
       },
       {
        "t": "Neither",
-       "why": "One of them begins with exactly the same five notes."
+       "why": "One of the answers begins with the same five notes as the question."
       }
      ]
     },
@@ -4354,23 +4354,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Set the length to 8 bars",
-       "why": "Now there’s room for the answer."
+       "why": "You need eight bars first, so that there’s room for the answer."
       },
       {
        "t": "Copy bar 1 into bar 5",
-       "why": "The answer borrows the beginning."
+       "why": "The answer starts like the question, so bar 5 is a copy of bar 1."
       },
       {
        "t": "Begin bar 6 like bar 2, and give it a new end",
-       "why": "Here the answer goes its own way."
+       "why": "Bar 6 still starts like the question, but with the new end the answer goes its own way."
       },
       {
        "t": "Move toward home in bar 7",
-       "why": "Come from close by."
+       "why": "In bar 7, choose notes close to the home note, so you can reach it easily."
       },
       {
        "t": "Place a long home note in bar 8",
-       "why": "The door closes."
+       "why": "With a long home note, the tune sounds finished."
       }
      ]
     },
@@ -4384,31 +4384,31 @@ ICA.addUnit({
       {
        "t": "The first half stops on D.",
        "flag": false,
-       "why": "D, and then two beats of silence."
+       "why": "Bar 4 has a D, and then two beats of silence, so your friend is right."
       },
       " ",
       {
        "t": "Bar 5 is completely new.",
        "flag": true,
-       "why": "Bar 5 is the same as bar 1."
+       "why": "Bar 5 is a copy of bar 1."
       },
       " ",
       {
        "t": "The highest note comes in bar 6.",
        "flag": false,
-       "why": "It’s the high E."
+       "why": "The highest note is the high E at the end of bar 6."
       },
       " ",
       {
        "t": "The tune ends on E.",
        "flag": true,
-       "why": "It ends on C, the home note."
+       "why": "The tune ends on C, the home note."
       },
       " ",
       {
        "t": "The last note is four beats long.",
        "flag": false,
-       "why": "It’s a whole note."
+       "why": "The last note is a whole note, and that’s four beats."
       }
      ]
     }
@@ -8556,22 +8556,22 @@ ICA.addUnit({
       [
        "E and G",
        "C",
-       "C–E–G. Am has the E, but no G."
+       "The chord C has the notes C, E and G. Am has the E, but no G."
       ],
       [
        "A and F",
        "F",
-       "F–A–C. Am has the A, but no F."
+       "The chord F has the notes F, A and C. Am has the A, but no F."
       ],
       [
        "D and B",
        "G",
-       "G–B–D."
+       "The chord G has the notes G, B and D."
       ],
       [
        "A and E",
        "Am",
-       "A–C–E. F has the A, but no E."
+       "The chord Am has the notes A, C and E. F has the A, but no E."
       ]
      ]
     },
@@ -8652,7 +8652,7 @@ ICA.addUnit({
       ],
       "done": "That’s the whole bass line of our tune."
      },
-     "why": "The root gives the chord its name: C for C, A for Am, F for F, G for G. Long bass notes play just these."
+     "why": "The root gives a chord its name, so you play C for C, A for Am, F for F and G for G. A long bass note is often just the root."
     },
     {
      "id": "m1u7-l4-x3",
@@ -8996,19 +8996,19 @@ ICA.addUnit({
       {
        "t": "A bass",
        "ok": true,
-       "why": "One long low note under each bar. The melody and the chords are the same."
+       "why": "There’s one long low note under each bar now. The melody and the chords are the same."
       },
       {
        "t": "Drums",
-       "why": "There’s no hiss, clap or thump in either of them."
+       "why": "You can’t hear a hiss, clap or thump in either of the two sounds."
       },
       {
        "t": "A second melody on top",
-       "why": "Nothing new happens above the tune. Listen down below."
+       "why": "Above the tune, both sounds are the same. Listen to the low notes."
       },
       {
        "t": "New chords",
-       "why": "The chords are the same: C, Am, F, G."
+       "why": "The chords are C, Am, F and G in both sounds."
       }
      ]
     },
@@ -9329,11 +9329,11 @@ ICA.addUnit({
       {
        "t": "Sound A",
        "ok": true,
-       "why": "The plucked chords are strong, and the flute is far away."
+       "why": "The plucked chords are strong, and the flute sounds far away."
       },
       {
        "t": "Sound B",
-       "why": "Here the flute is clearly in front, and the chords are soft."
+       "why": "The flute is clearly in front here, and the chords are soft."
       },
       {
        "t": "It’s the same in both",
@@ -9354,22 +9354,22 @@ ICA.addUnit({
       {
        "t": "C",
        "b": 0,
-       "why": "C–E–G."
+       "why": "The chord C has the notes C, E and G."
       },
       {
        "t": "F",
        "b": 1,
-       "why": "F–A–C."
+       "why": "F is made of F, A and C, so there’s no E in it."
       },
       {
        "t": "Am",
        "b": 0,
-       "why": "A–C–E."
+       "why": "Am has the notes A, C and E."
       },
       {
        "t": "G",
        "b": 1,
-       "why": "G–B–D."
+       "why": "G is made of G, B and D, so there’s no E in it."
       }
      ]
     },
@@ -9383,25 +9383,25 @@ ICA.addUnit({
       {
        "t": "Begin with *p*, softly.",
        "flag": false,
-       "why": "*p* means soft, and our tune starts like that."
+       "why": "The *p* means soft, and our tune starts softly."
       },
       " ",
       {
        "t": "Reach *f* in bar 6, so be very quiet there.",
        "flag": true,
-       "why": "*f* means loud. Bar 6 is the top of the hill."
+       "why": "The *f* means loud, so this doesn’t fit with “very quiet.” Bar 6 is the high point of the tune."
       },
       " ",
       {
        "t": "End on the chord C.",
        "flag": false,
-       "why": "C is the home chord."
+       "why": "C is the home chord, so the tune can end there."
       },
       " ",
       {
        "t": "In bar 7, play the chord V, which is F.",
        "flag": true,
-       "why": "In C major, V is G. F is IV."
+       "why": "In C major, the chord V is G. F is the chord IV."
       }
      ]
     },
@@ -12444,7 +12444,7 @@ ICA.addUnit({
       ],
       "done": "You read that from the page, jump included."
      },
-     "why": "E, G, A, G, and E, G, A, E. The last E is an octave above the first one: from the bottom line to the top space."
+     "why": "The notes are E, G, A, G and then E, G, A, E. The last E is an octave above the first one, so you go from the bottom line to the top space."
     },
     {
      "id": "m1u7-l5-x2",
@@ -12455,27 +12455,27 @@ ICA.addUnit({
       [
        "4/4",
        "Four beats in each bar",
-       "That’s the time signature."
+       "The time signature tells you how many beats are in each bar."
       ],
       [
        "Am, above the staff",
        "Which chord goes with this bar",
-       "A second player, or your left hand, can use it."
+       "The chord name helps a second player, or your left hand if you play the piano."
       ],
       [
        "A half rest",
        "Two beats of silence",
-       "In 4/4 with quarter-note beats."
+       "In 4/4, a quarter note is one beat, and a half rest lasts as long as two of them."
       ],
       [
        "A quarter note = 92",
        "How fast the beat goes",
-       "92 beats a minute."
+       "The number means 92 beats a minute."
       ],
       [
        "p",
        "Play softly",
-       "It’s short for *piano*."
+       "The *p* is short for *piano*, the Italian word for soft."
       ]
      ]
     },
@@ -12845,20 +12845,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "The speed",
-       "why": "The beat is the same in both."
+       "why": "The beat has the same speed in both."
       },
       {
        "t": "The scale",
        "ok": true,
-       "why": "It went from C major to C minor. The rhythm and the shape are the same."
+       "why": "The scale went from C major to C minor. The rhythm and the shape of the tune are the same."
       },
       {
        "t": "The number of beats in a bar",
-       "why": "Both have four."
+       "why": "Both versions have four beats in a bar."
       },
       {
        "t": "The bass was taken away",
-       "why": "Both have one long bass note in each bar."
+       "why": "You can hear one long bass note in each bar in both versions."
       }
      ]
     },
@@ -13024,20 +13024,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Bar 1",
-       "why": "E, G, A, G in both."
+       "why": "Bar 1 has the notes E, G, A, G in both versions."
       },
       {
        "t": "Bar 2",
        "ok": true,
-       "why": "It ended on a high C. Now it drops down to E."
+       "why": "Bar 2 ended on a high C before. Now it drops down to E."
       },
       {
        "t": "Bar 3",
-       "why": "A, G, F, E in both."
+       "why": "Bar 3 has the notes A, G, F, E in both versions."
       },
       {
        "t": "Bar 4",
-       "why": "One long D in both, and then silence."
+       "why": "Bar 4 has one long D in both versions, and then silence."
       }
      ]
     },
@@ -13049,7 +13049,7 @@ ICA.addUnit({
      "tap": "M:4/4\nL:1/8\nK:C clef=perc stafflines=1\nB2 BB B4 | B2 BB B4 | B2 BB B4 | B8 |]",
      "scoreAlt": "Four bars. Bars 1, 2 and 3: a quarter note, two eighth notes, a half note. Bar 4: a whole note.",
      "bpm": 84,
-     "why": "The motif’s rhythm comes three times in a row, and then one long note."
+     "why": "You tap the rhythm of the motif three times in a row, and then one long note."
     },
     {
      "id": "m1u7-l5-x6",
@@ -13059,23 +13059,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Print the page or write down the settings, so that this version is safe",
-       "why": "Then you can be brave."
+       "why": "When this version is safe, you can try anything you like."
       },
       {
        "t": "Let the tune rest, and come back with fresh ears",
-       "why": "Tired ears aren’t good judges."
+       "why": "After a break, you hear things that tired ears miss."
       },
       {
        "t": "Listen once without touching anything, and find the spot where your attention drifts",
-       "why": "Now you know where to work."
+       "why": "When you’ve found the spot, you know where to work."
       },
       {
        "t": "Change one thing at that spot",
-       "why": "Only one, so that you know what it does."
+       "why": "If you change only one thing, you can hear what it does."
       },
       {
        "t": "Compare the two versions, and keep the one you like",
-       "why": "Your ear has the last word."
+       "why": "Listen to both versions again. You decide which one sounds better."
       }
      ]
     },
@@ -13142,16 +13142,16 @@ ICA.addUnit({
    "options": [
     {
      "t": "It’s always the highest note",
-     "why": "Home can be low, high or in the middle."
+     "why": "The home note can be low, high or in the middle."
     },
     {
      "t": "It’s played louder than the others",
-     "why": "Loudness is a separate choice."
+     "why": "You choose the loudness separately. It has nothing to do with the home note."
     },
     {
      "t": "The tune can come to rest there",
      "ok": true,
-     "why": "It’s the note that sounds finished at the end."
+     "why": "When a tune ends on its home note, it sounds finished."
     },
     {
      "t": "It may be used only once",
@@ -13168,19 +13168,19 @@ ICA.addUnit({
     {
      "t": "The speed",
      "ok": true,
-     "why": "A faster tempo wakes a tune up, and keeps its notes and its rhythm."
+     "why": "With a faster tempo, the tune wakes up, and its notes and rhythm stay the same."
     },
     {
      "t": "The home note",
-     "why": "That makes it higher or lower, not quicker."
+     "why": "A new home note makes the tune higher or lower, but not quicker."
     },
     {
      "t": "The number of bars",
-     "why": "That makes it longer or shorter."
+     "why": "With more or fewer bars, the tune only gets longer or shorter."
     },
     {
      "t": "The title",
-     "why": "A good title is nice, but it can’t speed up the beat."
+     "why": "It’s nice to have a good title, but it doesn’t make the beat faster."
     }
    ]
   },
@@ -13192,20 +13192,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The same tune, faster",
-     "why": "The tempo hasn’t changed."
+     "why": "You didn’t change the tempo, so the tune has the same speed."
     },
     {
      "t": "A new tune in minor",
-     "why": "Major stays major. Only the height changes."
+     "why": "The tune is still in the same kind of scale. If it was major, it stays major."
     },
     {
      "t": "The same tune, louder",
-     "why": "Higher isn’t louder."
+     "why": "A higher tune isn’t a louder one."
     },
     {
      "t": "The same tune, higher",
      "ok": true,
-     "why": "All the notes move up by the same distance."
+     "why": "All the notes move up by the same distance as the home note."
     }
    ]
   },
@@ -13217,20 +13217,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "C, D, E, F, G",
-     "why": "E to F is a half step."
+     "why": "There’s a half step from E to F."
     },
     {
      "t": "C, D, E, G, A",
      "ok": true,
-     "why": "F and B are left out, so no two neighbors are a half step apart."
+     "why": "F and B are missing, so no two neighbors are a half step apart."
     },
     {
      "t": "C, E, F, G, B",
-     "why": "E–F is a half step, and so is B–C."
+     "why": "There are two half steps here, E–F and B–C."
     },
     {
      "t": "C, D, F, G, B",
-     "why": "B to C is a half step."
+     "why": "There’s a half step from B to C."
     }
    ]
   },
@@ -13242,7 +13242,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "16",
-     "why": "That’s the number of beats."
+     "why": "You found the number of beats. Each bar has four of them."
     },
     {
      "t": "8",
@@ -13251,7 +13251,7 @@ ICA.addUnit({
     {
      "t": "4",
      "ok": true,
-     "why": "At 60, one beat is one second. 16 beats make four bars of four."
+     "why": "At 60 beats a minute, one beat lasts one second. The tune has 16 beats, and that makes four bars of four."
     },
     {
      "t": "2",
@@ -13268,19 +13268,19 @@ ICA.addUnit({
     {
      "t": "A natural minor",
      "ok": true,
-     "why": "White keys from A to A give the natural minor steps."
+     "why": "If you play the white keys from A to A, you get the steps of the natural minor scale."
     },
     {
      "t": "C major",
-     "why": "It has the same keys, but its home is C."
+     "why": "C major has the same keys, but its home is C."
     },
     {
      "t": "A major",
-     "why": "A major needs three sharps: C♯, F♯ and G♯."
+     "why": "A major needs three sharps, C♯, F♯ and G♯, and those are black keys."
     },
     {
      "t": "G major",
-     "why": "G major needs F♯, and its home is G."
+     "why": "G major needs F♯, a black key, and its home is G."
     }
    ]
   },
@@ -13292,20 +13292,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The last note of a tune",
-     "why": "That’s often the home note."
+     "why": "The last note of a tune is often the home note, but it isn’t called a motif."
     },
     {
      "t": "A list of all the chords",
-     "why": "That’s closer to a chord chart."
+     "why": "A list of all the chords is more like a chord chart."
     },
     {
      "t": "A sign for a short silence",
-     "why": "That’s a rest."
+     "why": "The sign for a silence is called a rest."
     },
     {
      "t": "A small idea that comes back",
      "ok": true,
-     "why": "It can be a few notes, or only a rhythm."
+     "why": "A motif can be a few notes, or only a rhythm."
     }
    ]
   },
@@ -13317,20 +13317,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "After every single note",
-     "why": "Then nothing would belong together."
+     "why": "If you stopped after every note, nothing would belong together."
     },
     {
      "t": "At the end of a phrase",
      "ok": true,
-     "why": "As in speech, the pause comes after words that belong together."
+     "why": "When you speak, you also pause after words that belong together."
     },
     {
      "t": "In the middle of two joined eighth notes",
-     "why": "Those two notes share one beat."
+     "why": "The two eighth notes share one beat, so there’s no time to breathe."
     },
     {
      "t": "Just before the last note",
-     "why": "That would cut the landing in two."
+     "why": "A pause there would break up the ending."
     }
    ]
   },
@@ -13342,11 +13342,11 @@ ICA.addUnit({
    "options": [
     {
      "t": "C, D, E, C",
-     "why": "That’s the same bar, with no change."
+     "why": "Bar 2 would be the same as bar 1, with no change."
     },
     {
      "t": "F, G, A, F",
-     "why": "Here the whole idea starts higher. Its end isn’t the only new thing."
+     "why": "The whole idea starts higher here, so more than the ending is new."
     },
     {
      "t": "C, D, E, G",
@@ -13355,7 +13355,7 @@ ICA.addUnit({
     },
     {
      "t": "C, B, A, G",
-     "why": "This one goes the other way after the first note."
+     "why": "After the first note, this bar goes down and bar 1 goes up."
     }
    ]
   },
@@ -13368,7 +13368,7 @@ ICA.addUnit({
     {
      "t": "2",
      "ok": true,
-     "why": "One beat plus two halves makes 2. A full bar has 4."
+     "why": "The quarter note is one beat, and the two eighth notes are half a beat each. That makes 2, and a full bar has 4."
     },
     {
      "t": "1",
@@ -13376,7 +13376,7 @@ ICA.addUnit({
     },
     {
      "t": "3",
-     "why": "The eighth notes count, too."
+     "why": "You only counted the quarter note. The eighth notes take time too."
     },
     {
      "t": "1½",
@@ -13392,20 +13392,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "D, F♯, G, F♯",
-     "why": "F♯ isn’t in C major."
+     "why": "There’s no F♯ in C major."
     },
     {
      "t": "C, E, F, E",
-     "why": "That’s two steps lower."
+     "why": "You moved the idea two steps lower."
     },
     {
      "t": "F, A, B, A",
-     "why": "That’s one step higher."
+     "why": "You moved the idea one step higher."
     },
     {
      "t": "D, F, G, F",
      "ok": true,
-     "why": "Each note goes to the next white key on its left."
+     "why": "Each note moves to the next white key on its left."
     }
    ]
   },
@@ -13417,20 +13417,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A higher home note, such as G",
-     "why": "Higher doesn’t give the singer more air."
+     "why": "If the tune is higher, the singer still runs out of air."
     },
     {
      "t": "A long note and a rest in bar 4",
      "ok": true,
-     "why": "Now there’s a place to breathe."
+     "why": "The singer now has a place to breathe."
     },
     {
      "t": "A soft drum on every beat",
-     "why": "Drums don’t make a pause in the melody."
+     "why": "Even with drums, the melody still has no pause."
     },
     {
      "t": "A new idea in bars 2 and 3",
-     "why": "New notes, but still no place to breathe."
+     "why": "The notes would be new, but the singer still couldn’t breathe."
     }
    ]
   },
@@ -13446,16 +13446,16 @@ ICA.addUnit({
     },
     {
      "t": "On the note where the question stopped",
-     "why": "Then it would sound open again."
+     "why": "If the answer stopped there, it would sound open again."
     },
     {
      "t": "On the home note",
      "ok": true,
-     "why": "That’s what makes it sound finished."
+     "why": "The tune sounds finished when it rests on the home note."
     },
     {
      "t": "On a black key",
-     "why": "The color of the key doesn’t matter. Home does."
+     "why": "It doesn’t matter whether the key is black or white."
     }
    ]
   },
@@ -13468,19 +13468,19 @@ ICA.addUnit({
     {
      "t": "It begins in the same way",
      "ok": true,
-     "why": "The ear recognizes the start, and waits for the new end."
+     "why": "The listener recognizes the start and waits to hear how it ends this time."
     },
     {
      "t": "It uses a different key",
-     "why": "That makes it less alike, not more."
+     "why": "In a different key, the answer sounds less like the question."
     },
     {
      "t": "It’s twice as fast",
-     "why": "A new speed can hide the likeness."
+     "why": "At a new speed, it’s harder to hear that the two are alike."
     },
     {
      "t": "It has more notes than the question",
-     "why": "The number of notes doesn’t connect them."
+     "why": "The answer doesn’t sound like the question just because it has more notes."
     }
    ]
   },
@@ -13492,20 +13492,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "C",
-     "why": "C is the fifth note of F major. It stays open."
+     "why": "C is the fifth note of F major, so the tune sounds open there."
     },
     {
      "t": "G",
-     "why": "G is one step above home."
+     "why": "G is one step above the home note."
     },
     {
      "t": "B♭",
-     "why": "B♭ is the fourth note of F major."
+     "why": "B♭ is the fourth note of F major, and the tune can’t rest there."
     },
     {
      "t": "F",
      "ok": true,
-     "why": "The key is named after its home note."
+     "why": "A key gets its name from its home note."
     }
    ]
   },
@@ -13526,11 +13526,11 @@ ICA.addUnit({
     },
     {
      "t": "A",
-     "why": "A is above G, not below it."
+     "why": "A is above G, but you want to come from below."
     },
     {
      "t": "E",
-     "why": "From E to G is a skip."
+     "why": "E is below G, but you’d have to skip to get from one to the other."
     }
    ]
   },
@@ -13542,7 +13542,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "C, three beats long, and nothing after it",
-     "why": "One beat is missing. It needs a rest."
+     "why": "The bar has only three beats. It needs a rest for the fourth."
     },
     {
      "t": "D, four beats long",
@@ -13555,7 +13555,7 @@ ICA.addUnit({
     },
     {
      "t": "G and C, one beat each",
-     "why": "It ends at home, but only two beats are filled."
+     "why": "The bar ends at home, but only two beats are filled."
     }
    ]
   },
@@ -13568,19 +13568,19 @@ ICA.addUnit({
     {
      "t": "End bar 4 on another note",
      "ok": true,
-     "why": "Then the first half asks, and the second half can answer."
+     "why": "The first half then sounds like a question, and the second half can answer it."
     },
     {
      "t": "End bar 8 on another note, too",
-     "why": "Then the tune wouldn’t close at all."
+     "why": "The tune would have no real ending anymore."
     },
     {
      "t": "Make the whole tune faster",
-     "why": "It would still stop twice, only sooner."
+     "why": "The tune would still stop twice, only sooner."
     },
     {
      "t": "Play bar 1 louder",
-     "why": "That changes the beginning, not the stop in the middle."
+     "why": "Bar 1 would be louder, but the tune would still stop in the middle."
     }
    ]
   },
@@ -13592,20 +13592,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "F",
-     "why": "F is IV. It leads away from home."
+     "why": "F is the chord IV, and it leads away from home."
     },
     {
      "t": "G",
-     "why": "G is V. It wants to go home, but it isn’t there yet."
+     "why": "G is the chord V. It wants to go home, but it isn’t there yet."
     },
     {
      "t": "Am",
-     "why": "Am shares two notes with C, but it leaves the door open."
+     "why": "Am shares two notes with C, but the tune still sounds open."
     },
     {
      "t": "C",
      "ok": true,
-     "why": "The chord on the home note is the home chord."
+     "why": "The home chord is the one on the home note, and here that’s C."
     }
    ]
   },
@@ -13617,20 +13617,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The melody",
-     "why": "It’s usually above, where you can follow it."
+     "why": "The melody is usually above the other layers, where you can follow it."
     },
     {
      "t": "The bass",
      "ok": true,
-     "why": "It’s the floor under the other layers."
+     "why": "The bass is usually below all the other layers and carries them like a floor."
     },
     {
      "t": "The chords",
-     "why": "They’re usually in the middle."
+     "why": "The chords are usually in the middle."
     },
     {
      "t": "The handclaps",
-     "why": "They mark the time, and they have no clear note."
+     "why": "Handclaps mark the time, and they have no clear note."
     }
    ]
   },
@@ -13642,20 +13642,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "C",
-     "why": "C–E–G has neither of them."
+     "why": "The chord C has the notes C, E and G, so it has neither of them."
     },
     {
      "t": "G",
-     "why": "G–B–D has neither of them."
+     "why": "G is made of G, B and D. Neither A nor F is in it."
     },
     {
      "t": "F",
      "ok": true,
-     "why": "F–A–C has the F and the A."
+     "why": "The chord F has the notes F, A and C, so both notes are in it."
     },
     {
      "t": "Am",
-     "why": "A–C–E has the A, but no F."
+     "why": "Am has the notes A, C and E. The A is there, but the F isn’t."
     }
    ]
   },
@@ -13668,19 +13668,19 @@ ICA.addUnit({
     {
      "t": "Turn the chords down",
      "ok": true,
-     "why": "That makes room without changing a note."
+     "why": "With softer chords, you can hear the melody, and you don’t have to change any notes."
     },
     {
      "t": "Turn every layer up",
-     "why": "Then the balance stays the same, only louder."
+     "why": "Everything would be louder, but the chords would still cover the melody."
     },
     {
      "t": "Play it faster",
-     "why": "The chords would still cover the melody."
+     "why": "At a faster speed, the chords would still cover the melody."
     },
     {
      "t": "Add drums on every beat",
-     "why": "That’s one more thing in front of the melody."
+     "why": "The drums would only cover the melody even more."
     }
    ]
   },
@@ -13692,20 +13692,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "C, then G",
-     "why": "C is IV in G major."
+     "why": "C is the chord IV in G major."
     },
     {
      "t": "G, then D",
-     "why": "That’s I and then V: the wrong way around."
+     "why": "These chords are I and then V, so they’re the wrong way around."
     },
     {
      "t": "G, then C",
-     "why": "That’s V and I in C major."
+     "why": "G and C are V and I in C major, but this tune is in G major."
     },
     {
      "t": "D, then G",
      "ok": true,
-     "why": "G is I. Count five notes up from G, and you’re at D."
+     "why": "G is the chord I. Count five notes up from G, and you get to D, the chord V."
     }
    ]
   },
@@ -13717,20 +13717,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Start slowly, and be fast in bar 6",
-     "why": "The letters are about loudness, not about speed."
+     "why": "The letters tell you how loud to play, not how fast."
     },
     {
      "t": "Start softly, and be loud in bar 6",
      "ok": true,
-     "why": "*p* is short for *piano*, soft. *f* is short for *forte*, loud."
+     "why": "The *p* is short for *piano*, soft. The *f* is short for *forte*, loud."
     },
     {
      "t": "Use a piano in bar 1, and a flute in bar 6",
-     "why": "Here, *p* doesn’t mean the instrument."
+     "why": "The *p* here doesn’t mean the instrument."
     },
     {
      "t": "Start low, and be high in bar 6",
-     "why": "You see the height from the notes themselves."
+     "why": "The notes themselves show how high or low to play."
     }
    ]
   },
@@ -13742,20 +13742,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It gets easier to play by itself",
-     "why": "Only practice makes it easier to play."
+     "why": "The tune only gets easier to play if you practice."
     },
     {
      "t": "A tune may be changed only once a day",
-     "why": "There’s no such rule."
+     "why": "There’s no such rule. You can change a tune as often as you like."
     },
     {
      "t": "You hear it with fresh ears",
      "ok": true,
-     "why": "After a break, you notice what you’d stopped hearing."
+     "why": "After a break, you notice things that you’d stopped hearing."
     },
     {
      "t": "The notes need time to settle on the page",
-     "why": "The notes stay as they are. Your ears are what changes."
+     "why": "The notes on the page don’t change while you wait."
     }
    ]
   },
@@ -13768,19 +13768,19 @@ ICA.addUnit({
     {
      "t": "One",
      "ok": true,
-     "why": "Then you know what made the difference."
+     "why": "If you change only one thing, you know what made the difference."
     },
     {
      "t": "Two, one in each half",
-     "why": "Then you can’t tell which one you’re hearing."
+     "why": "You couldn’t tell which of the two changes you’re hearing."
     },
     {
      "t": "As many as you can",
-     "why": "You’d hear a new tune, but you wouldn’t know why."
+     "why": "The tune might sound new, but you wouldn’t know why."
     },
     {
      "t": "None, because a tune is fixed",
-     "why": "It’s your tune. You may change anything."
+     "why": "You wrote the tune, so you may change anything in it."
     }
    ]
   },
@@ -13792,11 +13792,11 @@ ICA.addUnit({
    "options": [
     {
      "t": "A recording of the tune",
-     "why": "It’s text, without any sound in it."
+     "why": "ABC is only text, so there’s no sound in it."
     },
     {
      "t": "A photo of the sheet music",
-     "why": "For a page to look at, print it or save it as a PDF."
+     "why": "If you want a page to look at, print the tune or save it as a PDF."
     },
     {
      "t": "The words that people sing to it",
@@ -13805,7 +13805,7 @@ ICA.addUnit({
     {
      "t": "The tune in letters and numbers",
      "ok": true,
-     "why": "Other music programs can turn that text into sheet music."
+     "why": "Other music programs can turn this text into sheet music."
     }
    ]
   },
@@ -13817,20 +13817,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The first note is a G",
-     "why": "The note itself shows that, on the staff."
+     "why": "You can see the first note on the staff itself."
     },
     {
      "t": "Play a G chord with this bar",
      "ok": true,
-     "why": "Letters above the staff are chord names."
+     "why": "Letters above the staff are the names of chords."
     },
     {
      "t": "The tune is in G major",
-     "why": "The key signature and the home note tell you that."
+     "why": "To find the key, look at the key signature and the home note."
     },
     {
      "t": "Use the treble clef",
-     "why": "The clef is at the beginning of the line."
+     "why": "The clef is a sign at the beginning of the line."
     }
    ]
   },
@@ -13842,20 +13842,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "24",
-     "why": "That’s how many beats are left."
+     "why": "You found the beats that are left: 8 × 3 = 24."
     },
     {
      "t": "4",
-     "why": "One beat for each of the 8 bars, not for every second bar."
+     "why": "You took away one beat for every second bar, but each of the 8 bars loses one."
     },
     {
      "t": "8",
      "ok": true,
-     "why": "Each bar loses one beat: 32 beats become 24."
+     "why": "Each of the 8 bars loses one beat, so 32 beats become 24."
     },
     {
      "t": "1",
-     "why": "That’s the change in each bar. There are 8 bars."
+     "why": "Each bar gets one beat shorter, but there are 8 bars."
     }
    ]
   },
@@ -13868,7 +13868,7 @@ ICA.addUnit({
     {
      "t": "E, A and B",
      "ok": true,
-     "why": "They become E♭, A♭ and B♭."
+     "why": "E, A and B become E♭, A♭ and B♭."
     },
     {
      "t": "C, F and G",
@@ -13876,11 +13876,11 @@ ICA.addUnit({
     },
     {
      "t": "D, E and B",
-     "why": "D stays the same, and A changes, too."
+     "why": "D stays the same, and A changes too."
     },
     {
      "t": "All seven notes",
-     "why": "Then the home note would move as well, and it’s still C."
+     "why": "If all seven notes moved, the home note would move as well, but it’s still C."
     }
    ]
   }
@@ -13909,19 +13909,19 @@ ICA.addUnit({
     {
      "t": "2 seconds",
      "ok": true,
-     "why": "90 beats in 60 seconds make 3 beats in 2 seconds."
+     "why": "There are 90 beats in 60 seconds, so 3 beats take 2 seconds."
     },
     {
      "t": "3 seconds",
-     "why": "That would be right at 60 beats a minute."
+     "why": "Three beats last 3 seconds at 60 beats a minute, but this tune is faster."
     },
     {
      "t": "1 second",
-     "why": "In one second, there’s time for only a beat and a half."
+     "why": "At 90 beats a minute, one second is only long enough for a beat and a half."
     },
     {
      "t": "4½ seconds",
-     "why": "That’s far too slow. Three beats would be at 40 a minute."
+     "why": "At that length, the speed would be only 40 beats a minute."
     }
    ]
   },
@@ -13933,20 +13933,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "D, E, F, A, B",
-     "why": "E to F is a half step. In the pattern, it’s a whole step."
+     "why": "E to F is a half step, but in the pattern you need a whole step there."
     },
     {
      "t": "D, E, G, A, C",
-     "why": "These five fit together, but the steps from D are different."
+     "why": "These five notes fit together, but the steps from D are different."
     },
     {
      "t": "D, F♯, G, A, C♯",
-     "why": "F♯ to G is a half step. The pattern has none."
+     "why": "F♯ to G is a half step, and the pattern has no half steps."
     },
     {
      "t": "D, E, F♯, A, B",
      "ok": true,
-     "why": "Each note of the C group moves up a whole step."
+     "why": "Each note of the C group moves up a whole step, just like the home note."
     }
    ]
   },
@@ -13958,20 +13958,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The words that people sing to a melody and print under the notes",
-     "why": "Those are the lyrics."
+     "why": "The words that people sing are called lyrics."
     },
     {
      "t": "Notes that belong together, like a line in speech",
      "ok": true,
-     "why": "It often ends with a longer note or a breath."
+     "why": "A phrase often ends with a longer note or a breath."
     },
     {
      "t": "Any group of three notes that sound at the same time",
-     "why": "That’s a chord."
+     "why": "Three notes that sound at the same time are called a chord."
     },
     {
      "t": "The distance between two notes, counted in letters",
-     "why": "That’s an interval."
+     "why": "The distance between two notes is called an interval."
     }
    ]
   },
@@ -13983,7 +13983,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "D and F for ½ each, G for 1, F for 2",
-     "why": "Here the two short notes come first."
+     "why": "The two short notes come first here, but the idea starts with one beat."
     },
     {
      "t": "D for 2 beats, F and G for ½ each, F for 1",
@@ -13992,11 +13992,11 @@ ICA.addUnit({
     {
      "t": "D for 1 beat, F and G for ½ each, F for 2",
      "ok": true,
-     "why": "The lengths come in the same order."
+     "why": "The lengths come in the same order as in the idea, and the notes are new."
     },
     {
      "t": "D, F, G and F for 1 beat each",
-     "why": "Now all the notes are equally long."
+     "why": "All four notes have the same length here."
     }
    ]
   },
@@ -14009,19 +14009,19 @@ ICA.addUnit({
     {
      "t": "G, A, G, F, E",
      "ok": true,
-     "why": "Every note goes to its neighbor."
+     "why": "Every note goes to its neighbor in the scale."
     },
     {
      "t": "G, E, F, D, C",
-     "why": "G to E is a skip, and so is F to D."
+     "why": "There are two skips here, from G to E and from F to D."
     },
     {
      "t": "G, A, C, A, G",
-     "why": "A to C is a skip."
+     "why": "There’s a skip from A to C, and another one back down."
     },
     {
      "t": "C, E, G, E, C",
-     "why": "All of these are skips."
+     "why": "Every move in this line is a skip."
     }
    ]
   },
@@ -14033,11 +14033,11 @@ ICA.addUnit({
    "options": [
     {
      "t": "Bars 1 and 2",
-     "why": "Both are in the question."
+     "why": "Bars 1 and 2 are both in the question."
     },
     {
      "t": "Bars 4 and 8",
-     "why": "Those are the two endings."
+     "why": "Bars 4 and 8 are the two endings."
     },
     {
      "t": "Bars 4 and 5",
@@ -14046,7 +14046,7 @@ ICA.addUnit({
     {
      "t": "Bars 1 and 5",
      "ok": true,
-     "why": "Bar 1 starts the question, and bar 5 starts the answer."
+     "why": "The question starts in bar 1, and the answer starts in bar 5."
     }
    ]
   },
@@ -14058,20 +14058,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "D is a black key",
-     "why": "D is a white key, between two black ones."
+     "why": "D is a white key, and it’s between two black ones."
     },
     {
      "t": "D isn’t the home note",
      "ok": true,
-     "why": "The ear waits for C, one step lower."
+     "why": "The listener is waiting for the home note C, one step lower."
     },
     {
      "t": "D isn’t in C major",
-     "why": "It’s the second note of C major."
+     "why": "D is in C major. It’s the second note."
     },
     {
      "t": "D is always a short note",
-     "why": "A note’s name doesn’t set its length."
+     "why": "The name of a note doesn’t tell you how long it is."
     }
    ]
   },
@@ -14083,11 +14083,11 @@ ICA.addUnit({
    "options": [
     {
      "t": "F, four beats long",
-     "why": "That’s one beat too many for 3/4."
+     "why": "A bar in 3/4 has room for only three beats, so four is one too many."
     },
     {
      "t": "C, three beats long",
-     "why": "The bar is full, but C isn’t home in F major."
+     "why": "The bar is full, but C isn’t the home note of F major."
     },
     {
      "t": "F, three beats long",
@@ -14096,7 +14096,7 @@ ICA.addUnit({
     },
     {
      "t": "F, two beats long, and nothing after it",
-     "why": "One beat is missing."
+     "why": "The bar has only two beats, so one is missing."
     }
    ]
   },
@@ -14109,19 +14109,19 @@ ICA.addUnit({
     {
      "t": "B♭",
      "ok": true,
-     "why": "B♭–D–F has the B♭ and the D."
+     "why": "The chord B♭ has the notes B♭, D and F."
     },
     {
      "t": "F",
-     "why": "F–A–C has neither of them."
+     "why": "The chord F has the notes F, A and C, so it has neither of them."
     },
     {
      "t": "C",
-     "why": "C–E–G has neither of them."
+     "why": "C is made of C, E and G. Neither B♭ nor D is in it."
     },
     {
      "t": "Dm",
-     "why": "D–F–A has the D, but no B♭."
+     "why": "Dm has the notes D, F and A. The D is there, but the B♭ isn’t."
     }
    ]
   },
@@ -14133,20 +14133,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "C – G – F – C",
-     "why": "F is IV, so this ends with IV and then I."
+     "why": "F is the chord IV, so this row ends with IV and then I."
     },
     {
      "t": "C – F – C – G",
-     "why": "This ends on V, with the door open."
+     "why": "This row ends on V, so it still sounds open."
     },
     {
      "t": "F – G – C – Am",
-     "why": "V and I come in the middle, and then it goes on to vi."
+     "why": "V and I come in the middle here, and then the row goes on to vi."
     },
     {
      "t": "C – F – G – C",
      "ok": true,
-     "why": "G is V, and C is I."
+     "why": "G is the chord V, and C is the chord I."
     }
    ]
   },
@@ -14158,20 +14158,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "If you like it",
-     "why": "You do. You’ve just said so."
+     "why": "You do know that, because you’ve just said that you like it."
     },
     {
      "t": "Which change made the difference",
      "ok": true,
-     "why": "Try them one at a time, and you’ll find out."
+     "why": "You changed two things, so either one could be the reason. Try them one at a time, and you’ll find out."
     },
     {
      "t": "How many bars it has now",
-     "why": "Speed and scale don’t change the number of bars."
+     "why": "The number of bars doesn’t change with the speed or the scale."
     },
     {
      "t": "If it’s still allowed",
-     "why": "It’s your tune. Anything is allowed."
+     "why": "You wrote the tune, so you may do anything you like with it."
     }
    ]
   },
@@ -14183,20 +14183,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Holds the last note two beats longer",
-     "why": "Then there’d be a longer note, or a tie."
+     "why": "To make a note longer, the page would show a longer note or a tie."
     },
     {
      "t": "Plays the next bar half as loud",
-     "why": "Loudness is shown with letters such as *p*."
+     "why": "Letters such as *p* show how loud to play."
     },
     {
      "t": "Is silent for two beats",
      "ok": true,
-     "why": "And keeps counting inside."
+     "why": "The player doesn’t play anything for two beats, but keeps counting."
     },
     {
      "t": "Goes back to bar 1",
-     "why": "That’s what a repeat sign can tell you."
+     "why": "A repeat sign can send you back to bar 1."
     }
    ]
   }

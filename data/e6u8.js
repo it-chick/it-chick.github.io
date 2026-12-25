@@ -80,41 +80,41 @@ ICA.addUnit({
    ],
    try:[
     M("e6u8-l1-x1","Which statement is the best definition of a lingua franca?",2,[
-      ["A language that only first-language speakers may use with each other","A lingua franca is a language that people share, and its users need not be first-language speakers."],
-      ["A simple form of a language for beginners","A lingua franca can be used at any level, and it is not simple by definition."],
-      ["A language that people with different first languages share","Right. They use it to talk to each other. English is one such language today, and others are Kiswahili and, in the past, Latin."],
-      ["A language with no grammar","Every language used by people has grammar."]
+      ["A language that only first-language speakers may use with each other","People share a lingua franca, and it doesn’t have to be their first language."],
+      ["A simple form of a language for beginners","People can use a lingua franca at any level, so it doesn’t have to be simple."],
+      ["A language that people with different first languages share","They use it to talk to each other. English is a lingua franca today, and so is Kiswahili. Latin was one in the past."],
+      ["A language with no grammar","Every language that people use has grammar."]
     ]),
     {id:"e6u8-l1-x2", type:"sort", q:"Which of these conversations is ELF talk, because the speakers have no shared first language and use English?", buckets:["ELF talk","Not ELF talk"], items:[
-      {t:"A manager from Brazil and a manager from Korea negotiate in English", b:0, why:"They share no first language, and English is what they have in common."},
-      {t:"Two engineers from Germany talk in German", b:1, why:"They share a first language and they do not use English."},
-      {t:"A teacher from Poland and a teacher from Italy chat in English at a conference", b:0, why:"Their first languages differ, and English connects them."},
-      {t:"Two friends from Ohio talk in English", b:1, why:"English is the first language of both of them, so it is not a lingua franca between them."},
-      {t:"A woman from Ghana, a man from Thailand and an Australian colleague plan a project in English", b:0, why:"ELF research includes mixed groups, because no first language is shared by everyone."},
-      {t:"A student in Japan reads an English article alone", b:1, why:"ELF means talk between people, and this is reading alone."}
+      {t:"A manager from Brazil and a manager from Korea negotiate in English", b:0, why:"The managers share no first language, so they use English, the language they have in common."},
+      {t:"Two engineers from Germany talk in German", b:1, why:"The engineers share a first language, and they aren’t using English."},
+      {t:"A teacher from Poland and a teacher from Italy chat in English at a conference", b:0, why:"The two teachers have different first languages, and English connects them."},
+      {t:"Two friends from Ohio talk in English", b:1, why:"English is the first language of both friends, so it isn’t a lingua franca between them."},
+      {t:"A woman from Ghana, a man from Thailand and an Australian colleague plan a project in English", b:0, why:"No first language is shared by everyone in the group. ELF research includes mixed groups like this one."},
+      {t:"A student in Japan reads an English article alone", b:1, why:"ELF means talk between people, and this student is reading alone."}
     ]},
     {id:"e6u8-l1-x3", type:"order", q:"Put these publications in the order in which they appeared, from earliest to latest.", items:[
-      {t:"Firth, “The discursive accomplishment of normality” (1996)", why:"This is the earliest of the four."},
-      {t:"Jenkins, *The Phonology of English as an International Language* (2000)", why:"This came four years after Firth."},
-      {t:"Jenkins, *English as a Lingua Franca: Attitude and Identity* (2007)", why:"This came seven years after Jenkins’ first book."},
-      {t:"Seidlhofer, *Understanding English as a Lingua Franca* (2011)", why:"This is the latest of the four."}
+      {t:"Firth, “The discursive accomplishment of normality” (1996)", why:"Firth’s paper from 1996 is the earliest of the four."},
+      {t:"Jenkins, *The Phonology of English as an International Language* (2000)", why:"Jenkins’ first book came out four years after Firth’s paper."},
+      {t:"Jenkins, *English as a Lingua Franca: Attitude and Identity* (2007)", why:"Jenkins’ second book came out seven years after the first one."},
+      {t:"Seidlhofer, *Understanding English as a Lingua Franca* (2011)", why:"Seidlhofer’s book from 2011 is the latest of the four."}
     ]},
     {id:"e6u8-l1-x4", type:"match", q:"Match each term to its meaning.", pairs:[
       ["*let it pass*","A listener does not stop the talk for an unclear word and waits for the meaning","Firth (1996) described this habit."],
-      ["*make it normal*","Speakers treat an unusual form as ordinary and do not correct it","Firth (1996) described this too."],
-      ["*VOICE*","A corpus of about one million words of spoken ELF","It was released in 2009."],
-      ["*ELF*","English used between people who have different first languages","It names a situation of use."],
-      ["*corpus*","A large collection of real language that researchers can search","The plural is *corpora*."]
+      ["*make it normal*","Speakers treat an unusual form as ordinary and do not correct it","Firth described this habit in the same paper in 1996."],
+      ["*VOICE*","A corpus of about one million words of spoken ELF","VOICE was released in 2009."],
+      ["*ELF*","English used between people who have different first languages","ELF is the name of a situation in which people use English."],
+      ["*corpus*","A large collection of real language that researchers can search","The plural of *corpus* is *corpora*."]
     ]},
     {id:"e6u8-l1-x5", type:"spot", q:"A student wrote these notes after Lesson 1. Tap each statement that is **wrong or misleading**.", ask:"wrong or misleading", parts:[
-      "“", {t:"ELF is a kind of simplified English for beginners.", flag:true, why:"ELF names a situation of use. Speakers at any level take part, and the talk can be complex."}, " ", {t:"First-language speakers can take part in ELF talk when a group is mixed.", flag:false, why:"Correct. The group has no shared first language."}, " ", {t:"Estimates of ELF talk are exact counts.", flag:true, why:"Nobody has counted every conversation. Estimates depend on what *speaker* means."}, " ", {t:"Firth (1996) described habits such as *let it pass*.", flag:false, why:"Correct. He studied business talk in which nobody spoke English as a first language."}, " ", {t:"Speakers who leave out *-s* in *she go* cannot be understood.", flag:true, why:"Researchers report that such patterns usually did not stop understanding."}, " ", {t:"ELF is one fixed variety with its own dictionary.", flag:true, why:"Seidlhofer (2011) describes ELF as a flexible resource, and it has no single fixed form."}, "”"
+      "“", {t:"ELF is a kind of simplified English for beginners.", flag:true, why:"ELF names a situation of use. Speakers at any level take part, and the talk can be complex."}, " ", {t:"First-language speakers can take part in ELF talk when a group is mixed.", flag:false, why:"The student is right. In a mixed group, there’s no first language that everybody shares."}, " ", {t:"Estimates of ELF talk are exact counts.", flag:true, why:"Nobody has counted every conversation, and estimates depend on what *speaker* means."}, " ", {t:"Firth (1996) described habits such as *let it pass*.", flag:false, why:"The student is right. Firth studied business talk in which nobody spoke English as a first language."}, " ", {t:"Speakers who leave out *-s* in *she go* cannot be understood.", flag:true, why:"Researchers report that patterns like *she go* usually didn’t stop understanding."}, " ", {t:"ELF is one fixed variety with its own dictionary.", flag:true, why:"Seidlhofer (2011) describes ELF as a flexible resource. It has no single fixed form."}, "”"
     ]},
-    {id:"e6u8-l1-x6", type:"number", q:"Firth’s paper appeared in 1996. Seidlhofer’s book *Understanding English as a Lingua Franca* appeared in 2011. How many years are between them?", answer:15, tol:0, unit:"years", why:"2011 − 1996 = 15.", wrongs:[{v:5, tol:0, why:"You subtracted only the last digits (11 − 6). The years are in different centuries."},{v:25, tol:0, why:"You added 10 by mistake. Check: 1996 + 15 = 2011."}], hint2:"Subtract 1996 from 2011."},
+    {id:"e6u8-l1-x6", type:"number", q:"Firth’s paper appeared in 1996. Seidlhofer’s book *Understanding English as a Lingua Franca* appeared in 2011. How many years are between them?", answer:15, tol:0, unit:"years", why:"2011 − 1996 = 15, so there are 15 years between the two.", wrongs:[{v:5, tol:0, why:"You subtracted only the last digits (11 − 6). The two years are in different centuries, so use the whole numbers."},{v:25, tol:0, why:"Your answer is ten years too high. Check: 1996 + 15 = 2011."}], hint2:"Subtract 1996 from 2011."},
     M("e6u8-l1-x7","You will hear a speaker from Jakarta, Indonesia. Whatever you hear, which statement is the most careful way to report it?",1,[
-      ["This speaker shows how all Indonesians speak English.","One speaker is one person. A recording cannot show a whole country."],
-      ["“I can describe this speaker, add a limit, and not judge.”","Right. The limit is that one speaker is one person. The claim reports the evidence and does not judge."],
-      ["This speaker makes mistakes when the sounds differ from my own English.","A difference from another speaker is not a mistake."],
-      ["This speaker uses Indonesian in the recording.","The speaker reads an English text, so the recording cannot show another language."]
+      ["This speaker shows how all Indonesians speak English.","You’re hearing only one person, and a recording can’t show how a whole country speaks."],
+      ["“I can describe this speaker, add a limit, and not judge.”","The limit to add is that one speaker is only one person. This claim reports what you hear, and it doesn’t judge."],
+      ["This speaker makes mistakes when the sounds differ from my own English.","The speaker may sound different from you, but a difference isn’t a mistake."],
+      ["This speaker uses Indonesian in the recording.","The speaker reads an English text, so you can’t hear any other language in the recording."]
     ], {listen:"e6u8-l1-a3", hint:"The right answer does not depend on what this speaker does. Choose the claim that stays within the evidence."}),
     {id:"e6u8-l1-x8", type:"explain", q:"A classmate says, “ELF is just bad English that people use when they cannot speak real English.” Explain, kindly, what is wrong with this claim.", size:"4–6 sentences", prompt:"ELF is better described as …", hint:"Think about what ELF names, about who takes part and about what Firth found.", points:["Says that ELF names a situation: English used between people with different first languages","Says that speakers at all levels take part, and first-language speakers can too","Says that research (for example Firth 1996) shows speakers working together to be understood","Does not blame the classmate and gives an example or a strategy"], model:"ELF is English used between people who have different first languages, for example an engineer from Mexico and a manager from Japan. It is a situation of use, and it is not a lower level of English. Speakers at every level take part, and first-language speakers can also join a mixed group. Firth (1996) found that speakers in these conversations work together. They let a small problem pass, or they treat an unusual form as normal, and the talk goes on. So ELF is not “bad English”. It is a normal way in which many people use English as one of their languages."}
    ],
@@ -196,43 +196,43 @@ ICA.addUnit({
    ],
    try:[
     M("e6u8-l2-x1","Which of these is in the Lingua Franca Core, in Jenkins’ (2000) proposal?",1,[
-      ["The *th* sounds in *think* and *this*","These are described as non-core."],
-      ["Consonant clusters at the start of words, such as *sp* in *spoons*","Right. Dropping a sound at the start of a word changes the word."],
-      ["Weak forms of *to* and *for*","These are described as non-core."],
-      ["The exact quality of every vowel","Exact vowel quality is described as less central."]
+      ["The *th* sounds in *think* and *this*","Jenkins describes the *th* sounds as non-core."],
+      ["Consonant clusters at the start of words, such as *sp* in *spoons*","If you drop a sound at the start of a word, you change the word."],
+      ["Weak forms of *to* and *for*","Jenkins describes weak forms as non-core."],
+      ["The exact quality of every vowel","Jenkins describes exact vowel quality as less central."]
     ]),
     {id:"e6u8-l2-x2", type:"sort", q:"Sort each feature by how Jenkins’ (2000) proposal treats it.", buckets:["In the Core","Non-core"], items:[
-      {t:"A cluster at the start of a word, as in *plastic*", b:0, why:"Consonant clusters at the start of a word are in the Core."},
-      {t:"The *th* in *thick*", b:1, why:"*Th* sounds are not in the Core."},
-      {t:"A small puff of air after *p* in *please*", b:0, why:"This puff of air after *p*, *t*, *k* is in the Core."},
-      {t:"The weak form of *to* in *ask her to bring*", b:1, why:"Weak forms are described as non-core."},
-      {t:"The stress on the main word of the phrase *Please call Stella*", b:0, why:"Nuclear stress is in the Core."},
-      {t:"A dark *l*", b:1, why:"The dark *l* is not in the Core."},
-      {t:"The length difference between *big* and *peas*", b:0, why:"Keeping long and short vowels different is in the Core."}
+      {t:"A cluster at the start of a word, as in *plastic*", b:0, why:"*Plastic* starts with the cluster *pl*, and clusters at the start of a word are in the Core."},
+      {t:"The *th* in *thick*", b:1, why:"*Th* sounds aren’t in the Core."},
+      {t:"A small puff of air after *p* in *please*", b:0, why:"The Core includes this puff of air after *p*, *t* and *k*."},
+      {t:"The weak form of *to* in *ask her to bring*", b:1, why:"Jenkins describes weak forms as non-core."},
+      {t:"The stress on the main word of the phrase *Please call Stella*", b:0, why:"The main stress of a phrase is called nuclear stress, and it’s in the Core."},
+      {t:"A dark *l*", b:1, why:"The dark *l* isn’t in the Core."},
+      {t:"The length difference between *big* and *peas*", b:0, why:"The Core asks speakers to keep long and short vowels different."}
     ]},
     {id:"e6u8-l2-x3", type:"order", q:"Put the steps of Jenkins’ method in a sensible order.", items:[
-      {t:"Record additional-language speakers doing tasks together", why:"The data come first."},
-      {t:"Note the moments when understanding broke down", why:"Next the researcher finds the problems."},
-      {t:"Look at which feature caused each breakdown", why:"This links each problem to a feature."},
-      {t:"Propose a short list of features for teaching", why:"The list comes from the pattern in the data."},
-      {t:"Let other researchers test the proposal", why:"A proposal is useful when others can test it."}
+      {t:"Record additional-language speakers doing tasks together", why:"The researcher needs data first."},
+      {t:"Note the moments when understanding broke down", why:"With the recordings ready, the researcher can look for the problems."},
+      {t:"Look at which feature caused each breakdown", why:"Now each problem can be linked to a feature."},
+      {t:"Propose a short list of features for teaching", why:"The list comes from the pattern that the researcher found in the data."},
+      {t:"Let other researchers test the proposal", why:"This step comes last, because others can only test a proposal that already exists."}
     ]},
     {id:"e6u8-l2-x4", type:"match", q:"Match each word of the paragraph to the feature that you can listen for in it.", pairs:[
-      ["*spoons*","A cluster at the start of a word","Two consonants come before the vowel."],
-      ["*thick*","A *th* sound, which is non-core in Jenkins’ account","*Th* sounds can vary."],
-      ["*store*","The *r* after a vowel","This is the pronounced *r* that is debated."],
-      ["*peas*","A long vowel","Compare it with the short vowel in *big*."],
-      ["*Stella*","A word that can carry the main stress of the phrase *Please call Stella*","It is a good place to listen for nuclear stress."]
+      ["*spoons*","A cluster at the start of a word","*Spoons* starts with two consonants, *s* and *p*, before the vowel."],
+      ["*thick*","A *th* sound, which is non-core in Jenkins’ account","*Thick* starts with a *th* sound, and speakers can say it in different ways."],
+      ["*store*","The *r* after a vowel","Some speakers pronounce the *r* in *store*. Researchers debate this feature."],
+      ["*peas*","A long vowel","Compare the long vowel in *peas* with the short vowel in *big*."],
+      ["*Stella*","A word that can carry the main stress of the phrase *Please call Stella*","*Stella* is a good word for hearing nuclear stress."]
     ]},
     {id:"e6u8-l2-x5", type:"spot", q:"A student wrote these notes after Lesson 2. Tap each statement that is **wrong or misleading**.", ask:"wrong or misleading", parts:[
-      "“", {t:"The Core tells speakers to give up their first-language accent.", flag:true, why:"Jenkins argued that a first-language accent can stay. The Core is about priorities for understanding."}, " ", {t:"Jenkins studied talk between additional-language speakers.", flag:false, why:"Correct. She recorded people who did not share a first language."}, " ", {t:"*Th* sounds are non-core in her account.", flag:false, why:"Correct. They seldom stopped understanding in her data."}, " ", {t:"Non-core means that a feature is wrong.", flag:true, why:"Non-core means that the feature seldom caused a breakdown in the data. It is not a mistake."}, " ", {t:"All researchers agree with every point of the Core.", flag:true, why:"Researchers have tested the Core with new data and questioned some points."}, " ", {t:"The proposal has the final word on how exams are marked.", flag:true, why:"Exams and companies can ask for one standard, whatever the Core says."}, "”"
+      "“", {t:"The Core tells speakers to give up their first-language accent.", flag:true, why:"Jenkins argued that speakers can keep a first-language accent. The Core is about priorities for understanding."}, " ", {t:"Jenkins studied talk between additional-language speakers.", flag:false, why:"The student is right. Jenkins recorded people who didn’t share a first language."}, " ", {t:"*Th* sounds are non-core in her account.", flag:false, why:"The student is right. *Th* sounds seldom stopped understanding in Jenkins’ data."}, " ", {t:"Non-core means that a feature is wrong.", flag:true, why:"A non-core feature seldom caused a breakdown in the data. It isn’t a mistake."}, " ", {t:"All researchers agree with every point of the Core.", flag:true, why:"Researchers don’t all agree. They have tested the Core with new data and questioned some points."}, " ", {t:"The proposal has the final word on how exams are marked.", flag:true, why:"Exams and companies can ask for one standard, whatever the Core says."}, "”"
     ]},
-    {id:"e6u8-l2-x6", type:"number", q:"Look at the phrase *a small plastic snake*. How many of its words begin with a consonant cluster?", answer:3, tol:0, unit:"words", why:"*Small* starts with *sm*, *plastic* starts with *pl* and *snake* starts with *sn*. The word *a* starts with a vowel sound. That makes 3.", wrongs:[{v:4, tol:0, why:"You counted *a* as well. It has no consonant at the start."},{v:2, tol:0, why:"You missed one word. Check *small*, *plastic* and *snake*."}], hint2:"Say each word and listen for two consonant sounds in a row before the vowel."},
+    {id:"e6u8-l2-x6", type:"number", q:"Look at the phrase *a small plastic snake*. How many of its words begin with a consonant cluster?", answer:3, tol:0, unit:"words", why:"*Small* starts with *sm*, *plastic* starts with *pl* and *snake* starts with *sn*. The word *a* starts with a vowel sound, so there are 3.", wrongs:[{v:4, tol:0, why:"You counted *a* as well, but it has no consonant at the start."},{v:2, tol:0, why:"You missed one word. Check *small*, *plastic* and *snake* again."}], hint2:"Say each word and listen for two consonant sounds in a row before the vowel."},
     M("e6u8-l2-x7","You will hear a speaker from Wuhan, China. Whatever you hear, which statement is the most careful way to report it?",2,[
-      ["This speaker follows the Lingua Franca Core, because the speaker is from China.","A place does not show how a person pronounces anything."],
-      ["This speaker does not follow the Core, because I heard a difference.","A difference from a list is not a verdict on a person."],
-      ["“I can describe what I hear in *spoons* and *snow*, for one speaker.”","Right. It reports the evidence and adds the limit."],
-      ["This speaker is easy or hard to understand for everybody.","Understanding depends on the listener too."]
+      ["This speaker follows the Lingua Franca Core, because the speaker is from China.","Knowing where a person comes from doesn’t tell you how they pronounce anything."],
+      ["This speaker does not follow the Core, because I heard a difference.","You may hear a difference from the list, but that doesn’t allow you to judge the person."],
+      ["“I can describe what I hear in *spoons* and *snow*, for one speaker.”","This claim reports what you hear in two words, and it adds a limit: it’s about one speaker."],
+      ["This speaker is easy or hard to understand for everybody.","Understanding also depends on the listener, so it can’t be the same for everybody."]
     ], {listen:"e6u8-l2-a3", hint:"The right answer does not depend on what this speaker does. The Core is a proposal about features, and it does not grade people."}),
     {id:"e6u8-l2-x8", type:"explain", q:"A friend says, “Jenkins says that *th* does not matter, so teachers should ignore it.” Explain, kindly, what Jenkins’ proposal says and what it does not say.", size:"4–6 sentences", prompt:"Jenkins’ proposal says that …", hint:"Think about priorities, about the data, and about what teachers and exams may still ask.", points:["Says that th sounds are not in the Core because they seldom stopped understanding in Jenkins’ data","Says that non-core does not mean wrong or never useful","Says that the proposal sets priorities for talk between speakers of other languages","Adds that exams, learners’ wishes or critics’ evidence may still make teachers cover th"], model:"Jenkins proposed that *th* sounds are not in the Lingua Franca Core, because in her data a changed *th* seldom stopped understanding between additional-language speakers. This does not mean that *th* never matters, and it does not mean that teachers must ignore it. The proposal is about priorities, such as keeping clusters at the start of words and nuclear stress. A learner who wants to pass an exam, or who wants a first-language model, can still practice *th*. Other researchers have also questioned parts of the Core, so it is a proposal and not a rule."}
    ],
@@ -314,43 +314,43 @@ ICA.addUnit({
    ],
    try:[
     M("e6u8-l3-x1","In communication accommodation theory, what is convergence?",2,[
-      ["Keeping the same way of speaking whatever the partner does","This is maintenance."],
-      ["Making your speech different from your partner’s, for example to show identity","This is divergence."],
-      ["Making your speech more like your partner’s, for example by slowing down or choosing shared words","Right. People converge to be understood, to show respect or to win approval."],
-      ["Speaking so slowly that the partner feels talked down to","This is over-accommodation."]
+      ["Keeping the same way of speaking whatever the partner does","Keeping the same way of speaking is called maintenance."],
+      ["Making your speech different from your partner’s, for example to show identity","Moving away from your partner’s way of speaking is called divergence."],
+      ["Making your speech more like your partner’s, for example by slowing down or choosing shared words","People converge because they want to be understood, to show respect or to win approval."],
+      ["Speaking so slowly that the partner feels talked down to","If you slow down this much, you’re adjusting too much. This is called over-accommodation."]
     ]),
     {id:"e6u8-l3-x2", type:"sort", q:"Does each action usually help shared understanding, or usually make it harder?", buckets:["Usually helps","Usually makes it harder"], items:[
-      {t:"Rephrasing with simpler words after a puzzled look", b:0, why:"A different wording often helps when the first one failed."},
-      {t:"Using an idiom such as *a piece of cake* with a new partner", b:1, why:"The meaning of an idiom is not in its words, so it is easy to miss."},
-      {t:"Spelling a name letter by letter", b:0, why:"Names are hard to catch by ear."},
-      {t:"Speaking much faster to save time", b:1, why:"Fast speech takes away the listener’s time to process."},
-      {t:"Asking the listener, “What will you do first?”", b:0, why:"The answer shows what was understood."},
-      {t:"Asking “Do you understand?” and treating “yes” as proof", b:1, why:"Many people say *yes* to be polite, even when they are not sure."},
-      {t:"Sending a short chat message with the time and place", b:0, why:"A second channel protects the most important details."}
+      {t:"Rephrasing with simpler words after a puzzled look", b:0, why:"When the first wording failed, a different one often helps."},
+      {t:"Using an idiom such as *a piece of cake* with a new partner", b:1, why:"You can’t get the meaning of an idiom from its words, so a new partner can easily miss it."},
+      {t:"Spelling a name letter by letter", b:0, why:"Names are hard to catch by ear, so spelling them out helps."},
+      {t:"Speaking much faster to save time", b:1, why:"When you speak fast, the listener has less time to process what you say."},
+      {t:"Asking the listener, “What will you do first?”", b:0, why:"The listener’s answer shows you what they understood."},
+      {t:"Asking “Do you understand?” and treating “yes” as proof", b:1, why:"Many people say *yes* to be polite, even when they aren’t sure."},
+      {t:"Sending a short chat message with the time and place", b:0, why:"The listener can read the most important details again, even if they missed them in the talk."}
     ]},
     {id:"e6u8-l3-x3", type:"order", q:"Put these turns of a repair in the most natural order.", items:[
-      {t:"“The deadline is EOD Friday.”", why:"The speaker uses a word that the listener may not know."},
-      {t:"“Sorry, EOD?”", why:"The listener asks about one word."},
-      {t:"“End of day. Friday evening, before six.”", why:"The speaker rephrases and gives the exact time."},
-      {t:"“Friday, before six. OK.”", why:"The listener says it back to check."},
-      {t:"“Yes, that is right.”", why:"The speaker confirms, and the repair is complete."}
+      {t:"“The deadline is EOD Friday.”", why:"The speaker starts with a word that the listener may not know (*EOD*)."},
+      {t:"“Sorry, EOD?”", why:"The listener asks about the one word that wasn’t clear."},
+      {t:"“End of day. Friday evening, before six.”", why:"The speaker says it in other words and gives the exact time."},
+      {t:"“Friday, before six. OK.”", why:"The listener repeats the time to check it."},
+      {t:"“Yes, that is right.”", why:"The speaker confirms the time, and the repair is complete."}
     ]},
     {id:"e6u8-l3-x4", type:"match", q:"Match each term to its meaning.", pairs:[
-      ["*convergence*","Making your speech more like your partner’s","One of the main ideas of CAT."],
-      ["*divergence*","Making your speech different from your partner’s","It can show identity, and it sometimes keeps others out."],
-      ["*maintenance*","Keeping the same way of speaking","The speaker does not change."],
-      ["*over-accommodation*","Adjusting more than the listener needs","The listener may feel talked down to."],
-      ["*under-accommodation*","Not adjusting at all when the listener needs it","For example, fast speech full of local slang."]
+      ["*convergence*","Making your speech more like your partner’s","Convergence is one of the main ideas of CAT."],
+      ["*divergence*","Making your speech different from your partner’s","Divergence can show identity, and it sometimes keeps others out."],
+      ["*maintenance*","Keeping the same way of speaking","With maintenance, speakers don’t change how they talk to fit their partner."],
+      ["*over-accommodation*","Adjusting more than the listener needs","Listeners may feel talked down to when a speaker adjusts too much."],
+      ["*under-accommodation*","Not adjusting at all when the listener needs it","An example is fast speech full of local slang when the listener can’t follow it."]
     ]},
     {id:"e6u8-l3-x5", type:"spot", q:"A student wrote these notes after Lesson 3. Tap each statement that is **wrong or misleading**.", ask:"wrong or misleading", parts:[
-      "“", {t:"Accommodation means that the speaker must hide an accent.", flag:true, why:"Speakers can keep an accent and still adjust for clarity."}, " ", {t:"Both partners in ELF talk can use repair strategies.", flag:false, why:"Correct. Either person can start a repair."}, " ", {t:"Speaking very slowly and loudly is always the best accommodation.", flag:true, why:"This can be over-accommodation, and a listener may feel talked down to."}, " ", {t:"Research proves that first-language speakers are always harder to understand in ELF talk.", flag:true, why:"The research shows that being a first-language speaker does not decide how easy a person is to understand. It does not rank all first-language speakers."}, " ", {t:"Asking “What will you do first?” checks understanding better than “Do you understand?”", flag:false, why:"Correct. The answer shows what the listener understood."}, " ", {t:"A repair needs a first-language speaker to start it.", flag:true, why:"Either speaker can start a repair."}, "”"
+      "“", {t:"Accommodation means that the speaker must hide an accent.", flag:true, why:"Speakers can keep their accent and still adjust for clarity."}, " ", {t:"Both partners in ELF talk can use repair strategies.", flag:false, why:"The student is right. Either person can start a repair."}, " ", {t:"Speaking very slowly and loudly is always the best accommodation.", flag:true, why:"Very slow, loud speech can be over-accommodation, and a listener may feel talked down to."}, " ", {t:"Research proves that first-language speakers are always harder to understand in ELF talk.", flag:true, why:"The research shows that being a first-language speaker doesn’t decide how easy a person is to understand. It doesn’t rank all first-language speakers."}, " ", {t:"Asking “What will you do first?” checks understanding better than “Do you understand?”", flag:false, why:"The student is right. The answer to the first question shows what the listener understood."}, " ", {t:"A repair needs a first-language speaker to start it.", flag:true, why:"Either speaker can start a repair."}, "”"
     ]},
-    {id:"e6u8-l3-x6", type:"number", q:"Amara’s email has three idioms (*touch base*, *ballpark figure*, *hit the ground running*) and two slang words. She rewrites each one in plain words. How many changes does she make?", answer:5, tol:0, unit:"changes", why:"3 idioms + 2 slang words = 5 changes.", wrongs:[{v:3, tol:0, why:"You counted only the idioms. She also rewrites the two slang words."},{v:2, tol:0, why:"You counted only the slang words. She also rewrites the three idioms."}], hint2:"Add the idioms and the slang words."},
+    {id:"e6u8-l3-x6", type:"number", q:"Amara’s email has three idioms (*touch base*, *ballpark figure*, *hit the ground running*) and two slang words. She rewrites each one in plain words. How many changes does she make?", answer:5, tol:0, unit:"changes", why:"She changes 3 idioms and 2 slang words, and 3 + 2 = 5.", wrongs:[{v:3, tol:0, why:"You counted only the idioms. Amara also rewrites the two slang words."},{v:2, tol:0, why:"You counted only the slang words. Amara also rewrites the three idioms."}], hint2:"Add the idioms and the slang words."},
     M("e6u8-l3-x7","You will hear a speaker from Incheon, South Korea. A listener says, “I will use over-accommodation with this speaker, to be safe.” What is the best response?",3,[
-      ["“Yes. The slower and louder, the better.”","A very slow and loud style can make a listener feel talked down to."],
-      ["“The recording shows that this speaker needs it in every conversation.”","One recording cannot show what a person needs in a real conversation."],
-      ["“Nobody needs to adjust in ELF talk.”","Adjusting is a normal and useful part of ELF talk."],
-      ["“Adjust only as much as the real listener needs, and watch.”","Right. Start with clear words and a check, and watch how the speaker reacts. The right level is the level that the listener finds useful."]
+      ["“Yes. The slower and louder, the better.”","When you speak very slowly and loudly, the listener may feel talked down to."],
+      ["“The recording shows that this speaker needs it in every conversation.”","One recording can’t show you what a person needs in a real conversation."],
+      ["“Nobody needs to adjust in ELF talk.”","People often adjust in ELF talk. It’s normal, and it helps."],
+      ["“Adjust only as much as the real listener needs, and watch.”","Start with clear words and a check, and watch how the speaker reacts. Then you can find the level that is useful for them."]
     ], {listen:"e6u8-l3-a2", hint:"The right answer does not depend on what this speaker does."}),
     {id:"e6u8-l3-x8", type:"explain", q:"A friend says, “I will never speak to my partner’s colleagues in English again. They are not native speakers, so they cannot understand idioms and fast talk.” Explain, kindly, what research and the strategies in this lesson suggest.", size:"4–6 sentences", prompt:"A more useful plan is …", hint:"Think about why a person might miss an idiom, about the strategies and about the fact that both sides adjust.", points:["Says that idioms and fast talk are hard for most listeners from other languages, whatever their level","Names two or three strategies, such as plain words, a check or spelling","Says that both partners share the work, and the listener can ask too","Does not judge the colleagues or the friend"], model:"Idioms and very fast talk are hard for many listeners who learned English as an additional language, and the cause is the idiom, not the person. A useful plan is to choose plain words, put the main point first, pause between ideas and check with a question such as “What will you do first?”. Your partner’s colleagues can also ask for a repeat or an example, so both sides share the work. This is the kind of accommodation that ELF research describes. Nobody needs to give up English, and nobody needs to hide an accent."}
    ],
@@ -428,43 +428,43 @@ ICA.addUnit({
    ],
    try:[
     M("e6u8-l4-x1","What does Article 34 of the ASEAN Charter say?",1,[
-      ["English is the official language of every ASEAN member state.","The Charter does not make English the official language of any member."],
-      ["The working language of ASEAN is English.","Right. It is the language that the organization uses for its daily work."],
-      ["Each member must teach English in primary schools.","The article is about the working language of ASEAN, not school policy."],
-      ["ASEAN has no working language.","The Charter names one."]
+      ["English is the official language of every ASEAN member state.","The Charter doesn’t make English the official language of any member state."],
+      ["The working language of ASEAN is English.","ASEAN uses English for its daily work as an organization."],
+      ["Each member must teach English in primary schools.","Article 34 is about the working language of ASEAN. It doesn’t say anything about schools."],
+      ["ASEAN has no working language.","The Charter does name a working language."]
     ]),
     {id:"e6u8-l4-x2", type:"sort", q:"Which does each fact belong to?", buckets:["ASEAN","Hong Kong"], items:[
-      {t:"The Charter was signed on 20 November 2007", b:0, why:"This is a date in the history of ASEAN."},
-      {t:"Control returned to China on 1 July 1997", b:1, why:"This is a date in the history of Hong Kong."},
-      {t:"Founded on 8 August 1967 in Bangkok", b:0, why:"This is the founding of ASEAN."},
-      {t:"Britain received Hong Kong Island in 1842", b:1, why:"This is the start of the colonial period in Hong Kong."},
-      {t:"English is named as the working language", b:0, why:"Article 34 of the ASEAN Charter says this."},
+      {t:"The Charter was signed on 20 November 2007", b:0, why:"The Charter is a document of ASEAN, so this date is part of ASEAN’s history."},
+      {t:"Control returned to China on 1 July 1997", b:1, why:"Britain controlled Hong Kong until this date."},
+      {t:"Founded on 8 August 1967 in Bangkok", b:0, why:"ASEAN was founded on this day."},
+      {t:"Britain received Hong Kong Island in 1842", b:1, why:"The colonial period in Hong Kong started this way."},
+      {t:"English is named as the working language", b:0, why:"You can find this rule in Article 34 of the ASEAN Charter."},
       {t:"The Basic Law lets English be used as an official language beside Chinese", b:1, why:"The Basic Law is the law of Hong Kong."}
     ]},
     {id:"e6u8-l4-x3", type:"order", q:"Put these events in the order in which they happened, from earliest to latest.", items:[
-      {t:"Britain receives Hong Kong Island (1842)", why:"This is the earliest date in the list."},
-      {t:"ASEAN is founded in Bangkok (1967)", why:"This came 125 years after 1842."},
-      {t:"Control of Hong Kong returns to China (1997)", why:"This came 30 years after ASEAN’s founding."},
-      {t:"The ASEAN Charter is signed (2007)", why:"This came ten years after 1997."},
-      {t:"The ASEAN Charter comes into force (2008)", why:"This came about a year after the signing."},
-      {t:"Timor-Leste joins ASEAN (2025)", why:"This is the latest date in the list."}
+      {t:"Britain receives Hong Kong Island (1842)", why:"Britain received Hong Kong Island long before ASEAN existed, so 1842 comes first."},
+      {t:"ASEAN is founded in Bangkok (1967)", why:"ASEAN was founded 125 years after Britain received Hong Kong Island."},
+      {t:"Control of Hong Kong returns to China (1997)", why:"Control of Hong Kong returned to China 30 years after ASEAN was founded."},
+      {t:"The ASEAN Charter is signed (2007)", why:"The Charter was signed ten years after Hong Kong’s return to China."},
+      {t:"The ASEAN Charter comes into force (2008)", why:"It took about a year from the signing until the Charter came into force."},
+      {t:"Timor-Leste joins ASEAN (2025)", why:"Timor-Leste joined in 2025, so this is the latest event in the list."}
     ]},
     {id:"e6u8-l4-x4", type:"match", q:"Match each term to its meaning.", pairs:[
-      ["*working language*","The language an organization uses for its daily work","ASEAN’s working language is English."],
-      ["*official language*","A language that a government uses for laws, courts and public services","A country can have more than one."],
-      ["*national language*","A language that a country names as a symbol of its identity","It can be different from the official languages."],
-      ["*multilingual model*","Kirkpatrick’s proposal that learners aim to be competent multilingual speakers","It was published in 2010."],
-      ["*ACE*","The Asian Corpus of English, recordings of spoken English between Asian speakers","Researchers search it for patterns."]
+      ["*working language*","The language an organization uses for its daily work","At ASEAN, this language is English."],
+      ["*official language*","A language that a government uses for laws, courts and public services","A country can have more than one official language."],
+      ["*national language*","A language that a country names as a symbol of its identity","A national language can be different from the official languages."],
+      ["*multilingual model*","Kirkpatrick’s proposal that learners aim to be competent multilingual speakers","Kirkpatrick published this proposal in 2010."],
+      ["*ACE*","The Asian Corpus of English, recordings of spoken English between Asian speakers","Researchers search the recordings in ACE for patterns."]
     ]},
     {id:"e6u8-l4-x5", type:"spot", q:"A student wrote these notes after Lesson 4. Tap each statement that is **wrong or misleading**.", ask:"wrong or misleading", parts:[
-      "“", {t:"Article 34 makes English the national language of every ASEAN member.", flag:true, why:"The article names a working language for ASEAN. National languages are decided by each country."}, " ", {t:"The ASEAN Charter came into force on 15 December 2008.", flag:false, why:"Correct. It was signed on 20 November 2007."}, " ", {t:"English in Asia has one history, and it is the same in every place.", flag:true, why:"Places differ in history, law and school policy."}, " ", {t:"Kirkpatrick proposed that learners should aim to be competent multilingual speakers.", flag:false, why:"Correct. This is the central idea of his multilingual model."}, " ", {t:"A school policy on paper shows what happens in every classroom.", flag:true, why:"Teachers, books and training decide what happens."}, " ", {t:"Timor-Leste joined ASEAN on 26 October 2025.", flag:false, why:"Correct. It became the eleventh member."}, "”"
+      "“", {t:"Article 34 makes English the national language of every ASEAN member.", flag:true, why:"The article names a working language for ASEAN. Each country decides on its own national language."}, " ", {t:"The ASEAN Charter came into force on 15 December 2008.", flag:false, why:"The date is right. The Charter had been signed on 20 November 2007."}, " ", {t:"English in Asia has one history, and it is the same in every place.", flag:true, why:"Places in Asia differ in history, law and school policy."}, " ", {t:"Kirkpatrick proposed that learners should aim to be competent multilingual speakers.", flag:false, why:"The student is right. This is the central idea of Kirkpatrick’s multilingual model."}, " ", {t:"A school policy on paper shows what happens in every classroom.", flag:true, why:"What happens in a classroom depends on teachers, books and training."}, " ", {t:"Timor-Leste joined ASEAN on 26 October 2025.", flag:false, why:"The date is right. Timor-Leste became the eleventh member."}, "”"
     ]},
-    {id:"e6u8-l4-x6", type:"number", q:"ASEAN was founded in 1967. Timor-Leste joined in 2025. How many years is that?", answer:58, tol:0, unit:"years", why:"2025 − 1967 = 58.", wrongs:[{v:48, tol:0, why:"You subtracted 10 too many. Check: 1967 + 58 = 2025."},{v:68, tol:0, why:"You added 10 by mistake. Check: 1967 + 58 = 2025."}], hint2:"Subtract 1967 from 2025."},
+    {id:"e6u8-l4-x6", type:"number", q:"ASEAN was founded in 1967. Timor-Leste joined in 2025. How many years is that?", answer:58, tol:0, unit:"years", why:"2025 − 1967 = 58, so Timor-Leste joined 58 years after the founding.", wrongs:[{v:48, tol:0, why:"Your answer is ten years too low. Check: 1967 + 58 = 2025."},{v:68, tol:0, why:"Your answer is ten years too high. Check: 1967 + 58 = 2025."}], hint2:"Subtract 1967 from 2025."},
     M("e6u8-l4-x7","You will hear a speaker from Bangkok, Thailand. A student says, “Thailand’s English sounds like this speaker.” What is the best response?",2,[
-      ["“Yes. A recording shows how a country speaks.”","One recording shows one person on one day."],
-      ["“No. A Thai speaker has no real English, only school English.”","The speaker is a user of English, and her English is not less real."],
-      ["“One speaker is one person, so I describe what I hear.”","Right. The listener can also compare it with what researchers report. The reply reports evidence and adds the limit."],
-      ["“The archive says that she speaks in Thai.”","She reads an English paragraph, so the recording cannot show Thai."]
+      ["“Yes. A recording shows how a country speaks.”","One recording shows only one person on one day."],
+      ["“No. A Thai speaker has no real English, only school English.”","The speaker uses English, and her English is as real as anyone else’s."],
+      ["“One speaker is one person, so I describe what I hear.”","You can also compare what you hear with what researchers report. This reply describes the evidence and adds a limit."],
+      ["“The archive says that she speaks in Thai.”","She reads an English paragraph, so you can’t hear any Thai in the recording."]
     ], {listen:"e6u8-l4-a4", hint:"The right answer does not depend on what this speaker does."}),
     {id:"e6u8-l4-x8", type:"explain", q:"A friend says, “Article 34 means that English is the official language of Asia.” Explain, kindly, what Article 34 says and what it does not say.", size:"4–6 sentences", prompt:"Article 34 says that …", hint:"Think about working, official and national languages. ASEAN is one organization, not a country.", points:["Says that Article 34 names English as the working language of ASEAN","Says that a working language differs from an official or national language","Says that each member state decides its own languages and that Asia is not one country","Mentions that ASEAN has 11 members, so the talk is mostly between speakers with other first languages"], model:"Article 34 of the ASEAN Charter says that the working language of ASEAN is English. A working language is the language that an organization uses for its daily work. It does not make English an official or national language of any country, because each member state decides its own languages. ASEAN is one organization of 11 member states, and Asia is not one country. Most people in ASEAN meetings use English as an additional language, so the working language is also a clear example of ELF."}
    ],
@@ -555,41 +555,41 @@ ICA.addUnit({
    ],
    try:[
     M("e6u8-l5-x1","What is *wasei-eigo*?",0,[
-      ["English-looking words made in Japan, which are regular words of Japanese","Right. They are Japanese words and not mistakes in English."],
-      ["Words that Japanese learners get wrong in English","They are not errors. They are words of Japanese."],
-      ["A special school subject for English","It names a kind of word, not a subject."],
-      ["English words that are taken from Japanese, such as *tsunami*","Those are Japanese words in English. Wasei-eigo are English-looking words in Japanese."]
+      ["English-looking words made in Japan, which are regular words of Japanese","These words were made in Japan and belong to Japanese, so they aren’t mistakes in English."],
+      ["Words that Japanese learners get wrong in English","Wasei-eigo words aren’t errors, because they’re words of Japanese."],
+      ["A special school subject for English","*Wasei-eigo* is a name for a kind of word, not for a school subject."],
+      ["English words that are taken from Japanese, such as *tsunami*","*Tsunami* is a Japanese word that English uses. Wasei-eigo goes the other way: these words look English, but they’re Japanese."]
     ]),
     {id:"e6u8-l5-x2", type:"sort", q:"Sort each word by how its meaning in Japanese compares with the English word that it comes from.", buckets:["Close to the English meaning","Its own meaning, or made in Japan"], items:[
-      {t:"ホテル (*hoteru*): a hotel", b:0, why:"The meaning is close to *hotel*."},
-      {t:"コンセント (*konsento*): a wall outlet", b:1, why:"It has its own meaning in Japanese."},
-      {t:"レストラン (*resutoran*): a restaurant", b:0, why:"The meaning is close to *restaurant*."},
-      {t:"マンション (*manshon*): an apartment building", b:1, why:"In English a *mansion* is a very large house."},
-      {t:"クレーム (*kurēmu*): a complaint to a company", b:1, why:"It has its own meaning in Japanese."},
-      {t:"ガソリンスタンド (*gasorin sutando*): a gas station", b:1, why:"It was made in Japan from English parts."}
+      {t:"ホテル (*hoteru*): a hotel", b:0, why:"A *hoteru* is a hotel, so the meaning is close to the English word."},
+      {t:"コンセント (*konsento*): a wall outlet", b:1, why:"An English speaker wouldn’t think of a wall outlet here, because *konsento* has its own meaning in Japanese."},
+      {t:"レストラン (*resutoran*): a restaurant", b:0, why:"A *resutoran* is a restaurant, so the meaning is close to the English word."},
+      {t:"マンション (*manshon*): an apartment building", b:1, why:"In English, a *mansion* is a very large house, not an apartment building."},
+      {t:"クレーム (*kurēmu*): a complaint to a company", b:1, why:"In Japanese, *kurēmu* has its own meaning: a complaint to a company."},
+      {t:"ガソリンスタンド (*gasorin sutando*): a gas station", b:1, why:"This word was made in Japan from English parts."}
     ]},
     {id:"e6u8-l5-x3", type:"order", q:"Put these events in the order in which they happened, from earliest to latest.", items:[
-      {t:"US ships arrive in Japan (1853)", why:"This is the earliest date in the list."},
-      {t:"The Meiji period begins (1868)", why:"This came 15 years after 1853."},
-      {t:"Foreign language activities start in elementary grades 5 and 6 (2011)", why:"This is the first of the two school changes."},
-      {t:"English becomes a formal subject in elementary grades 5 and 6 (2020)", why:"This came nine years after 2011."}
+      {t:"US ships arrive in Japan (1853)", why:"The US ships came in 1853, before everything else in the list."},
+      {t:"The Meiji period begins (1868)", why:"The Meiji period began 15 years after the ships arrived."},
+      {t:"Foreign language activities start in elementary grades 5 and 6 (2011)", why:"The activities in 2011 were the first of the two school changes."},
+      {t:"English becomes a formal subject in elementary grades 5 and 6 (2020)", why:"English became a formal subject nine years after the activities had started."}
     ]},
     {id:"e6u8-l5-x4", type:"match", q:"Match each term to its meaning.", pairs:[
-      ["*gairaigo*","A Japanese word taken from another language","For example マンション."],
-      ["*wasei-eigo*","English-looking words made in Japan","For example ノートパソコン."],
-      ["*mora*","A beat of Japanese rhythm, often one kana","ストライク has five."],
-      ["*Course of Study*","The national document that sets school policy in Japan","It is revised about every ten years."],
-      ["*expanding circle*","In Kachru’s model, places where English is a foreign language, such as Japan","It has no colonial history of English."]
+      ["*gairaigo*","A Japanese word taken from another language","マンション is an example of *gairaigo*."],
+      ["*wasei-eigo*","English-looking words made in Japan","ノートパソコン is an example of *wasei-eigo*."],
+      ["*mora*","A beat of Japanese rhythm, often one kana","ストライク, for example, has five beats."],
+      ["*Course of Study*","The national document that sets school policy in Japan","The *Course of Study* is revised about every ten years."],
+      ["*expanding circle*","In Kachru’s model, places where English is a foreign language, such as Japan","Unlike some other places, Japan has no colonial history of English."]
     ]},
     {id:"e6u8-l5-x5", type:"spot", q:"A student wrote these notes after Lesson 5. Tap each statement that is **wrong or misleading**.", ask:"wrong or misleading", parts:[
-      "“", {t:"Wasei-eigo words are mistakes that Japanese people make in English.", flag:true, why:"They are normal Japanese words, and they are not mistakes in English."}, " ", {t:"Japan was a colony of Britain.", flag:true, why:"Japan was never a colony of Britain or the United States."}, " ", {t:"Since 2020, English is a formal subject in grades 5 and 6 of elementary school.", flag:false, why:"Correct. Foreign language activities start in grade 3."}, " ", {t:"Japanese speakers have the same pronunciation, because they share a first language.", flag:true, why:"Each speaker is different, and experience and practice matter."}, " ", {t:"Many katakana words are close to English words, so many Japanese users already know a lot of English words.", flag:false, why:"Correct. The sound shape is different, but the words are a resource."}, " ", {t:"A listener can say who is a good speaker from one recording.", flag:true, why:"A recording cannot rank a speaker, and this course does not rank anyone."}, "”"
+      "“", {t:"Wasei-eigo words are mistakes that Japanese people make in English.", flag:true, why:"These are normal Japanese words, so they aren’t mistakes in English."}, " ", {t:"Japan was a colony of Britain.", flag:true, why:"Japan was never a colony of Britain or the United States."}, " ", {t:"Since 2020, English is a formal subject in grades 5 and 6 of elementary school.", flag:false, why:"The student is right. Foreign language activities start in grade 3."}, " ", {t:"Japanese speakers have the same pronunciation, because they share a first language.", flag:true, why:"Speakers with the same first language still differ, and experience and practice matter too."}, " ", {t:"Many katakana words are close to English words, so many Japanese users already know a lot of English words.", flag:false, why:"The student is right. The words sound different in Japanese, but they still help with English."}, " ", {t:"A listener can say who is a good speaker from one recording.", flag:true, why:"You can’t rank a speaker from a recording, and this course doesn’t rank anyone."}, "”"
     ]},
-    {id:"e6u8-l5-x6", type:"number", q:"How many morae (beats) does ノートパソコン (*nōto pasokon*) have? In Japanese, a long vowel such as *ō* counts as two beats, and an *n* at the end of a syllable is a beat of its own.", answer:7, tol:0, unit:"morae", why:"The beats are *no*, *o*, *to*, *pa*, *so*, *ko* and *n*, which is seven. In katakana each beat is one symbol: ノ・ー・ト・パ・ソ・コ・ン.", wrongs:[{v:6, tol:0, why:"You counted the long *ō* as one beat. It is two beats, *no* and *o*."},{v:5, tol:0, why:"You may have counted syllables (*nō*, *to*, *pa*, *so*, *kon*). Count beats instead: the long *ō* is two, and the final *n* is one."}], hint2:"Write the word as no-o-to-pa-so-ko-n, and count the parts."},
+    {id:"e6u8-l5-x6", type:"number", q:"How many morae (beats) does ノートパソコン (*nōto pasokon*) have? In Japanese, a long vowel such as *ō* counts as two beats, and an *n* at the end of a syllable is a beat of its own.", answer:7, tol:0, unit:"morae", why:"The beats are *no*, *o*, *to*, *pa*, *so*, *ko* and *n*, which is seven. In katakana each beat is one symbol: ノ・ー・ト・パ・ソ・コ・ン.", wrongs:[{v:6, tol:0, why:"You counted the long *ō* as one beat, but it has two, *no* and *o*."},{v:5, tol:0, why:"You may have counted syllables (*nō*, *to*, *pa*, *so*, *kon*). Count beats instead: the long *ō* is two, and the final *n* is one."}], hint2:"Write the word as no-o-to-pa-so-ko-n, and count the parts."},
     M("e6u8-l5-x7","You will hear a speaker from Osaka, Japan. Whatever you hear, which statement is the most careful way to report it?",1,[
-      ["This speaker shows how all Japanese speakers pronounce English.","One speaker is one person."],
-      ["“I can describe what I hear, add a limit and not rank.”","Right. The limit is that one speaker is one person. The claim reports evidence and does not rank."],
-      ["This speaker makes errors, because the speaker did not live abroad.","Living abroad is not needed to use English well, and a difference is not an error."],
-      ["This speaker speaks Japanese in the recording.","The speaker reads an English paragraph, so the recording cannot show Japanese."]
+      ["This speaker shows how all Japanese speakers pronounce English.","You’re hearing only one speaker, so you can’t say this about all Japanese speakers."],
+      ["“I can describe what I hear, add a limit and not rank.”","The limit to add is that one speaker is only one person. This claim reports what you hear, and it doesn’t rank anyone."],
+      ["This speaker makes errors, because the speaker did not live abroad.","You can use English well without living abroad. Also, a difference isn’t an error."],
+      ["This speaker speaks Japanese in the recording.","The speaker reads an English paragraph, so you can’t hear any Japanese in the recording."]
     ], {listen:"e6u8-l5-a12", hint:"The right answer does not depend on what this speaker does."}),
     {id:"e6u8-l5-x8", type:"explain", q:"A classmate says, “マンション is a mistake. Japanese people do not know what *mansion* means in English.” Explain, kindly, what is going on.", size:"4–6 sentences", prompt:"マンション is …", hint:"Think about gairaigo, about meaning in Japanese and about what a speaker can do in an English conversation.", points:["Says that マンション is a regular word of Japanese that comes from English","Says that it has its own meaning in Japanese, an apartment building, so it is not a mistake","Says that in an English conversation the speaker can choose a word such as apartment building or condo","Does not blame Japanese speakers"], model:"マンション is a regular word of Japanese. It comes from the English word *mansion*, and in Japanese it means an apartment building. It is a gairaigo, and it has its own meaning, so it is not a mistake. Many languages take words from English and change their meaning. When a speaker talks to someone who does not know the Japanese word, the speaker can say *apartment building* or *condo*. This is the same step that any speaker takes with a word from their own language."}
    ],
@@ -617,65 +617,65 @@ ICA.addUnit({
   checkpoint:["e6u8-q03","e6u8-q08","e6u8-q12","e6u8-q17","e6u8-q21","e6u8-q26","e6u8-q30","e6u8-q35","e6u8-q39","e6u8-q42","e6u8-q44","e6u8-q45"],
   cpBank:[
    Q("e6u8-cp01","e6u8-l1",1,"What does ELF stand for?",0,[
-     ["English as a lingua franca","Right. A lingua franca is a shared language between people with different first languages."],
-     ["English for literature and fiction","This is not what the term means."],
-     ["Easy language form","ELF is not a simple form of English."],
-     ["European language framework","ELF is not tied to one continent."]]),
+     ["English as a lingua franca","People with different first languages can use a lingua franca as their shared language."],
+     ["English for literature and fiction","The letters ELF don’t stand for this, and the term isn’t about books."],
+     ["Easy language form","ELF isn’t a simple form of English."],
+     ["European language framework","People use ELF all over the world, not just on one continent."]]),
    Q("e6u8-cp02","e6u8-l1",3,"Kenji hears Lucía use a word that he does not know. He says nothing and waits, and the next sentence makes the meaning clear. Which habit is this?",2,[
-     ["Make it normal","This habit treats an unusual form as ordinary."],
-     ["Over-accommodation","Over-accommodation means adjusting more than the listener needs."],
-     ["Let it pass","Right. Firth (1996) described this habit of waiting for the meaning."],
-     ["Divergence","Divergence means making your speech different from your partner’s."]]),
+     ["Make it normal","When you *make it normal*, you treat an unusual form as if it were ordinary."],
+     ["Over-accommodation","Over-accommodation means that you adjust more than the listener needs."],
+     ["Let it pass","Kenji waits for the meaning to become clear. Firth (1996) described this habit."],
+     ["Divergence","Divergence means that you make your speech different from your partner’s."]]),
    Q("e6u8-cp03","e6u8-l2",1,"Which of these features is in the Lingua Franca Core, in Jenkins’ (2000) proposal?",3,[
-     ["The *th* sounds","These are described as non-core."],
-     ["Weak forms of *to* and *for*","These are described as non-core."],
-     ["Pitch movement that shows attitude","This is described as non-core."],
-     ["Consonant clusters at the start of words","Right. A missing sound at the start of a word changes the word."]]),
+     ["The *th* sounds","Jenkins describes the *th* sounds as non-core."],
+     ["Weak forms of *to* and *for*","Jenkins describes weak forms as non-core."],
+     ["Pitch movement that shows attitude","Jenkins describes this kind of pitch movement as non-core."],
+     ["Consonant clusters at the start of words","If a sound at the start of a word is missing, it becomes a different word."]]),
    Q("e6u8-cp04","e6u8-l2",2,"Which words in the paragraph are good for listening to clusters at the start of a word?",1,[
-     ["*store*, *her* and *brother*","*Her* has no cluster at the start. These are mainly words for the *r* after a vowel."],
-     ["*spoons*, *snow* and *scoop*","Right. Each word begins with two consonants before the vowel."],
-     ["*big* and *peas*","These are words for vowel length."],
-     ["*thick* and *three*","*Thick* has no cluster at the start. These are mainly words for the *th* sounds."]]),
+     ["*store*, *her* and *brother*","*Her* has no cluster at the start. You’d mainly use these words to listen for the *r* after a vowel."],
+     ["*spoons*, *snow* and *scoop*","Each of these words begins with two consonants before the vowel."],
+     ["*big* and *peas*","You’d use these words to listen for vowel length."],
+     ["*thick* and *three*","*Thick* has no cluster at the start. You’d mainly use these words to listen for the *th* sounds."]]),
    Q("e6u8-cp05","e6u8-l2",3,"Ana says, “Jenkins proved that accent does not matter.” What is wrong?",2,[
-     ["Nothing is wrong.","Jenkins made a proposal about priorities, and she did not say this."],
-     ["Jenkins never studied pronunciation.","She studied pronunciation between additional-language speakers."],
-     ["The proposal is about which features help understanding most.","Right. Other researchers have questioned parts of it. It is a proposal and not a proof."],
-     ["Jenkins said that all accents must be copied from first-language speakers.","This is the opposite of her argument."]]),
+     ["Nothing is wrong.","Jenkins never said this. She made a proposal about which features should be priorities."],
+     ["Jenkins never studied pronunciation.","Jenkins did study pronunciation. She looked at how additional-language speakers understand each other."],
+     ["The proposal is about which features help understanding most.","Jenkins made a proposal, and she didn’t prove it. Other researchers have questioned parts of it."],
+     ["Jenkins said that all accents must be copied from first-language speakers.","Jenkins argued for the opposite of this."]]),
    Q("e6u8-cp06","e6u8-l3",2,"Which question checks a partner’s understanding best?",0,[
-     ["“What will you do first?”","Right. The answer shows what the partner understood."],
-     ["“Do you understand?”","Many people say *yes* to be polite."],
-     ["“Is it clear?”","This invites a short *yes*."],
-     ["“Are you listening?”","This does not check meaning."]]),
+     ["“What will you do first?”","Your partner has to answer in their own words, so you can hear what they understood."],
+     ["“Do you understand?”","Many people say *yes* to this question just to be polite."],
+     ["“Is it clear?”","It’s easy to answer this question with a short *yes*."],
+     ["“Are you listening?”","This question doesn’t check if your partner understood the meaning."]]),
    Q("e6u8-cp07","e6u8-l3",3,"A speaker talks very slowly and loudly to Mei, who studies in her second language. Mei feels talked down to. Which term fits?",3,[
-     ["Convergence","Convergence is a helpful move toward the partner’s speech."],
-     ["Maintenance","Maintenance means keeping the same way of speaking."],
-     ["Under-accommodation","This means not adjusting at all."],
-     ["Over-accommodation","Right. The speaker adjusted more than Mei needed."]]),
+     ["Convergence","Convergence helps the listener, because you move closer to your partner’s way of speaking."],
+     ["Maintenance","Maintenance means that you keep the same way of speaking."],
+     ["Under-accommodation","Under-accommodation means that you don’t adjust at all."],
+     ["Over-accommodation","The speaker adjusted much more than Mei needed."]]),
    Q("e6u8-cp08","e6u8-l4",1,"When did the ASEAN Charter come into force?",2,[
-     ["8 August 1967","This is the date on which ASEAN was founded."],
-     ["20 November 2007","This is the date on which the Charter was signed."],
-     ["15 December 2008","Right. It came into force a year after it was signed."],
-     ["26 October 2025","This is the date on which Timor-Leste joined."]]),
+     ["8 August 1967","ASEAN was founded on this date."],
+     ["20 November 2007","The Charter was signed on this date, but it didn’t come into force yet."],
+     ["15 December 2008","The Charter was signed in November 2007 and came into force about a year later."],
+     ["26 October 2025","Timor-Leste joined ASEAN on this date."]]),
    Q("e6u8-cp09","e6u8-l4",3,"Dmitri says, “Article 34 makes English the national language of Thailand.” What is wrong?",1,[
-     ["Nothing is wrong.","The article names a working language of ASEAN, not a national language."],
-     ["Article 34 names ASEAN’s working language, not a national one.","Right. Each country decides its own national language. The two decisions are separate."],
-     ["Thailand is not a member of ASEAN.","Thailand is one of the five founding members."],
-     ["English is the working language only in Singapore and the Philippines.","The article is about ASEAN as a whole."]]),
+     ["Nothing is wrong.","Article 34 is about the working language of ASEAN. It doesn’t give any country a national language."],
+     ["Article 34 names ASEAN’s working language, not a national one.","Each country chooses its own national language, and ASEAN’s choice of a working language is a separate decision."],
+     ["Thailand is not a member of ASEAN.","Thailand is one of the five countries that founded ASEAN."],
+     ["English is the working language only in Singapore and the Philippines.","Article 34 is about ASEAN as a whole, not just two of its members."]]),
    Q("e6u8-cp10","e6u8-l5",1,"Which description of a gairaigo is correct?",1,[
-     ["A mistake that learners make in English","Gairaigo are regular words of Japanese."],
-     ["A Japanese word that was taken from another language","Right. Most gairaigo come from English."],
-     ["A school exam in English","It names a kind of word."],
-     ["A kind of katakana letter","Katakana is a writing system. Gairaigo are words."]]),
+     ["A mistake that learners make in English","Gairaigo are regular words of Japanese, so they aren’t mistakes."],
+     ["A Japanese word that was taken from another language","Most gairaigo come from English."],
+     ["A school exam in English","*Gairaigo* is a name for a kind of word, not an exam."],
+     ["A kind of katakana letter","Katakana is a writing system, but gairaigo are words."]]),
    Q("e6u8-cp11","e6u8-l5",2,"In the katakana word ストライク (*sutoraiku*), how many beats (morae) are there?",3,[
-     ["One","This is the number of English syllables."],
-     ["Three","Count each kana separately."],
-     ["Four","The word has one more kana."],
-     ["Five","Right. The beats are su, to, ra, i and ku."]]),
+     ["One","The English word *strike* has one syllable, but the Japanese word has more beats."],
+     ["Three","Three is too few. Count each kana separately."],
+     ["Four","You’ve missed one kana."],
+     ["Five","The five beats are su, to, ra, i and ku."]]),
    Q("e6u8-cp12","e6u8-l5",3,"Hana writes, “The speaker who lived two months in the US is better than the speaker who never lived abroad.” What is wrong?",2,[
-     ["Nothing is wrong.","A recording cannot rank a speaker, and the course does not rank anyone."],
-     ["Two months is too short to count, so the claim needs a longer stay abroad.","The length of time is not the problem."],
-     ["One reading cannot show who is better, and ranking is not the goal.","Right. Understanding each other is the goal. Describe what you hear and add the limit."],
-     ["Nobody can live abroad.","This is not true."]])
+     ["Nothing is wrong.","You can’t rank a speaker from a recording, and this course doesn’t rank anyone."],
+     ["Two months is too short to count, so the claim needs a longer stay abroad.","It doesn’t matter how long the speaker was abroad. The problem is something else."],
+     ["One reading cannot show who is better, and ranking is not the goal.","The goal is that people understand each other. Hana can describe what she hears and add a limit."],
+     ["Nobody can live abroad.","Many people live abroad, so this isn’t true."]])
   ],
   codex:[
    {id:"we-elf-research", title:"ELF research: Firth, Jenkins, Seidlhofer and VOICE", aka:["English as a lingua franca","ELF","VOICE corpus"], tags:["world englishes","ELF","research"],
@@ -820,234 +820,234 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    Q("e6u8-q01","e6u8-l1",1,"What is a lingua franca?",1,[
-     ["A language that only first-language speakers may use together","A lingua franca is shared by people with different first languages."],
-     ["A language that people with different first languages share","Right. English is one such language today."],
-     ["A simplified language for beginners","It can be used at any level."],
-     ["A language with no written form","Many lingua francas are written."]]),
+     ["A language that only first-language speakers may use together","People with different first languages share a lingua franca, so it isn’t only for first-language speakers."],
+     ["A language that people with different first languages share","Today, English is one of the languages that people use this way."],
+     ["A simplified language for beginners","People can use a lingua franca at any level, not only as beginners."],
+     ["A language with no written form","Many lingua francas have a written form."]]),
    Q("e6u8-q02","e6u8-l1",1,"Which conversation is ELF talk?",2,[
-     ["Two engineers from Germany talk in German","They share a first language and do not use English."],
-     ["Two friends from Ohio talk in English","English is their first language, so it is not a lingua franca between them."],
-     ["A teacher from Poland and a teacher from Italy chat in English","Right. They share no first language, and English connects them."],
-     ["A student in Japan reads an English article alone at the library","ELF means talk between people."]]),
+     ["Two engineers from Germany talk in German","The two engineers share a first language, and they aren’t using English."],
+     ["Two friends from Ohio talk in English","English is the first language of both friends, so they don’t need a lingua franca."],
+     ["A teacher from Poland and a teacher from Italy chat in English","The two teachers have different first languages, and English is the language they share."],
+     ["A student in Japan reads an English article alone at the library","ELF talk needs at least two people, but this student is reading alone."]]),
    Q("e6u8-q03","e6u8-l1",2,"Why do estimates of the number of English users vary?",0,[
-     ["*Speaker* can mean very different levels of use.","Right. It can mean someone who knows a few phrases or someone who works in English every day. Different definitions give different numbers."],
-     ["Researchers do not use any data","Estimates use data, but definitions differ."],
-     ["English changes its number of users every hour of the day","The cause is the definition, not an hourly change."],
-     ["Only first-language users can be counted","Estimates include additional-language users."]]),
+     ["*Speaker* can mean very different levels of use.","A “speaker” may know a few phrases or may work in English every day. When researchers use different definitions, they get different numbers."],
+     ["Researchers do not use any data","Researchers do use data, but they define a *speaker* in different ways."],
+     ["English changes its number of users every hour of the day","The estimates differ because of the definitions. The number of users doesn’t change that much from hour to hour."],
+     ["Only first-language users can be counted","The estimates also include people who use English as an additional language."]]),
    Q("e6u8-q04","e6u8-l1",1,"Who described the habits *let it pass* and *make it normal* in ELF talk?",3,[
      ["Kachru, in 1985","Kachru is known for the three circles."],
      ["Jenkins, in 2000","Jenkins proposed the Lingua Franca Core."],
      ["Giles, in 1991","Giles and colleagues studied accommodation."],
-     ["Firth, in 1996","Right. His paper appeared in the *Journal of Pragmatics*."]]),
+     ["Firth, in 1996","Firth described both habits in a paper in the *Journal of Pragmatics*."]]),
    Q("e6u8-q05","e6u8-l1",2,"Hana hears a word she does not know. She says nothing, and the next sentence makes the meaning clear. Which habit is this?",1,[
-     ["Make it normal","This habit treats an unusual form as ordinary."],
-     ["Let it pass","Right. The listener waits for the meaning to become clear."],
-     ["Divergence","Divergence means making your speech different."],
-     ["Over-accommodation","This means adjusting more than the listener needs."]]),
+     ["Make it normal","When you *make it normal*, you treat an unusual form as if it were ordinary."],
+     ["Let it pass","Hana doesn’t interrupt. She waits for the meaning to become clear."],
+     ["Divergence","Divergence means that you make your speech different from your partner’s."],
+     ["Over-accommodation","Over-accommodation means that you adjust more than the listener needs."]]),
    Q("e6u8-q06","e6u8-l1",3,"In a meeting, Sione says, “She go to the office on Monday.” Nobody comments, and the meeting continues. What is the best description?",2,[
-     ["The meeting failed, because the sentence had an error","The talk went on and everybody understood."],
-     ["A first-language speaker should have corrected the sentence","Correcting is not a rule of ELF talk."],
-     ["The group treated an unusual form as normal.","Right. This is the habit *make it normal*, and researchers report that such patterns usually do not stop understanding."],
-     ["Sione is not a user of English","Sione uses English every day in a meeting."]]),
+     ["The meeting failed, because the sentence had an error","The meeting didn’t fail. Everybody understood Sione, and the talk went on."],
+     ["A first-language speaker should have corrected the sentence","No rule of ELF talk says that somebody has to correct other people."],
+     ["The group treated an unusual form as normal.","This habit is called *make it normal*. Researchers report that patterns like *she go* usually don’t stop understanding."],
+     ["Sione is not a user of English","Sione is speaking English in a meeting, and that makes Sione a user of English."]]),
    Q("e6u8-q07","e6u8-l1",1,"What is VOICE?",0,[
-     ["A corpus of about one million words of spoken ELF","Right. It was released in 2009."],
-     ["A pronunciation test","VOICE is a collection of recordings and transcripts."],
-     ["A list of exam questions","It is a research resource."],
-     ["A school subject in Austria","It is a corpus, not a subject."]]),
+     ["A corpus of about one million words of spoken ELF","VOICE was released in 2009."],
+     ["A pronunciation test","VOICE is a collection of recordings and transcripts, so it doesn’t test anyone."],
+     ["A list of exam questions","VOICE is a resource for research, not for exams."],
+     ["A school subject in Austria","VOICE is a corpus, so you can’t study it as a school subject."]]),
    Q("e6u8-q08","e6u8-l1",3,"A classmate says, “ELF is a variety with its own dictionary.” What is the best reply?",1,[
-     ["“Yes. Every ELF speaker uses the same words.”","ELF speakers differ, and they use many resources."],
-     ["“Seidlhofer describes ELF as a flexible resource, not a fixed code.”","Right. Researchers disagree, and this is one view."],
-     ["“No. ELF is only a mistake.”","ELF is a normal way to use English."],
-     ["“ELF is a language only for first-language speakers, so it has a dictionary.”","ELF is for people with different first languages, and first-language speakers can join."]]),
+     ["“Yes. Every ELF speaker uses the same words.”","ELF speakers don’t all use the same words. They differ, and they use many resources."],
+     ["“Seidlhofer describes ELF as a flexible resource, not a fixed code.”","Seidlhofer’s description is one view. Other researchers disagree."],
+     ["“No. ELF is only a mistake.”","ELF is a normal way to use English, so it isn’t a mistake."],
+     ["“ELF is a language only for first-language speakers, so it has a dictionary.”","ELF is for people with different first languages. First-language speakers can join in, too."]]),
    Q("e6u8-q09","e6u8-l1",2,"Which statement about first-language speakers and ELF is correct?",3,[
-     ["First-language speakers cannot take part in ELF talk","They can take part in mixed groups."],
-     ["First-language speakers decide who is understood","Understanding is shared work."],
-     ["First-language speakers are always the easiest partners","The research does not say this."],
-     ["First-language speakers can take part, and they adjust too","Right. A mixed group has no first language that everyone shares."]]),
+     ["First-language speakers cannot take part in ELF talk","First-language speakers can take part when the group is mixed."],
+     ["First-language speakers decide who is understood","Everybody in a conversation shares the work of understanding."],
+     ["First-language speakers are always the easiest partners","Research doesn’t say that first-language speakers are always the easiest partners."],
+     ["First-language speakers can take part, and they adjust too","The people in a mixed group don’t all share a first language, so everybody has to adjust."]]),
    /* ---- Lesson 2 ---- */
    Q("e6u8-q10","e6u8-l2",1,"Who proposed the Lingua Franca Core, and in which year?",2,[
      ["Kachru, 1985","Kachru proposed the three circles."],
      ["Seidlhofer, 2011","Seidlhofer wrote *Understanding English as a Lingua Franca*."],
-     ["Jenkins, 2000","Right. The proposal is in *The Phonology of English as an International Language*."],
+     ["Jenkins, 2000","Jenkins made this proposal in her book *The Phonology of English as an International Language*."],
      ["Firth, 1996","Firth described habits such as *let it pass*."]]),
    Q("e6u8-q11","e6u8-l2",1,"Which of these is in the Core, in Jenkins’ (2000) proposal?",1,[
-     ["The *th* sounds","These are described as non-core."],
-     ["Nuclear stress, the main stress of a phrase","Right. It shows the important word of the phrase."],
-     ["Weak forms","These are described as non-core."],
-     ["Dark *l*","This is described as non-core."]]),
+     ["The *th* sounds","Jenkins describes the *th* sounds as non-core."],
+     ["Nuclear stress, the main stress of a phrase","Nuclear stress shows the listener which word in the phrase is important."],
+     ["Weak forms","Jenkins describes weak forms as non-core."],
+     ["Dark *l*","Jenkins describes dark *l* as non-core."]]),
    Q("e6u8-q12","e6u8-l2",2,"Why did Jenkins treat the *th* sounds as non-core?",0,[
-     ["A changed *th* seldom stopped understanding in her data","Right. Listeners often work out the word from context."],
-     ["Nobody uses *th*","Many speakers use *th*."],
-     ["*Th* is wrong in every variety","Many varieties have *th*."],
-     ["A first-language speaker must always correct it in a meeting","The proposal does not ask for correction."]]),
+     ["A changed *th* seldom stopped understanding in her data","Listeners can often work out the word from the context, even with a different sound."],
+     ["Nobody uses *th*","Many speakers do use *th*."],
+     ["*Th* is wrong in every variety","Many varieties of English have *th*, so it isn’t wrong."],
+     ["A first-language speaker must always correct it in a meeting","Jenkins’ proposal doesn’t ask anyone to correct other people."]]),
    Q("e6u8-q13","e6u8-l2",2,"Which words of the paragraph begin with a consonant cluster?",3,[
-     ["*store*, *her* and *brother*","*Her* has no cluster at the start, so the set is wrong. These are mainly words for the *r* after a vowel."],
-     ["*big* and *peas*","These are words for vowel length."],
-     ["*thick* and *three*","*Three* has a cluster, but *thick* does not, so the set is wrong."],
-     ["*spoons*, *snow*, *scoop* and *plastic*","Right. Each begins with two consonants before the vowel."]]),
+     ["*store*, *her* and *brother*","*Her* has no cluster at the start, so this set is wrong. You’d mainly use these words to listen for the *r* after a vowel."],
+     ["*big* and *peas*","You’d use these words to listen for vowel length."],
+     ["*thick* and *three*","*Three* begins with a cluster, but *thick* doesn’t, so this set is wrong."],
+     ["*spoons*, *snow*, *scoop* and *plastic*","Each of these four words begins with two consonants before the vowel."]]),
    Q("e6u8-q14","e6u8-l2",2,"What does nuclear stress do in *Please call STELLA*?",1,[
-     ["It makes the phrase longer","Stress is about prominence, not length of the phrase."],
-     ["It marks *Stella* as the news","Right. *Stella* is the word that carries the news, so the speaker puts the strongest stress on it."],
-     ["It changes *Stella* into another name","The word stays the same."],
-     ["It shows the speaker’s country","Stress does not show a country."]]),
+     ["It makes the phrase longer","Stress makes a word stand out. It isn’t used to make the phrase longer."],
+     ["It marks *Stella* as the news","*Stella* is the new information in the phrase, so the speaker puts the strongest stress on it."],
+     ["It changes *Stella* into another name","The name is still *Stella*, with or without the stress."],
+     ["It shows the speaker’s country","The main stress of a phrase doesn’t tell you where the speaker is from."]]),
    Q("e6u8-q15","e6u8-l2",3,"Oluwaseun says *think* with an *s* at the start in a meeting. A colleague asks whether this is a mistake. What is the best reply in terms of Jenkins’ proposal?",0,[
-     ["It is a variation that seldom stopped understanding in her data.","Right. Context usually helps, and the speaker can still choose to practice *th*. This is a careful reading of the proposal."],
-     ["Yes. It is always a serious mistake.","The proposal does not say this."],
-     ["No. Nobody should ever practice *th*.","The proposal does not forbid practice."],
-     ["It proves that Oluwaseun is a weak speaker who needs more lessons.","One sound does not show a speaker’s ability."]]),
+     ["It is a variation that seldom stopped understanding in her data.","The context usually helps the listener. Oluwaseun can still choose to practice *th*."],
+     ["Yes. It is always a serious mistake.","Jenkins’ proposal doesn’t say this."],
+     ["No. Nobody should ever practice *th*.","Jenkins’ proposal doesn’t tell people to stop practicing *th*."],
+     ["It proves that Oluwaseun is a weak speaker who needs more lessons.","You can’t judge how good a speaker is from one sound."]]),
    Q("e6u8-q16","e6u8-l2",3,"Which statement about the Lingua Franca Core is the most accurate?",2,[
-     ["It is a law that all learners must follow","It is a proposal."],
-     ["It is a proof that accents do not matter","It is a proposal about priorities for understanding."],
-     ["It is a proposal about priorities, and parts are questioned","Right. Researchers have tested it with new data."],
-     ["It lists every feature of English pronunciation that learners need","It is a short list of priorities."]]),
+     ["It is a law that all learners must follow","The Core is only a proposal, so nobody has to follow it."],
+     ["It is a proof that accents do not matter","The Core is a proposal about what helps understanding most. It doesn’t prove anything about accents in general."],
+     ["It is a proposal about priorities, and parts are questioned","Other researchers have tested the proposal with new data."],
+     ["It lists every feature of English pronunciation that learners need","The Core is a short list of priorities, so it leaves out many features."]]),
    Q("e6u8-q17","e6u8-l2",2,"Which features of Jenkins’ proposal does Lesson 2 describe as debated?",3,[
-     ["Clusters at the start of a word","The lesson does not describe these as debated."],
-     ["The puff of air after *p*, *t* and *k* at the start of a word","This is in the Core."],
-     ["Long and short vowels","These are in the Core."],
-     ["Word stress and the pronounced *r* after a vowel","Right. Researchers discuss both."]]),
+     ["Clusters at the start of a word","Lesson 2 doesn’t describe these clusters as debated."],
+     ["The puff of air after *p*, *t* and *k* at the start of a word","The puff of air is part of the Core."],
+     ["Long and short vowels","Vowel length is part of the Core."],
+     ["Word stress and the pronounced *r* after a vowel","Researchers still discuss if these two features should be priorities."]]),
    Q("e6u8-q18","e6u8-l2",3,"Ana listens to a recording and writes, “This speaker does not follow the Core, so the speaker is hard to understand.” What is wrong?",1,[
-     ["Nothing is wrong","The Core is a proposal about features, not a grade for people."],
-     ["One reading cannot show this, and understanding depends on the listener.","Right. A careful claim describes what you hear and adds the limit."],
-     ["The Core has no features","It has a short list of features."],
-     ["Only first-language speakers can judge whether a speaker is easy to understand","Understanding depends on any listener, and this course does not judge."]]),
+     ["Nothing is wrong","The Core is a proposal about features of pronunciation. You can’t use it to grade people."],
+     ["One reading cannot show this, and understanding depends on the listener.","A careful claim would describe what Ana hears and add a limit."],
+     ["The Core has no features","The Core does have features. It’s a short list."],
+     ["Only first-language speakers can judge whether a speaker is easy to understand","Any listener can find a speaker easy or hard to understand, and this course doesn’t judge speakers."]]),
    /* ---- Lesson 3 ---- */
    Q("e6u8-q19","e6u8-l3",1,"Who began the research on accommodation, and when?",2,[
      ["Jenkins, in 2000","Jenkins proposed the Lingua Franca Core."],
-     ["Firth, in 1996","Firth described habits of ELF talk."],
-     ["Giles and colleagues, from the 1970s","Right. They called it speech accommodation theory at first."],
+     ["Firth, in 1996","Firth described the habits of ELF talk."],
+     ["Giles and colleagues, from the 1970s","At first, they called it speech accommodation theory."],
      ["Seidlhofer, in 2011","Seidlhofer wrote about ELF."]]),
    Q("e6u8-q20","e6u8-l3",1,"What is divergence in communication accommodation theory?",0,[
-     ["Making your speech different from your partner’s","Right. A speaker may do it to show identity, and it can also keep others out."],
-     ["Making your speech more like your partner’s","This is convergence."],
-     ["Keeping the same way of speaking","This is maintenance."],
-     ["Speaking so slowly that the partner feels talked down to","This is over-accommodation."]]),
+     ["Making your speech different from your partner’s","A speaker may do this to show identity, but it can also keep other people out."],
+     ["Making your speech more like your partner’s","Moving closer to your partner’s way of speaking is called convergence."],
+     ["Keeping the same way of speaking","Keeping the same way of speaking is called maintenance."],
+     ["Speaking so slowly that the partner feels talked down to","If you slow down this much, you’re adjusting too much. This is called over-accommodation."]]),
    Q("e6u8-q21","e6u8-l3",2,"Which question checks understanding best?",3,[
-     ["“Do you understand?”","Many people say *yes* to be polite."],
-     ["“Is that clear?”","This also invites a short *yes*."],
-     ["“Are you listening?”","This does not check meaning."],
-     ["“What will you do first?”","Right. The answer shows what the listener understood."]]),
+     ["“Do you understand?”","Many people say *yes* to this question just to be polite."],
+     ["“Is that clear?”","It’s also easy to answer this question with a short *yes*."],
+     ["“Are you listening?”","This question doesn’t check if the listener understood the meaning."],
+     ["“What will you do first?”","The listener has to tell you the first step, so you can hear what they understood."]]),
    Q("e6u8-q22","e6u8-l3",2,"Which choice is an example of over-accommodation?",1,[
-     ["Choosing plain words","This is a helpful strategy."],
-     ["Speaking very slowly and loudly to an adult who understands well","Right. The listener may feel talked down to."],
-     ["Spelling a name","This helps with names."],
-     ["Asking the listener to say the plan back in his or her own words","This is a check."]]),
+     ["Choosing plain words","Plain words help the listener, so this is a good strategy."],
+     ["Speaking very slowly and loudly to an adult who understands well","The listener doesn’t need this much help and may feel talked down to."],
+     ["Spelling a name","Spelling a name helps the listener write it down correctly."],
+     ["Asking the listener to say the plan back in his or her own words","When the listener says the plan back, you can check that they understood it."]]),
    Q("e6u8-q23","e6u8-l3",3,"Kenji says to Lucía, “Let’s touch base after lunch.” Lucía looks puzzled. What is the best repair?",2,[
-     ["Say it again, louder","Volume does not change the meaning."],
-     ["Say, “You do not know this idiom? It is very common.”","This blames the listener."],
-     ["Say, “Let’s talk after lunch,” and check the time.","Right. For example, “Is two o’clock good?” Plain words and a check close the repair."],
-     ["Say nothing and leave","Silence leaves the plan unclear."]]),
+     ["Say it again, louder","Lucía doesn’t know the idiom, and saying it louder doesn’t explain it."],
+     ["Say, “You do not know this idiom? It is very common.”","This sounds as if it were Lucía’s fault."],
+     ["Say, “Let’s talk after lunch,” and check the time.","Kenji uses plain words and then checks the time. For example, he can ask, “Is two o’clock good?”"],
+     ["Say nothing and leave","If Kenji says nothing, Lucía still doesn’t know what the plan is."]]),
    Q("e6u8-q24","e6u8-l3",3,"A speaker uses fast talk, slang and local jokes with a visitor who learned English at school. The visitor misses most of it. Which term fits?",3,[
-     ["Convergence","Convergence means moving toward the partner’s speech."],
-     ["Over-accommodation","This means adjusting too much."],
-     ["Maintenance with no problem","Keeping the same style can be fine when the listener follows, but here the listener did not."],
-     ["Under-accommodation","Right. The speaker did not adjust to what the listener needed."]]),
+     ["Convergence","Convergence means that you move toward your partner’s way of speaking."],
+     ["Over-accommodation","Over-accommodation means that you adjust too much."],
+     ["Maintenance with no problem","You can keep the same style if the listener follows you, but this visitor missed most of it."],
+     ["Under-accommodation","The visitor couldn’t follow this style, and the speaker didn’t adjust."]]),
    Q("e6u8-q25","e6u8-l3",2,"What do Smith and Rafiqzad (1979) and Bent and Bradlow (2003) suggest?",0,[
-     ["First-language speakers are not always the easiest to understand","Right. Being a first-language speaker does not decide how easy a person is to understand. Care, experience and the listener also matter."],
-     ["First-language speakers are always the hardest to understand","The research does not say this."],
-     ["First-language speakers are always the easiest to understand","The research does not say this."],
-     ["Listeners do not need to hear a speaker before they understand every word","Experience with a speaker helps."]]),
+     ["First-language speakers are not always the easiest to understand","A person isn’t easier to understand just because English is their first language. Care and experience also matter, and so does the listener."],
+     ["First-language speakers are always the hardest to understand","The two studies don’t say this."],
+     ["First-language speakers are always the easiest to understand","The two studies don’t say this."],
+     ["Listeners do not need to hear a speaker before they understand every word","It helps when a listener already has some experience with a speaker."]]),
    Q("e6u8-q26","e6u8-l3",3,"Priya and Dmitri both work in a country where neither of them has the local language as a first language. They talk in the local language. Which statement is right?",1,[
-     ["Accommodation strategies work only in English","The same strategies help in any shared language."],
-     ["Short sentences, a gesture and a check can help them too","Right. The lesson’s ideas apply to any shared language."],
-     ["They need a first-language speaker to join every talk at work","They can understand each other without one."],
-     ["They must not ask questions","Questions are normal and useful."]]),
+     ["Accommodation strategies work only in English","The same strategies help in any language that people share."],
+     ["Short sentences, a gesture and a check can help them too","You can use the ideas from this lesson in any shared language, not just in English."],
+     ["They need a first-language speaker to join every talk at work","Priya and Dmitri can understand each other without a first-language speaker."],
+     ["They must not ask questions","Asking questions is normal, and it helps people understand each other."]]),
    Q("e6u8-q27","e6u8-l3",3,"Why is “Do you understand?” a weak check?",2,[
-     ["Because it is rude in every language","It is not rude in every language."],
-     ["Because it has no verb","It has a verb."],
-     ["Because many people say *yes* even when they are not sure","Right. So the answer does not show understanding. A question that needs an answer is better."],
-     ["Because first-language speakers never answer it with a clear yes or no","They can answer it."]]),
+     ["Because it is rude in every language","This question isn’t rude in every language."],
+     ["Because it has no verb","The question does have a verb: *understand*."],
+     ["Because many people say *yes* even when they are not sure","A *yes* doesn’t show you what the person understood. Ask a question that needs a real answer."],
+     ["Because first-language speakers never answer it with a clear yes or no","First-language speakers can answer this question with *yes* or *no*, like anyone else."]]),
    /* ---- Lesson 4 ---- */
    Q("e6u8-q28","e6u8-l4",1,"When was ASEAN founded?",1,[
-     ["20 November 2007","This is the date on which the Charter was signed."],
-     ["8 August 1967","Right. The founding took place in Bangkok."],
-     ["15 December 2008","This is the date on which the Charter came into force."],
-     ["26 October 2025","This is the date on which Timor-Leste joined."]]),
+     ["20 November 2007","The Charter was signed on this date."],
+     ["8 August 1967","ASEAN was founded in Bangkok on this date."],
+     ["15 December 2008","The Charter came into force on this date."],
+     ["26 October 2025","Timor-Leste joined ASEAN on this date."]]),
    Q("e6u8-q29","e6u8-l4",1,"Which article of the ASEAN Charter names the working language?",3,[
-     ["Article 4","The Charter names the working language in Article 34."],
-     ["Article 14","The Charter names the working language in Article 34."],
-     ["Article 24","The Charter names the working language in Article 34."],
-     ["Article 34","Right. It says that the working language of ASEAN is English."]]),
+     ["Article 4","The working language is named in a different article: Article 34."],
+     ["Article 14","The working language is named in a different article: Article 34."],
+     ["Article 24","The working language is named in a different article: Article 34."],
+     ["Article 34","This article says that the working language of ASEAN is English."]]),
    Q("e6u8-q30","e6u8-l4",2,"What is the difference between a working language and an official language?",0,[
-     ["A working language is for an organization, and an official language is for a government.","Right. An organization uses a working language for daily work. A government uses an official language for laws, courts and public services."],
-     ["They are the same thing","They name different jobs."],
-     ["A working language is always the first language of the people who use it every day at work","It can be anyone’s additional language."],
-     ["An official language is used only in schools","It is used in laws, courts and public services."]]),
+     ["A working language is for an organization, and an official language is for a government.","An organization uses its working language for daily work. A government uses an official language for laws, courts and public services."],
+     ["They are the same thing","The two terms are different, because the languages have different jobs."],
+     ["A working language is always the first language of the people who use it every day at work","A working language can be an additional language for the people who use it."],
+     ["An official language is used only in schools","People also use an official language in laws, courts and public services."]]),
    Q("e6u8-q31","e6u8-l4",1,"Which country joined ASEAN on 26 October 2025?",2,[
-     ["Brunei","Brunei joined in 1984."],
-     ["Cambodia","Cambodia joined in 1999."],
-     ["Timor-Leste","Right. It became the eleventh member."],
-     ["Vietnam","Vietnam joined in 1995."]]),
+     ["Brunei","Brunei joined ASEAN in 1984."],
+     ["Cambodia","Cambodia joined ASEAN in 1999."],
+     ["Timor-Leste","Timor-Leste became the eleventh member of ASEAN."],
+     ["Vietnam","Vietnam joined ASEAN in 1995."]]),
    Q("e6u8-q32","e6u8-l4",2,"Which statement about Hong Kong is correct?",1,[
-     ["Britain received it in 1997","1997 is the year in which control returned to China."],
-     ["Britain received the island in 1842, and China took back control in 1997.","Right. Control returned on 1 July 1997. The Basic Law lets English be used as an official language beside Chinese."],
-     ["It was never a British colony","It was a British colony."],
-     ["English is the only official language, as it has been since the colonial period","Chinese and English are both used."]]),
+     ["Britain received it in 1997","In 1997, Britain gave back control of Hong Kong to China."],
+     ["Britain received the island in 1842, and China took back control in 1997.","China took back control on 1 July 1997. Under the Basic Law, English can still be used as an official language beside Chinese."],
+     ["It was never a British colony","Hong Kong was a British colony for many years."],
+     ["English is the only official language, as it has been since the colonial period","Hong Kong uses both Chinese and English as official languages."]]),
    Q("e6u8-q33","e6u8-l4",2,"What is the main idea of Kirkpatrick’s (2010) multilingual model?",2,[
-     ["Learners should copy a first-language accent","The model proposes a different goal."],
-     ["Learners should stop using their own languages in English lessons","The model asks learners to keep them."],
-     ["Learners should aim to be skilled multilingual speakers","Right. Local multilingual teachers can be good models."],
-     ["English should not be taught in Asia","The model is about how to teach it."]]),
+     ["Learners should copy a first-language accent","Kirkpatrick’s model has a different goal."],
+     ["Learners should stop using their own languages in English lessons","Kirkpatrick’s model asks learners to keep their own languages."],
+     ["Learners should aim to be skilled multilingual speakers","In this model, local multilingual teachers can be good models for their learners."],
+     ["English should not be taught in Asia","Kirkpatrick’s model is about how to teach English in Asia, so he doesn’t want to stop it."]]),
    Q("e6u8-q34","e6u8-l4",3,"Mei reads that a country will start English in grade 1 next year. What should she check before she judges the policy?",3,[
-     ["Nothing, because an announcement is the same as a classroom","A policy on paper is not the same as a policy in a classroom."],
-     ["Only the name of the minister","The name does not show how the policy works."],
-     ["Whether all children are in the capital","This does not show how the policy works."],
-     ["Whether there are trained teachers, books and time for the new lessons","Right. These decide what happens in school."]]),
+     ["Nothing, because an announcement is the same as a classroom","A government can announce a policy long before anything changes in the classroom."],
+     ["Only the name of the minister","The minister’s name doesn’t tell Mei how the policy works."],
+     ["Whether all children are in the capital","Where the children live doesn’t tell Mei how the policy works."],
+     ["Whether there are trained teachers, books and time for the new lessons","Without teachers, books and time, not much can change in the schools."]]),
    Q("e6u8-q35","e6u8-l4",3,"A student says, “English in Asia is all the same.” What is the best reply?",0,[
-     ["Places differ in history, law and school policy.","Right. Hong Kong, Singapore, Japan and Thailand have different situations. A single statement about Asia would be wrong for most places."],
-     ["Yes. Asia has one history of English, from British rule in every country.","Places have different histories."],
-     ["No. English is not used in Asia.","English is used in many ways in Asia."],
-     ["Only Hong Kong uses English.","English is used in many places."]]),
+     ["Places differ in history, law and school policy.","Hong Kong, Singapore, Japan and Thailand all have different situations. If you say one thing about all of Asia, it will be wrong for most places."],
+     ["Yes. Asia has one history of English, from British rule in every country.","The places in Asia have different histories of English."],
+     ["No. English is not used in Asia.","People use English in many ways in Asia."],
+     ["Only Hong Kong uses English.","English is used in many places in Asia, not just in Hong Kong."]]),
    Q("e6u8-q36","e6u8-l4",3,"A delegate from Thailand and a delegate from Vietnam discuss a plan in English at an ASEAN meeting. How is the talk best described?",1,[
-     ["As British English, because English first came to the region from Britain","Nothing shows that either follows one variety."],
-     ["As ELF talk between speakers with different first languages","Right. English is their working language, and neither shares a first language with the other. This is a clear case."],
-     ["As a mistake","Using a shared language is not a mistake."],
-     ["As over-accommodation","Nothing in the description shows this."]]),
+     ["As British English, because English first came to the region from Britain","The question doesn’t say that either delegate follows British English, or any other single variety."],
+     ["As ELF talk between speakers with different first languages","The two delegates don’t share a first language, and English is their working language. This is a clear case of ELF."],
+     ["As a mistake","It isn’t a mistake to use a language that you both share."],
+     ["As over-accommodation","The question doesn’t say that anyone adjusts too much."]]),
    /* ---- Lesson 5 ---- */
    Q("e6u8-q37","e6u8-l5",1,"What is a gairaigo?",2,[
-     ["A mistake that Japanese learners make in English","Gairaigo are regular words of Japanese."],
-     ["A school exam","It names a kind of word."],
-     ["A Japanese word taken from another language","Right. Most come from English, and most are written in katakana."],
-     ["A kind of grammar","It names words, not grammar."]]),
+     ["A mistake that Japanese learners make in English","Gairaigo are regular words of Japanese, so they aren’t mistakes."],
+     ["A school exam","*Gairaigo* is a name for a kind of word, not an exam."],
+     ["A Japanese word taken from another language","Most gairaigo come from English, and most of them are written in katakana."],
+     ["A kind of grammar","Gairaigo are words, not a part of grammar."]]),
    Q("e6u8-q38","e6u8-l5",1,"What has changed in Japanese elementary schools since 2020?",0,[
-     ["English became a formal subject in grades 5 and 6.","Right. Foreign language activities now start in grade 3. Activities in grades 5 and 6 began in 2011."],
-     ["English was banned","English became more important, not banned."],
-     ["Elementary schools stopped teaching Japanese","This did not happen."],
-     ["English became the language of all lessons in every grade","English is a subject, not the language of all lessons."]]),
+     ["English became a formal subject in grades 5 and 6.","Foreign language activities now start in grade 3. Grades 5 and 6 had such activities from 2011, before English became a formal subject."],
+     ["English was banned","English wasn’t banned. It became more important."],
+     ["Elementary schools stopped teaching Japanese","Elementary schools still teach Japanese."],
+     ["English became the language of all lessons in every grade","English is one subject, and it isn’t the language of all the other lessons."]]),
    Q("e6u8-q39","e6u8-l5",2,"Which Japanese word has its own meaning that differs from the English word that it comes from?",1,[
-     ["ホテル (*hoteru*)","It is close to *hotel*."],
-     ["マンション (*manshon*)","Right. It means an apartment building, and an English *mansion* is a very large house."],
-     ["レストラン (*resutoran*)","It is close to *restaurant*."],
-     ["None of them","The meaning of マンション differs."]]),
+     ["ホテル (*hoteru*)","ホテル means almost the same as *hotel*."],
+     ["マンション (*manshon*)","マンション means an apartment building, but in English a *mansion* is a very large house."],
+     ["レストラン (*resutoran*)","レストラン means almost the same as *restaurant*."],
+     ["None of them","One of these words does have a meaning of its own. Look at マンション again."]]),
    Q("e6u8-q40","e6u8-l5",2,"What is a mora?",3,[
-     ["A kind of English vowel","It is a unit of Japanese rhythm."],
-     ["A kind of katakana","Katakana is a writing system."],
-     ["A school subject","It is a unit of rhythm."],
-     ["A beat of Japanese rhythm, often one kana","Right. ストライク has five."]]),
+     ["A kind of English vowel","A mora isn’t a vowel, and it isn’t English. It’s a unit of Japanese rhythm."],
+     ["A kind of katakana","Katakana is a writing system, but a mora is something that you hear."],
+     ["A school subject","A mora is a unit of rhythm, not a school subject."],
+     ["A beat of Japanese rhythm, often one kana","For example, ストライク has five morae."]]),
    Q("e6u8-q41","e6u8-l5",3,"Tomás says *konsento* in an English conversation, and his visitor does not understand. What is the best next step?",2,[
-     ["Say it again, louder","Volume does not change meaning."],
-     ["Say, “This is the English word, and you do not know it.”","This blames the visitor."],
-     ["Say *outlet* or *socket*, and point at the wall","Right. The word is Japanese, and the plain English word solves the problem."],
-     ["Stop speaking English","A word problem does not need silence."]]),
+     ["Say it again, louder","The visitor doesn’t know the word, so it won’t help to say it louder."],
+     ["Say, “This is the English word, and you do not know it.”","This sounds as if it were the visitor’s fault."],
+     ["Say *outlet* or *socket*, and point at the wall","*Konsento* is a Japanese word, so the visitor can’t know it. The plain English word solves the problem."],
+     ["Stop speaking English","Tomás only has a problem with one word, so he doesn’t need to stop."]]),
    Q("e6u8-q42","e6u8-l5",3,"Mariya, a student of English interpreting, is nervous about speaking English with a visitor. Which plan is the most useful?",2,[
-     ["Wait until she can sound like a first-language speaker of English","This goal is not needed for understanding."],
-     ["Say nothing and let the visitor lead","This avoids the conversation."],
-     ["Plan the main point, a few short sentences and a repair phrase","Right. She can also decide that pauses are allowed. The plan gives her something to do."],
-     ["Speak as fast as possible","Speed does not help understanding."]]),
+     ["Wait until she can sound like a first-language speaker of English","People can understand Mariya without this, so she doesn’t need to wait."],
+     ["Say nothing and let the visitor lead","With this plan, Mariya avoids the conversation."],
+     ["Plan the main point, a few short sentences and a repair phrase","Mariya knows what to do when she gets nervous. She can also decide that pauses are allowed."],
+     ["Speak as fast as possible","It isn’t easier to understand someone who speaks fast."]]),
    Q("e6u8-q43","e6u8-l5",2,"In Kachru’s model, which circle includes Japan?",1,[
      ["The inner circle","The inner circle includes countries such as the US and the UK."],
-     ["The expanding circle","Right. English is a foreign language in Japan, with no colonial history of English."],
+     ["The expanding circle","English is a foreign language in Japan, and it didn’t come there through colonial history."],
      ["The outer circle","The outer circle includes countries with a colonial history of English."],
-     ["No circle","Kachru’s model includes Japan in the expanding circle."]]),
+     ["No circle","Japan does have a place in Kachru’s model. It’s in the expanding circle."]]),
    Q("e6u8-q44","e6u8-l5",3,"A classmate listens to the lab and says, “I heard that the speakers from Japan all sound the same.” What is the best reply?",3,[
-     ["“Yes. A first language fixes every sound, so they must sound the same.”","Experience and practice also matter."],
+     ["“Yes. A first language fixes every sound, so they must sound the same.”","A person’s first language isn’t the only thing that matters. Experience and practice also change how they sound."],
      ["“No. Japan has no speakers of English.”","Many people in Japan use English."],
-     ["“You should rank them.”","This course does not rank speakers."],
-     ["“One speaker is one person, so compare each recording.”","Right. Say what you heard in each recording and what you cannot know. A careful claim reports the evidence and the limit."]]),
+     ["“You should rank them.”","This course doesn’t rank speakers."],
+     ["“One speaker is one person, so compare each recording.”","For each recording, you can say what you heard and what you can’t know. This gives you a careful claim with a limit."]]),
    Q("e6u8-q45","e6u8-l5",3,"Hana writes, “The Tokyo speaker with two months in the US must be better than the Osaka speaker who never lived abroad.” What is wrong?",0,[
-     ["One reading cannot show who is better, and we do not rank.","Right. Understanding each other is the goal. Describe what you hear and add the limit."],
-     ["Nothing is wrong.","The claim ranks speakers on weak evidence."],
-     ["Two months in the US is too short to count, so the Osaka speaker is better.","The length of time is not the problem. The claim still ranks speakers."],
-     ["Nobody can live abroad.","This is not true, and it is not the point."]])
+     ["One reading cannot show who is better, and we do not rank.","The goal is that people understand each other. Hana can describe what she hears and add a limit."],
+     ["Nothing is wrong.","Hana ranks the speakers, and one reading is weak evidence for that."],
+     ["Two months in the US is too short to count, so the Osaka speaker is better.","It doesn’t matter how long the speaker was abroad. This answer still ranks the two speakers."],
+     ["Nobody can live abroad.","Many people live abroad, so this isn’t true. It also isn’t the problem with Hana’s claim."]])
   ]
 });
 })();

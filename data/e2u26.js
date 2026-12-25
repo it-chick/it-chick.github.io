@@ -237,22 +237,22 @@ ICA.addUnit({
       [
        "Milk",
        "Unconditioned stimulus",
-       "Milk works without any learning."
+       "Nobody has to teach a baby to react to milk, so milk is the unconditioned stimulus."
       ],
       [
        "Excitement when the milk arrives",
        "Unconditioned response",
-       "This is the natural reaction to milk."
+       "A hungry baby naturally gets excited about milk, without any learning."
       ],
       [
        "The click of the lid",
        "Conditioned stimulus",
-       "The click meant nothing at first. It became a signal."
+       "The click meant nothing to the baby at first. It became a signal because milk always followed."
       ],
       [
        "Excitement at the click alone",
        "Conditioned response",
-       "The baby reacts to the signal before any milk comes."
+       "The baby has learned to react to the click, even before any milk comes."
       ]
      ]
     },
@@ -264,20 +264,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "The rats in the other group couldn’t hear the tone well.",
-       "why": "Hearing wasn’t the difference. Both groups heard the same tone."
+       "why": "Both groups heard the same tone, so hearing can’t explain the difference."
       },
       {
        "t": "Only in that group did the tone tell the rats when a shock was likely.",
        "ok": true,
-       "why": "Yes. In the other group, shocks were just as likely without the tone, so it predicted nothing."
+       "why": "In the other group, shocks were just as likely without the tone, so the tone predicted nothing."
       },
       {
        "t": "That group had many more pairs of tone and shock, so the link was stronger.",
-       "why": "The number of pairs was the same. That’s what makes the result so interesting."
+       "why": "Both groups had the same number of pairs. That’s why the result is so interesting."
       },
       {
        "t": "The other group had been given food before each tone, which kept them calm.",
-       "why": "Food played no part here. The difference was in when shocks came without a tone."
+       "why": "Food played no part in the difference between the groups. They differed in when shocks came without a tone."
       }
      ]
     },
@@ -289,23 +289,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Keys make a sound, and the dog keeps sleeping",
-       "why": "Before learning, the sound means nothing."
+       "why": "At this point the dog hasn’t learned anything yet, so the sound means nothing to it."
       },
       {
        "t": "Again and again, the keys are followed by a walk",
-       "why": "The sound starts to predict something."
+       "why": "The dog begins to learn that the sound predicts a walk."
       },
       {
        "t": "The dog jumps up at the sound of the keys",
-       "why": "Now the sound is a conditioned stimulus."
+       "why": "The dog now reacts to the sound itself, so the sound has become a conditioned stimulus."
       },
       {
        "t": "For weeks, the keys jingle but no walk follows, and the dog stops getting up",
-       "why": "This is extinction."
+       "why": "The dog’s reaction fades because no walk follows anymore. This is called extinction."
       },
       {
        "t": "After a holiday, the keys jingle and the dog jumps up again",
-       "why": "After a break, the old reaction can come back."
+       "why": "A learned reaction that has faded can come back after a break."
       }
      ]
     },
@@ -317,20 +317,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "The red scarf",
-       "why": "Sights are weakly linked with illness. The taste is the likely target."
+       "why": "People don’t easily link the things they see with feeling ill. Mei is more likely to link the illness with a taste."
       },
       {
        "t": "The radio station that was playing at the time",
-       "why": "Sounds link easily with pain, but hardly with nausea."
+       "why": "We easily link sounds with pain, but hardly ever with nausea."
       },
       {
        "t": "The noodles",
        "ok": true,
-       "why": "Taste and illness are easily linked, even hours apart and after one time."
+       "why": "We easily link a taste with illness, even if it happened only once and the illness came hours later."
       },
       {
        "t": "All three, and equally strongly, because they came together",
-       "why": "Garcia and Koelling’s rats showed that some links are much easier to learn than others."
+       "why": "Garcia and Koelling’s rats learned some links much more easily than others, so the three wouldn’t be equally strong."
       }
      ]
     },
@@ -344,31 +344,31 @@ ICA.addUnit({
       {
        "t": "Watson and Rayner published the study in 1920.",
        "flag": false,
-       "why": "That’s right."
+       "why": "The year and the names are right, so this statement is fine."
       },
       " ",
       {
        "t": "It showed that Albert was afraid of all white things for the rest of his life.",
        "flag": true,
-       "why": "Nobody followed him later, and his reactions in the study were mixed."
+       "why": "Nobody followed Albert’s life after the study, and even during the study his reactions were mixed."
       },
       " ",
       {
        "t": "There was only one child, and no group to compare him with.",
        "flag": false,
-       "why": "True, and that’s a serious limit."
+       "why": "With only one child and nobody to compare him with, the study really is seriously limited."
       },
       " ",
       {
        "t": "It proves that every phobia comes from a bad experience.",
        "flag": true,
-       "why": "One baby can’t show that. Many people with a phobia don’t remember any bad event."
+       "why": "A study of one baby can’t show that. Many people with a phobia don’t remember any bad event."
       },
       " ",
       {
        "t": "The researchers didn’t undo the fear before he left.",
        "flag": false,
-       "why": "True. Today that alone would be unacceptable."
+       "why": "Albert left before they had undone the fear. Today, that alone would make the study unacceptable."
       }
      ]
     },
@@ -385,32 +385,32 @@ ICA.addUnit({
       {
        "t": "You blink when dust blows into your eye.",
        "b": 0,
-       "why": "This reflex works from the start."
+       "why": "You were born with this reflex, so you never had to learn it."
       },
       {
        "t": "You feel hungry when you hear the jingle of the bakery van.",
        "b": 1,
-       "why": "The jingle became a signal for bread."
+       "why": "You’ve learned that the jingle means bread is coming, so it makes you hungry."
       },
       {
        "t": "A newborn baby sucks when something touches the inside of its mouth.",
        "b": 0,
-       "why": "Babies are born with this reflex."
+       "why": "Babies are born with this sucking reflex."
       },
       {
        "t": "Your shoulders tighten at the ringtone of an old, stressful job.",
        "b": 1,
-       "why": "The ringtone used to come before problems."
+       "why": "You learned to expect problems when you heard that ringtone, and your body still reacts to it."
       },
       {
        "t": "Your pupils get smaller in bright light.",
        "b": 0,
-       "why": "Light does this without learning."
+       "why": "Your pupils react to bright light by themselves, without any learning."
       },
       {
        "t": "A bee puts out its tongue at a smell that used to come before sugar.",
        "b": 1,
-       "why": "This is Takeda’s finding: the smell became a signal."
+       "why": "Takeda found that bees can learn this. The smell became a signal for sugar."
       }
      ]
     },
@@ -672,32 +672,32 @@ ICA.addUnit({
       {
        "t": "Hana puts on sunglasses, the glare stops, and she takes them everywhere now.",
        "b": 0,
-       "why": "More of the action, because something unpleasant ended. This is negative reinforcement."
+       "why": "Hana wears the sunglasses more because they ended something unpleasant. That makes it negative reinforcement."
       },
       {
        "t": "Tomás interrupts his aunt, she walks away, and he interrupts less.",
        "b": 1,
-       "why": "Less of the action. Her company was taken away, so it’s negative punishment."
+       "why": "Tomás interrupts less because he lost his aunt’s company. Something was taken away, so it’s negative punishment."
       },
       {
        "t": "A dog gives its paw, gets a treat, and offers its paw all day.",
        "b": 0,
-       "why": "More of the action, and something was added."
+       "why": "The dog got something, a treat, and now it offers its paw more often."
       },
       {
        "t": "Dmitri eats a very hot pepper, his mouth burns, and he stops eating them.",
        "b": 1,
-       "why": "Less of the action, because something painful was added."
+       "why": "Dmitri got something painful, a burning mouth, and now he eats these peppers less."
       },
       {
        "t": "Amara shares a recipe online, gets warm replies, and shares more.",
        "b": 0,
-       "why": "More of the action. The replies were added."
+       "why": "Amara got something nice, the warm replies, and now she shares more."
       },
       {
        "t": "A driver speeds, pays a fine, and drives more slowly.",
        "b": 1,
-       "why": "Less of the action. Money was taken away."
+       "why": "The driver lost some money, and now they speed less."
       }
      ]
     },
@@ -709,20 +709,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Positive reinforcement, since praise is always something good",
-       "why": "What counts is the result. He answers less, so it didn’t reinforce."
+       "why": "You can only tell from the result. Kenji answers less, so the praise didn’t reinforce his answering."
       },
       {
        "t": "Negative reinforcement, since he doesn’t like it",
-       "why": "Reinforcement of any kind means more of the action. Here there’s less."
+       "why": "Every kind of reinforcement makes an action more likely, but Kenji answers less."
       },
       {
        "t": "Punishment, because he does it less",
        "ok": true,
-       "why": "Yes. The teacher meant well, but the action became less likely."
+       "why": "The teacher meant well, but Kenji became less likely to answer. A consequence that has this effect is a punishment."
       },
       {
        "t": "Nothing at all, because words can’t be consequences for behavior",
-       "why": "Words are among the strongest consequences that people meet."
+       "why": "Words can be consequences too. In fact, they’re among the strongest ones that people meet."
       }
      ]
     },
@@ -735,22 +735,22 @@ ICA.addUnit({
       [
        "A café gives a free drink after every ten drinks",
        "A set number of actions",
-       "You know exactly how many you need."
+       "With this card, you always know how many drinks you still need to buy."
       ],
       [
        "A street musician gets a coin after some songs, but never knows which",
        "A number of actions that changes",
-       "The next song might be the one."
+       "The musician keeps playing because the next song might be the one that brings a coin."
       ],
       [
        "A bus comes at every full hour, so you start looking for it shortly before",
        "A set time",
-       "Looking earlier brings nothing."
+       "The bus won’t come before the full hour, so there’s no point in looking for it much earlier."
       ],
       [
        "A friend far away calls now and then, and you check for missed calls",
        "A time that changes",
-       "Checking more often doesn’t make the call come sooner."
+       "You can’t know when your friend will call, and checking more often doesn’t make the call come sooner."
       ]
      ]
     },
@@ -762,20 +762,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "They answer strongly, because juice is always a pleasure.",
-       "why": "They did that at first, when the juice was a surprise."
+       "why": "The cells did that at first, when the juice was still a surprise."
       },
       {
        "t": "They stay near their usual level.",
        "ok": true,
-       "why": "Yes. The juice was fully expected, so there’s no news to report."
+       "why": "The monkey fully expected the juice, so the cells had nothing new to report."
       },
       {
        "t": "They go quieter than usual, as if something had been lost.",
-       "why": "That happens when expected juice **doesn’t** come."
+       "why": "The cells go quieter when the monkey expects juice and it **doesn’t** come."
       },
       {
        "t": "They stop working for the rest of the session.",
-       "why": "Nothing like that was found. They answer the next surprise."
+       "why": "Schultz didn’t find that. The cells still answer the next surprise."
       }
      ]
     },
@@ -787,20 +787,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Reminding herself every night that the show is boring",
-       "why": "In the study, people who disliked the popcorn ate it anyway in the usual place."
+       "why": "Knowing it’s boring may not help. In the study, people who disliked the popcorn still ate it when they were in the usual place."
       },
       {
        "t": "Buying a bigger screen, so that the show looks better and she enjoys it more",
-       "why": "A better prize would hardly weaken the habit."
+       "why": "If she enjoys the show more, the habit will hardly get weaker."
       },
       {
        "t": "Spending the first part of the evening in another room",
        "ok": true,
-       "why": "Yes. A habit depends on its usual place. In a new one, the old signals are missing."
+       "why": "A habit depends on its usual place. In another room, Priya won’t meet the old signals that start it."
       },
       {
        "t": "Waiting exactly 21 days",
-       "why": "There’s no such magic number."
+       "why": "There’s no magic number of days after which a habit goes away."
       }
      ]
     },
@@ -814,31 +814,31 @@ ICA.addUnit({
       {
        "t": "Punishment can stop an action quickly.",
        "flag": false,
-       "why": "It can, especially when it’s immediate and certain."
+       "why": "Punishment can work fast, especially when it’s immediate and certain."
       },
       " ",
       {
        "t": "Spanking makes children behave better in the long run.",
        "flag": true,
-       "why": "The large 2016 review didn’t find that. It found links with more problems."
+       "why": "The large 2016 review didn’t find that. It found that spanking was linked with more problems."
       },
       " ",
       {
        "t": "Any reward will kill a child’s interest in anything.",
        "flag": true,
-       "why": "The effect was found mainly for expected prizes for things that children already enjoyed."
+       "why": "Researchers found this effect mainly when children expected a prize for something they already enjoyed."
       },
       " ",
       {
        "t": "Punishment alone doesn’t teach what to do instead.",
        "flag": false,
-       "why": "Right. It only says “not this”."
+       "why": "Punishment only tells a child “not this”. It doesn’t show them a better way."
       },
       " ",
       {
        "t": "Studies of spanking mostly show links, so they can’t rule out every other cause.",
        "flag": false,
-       "why": "That’s a fair limit to mention."
+       "why": "The author is right to mention this limit of the studies."
       }
      ]
     },
@@ -1086,20 +1086,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "The first group had forgotten the film, since it ended in an unpleasant way.",
-       "why": "They remembered it. With a reward, they could show it."
+       "why": "The children did remember the film. When they were offered a reward, they could show what the adult had done."
       },
       {
        "t": "All the groups had learned about the same, but one had kept it to itself.",
        "ok": true,
-       "why": "Yes. Learning and showing are different things."
+       "why": "The children had learned the actions, even though they hadn’t shown them. Learning something and showing it are different things."
       },
       {
        "t": "Stickers teach children to hit.",
-       "why": "The stickers taught nothing new. They only gave a reason to show what was already known."
+       "why": "The children already knew the actions. The stickers only gave them a reason to show what they knew."
       },
       {
        "t": "Children can’t learn anything from a film unless they’re rewarded while they watch it.",
-       "why": "They learned without any reward. The reward came later."
+       "why": "The children learned without any reward. The juice and stickers were only offered after the film."
       }
      ]
     },
@@ -1112,22 +1112,22 @@ ICA.addUnit({
       [
        "Tomás was looking at the teacher’s funny hat",
        "Attention",
-       "He never took in the important part."
+       "Tomás was looking at the hat, so he never took in how the knot was tied."
       ],
       [
        "Ana saw it clearly, but an hour later she’s lost the order",
        "Memory",
-       "It went in, and she can’t bring it back."
+       "Ana did take in the steps, but now she can’t bring them back."
       ],
       [
        "Dmitri knows each step, but his cold fingers can’t do it yet",
        "Doing",
-       "He needs practice, or warm hands."
+       "Dmitri knows what to do, but his hands can’t do it yet. He needs practice, or warm hands."
       ],
       [
        "Hana could tie it, but sees no reason to",
        "Wanting",
-       "She’s learned it. There’s just nothing to make her show it."
+       "Hana has learned the knot, but she has no reason to show it."
       ]
      ]
     },
@@ -1140,19 +1140,19 @@ ICA.addUnit({
       {
        "t": "He’s more confident, but not much better.",
        "ok": true,
-       "why": "Right. That was the pattern for throwing darts, the moonwalk and an online game."
+       "why": "People who only watched became more confident, but hardly better, at throwing darts, the moonwalk and an online game."
       },
       {
        "t": "He’s better, but he feels less sure of himself than before.",
-       "why": "The experiments found the opposite: more confidence, and about the same skill."
+       "why": "The experiments found the opposite. People felt more confident, but their skill stayed about the same."
       },
       {
        "t": "He’s both much more confident and much better at it.",
-       "why": "The confidence grew. The skill didn’t follow."
+       "why": "People in the experiments grew more confident, but their skill didn’t grow with it."
       },
       {
        "t": "Nothing has changed, since people get bored after two views.",
-       "why": "Something did change: how easy it looked to them."
+       "why": "Something did change for the people who watched again and again. The task looked easier to them."
       }
      ]
     },
@@ -1169,32 +1169,32 @@ ICA.addUnit({
       {
        "t": "A child blows on a key before unlocking the door, because Grandpa does.",
        "b": 0,
-       "why": "The breath does nothing for the lock."
+       "why": "Blowing on the key doesn’t help to open the lock."
       },
       {
        "t": "A new nurse washes her hands the way her teacher does.",
        "b": 1,
-       "why": "Each step has a purpose."
+       "why": "Each step of washing her hands has a purpose."
       },
       {
        "t": "A trainee knocks on the printer twice before each print, like the boss.",
        "b": 0,
-       "why": "The knock doesn’t help the printer. It may help him belong."
+       "why": "Knocking doesn’t help the printer, though it may help the trainee to feel that he belongs."
       },
       {
        "t": "A boy holds the nail low, near its point, after watching his aunt.",
        "b": 1,
-       "why": "It keeps the nail steady."
+       "why": "Holding the nail low keeps it steady, so this is worth copying."
       },
       {
        "t": "A child pokes a stick into a clear box, though it touches only a wall.",
        "b": 0,
-       "why": "This is the study itself. Everyone can see that it does nothing."
+       "why": "The children in the study did the same. Everyone can see through the clear box that the stick does nothing there."
       },
       {
        "t": "A tourist looks at which side people stand on the escalator, and does the same.",
        "b": 1,
-       "why": "This keeps the way free, so it has a clear use."
+       "why": "Standing on the same side as everyone else keeps the way free, so it has a clear use."
       }
      ]
     },
@@ -1208,31 +1208,31 @@ ICA.addUnit({
       {
        "t": "All newborn babies copy faces, and this is settled.",
        "flag": true,
-       "why": "Results differ from one laboratory to another. A careful 2016 study found no sign of it."
+       "why": "Different laboratories got different results, so it isn’t settled. A careful 2016 study found no sign of such copying."
       },
       " ",
       {
        "t": "Chimpanzees can learn by watching.",
        "flag": false,
-       "why": "They can. With the black box, they copied the steps."
+       "why": "In the study with the black box, chimpanzees watched and then copied the steps."
       },
       " ",
       {
        "t": "Mirror neurons tell us what other people intend.",
        "flag": true,
-       "why": "The cells are real, but a 2022 review found that they help with simpler things, such as copying a movement."
+       "why": "Mirror neurons are real, but a 2022 review found that they help with simpler things, such as copying a movement."
       },
       " ",
       {
        "t": "Young adults in a Nigerian study learned about HIV from a TV drama.",
        "flag": false,
-       "why": "That’s what the experiment with *Shuga* found."
+       "why": "The experiment with the TV drama *Shuga* found this."
       },
       " ",
       {
        "t": "Children in every culture overimitate to the same degree.",
        "flag": true,
-       "why": "Aka children in the Congo Basin copied far fewer of the useless steps."
+       "why": "Aka children in the Congo Basin copied far fewer of the useless steps than other children did."
       }
      ]
     },
@@ -1244,20 +1244,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Because odd steps always turn out to have a hidden use later on",
-       "why": "Some have no use at all. The habit pays on average, not every time."
+       "why": "Some odd steps have no use at all. Copying them is a habit that pays off on average, but not every time."
       },
       {
        "t": "Because children can’t see which steps are useless",
-       "why": "With the clear box, they could see it, and still they copied."
+       "why": "With the clear box, children could see which steps were useless, and they still copied them."
       },
       {
        "t": "Because much human knowledge works even when a beginner can’t see why",
        "ok": true,
-       "why": "Yes. Copy first, ask later: that keeps the whole recipe alive."
+       "why": "If children copy every step first and ask about it later, the whole recipe gets passed on, even the parts nobody can explain."
       },
       {
        "t": "Because copying trains the muscles of the hand and arm",
-       "why": "It may, but that isn’t why researchers find overimitation interesting."
+       "why": "Copying may train the muscles, but that isn’t why researchers find overimitation interesting."
       }
      ]
     },
@@ -1510,22 +1510,22 @@ ICA.addUnit({
      "answer": 32,
      "tol": 0.5,
      "unit": "%",
-     "why": "16 ÷ 50 = 0.32, so **32%**. For “hit” it was 7 ÷ 50 = 14%. One verb went together with more than twice as many false memories of glass.",
+     "why": "16 ÷ 50 = 0.32, so it’s **32%**. In the group that heard “hit”, it was 7 ÷ 50 = 14%. With “smashed”, more than twice as many people remembered glass that wasn’t there.",
      "wrongs": [
       {
        "v": 16,
        "tol": 0.5,
-       "why": "16 is the number of students. Out of 50, that’s 16 ÷ 50."
+       "why": "16 is the number of students. To get the percentage, divide it by all 50: 16 ÷ 50."
       },
       {
        "v": 14,
        "tol": 0.5,
-       "why": "14% is the result for the group that heard “hit” (7 of 50)."
+       "why": "You’ve found the result for the group that heard “hit”: 7 of 50 is 14%."
       },
       {
        "v": 68,
        "tol": 0.5,
-       "why": "That’s the share of the “smashed” group who correctly said no."
+       "why": "68% is the share of the “smashed” group who correctly said there was no glass."
       }
      ]
     },
@@ -1537,20 +1537,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "They weren’t listening or reading carefully enough.",
-       "why": "Careful people do it too. Attention helps, but it doesn’t remove the effect."
+       "why": "Careful people make this mistake too. Paying attention helps, but it doesn’t remove the effect."
       },
       {
        "t": "They want to please the person who’s testing them.",
-       "why": "The effect also appears when nobody is watching."
+       "why": "People make this mistake even when nobody is watching them."
       },
       {
        "t": "It fits what the other words were about.",
        "ok": true,
-       "why": "Yes. The mind keeps the gist, and *winter* belongs to it."
+       "why": "Your mind keeps the gist of the list, and *winter* fits it very well."
       },
       {
        "t": "It was at the very start of the list, and the first word is always the easiest one to recall.",
-       "why": "It wasn’t on the list at all."
+       "why": "The word *winter* wasn’t on the list at all."
       }
      ]
     },
@@ -1563,19 +1563,19 @@ ICA.addUnit({
       {
        "t": "Among convictions overturned by DNA, about 69% involved a mistaken identification.",
        "ok": true,
-       "why": "Right. The group is wrongful convictions that DNA could correct."
+       "why": "The figure is about people who were wrongly convicted and later cleared by DNA."
       },
       {
        "t": "About 69% of all eyewitnesses choose the wrong person when they look at photos.",
-       "why": "The figure starts from known errors, so it can’t tell us how often witnesses are wrong in general."
+       "why": "The figure only looks at cases that were known to be mistakes, so it can’t tell us how often witnesses are wrong in general."
       },
       {
        "t": "About 69% of prisoners in the United States are innocent.",
-       "why": "The figure is only about people already shown to be innocent."
+       "why": "The figure is only about people who had already been shown to be innocent, not about all prisoners."
       },
       {
        "t": "Witnesses lied in about 69% of the cases.",
-       "why": "Mistaken isn’t the same as lying. Most were honest and wrong."
+       "why": "A witness can be mistaken without lying. Most of these witnesses were honest, but wrong."
       }
      ]
     },
@@ -1592,32 +1592,32 @@ ICA.addUnit({
       {
        "t": "Asking “What happened next?” and waiting",
        "b": 0,
-       "why": "An open question adds nothing to the picture."
+       "why": "An open question doesn’t add any new details to what the witness remembers."
       },
       {
        "t": "Telling the witness, “Good, that’s the one we thought it was”",
        "b": 1,
-       "why": "Praise makes people surer, whether they’re right or wrong."
+       "why": "Praise makes witnesses feel surer, whether they’re right or wrong."
       },
       {
        "t": "Letting two witnesses talk it through before the interview",
        "b": 1,
-       "why": "They can take over each other’s details without noticing."
+       "why": "The two witnesses can take over details from each other without noticing it."
       },
       {
        "t": "Saying that the person may not be in the photos",
        "b": 0,
-       "why": "It takes away the pressure to choose somebody."
+       "why": "If witnesses know this, they feel less pressure to choose somebody."
       },
       {
        "t": "Showing the same suspect again a month later",
        "b": 1,
-       "why": "Now the face is familiar from the first time."
+       "why": "The witness may now recognize the face only because they saw it in the first photos."
       },
       {
        "t": "Writing down at once, “I’m fairly sure, but not certain”",
        "b": 0,
-       "why": "The first level of confidence is useful, and it can’t be recovered later."
+       "why": "It’s useful to know how sure the witness was at first, and you can’t find that out later."
       }
      ]
     },
@@ -1631,31 +1631,31 @@ ICA.addUnit({
       {
        "t": "In a 2023 study, about a third of the people formed a full or partial false memory of being lost.",
        "flag": false,
-       "why": "It was about 35%, and “partial” is included."
+       "why": "The study found about 35%, and that number includes partial memories."
       },
       " ",
       {
        "t": "So you can plant any memory in anyone.",
        "flag": true,
-       "why": "Most people formed none, and the event was common and mild."
+       "why": "Most people in the study formed no false memory, and getting lost is a common and mild event."
       },
       " ",
       {
        "t": "If someone talks about abuse only years later, the memory must be false.",
        "flag": true,
-       "why": "Speaking late is common, for many reasons. It says nothing about whether the memory is true."
+       "why": "Many people talk about it only years later, for many reasons. The delay doesn’t tell us whether the memory is true."
       },
       " ",
       {
        "t": "Leading questions can change what people remember.",
        "flag": false,
-       "why": "This has been found again and again."
+       "why": "Studies have found this effect again and again."
       },
       " ",
       {
        "t": "Someone with a false memory is usually being honest.",
        "flag": false,
-       "why": "Yes. It feels like any other memory."
+       "why": "A false memory feels like any other memory, so the person usually believes it."
       }
      ]
     },
@@ -1668,22 +1668,22 @@ ICA.addUnit({
       [
        "Mei and Tomás talk after a concert, and now Mei “remembers” a red guitar that only Tomás saw",
        "Memory conformity",
-       "She’s taken over a detail from someone she trusts."
+       "Mei has taken over a detail from Tomás, someone she trusts."
       ],
       [
        "Hana is sure that she read a fact in a book, but her uncle told her",
        "Source confusion",
-       "The fact is right. Its origin has been mixed up."
+       "Hana has the fact right, but she’s mixed up where she learned it."
       ],
       [
        "Dmitri has a vivid picture of the moment when he heard of a famous person’s death",
        "Flashbulb memory",
-       "It feels like a photo, but details may have changed."
+       "The memory feels like a photo to Dmitri, but some of its details may have changed."
       ],
       [
        "After the question “Which hand held the knife?”, a witness remembers a knife",
        "Misinformation effect",
-       "The question itself brought the knife in."
+       "The witness got the knife from the question itself."
       ]
      ]
     },
@@ -1933,22 +1933,22 @@ ICA.addUnit({
      "answer": 1,
      "tol": 0.01,
      "unit": "coins",
-     "why": "If the saucer is 1, the cup is 1 + 20 = 21, and 21 + 1 = **22**. You can also take away the 20 first: 22 − 20 = 2, and share that equally: 2 ÷ 2 = 1.",
+     "why": "If the saucer costs 1, the cup costs 1 + 20 = 21, and 21 + 1 = **22**. You can also take away the 20 first: 22 − 20 = 2. Then share that equally: 2 ÷ 2 = 1.",
      "wrongs": [
       {
        "v": 2,
        "tol": 0.01,
-       "why": "The quick answer! But then the cup would be 22, and together that’s 24."
+       "why": "Many people think of 2 first. But then the cup would cost 22, and together they’d cost 24."
       },
       {
        "v": 20,
        "tol": 0.01,
-       "why": "20 is the **difference** between the two prices, not one of the prices."
+       "why": "20 is the **difference** between the two prices, so it isn’t the price of the cup or the saucer."
       },
       {
        "v": 21,
        "tol": 0.01,
-       "why": "That’s the cup."
+       "why": "21 coins is the price of the cup. The question asks about the saucer."
       }
      ]
     },
@@ -1961,22 +1961,22 @@ ICA.addUnit({
       [
        "“Two of my friends had their bikes stolen. Bike theft must be terrible in this city.”",
        "Judging by what comes to mind (availability)",
-       "Two vivid cases feel like a trend."
+       "The two thefts come to mind easily, so they feel like a trend in the whole city."
       ],
       [
        "“He wears a scarf and talks about light. He’s surely a painter.”",
        "Judging by similarity (representativeness)",
-       "He fits the picture, but how many painters are there?"
+       "He looks like our picture of a painter. But how many painters are there?"
       ],
       [
        "“She’s a teacher, or more likely, a teacher who plays chess.”",
        "The conjunction fallacy",
-       "The second group is part of the first."
+       "Teachers who play chess are only some of all teachers, so this can’t be more likely than “a teacher”."
       ],
       [
        "“The first price I heard was 900, so 700 seems cheap.”",
        "Anchoring",
-       "The first number pulls the judgment toward it."
+       "The first price, 900, pulls the person’s judgment toward it."
       ]
      ]
     },
@@ -1988,20 +1988,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "They have a sister who lives abroad and works as a nurse.",
-       "why": "This adds two conditions to “has a sister”, so it must be rarer."
+       "why": "This answer adds two conditions to “has a sister”, so it must be true of fewer people."
       },
       {
        "t": "They have a sister.",
        "ok": true,
-       "why": "Yes. All the others are smaller groups inside this one."
+       "why": "The people in the other three answers all have a sister too, so they’re smaller groups inside this one."
       },
       {
        "t": "They have a sister who lives abroad.",
-       "why": "Everyone here also has a sister, so this can’t be more likely."
+       "why": "Everyone in this group also has a sister, so it can’t be more likely than just having one."
       },
       {
        "t": "They have an older sister who lives abroad, sends postcards and works as a nurse.",
-       "why": "It’s the easiest to picture, and the least likely of the four."
+       "why": "This one is the easiest to picture, but it has the most conditions, so it’s the least likely of the four."
       }
      ]
     },
@@ -2018,32 +2018,32 @@ ICA.addUnit({
       {
        "t": "A baker of thirty years touches the dough and says, “It needs more water.”",
        "b": 0,
-       "why": "Dough follows steady patterns, and each loaf gives feedback."
+       "why": "Dough behaves in steady patterns, and the baker has learned from every loaf for thirty years."
       },
       {
        "t": "A guest on TV says which party will govern in fifteen years.",
        "b": 1,
-       "why": "There are no steady patterns to learn from, and the feedback comes far too late."
+       "why": "Politics has no steady patterns that the guest could learn, and the feedback comes far too late."
       },
       {
        "t": "A mechanic hears your engine and says, “That’s the belt.”",
        "b": 0,
-       "why": "Many engines, clear patterns, and a quick answer when it’s opened."
+       "why": "The mechanic has heard many engines with clear patterns, and opening the engine quickly shows if they were right."
       },
       {
        "t": "A manager says after two minutes, “I know who’ll be good at this job.”",
        "b": 1,
-       "why": "They rarely find out how the others would have done."
+       "why": "The manager rarely finds out how the people they turned down would have done."
       },
       {
        "t": "A chess master sees at a glance that a move is bad.",
        "b": 0,
-       "why": "The rules never change, and every game gives feedback."
+       "why": "The rules of chess never change, and the player gets feedback from every game."
       },
       {
        "t": "A friend has a “strong feeling” about next month’s lottery numbers.",
        "b": 1,
-       "why": "There’s no pattern at all to learn."
+       "why": "Lottery numbers have no pattern that anyone could learn."
       }
      ]
     },
@@ -2056,19 +2056,19 @@ ICA.addUnit({
       {
        "t": "Counting in people often helps, but it doesn’t always remove the mistake.",
        "ok": true,
-       "why": "Yes. The result was mixed, and both sides signed it."
+       "why": "The result was mixed, and both sides signed it."
       },
       {
        "t": "The mistake had been invented and never really happened.",
-       "why": "It’s been found many times. The question is how much the wording matters."
+       "why": "Many studies have found this mistake. The open question is how much the wording matters."
       },
       {
        "t": "People make this mistake only when they have no education in mathematics or statistics.",
-       "why": "Trained people make it too."
+       "why": "People with training in statistics make this mistake too."
       },
       {
        "t": "Wording never makes a difference.",
-       "why": "It does. That was Gigerenzer and Hertwig’s good point."
+       "why": "The wording does make a difference. Gigerenzer and Hertwig were right about that."
       }
      ]
     },
@@ -2082,31 +2082,31 @@ ICA.addUnit({
       {
        "t": "Fast thinking helps us all day long.",
        "flag": false,
-       "why": "True. Without it, breakfast would take until noon."
+       "why": "We need fast thinking. Without it, making breakfast would take until noon."
       },
       " ",
       {
        "t": "System 1 and System 2 are two separate places in the brain.",
        "flag": true,
-       "why": "They’re names for two ways of thinking."
+       "why": "System 1 and System 2 are names for two ways of thinking. They aren’t places in the brain."
       },
       " ",
       {
        "t": "The fast answer is always wrong.",
        "flag": true,
-       "why": "Often it’s right, and some people even solve tricky puzzles at first sight."
+       "why": "The fast answer is often right, and some people even solve tricky puzzles at first sight."
       },
       " ",
       {
        "t": "Once you’ve read about shortcuts, you’ll never fall for them again.",
        "flag": true,
-       "why": "Knowing about them doesn’t switch them off. Even the researchers get caught."
+       "why": "You can know about shortcuts and still use them. Even the researchers get caught."
       },
       " ",
       {
        "t": "For big decisions, it helps to ask, “Out of how many?”",
        "flag": false,
-       "why": "Yes. That brings the whole group back into view."
+       "why": "This question helps you to think about the whole group again, and not just one case."
       }
      ]
     },
@@ -2353,22 +2353,22 @@ ICA.addUnit({
       [
        "Hana’s train leaves at 9. She counts back: platform 8:50, bus 8:20, shoes 8:10",
        "Working backward",
-       "She starts at the goal and moves toward now."
+       "Hana starts with her goal, the train at 9, and plans back toward now."
       ],
       [
        "Tomás has forgotten a three-digit code and tries 000, 001, 002…",
        "Algorithm",
-       "It’s slow, but it must work in the end."
+       "Trying every code is slow, but Tomás will find the right one in the end."
       ],
       [
        "Mei can’t find the café and walks toward the smell of coffee",
        "Rule of thumb",
-       "A promising clue, with no guarantee."
+       "The smell is a promising clue, but it doesn’t guarantee that Mei will find the café."
       ],
       [
        "Sione has a whole garage to clean and starts with one shelf",
        "Small goals",
-       "He closes one piece of the gap at a time."
+       "Sione gets closer to a clean garage one shelf at a time."
       ]
      ]
     },
@@ -2380,22 +2380,22 @@ ICA.addUnit({
      "answer": 5,
      "tol": 0.1,
      "unit": "liters",
-     "why": "Fill the 16-liter jar and pour from it into the **5**-liter jar: 16 − 5 = 11. After a few puzzles with the long way, many people no longer see this one. That’s a mental set.",
+     "why": "Fill the 16-liter jar and pour from it into the **5**-liter jar: 16 − 5 = 11. After a few puzzles with the long way, many people no longer see this short one. This is called a mental set.",
      "wrongs": [
       {
        "v": 37,
        "tol": 0.1,
-       "why": "The 37-liter jar would take all 16 liters, and nothing would be left."
+       "why": "The 37-liter jar would take all 16 liters, so you’d have nothing left."
       },
       {
        "v": 11,
        "tol": 0.1,
-       "why": "11 is what you want to have at the end. There’s no 11-liter jar."
+       "why": "You want to have 11 liters at the end, but there’s no 11-liter jar."
       },
       {
        "v": 16,
        "tol": 0.1,
-       "why": "That’s the jar you’re pouring from."
+       "why": "You’re pouring from the 16-liter jar. The question asks about the other one."
       }
      ]
     },
@@ -2407,20 +2407,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "The box became lighter, so it was easier to fix to the wall.",
-       "why": "Weight wasn’t the difficulty. Seeing the box as a shelf was."
+       "why": "The weight wasn’t the problem. People found it hard to see the box as a shelf."
       },
       {
        "t": "People got more time to work on the problem.",
-       "why": "Time wasn’t what changed."
+       "why": "The researchers changed where the tacks were, not how much time people had."
       },
       {
        "t": "An empty box is easier to see as something other than a container for tacks.",
        "ok": true,
-       "why": "Yes. Its usual job no longer hides its other uses."
+       "why": "When the box is empty, people don’t only see it as a container, so they notice its other uses."
       },
       {
        "t": "People could count the tacks, and saw that there were enough of them to hold the candle itself.",
-       "why": "Tacking the candle was one of the attempts that failed."
+       "why": "Some people did try to tack the candle to the wall, and it didn’t work."
       }
      ]
     },
@@ -2432,20 +2432,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Stories confuse people who are working on a technical problem.",
-       "why": "The story helped a lot, once people used it."
+       "why": "The story didn’t confuse people. It helped a lot once they used it."
       },
       {
        "t": "We often don’t notice by ourselves that an old idea fits a new problem.",
        "ok": true,
-       "why": "Right. That’s why it’s good to ask on purpose where you’ve seen this shape before."
+       "why": "The students knew the story but didn’t see that it fitted. So it’s good to ask yourself where you’ve seen a similar problem before."
       },
       {
        "t": "Only students of medicine could understand it.",
-       "why": "No medical training was needed."
+       "why": "The students didn’t need any medical training to solve it."
       },
       {
        "t": "The students had forgotten the story by the time they got to the second problem.",
-       "why": "The hint didn’t repeat the story. It only said that it might help, and that was enough."
+       "why": "The hint only said that the story might help. That was enough, so the students must have remembered it."
       }
      ]
     },
@@ -2457,23 +2457,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "She says what a good answer would have to do",
-       "why": "Without a goal, no idea can fit."
+       "why": "Without a goal, she can’t tell whether an idea fits."
       },
       {
        "t": "She works on it for a good while and writes down what fails",
-       "why": "Breaks helped most after real work."
+       "why": "Breaks helped most after people had really worked on the problem."
       },
       {
        "t": "She does something light: washes up, or goes around the block",
-       "why": "This is incubation. An easy task seems to work best."
+       "why": "This kind of break is called incubation. An easy task seems to work best."
       },
       {
        "t": "An idea arrives, and it feels wonderful",
-       "why": "Insight often feels sudden, though the work came before."
+       "why": "An insight often feels sudden, but the work came before it."
       },
       {
        "t": "She checks it against her goal",
-       "why": "The feeling isn’t proof."
+       "why": "An idea can feel wonderful and still be wrong, so she has to check it."
       }
      ]
     },
@@ -2490,32 +2490,32 @@ ICA.addUnit({
       {
        "t": "A library lends out umbrellas on rainy days, for the first time in that town.",
        "b": 0,
-       "why": "It’s new there, and it helps readers."
+       "why": "The idea is new in that town, and it helps the readers."
       },
       {
        "t": "A bridge made of ice cream",
        "b": 1,
-       "why": "New, yes. It won’t carry anyone home."
+       "why": "The idea is new, but a bridge made of ice cream won’t carry anyone home."
       },
       {
        "t": "A bus timetable, printed as in the last thirty years",
        "b": 1,
-       "why": "It fits its purpose, but there’s nothing new."
+       "why": "The timetable fits its purpose, but it’s the same as in the last thirty years."
       },
       {
        "t": "A nurse draws a smiling fish on the ceiling, for patients who have to lie on their backs.",
        "b": 0,
-       "why": "New for that room, and exactly where the eyes go."
+       "why": "The fish is new for that room, and patients who lie on their backs can see it."
       },
       {
        "t": "A phone with no way to turn it on",
        "b": 1,
-       "why": "New, and of no use."
+       "why": "The idea is new, but nobody can use a phone that won’t turn on."
       },
       {
        "t": "A baker makes chips from yesterday’s bread, which used to be thrown away.",
        "b": 0,
-       "why": "New for the shop, and it solves a problem."
+       "why": "The chips are new for the shop, and the old bread no longer gets thrown away."
       }
      ]
     },
@@ -2750,20 +2750,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "So that the children would find the test funny and pay attention",
-       "why": "A bird-like creature may be fun, but that wasn’t the reason for the new word."
+       "why": "A creature that looks like a bird may be fun, but Berko had another reason for the new word."
       },
       {
        "t": "So that children who knew many words had an advantage",
-       "why": "It’s the other way around. A new word is equally new to all."
+       "why": "The new word gave nobody an advantage, because it was equally new to all the children."
       },
       {
        "t": "So that the children couldn’t answer from memory",
        "ok": true,
-       "why": "If a child says *wugs*, it must come from a rule, because the child has never heard it."
+       "why": "Children have never heard the word *wugs*, so if they say it, they must be using a rule."
       },
       {
        "t": "So that the test would work in every language",
-       "why": "The test was made for English endings. Each language needs its own version."
+       "why": "The test was made for English endings. Every language needs its own version."
       }
      ]
     },
@@ -2780,27 +2780,27 @@ ICA.addUnit({
       {
        "t": "A child says “two foots”.",
        "b": 0,
-       "why": "The plural rule is right, but *foot* is an exception."
+       "why": "The child has the plural rule right, but *foot* is an exception."
       },
       {
        "t": "A baby notices that two syllables nearly always come together.",
        "b": 1,
-       "why": "The baby is picking up what usually follows what."
+       "why": "The baby is learning which syllables usually follow each other."
       },
       {
        "t": "A child says “She bringed it”.",
        "b": 0,
-       "why": "The rule for the past is used on a verb that doesn’t follow it."
+       "why": "The child uses the rule for the past on *bring*, a verb that doesn’t follow it."
       },
       {
        "t": "After hearing a stream of sounds, a baby reacts to a group that was often repeated.",
        "b": 1,
-       "why": "Often-heard groups begin to stand out as units."
+       "why": "The baby begins to hear a group that was often repeated as one unit."
       },
       {
        "t": "A child who said “mice” last month now says “mouses”.",
        "b": 0,
-       "why": "It looks like a step back, but the child has just found the rule."
+       "why": "“Mouses” looks like a step back, but the child has just found the plural rule."
       }
      ]
     },
@@ -2812,23 +2812,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Most deaf children live at home with a few gestures of their own",
-       "why": "Before the school, they had no shared language."
+       "why": "Before the school opened, the children had no shared language."
       },
       {
        "t": "A school brings many deaf children together",
-       "why": "Now there’s a group that wants to talk."
+       "why": "Now there’s a group of children who want to talk to each other."
       },
       {
        "t": "The children’s gestures become shared",
-       "why": "A common system starts to grow in the yard and on the bus."
+       "why": "The children begin to use the same gestures in the yard and on the bus, and a common system grows."
       },
       {
        "t": "Younger children learn it and make it more regular",
-       "why": "The next groups split movements into parts, such as *roll* and *down*."
+       "why": "The next groups of children split movements into parts, such as *roll* and *down*."
       },
       {
        "t": "Researchers compare older and younger signers",
-       "why": "The difference between the groups shows how the language changed."
+       "why": "By comparing the groups, researchers can see how the language changed."
       }
      ]
     },
@@ -2845,15 +2845,15 @@ ICA.addUnit({
       },
       {
        "t": "“He must learn both, because bilingual children are more intelligent.”",
-       "why": "The evidence for a general advantage is weak. That promise goes too far."
+       "why": "There’s only weak evidence that bilingual children have a general advantage, so this promise goes too far."
       },
       {
        "t": "“We’ll wait with French until he’s five and speaks Tamil perfectly.”",
-       "why": "Nothing in the research asks families to wait."
+       "why": "The research doesn’t ask families to wait with the second language."
       },
       {
        "t": "“You’re right. We’ll use the language of the school at home.”",
-       "why": "This gives up one language, and the reason for it isn’t supported."
+       "why": "The family would give up one language, and research doesn’t support the reason for it."
       }
      ]
     },
@@ -2866,22 +2866,22 @@ ICA.addUnit({
       [
        "Men with severe aphasia still solve sums",
        "Arithmetic doesn’t need whole sentences",
-       "Their grammar was badly damaged, and their calculation wasn’t."
+       "The men’s grammar was badly damaged, but they could still calculate."
       ],
       [
        "Some adults report almost no voice in the head",
        "Minds differ in how much they use inner speech",
-       "Both groups did equally well on several tasks."
+       "People with a lot of inner speech and people with very little did equally well on several tasks."
       ],
       [
        "Pirahã adults match rows that they can see, but not from memory",
        "Number words help to keep an exact amount",
-       "In the 2008 study, the trouble began when the amount had to be remembered."
+       "In the 2008 study, the trouble began when people had to remember the amount."
       ],
       [
        "Children say *wugs*",
        "Children know rules, and don’t only repeat",
-       "They had never heard the word before."
+       "The children had never heard the word *wugs* before, so they couldn’t just be repeating it."
       ]
      ]
     },
@@ -2895,31 +2895,31 @@ ICA.addUnit({
       {
        "t": "Many children go through a time of saying “goed”.",
        "flag": false,
-       "why": "This is a common and well-described step."
+       "why": "Many children say “goed” for a while. This step is common and well described."
       },
       " ",
       {
        "t": "Without language, no thought is possible.",
        "flag": true,
-       "why": "People with severe language loss can still calculate and reason."
+       "why": "People who have lost most of their language can still calculate and reason."
       },
       " ",
       {
        "t": "Sign languages have grammar.",
        "flag": false,
-       "why": "They’re full languages."
+       "why": "Sign languages are full languages, and grammar is a part of them."
       },
       " ",
       {
        "t": "Speaking two languages will raise your child’s intelligence.",
        "flag": true,
-       "why": "Large analyses don’t show a clear general advantage."
+       "why": "Large analyses don’t show a clear general advantage for people who speak two languages."
       },
       " ",
       {
        "t": "Some people hear a voice in their head more than others do.",
        "flag": false,
-       "why": "Reports of inner speech vary widely."
+       "why": "People give very different reports of their inner speech."
       }
      ]
     },
@@ -3192,20 +3192,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "A city publishes a list of its most and least intelligent schools",
-       "why": "Binet compared children in order to help them, not to rank places."
+       "why": "Binet compared children so that he could help them. He didn’t want to rank places."
       },
       {
        "t": "A company refuses everyone who scores below the average",
-       "why": "That closes a door. Binet’s test was meant to open one."
+       "why": "This company uses the test to keep people out. Binet wanted to use his test to help."
       },
       {
        "t": "A school finds out which children need smaller classes",
        "ok": true,
-       "why": "His question was who needed a different kind of teaching."
+       "why": "Binet wanted to know which children needed a different kind of teaching."
       },
       {
        "t": "A state decides which families may move into the country",
-       "why": "That’s one of the misuses that came later."
+       "why": "Tests were misused in this way later, but Binet didn’t want that."
       }
      ]
     },
@@ -3217,22 +3217,22 @@ ICA.addUnit({
      "answer": 100,
      "tol": 10,
      "unit": "people",
-     "why": "If 95 of every 100 are inside, 5 of every 100 are outside. 2,000 ÷ 100 = 20, and 20 × 5 = **100 people**. About half of them score above 130, and half below 70.",
+     "why": "If 95 of every 100 are inside the range, 5 of every 100 are outside. 2,000 ÷ 100 = 20, and 20 × 5 = **100 people**. About half of them score above 130, and half below 70.",
      "wrongs": [
       {
        "v": 1900,
        "tol": 20,
-       "why": "That’s the number inside the range. The question asks for those outside it."
+       "why": "You’ve found the number of people inside the range. The question asks for those outside it."
       },
       {
        "v": 50,
        "tol": 5,
-       "why": "That’s only one side of the curve. Count both ends."
+       "why": "You’ve only counted one end of the curve. People can score below 70 or above 130, so count both."
       },
       {
        "v": 5,
        "tol": 1,
-       "why": "That’s how many you’d expect in 100 people. The group here has 2,000."
+       "why": "You’d expect 5 people outside the range in a group of 100. This group has 2,000."
       }
      ]
     },
@@ -3249,27 +3249,27 @@ ICA.addUnit({
       {
        "t": "Would she get a similar score next month?",
        "b": 0,
-       "why": "This asks whether the result is steady."
+       "why": "The question asks whether her result stays about the same over time."
       },
       {
        "t": "Does a test full of rare words really measure problem solving?",
        "b": 1,
-       "why": "This asks whether it measures what it claims to."
+       "why": "The question asks whether the test measures what it claims to measure."
       },
       {
        "t": "Do two trained testers give the same answer the same points?",
        "b": 0,
-       "why": "Agreement between testers is part of a steady result."
+       "why": "A result is only steady if it doesn’t depend on who does the testing."
       },
       {
        "t": "Is a school test the right tool for choosing bus drivers?",
        "b": 1,
-       "why": "A test can be fine for one use and wrong for another."
+       "why": "A test can be fine for one use and wrong for another, so you have to ask what it’s used for."
       },
       {
        "t": "Did the score fall only because he had a fever?",
        "b": 0,
-       "why": "A result that depends on the day is less reliable."
+       "why": "If the score depends on how he feels that day, the result is less reliable."
       }
      ]
     },
@@ -3281,20 +3281,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "It shows that younger brothers always have better genes",
-       "why": "Brothers draw from the same parents’ genes, and the direction changed over time."
+       "why": "Brothers get their genes from the same parents, and the scores first rose and then fell. Better genes can’t explain that."
       },
       {
        "t": "It points to causes in the surroundings",
        "ok": true,
-       "why": "A change inside families, over a few years, can’t come from a changing gene pool."
+       "why": "Genes can’t change that much in a few years, and these were brothers from the same families. Something around them must have changed."
       },
       {
        "t": "It proves that the tests were done badly",
-       "why": "The same pattern was seen in a very large number of tests."
+       "why": "The same pattern appeared in a very large number of tests, so bad testing doesn’t explain it."
       },
       {
        "t": "It shows that intelligence no longer exists as a useful idea",
-       "why": "The study is about causes of change, not about whether the idea is useful."
+       "why": "The study looks at why scores changed. It doesn’t ask whether intelligence is a useful idea."
       }
      ]
     },
@@ -3307,22 +3307,22 @@ ICA.addUnit({
       [
        "Alfred Binet",
        "Made tasks to find children who needed help",
-       "He warned against seeing the result as fixed."
+       "Binet wanted to help these children, and he warned people not to see the result as fixed."
       ],
       [
        "Henry Goddard",
        "Tested newly arrived immigrants at Ellis Island",
-       "He drew sweeping conclusions from small, selected groups."
+       "Goddard tested small, selected groups and drew sweeping conclusions from them."
       ],
       [
        "Carl Brigham",
        "Ranked peoples by army tests, and later took it back",
-       "His withdrawal came in 1930, after years of use by others."
+       "Brigham took his ranking back in 1930, but others had already used it for years."
       ],
       [
        "Paul Lombardo",
        "Uncovered the facts behind the Carrie Buck case",
-       "The historian showed how unfair the case had been."
+       "Lombardo is a historian. He showed how unfair the case against Carrie Buck had been."
       ]
      ]
     },
@@ -3336,31 +3336,31 @@ ICA.addUnit({
       {
        "t": "Two regions have different average scores.",
        "flag": false,
-       "why": "This can be a plain observation."
+       "why": "The blog only says that the averages are different, and that can be a plain observation."
       },
       " ",
       {
        "t": "So people in one region are born less intelligent.",
        "flag": true,
-       "why": "A gap in averages doesn’t show its cause."
+       "why": "A difference between two averages doesn’t tell you what caused it."
       },
       " ",
       {
        "t": "Schools in the two regions differ a lot.",
        "flag": false,
-       "why": "This is a fact that could help to explain the gap."
+       "why": "The schools really may differ, and this could help to explain the gap."
       },
       " ",
       {
        "t": "More schooling would change nothing, since IQ is genetic.",
        "flag": true,
-       "why": "Extra years of school raise scores by one to five points each."
+       "why": "School does make a difference. Each extra year raises scores by one to five points."
       },
       " ",
       {
        "t": "The test was written in the language of only one of the regions.",
        "flag": false,
-       "why": "This is important information about whether the test is fair."
+       "why": "The language matters here, because it helps you to judge whether the test is fair."
       }
      ]
     },
@@ -3672,32 +3672,32 @@ ICA.addUnit({
       {
        "t": "Hana repairs old radios because she loves finding the fault.",
        "b": 0,
-       "why": "The activity itself is the attraction."
+       "why": "Hana enjoys the repairing itself."
       },
       {
        "t": "Omar learns the traffic rules because he needs a license.",
        "b": 1,
-       "why": "He wants something that comes from it."
+       "why": "Omar learns the rules to get something else, his license."
       },
       {
        "t": "Two boys keep a ball in the air to see how long they can.",
        "b": 0,
-       "why": "There’s nothing to win except the game."
+       "why": "The boys can’t win anything. They just enjoy the game."
       },
       {
        "t": "Ines smiles at customers because her manager checks.",
        "b": 1,
-       "why": "The reason is outside the act."
+       "why": "Ines smiles because of her manager, so the reason comes from outside."
       },
       {
        "t": "Ana reads about volcanoes on the bus, just because.",
        "b": 0,
-       "why": "Interest alone moves her."
+       "why": "Ana reads only because volcanoes interest her."
       },
       {
        "t": "Leon cleans the stairs so that the neighbors stop complaining.",
        "b": 1,
-       "why": "He wants the complaints to end."
+       "why": "Leon doesn’t clean for fun. He wants the complaints to end."
       }
      ]
     },
@@ -3709,20 +3709,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "The needs matter only in rich countries",
-       "why": "They were linked with well-being almost everywhere."
+       "why": "The needs were linked with well-being almost everywhere, not only in rich countries."
       },
       {
        "t": "Needs count side by side, not strictly one after another",
        "ok": true,
-       "why": "Friends, for example, help even when money is short."
+       "why": "Friends, for example, help people to feel well even when money is short."
       },
       {
        "t": "Food and safety turned out not to be important for a good life",
-       "why": "They were important. They just weren’t a ticket for the next step."
+       "why": "Food and safety were important. But people could also meet other needs without having these first."
       },
       {
        "t": "The pyramid was correct in every detail",
-       "why": "The strict order is what the data didn’t support."
+       "why": "The data didn’t support the strict order of the pyramid."
       }
      ]
     },
@@ -3735,22 +3735,22 @@ ICA.addUnit({
       [
        "“Choose which of these two jobs you’d like first.”",
        "Autonomy",
-       "The person has a real choice."
+       "The manager gives the person a real choice."
       ],
       [
        "“Look, you did in one hour what took three last month.”",
        "Competence",
-       "The person can see progress."
+       "The manager shows the person how much progress they’ve made."
       ],
       [
        "“We saved you a seat. How’s your mother?”",
        "Relatedness",
-       "The person matters to the group."
+       "The manager shows that the person matters to the group."
       ],
       [
        "“Here are free gloves, and a dry place for breaks.”",
        "Body and safety",
-       "These are the basic needs on Maslow’s list."
+       "Safe hands and a dry place are among the basic needs on Maslow’s list."
       ]
      ]
     },
@@ -3762,20 +3762,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Promise her a coin for each picture",
-       "why": "This can turn her own game into something that you steer."
+       "why": "Drawing is your niece’s own game. If you pay her for it, you may start to steer it."
       },
       {
        "t": "Tell her that she’ll win prizes if she draws more",
-       "why": "This moves her eyes from the drawing to the prize."
+       "why": "She might start to think about the prize instead of the drawing."
       },
       {
        "t": "Say nothing at all, because every comment destroys motivation",
-       "why": "Honest praise tended to raise interest."
+       "why": "Not every comment does harm. In the research, honest praise tended to raise interest."
       },
       {
        "t": "Ask about the picture, and say what you like in it",
        "ok": true,
-       "why": "Interest and honest praise support what’s already there."
+       "why": "Your interest and honest praise support the joy in drawing that she already has."
       }
      ]
     },
@@ -3789,31 +3789,31 @@ ICA.addUnit({
       {
        "t": "The team helped to write the goals.",
        "flag": false,
-       "why": "People are more likely to accept goals they helped to make."
+       "why": "People are more likely to accept goals that they helped to make."
       },
       " ",
       {
        "t": "Only the number of calls per hour will be counted.",
        "flag": true,
-       "why": "People may hurry callers off the phone, because nothing else counts."
+       "why": "If nothing else counts, people may hurry callers off the phone."
       },
       " ",
       {
        "t": "Each week, everyone can see how the team is doing.",
        "flag": false,
-       "why": "Feedback helps a goal to work."
+       "why": "A goal works better when people get feedback on how they’re doing."
       },
       " ",
       {
        "t": "New staff must reach the same number on their first day.",
        "flag": true,
-       "why": "Beginners do better with a learning goal."
+       "why": "Beginners do better with a learning goal than with a fixed number."
       },
       " ",
       {
        "t": "Callers’ problems should be solved in the first call if possible.",
        "flag": false,
-       "why": "This adds quality to the goal."
+       "why": "This part makes sure that the quality of the calls counts too."
       }
      ]
     },
@@ -3825,23 +3825,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Look at the title and pictures for a moment",
-       "why": "You need to know a little before you can see a gap."
+       "why": "You need to know a little about a topic before you can notice what you don’t know."
       },
       {
        "t": "Write one question that you’d like answered",
-       "why": "This names the gap."
+       "why": "Your question names the thing that you don’t know yet."
       },
       {
        "t": "Guess the answer, even if it’s wrong",
-       "why": "A guess makes you want to know."
+       "why": "Once you’ve made a guess, you want to know whether it’s right."
       },
       {
        "t": "Read until you find the answer",
-       "why": "Now the text has something that you’re waiting for."
+       "why": "You read with more interest when you’re waiting for an answer."
       },
       {
        "t": "Compare it with your guess",
-       "why": "A surprise is often easier to remember."
+       "why": "If the answer surprises you, it’s often easier to remember."
       }
      ]
     },
@@ -4109,20 +4109,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "People who lose their memory can never again feel full after a meal",
-       "why": "The study didn’t show that. It showed what happened when a new meal was offered."
+       "why": "The study didn’t show that. It only showed what happened when the men were offered a new meal."
       },
       {
        "t": "The stomach has no influence on hunger",
-       "why": "It has. The study shows that it isn’t alone."
+       "why": "The stomach does influence hunger. The study shows that other things matter too."
       },
       {
        "t": "Knowing that you’ve eaten is part of not wanting another meal",
        "ok": true,
-       "why": "They lacked this knowledge, and they usually started again."
+       "why": "The two men didn’t know that they’d just eaten, and they usually started again."
       },
       {
        "t": "Hunger comes only from habit",
-       "why": "Habit is one part. This study was about memory."
+       "why": "Habit is one part of hunger, but this study was about memory."
       }
      ]
     },
@@ -4135,22 +4135,22 @@ ICA.addUnit({
       [
        "Ghrelin",
        "“It’s time to eat.”",
-       "It comes mainly from the stomach and rises before meals."
+       "Ghrelin comes mainly from the stomach and rises before meals."
       ],
       [
        "Leptin",
        "“There are stores.”",
-       "It comes from fat tissue and works over the long term."
+       "Leptin comes from fat tissue and works over the long term."
       ],
       [
        "Stretch in the stomach",
        "“There’s quite a lot in here.”",
-       "Nerves carry this message to the brain."
+       "When the stomach stretches, nerves tell the brain about it."
       ],
       [
        "Hypothalamus",
        "“Let me compare all this.”",
-       "It’s a brain area that brings many signals together."
+       "The hypothalamus is a brain area that brings many signals together."
       ]
      ]
     },
@@ -4167,27 +4167,27 @@ ICA.addUnit({
       {
        "t": "The smell of a neighbor’s curry",
        "b": 1,
-       "why": "The sign comes from outside."
+       "why": "The smell comes from the neighbor’s kitchen, so it’s outside the body."
       },
       {
        "t": "A rise in ghrelin",
        "b": 0,
-       "why": "This hormone comes from the stomach."
+       "why": "Ghrelin is a hormone that comes from the stomach."
       },
       {
        "t": "Friends who order something together",
        "b": 1,
-       "why": "Company shapes when and how we eat."
+       "why": "The people around us shape when and how we eat."
       },
       {
        "t": "Nerves that report a stretched stomach",
        "b": 0,
-       "why": "This is news from inside."
+       "why": "These nerves report what’s happening inside the body."
       },
       {
        "t": "The lunch bell at a factory",
        "b": 1,
-       "why": "It’s a learned sign from outside. Later, the body may prepare for it by itself."
+       "why": "The bell is a sign from outside, and workers have learned what it means. Later, the body may prepare for lunch by itself."
       }
      ]
     },
@@ -4199,20 +4199,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "It proves that hunger is the cause of every quarrel at home",
-       "why": "It found a link between feelings, and it didn’t study quarrels."
+       "why": "The study found a link between hunger and mood. It didn’t look at quarrels."
       },
       {
        "t": "Hungrier moments were also more irritable moments, on average",
        "ok": true,
-       "why": "That’s a link. Other causes can play a part."
+       "why": "The study found that the two often go together. Other causes can play a part too."
       },
       {
        "t": "It shows that people who get angry should eat more often",
-       "why": "The study gives no advice about eating."
+       "why": "The study doesn’t give any advice about eating."
       },
       {
        "t": "It shows that being hangry is only a joke",
-       "why": "The two feelings did go together in the data."
+       "why": "Hunger and irritability really did go together in the data."
       }
      ]
     },
@@ -4226,31 +4226,31 @@ ICA.addUnit({
       {
        "t": "We’ll eat at seven, but come when you can.",
        "flag": false,
-       "why": "This leaves people free."
+       "why": "This message lets people come when it suits them."
       },
       " ",
       {
        "t": "Tell Dana that we’ve all noticed how much her body has changed!",
        "flag": true,
-       "why": "It may be meant kindly, but nobody knows why a body has changed. It also tells Dana that everyone is watching."
+       "why": "The writer may mean it kindly, but nobody knows why a body has changed. The message also tells Dana that everyone is watching."
       },
       " ",
       {
        "t": "Is there anything that you don’t eat?",
        "flag": false,
-       "why": "This is a helpful question for a cook."
+       "why": "A cook needs to know this, so it’s a helpful question."
       },
       " ",
       {
        "t": "Let’s all watch how much Karim takes this time.",
        "flag": true,
-       "why": "Nobody enjoys being watched at the table."
+       "why": "Nobody enjoys being watched at the table, and Karim won’t either."
       },
       " ",
       {
        "t": "I’m making Grandma’s lentil soup.",
        "flag": false,
-       "why": "A comment on the soup is always welcome."
+       "why": "The message is only about the soup, and people are always welcome to talk about that."
       }
      ]
     },
@@ -4522,27 +4522,27 @@ ICA.addUnit({
       {
        "t": "The glass broke, and she jumped.",
        "b": 0,
-       "why": "It’s short, and it has a clear cause."
+       "why": "Her fright is short, and it has a clear cause: the breaking glass."
       },
       {
        "t": "All week, he has been a little down and can’t say why.",
        "b": 1,
-       "why": "It’s mild, it lasts, and it isn’t about one thing."
+       "why": "His feeling is mild and lasts all week, and he can’t name one cause for it."
       },
       {
        "t": "She’s furious about the letter from the landlord.",
        "b": 0,
-       "why": "The feeling has an object: the letter."
+       "why": "Her anger is about one particular thing, the letter."
       },
       {
        "t": "Since Sunday, everything has seemed rather cheerful.",
        "b": 1,
-       "why": "It’s a general color over several days."
+       "why": "The cheerful feeling has colored everything for several days, and it isn’t about one event."
       },
       {
        "t": "He hears his name called as the winner and shouts.",
        "b": 0,
-       "why": "A sudden event brings a strong, short reaction."
+       "why": "Hearing his name is a sudden event, and his reaction to it is strong and short."
       }
      ]
     },
@@ -4555,22 +4555,22 @@ ICA.addUnit({
       [
        "“I notice that I’m trembling, so I feel afraid.”",
        "William James",
-       "The body reacts first, and the feeling follows."
+       "In James’s view, the body reacts first, and the feeling follows."
       ],
       [
        "“My heart and my fear start at the same moment.”",
        "Walter Cannon",
-       "The two run side by side."
+       "Cannon thought that the body’s reaction and the feeling happen side by side."
       ],
       [
        "“I’m afraid because I think it can hurt me.”",
        "Magda Arnold",
-       "A judgment comes before the feeling."
+       "For Arnold, you first judge what something means for you, and then you feel the emotion."
       ],
       [
        "“My brain builds this fear from signals and experience.”",
        "Lisa Feldman Barrett",
-       "The emotion is constructed in the moment."
+       "Barrett says that the brain constructs an emotion in the moment."
       ]
      ]
     },
@@ -4582,20 +4582,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Ella has a faster heart than Kofi",
-       "why": "Even if she did, the question would be why."
+       "why": "Even if Ella’s heart were faster, you’d still have to ask why."
       },
       {
        "t": "One of them must be reading the words of the message wrongly",
-       "why": "Both readings are possible. The message is open."
+       "why": "The message is open, so both ways of reading it are possible."
       },
       {
        "t": "They judge differently what the message means for them",
        "ok": true,
-       "why": "That’s an appraisal. Perhaps Ella is waiting for a medical result."
+       "why": "Each of them makes an appraisal, a judgment of what the message means. Perhaps Ella is waiting for a medical result."
       },
       {
        "t": "Kofi comes from a culture without worry",
-       "why": "No such culture is known, and the message tells us nothing about it."
+       "why": "We don’t know of any culture without worry, and the message doesn’t tell us anything about Kofi’s."
       }
      ]
     },
@@ -4608,19 +4608,19 @@ ICA.addUnit({
       {
        "t": "The idea was important, but the results were weak and weren’t repeated",
        "ok": true,
-       "why": "Later teams didn’t get the same pattern. The smaller claim about leftover excitement has done better."
+       "why": "Later teams didn’t find the same pattern. The smaller claim about leftover excitement has held up better."
       },
       {
        "t": "It proved for all time that people catch any emotion from an actor in the room",
-       "why": "The differences were small, and repeat studies failed to show this."
+       "why": "The differences between the groups were small, and repeat studies failed to show this."
       },
       {
        "t": "It was a fraud, and nothing in it is of interest",
-       "why": "Nobody needs to claim fraud. Many studies simply don’t hold up."
+       "why": "A study can turn out to be wrong without any fraud. Many simply don’t hold up when others repeat them."
       },
       {
        "t": "It showed that adrenaline makes people happy",
-       "why": "Adrenaline stirs up the body. It has no fixed feeling."
+       "why": "Adrenaline stirs up the body, but it doesn’t bring one fixed feeling with it."
       }
      ]
     },
@@ -4634,31 +4634,31 @@ ICA.addUnit({
       {
        "t": "The band measures your heart rate.",
        "flag": false,
-       "why": "Many devices can do this."
+       "why": "Many devices can measure a heart rate, so this claim is fine."
       },
       " ",
       {
        "t": "It knows whether you’re angry, sad or in love.",
        "flag": true,
-       "why": "No emotion has one fixed pattern in the body."
+       "why": "No emotion has one fixed pattern in the body, so a wristband can’t recognize it."
       },
       " ",
       {
        "t": "Your heart may beat faster when you’re excited.",
        "flag": false,
-       "why": "This is true, and it’s also true of stairs and coffee."
+       "why": "Excitement can make your heart beat faster, and so can stairs or coffee."
       },
       " ",
       {
        "t": "It shows your boss when you’re lying.",
        "flag": true,
-       "why": "Body signals can’t tell a lie from fear."
+       "why": "Lying and fear can look the same in the body, so the band can’t tell them apart."
       },
       " ",
       {
        "t": "You can look at your own data at the end of the day.",
        "flag": false,
-       "why": "This describes a function and makes no claim about emotions."
+       "why": "The advertisement only describes a function here. It doesn’t claim anything about emotions."
       }
      ]
     },
@@ -4670,20 +4670,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "People on Ifaluk can’t tell love from sadness",
-       "why": "One word for a field doesn’t mean that people can’t see differences inside it."
+       "why": "People on Ifaluk may use one word for several feelings and still notice the differences between them."
       },
       {
        "t": "English speakers are unable to feel it",
-       "why": "You probably know the feeling of saying goodbye to someone dear."
+       "why": "You probably know the feeling of saying goodbye to someone dear, even without a word for it."
       },
       {
        "t": "All languages have the same emotion words, only with different sounds",
-       "why": "This word shows the opposite."
+       "why": "The word *fago* shows the opposite, because English has no single word for it."
       },
       {
        "t": "Languages can draw the lines between feelings in different places",
        "ok": true,
-       "why": "A field that English splits into several words can be one word elsewhere."
+       "why": "English splits these feelings into several words, while another language can have one word for all of them."
       }
      ]
     },
@@ -4967,19 +4967,19 @@ ICA.addUnit({
       {
        "t": "To avoid a thought, the mind has to keep checking for it",
        "ok": true,
-       "why": "This is one well-known explanation of the rebound."
+       "why": "To check for the thought, the mind has to think of it. This is one well-known explanation of the rebound."
       },
       {
        "t": "People secretly want to think about bears",
-       "why": "It works with other thoughts too, also unwanted ones."
+       "why": "The same thing happens with other thoughts, even ones that people really don’t want."
       },
       {
        "t": "The people in the study had unusually poor concentration that day",
-       "why": "Most people have this experience. It isn’t a weakness."
+       "why": "Most people have this experience, so it isn’t a sign of poor concentration."
       },
       {
        "t": "White animals are easier to remember",
-       "why": "The color doesn’t matter. The order “don’t think” does."
+       "why": "The color doesn’t matter. The thought comes back because people were told not to think it."
       }
      ]
     },
@@ -4992,27 +4992,27 @@ ICA.addUnit({
       [
        "You ask them to close the window",
        "Change the situation",
-       "The noise itself gets smaller."
+       "With the window closed, you hear less of the noise."
       ],
       [
        "You put on an audiobook",
        "Move your attention",
-       "The noise is still there, but your mind is somewhere else."
+       "The party is as loud as before, but you’re listening to something else."
       ],
       [
        "“It’s her birthday. It’s only one night.”",
        "Change the meaning",
-       "You see the same noise differently."
+       "The noise is the same, but you see it differently now."
       ],
       [
        "You breathe out slowly and relax your shoulders",
        "Change the reaction",
-       "The feeling is already here, and you work with the body."
+       "The feeling is already here, so you calm your body."
       ],
       [
        "Next time, you sleep at your cousin’s on party nights",
        "Choose the situation",
-       "You decide before it starts."
+       "You decide where to sleep before the noise even starts."
       ]
      ]
     },
@@ -5024,20 +5024,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Seeing things in another way never has any effect on how people feel",
-       "why": "It helps on average, above all with things that can’t be changed."
+       "why": "Seeing things in another way does help on average, above all when something can’t be changed."
       },
       {
        "t": "Bilal shouldn’t have any feelings at work",
-       "why": "He has good reasons for his feelings."
+       "why": "Bilal is insulted every day, so he has good reasons for his feelings."
       },
       {
        "t": "The situation is unfair, so the situation should change, more than Bilal’s view of it",
        "ok": true,
-       "why": "He could write down what happens and talk to someone he trusts, such as a union or a personnel office."
+       "why": "Bilal could write down what happens and talk to someone he trusts, such as a union or a personnel office."
       },
       {
        "t": "Positive thoughts are only for people who are ill",
-       "why": "They aren’t a treatment, and they aren’t the answer to insults either."
+       "why": "Positive thoughts aren’t a treatment for an illness, and they won’t stop the insults either."
       }
      ]
     },
@@ -5054,27 +5054,27 @@ ICA.addUnit({
       {
        "t": "“What could I ask the office tomorrow?”",
        "b": 0,
-       "why": "It leads to a next step."
+       "why": "The question helps the person to find a next step."
       },
       {
        "t": "“Why does this always happen to me?”, for the tenth time tonight",
        "b": 1,
-       "why": "The question has no answer that helps, and it keeps returning."
+       "why": "No answer to this question would help, and it keeps coming back."
       },
       {
        "t": "Writing down two dates that would work for both sides",
        "b": 0,
-       "why": "This moves the matter forward."
+       "why": "The two dates bring both sides closer to a solution."
       },
       {
        "t": "Playing the same embarrassing minute again and again",
        "b": 1,
-       "why": "Nothing new comes from it, and the feeling stays fresh."
+       "why": "The person doesn’t learn anything new from it, and the feeling stays fresh."
       },
       {
        "t": "Calling a friend who once had the same trouble",
        "b": 0,
-       "why": "New information and company come in."
+       "why": "The friend may know something useful, and it helps to have company."
       }
      ]
     },
@@ -5086,23 +5086,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Notice it: “I’m furious.”",
-       "why": "A name gives you a little distance."
+       "why": "When you name the feeling, you get a little distance from it."
       },
       {
        "t": "Put the phone down, and breathe out slowly or walk around",
-       "why": "First the heat goes down."
+       "why": "Give your body time to calm down before you do anything else."
       },
       {
        "t": "Ask what exactly was not all right",
-       "why": "Now you can look at what the anger is saying."
+       "why": "Now that you’re calmer, you can find out what made you angry."
       },
       {
        "t": "Write a short answer about that one point",
-       "why": "The answer is about the matter, not about the person."
+       "why": "Write about what went wrong, and don’t attack the person."
       },
       {
        "t": "Read it again later, and then decide whether to send it",
-       "why": "With time, you see it as the other person might."
+       "why": "After some time, you can read the message more like the other person would."
       }
      ]
     },
@@ -5114,20 +5114,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "“Everyone’s tired in winter. It’ll pass.”",
-       "why": "It may be meant to comfort, but it closes the door."
+       "why": "You may want to comfort your colleague, but they’ll probably stop talking about it."
       },
       {
        "t": "“I looked it up last night, and I know exactly what you have and what to do.”",
-       "why": "Only trained people can judge that."
+       "why": "Only trained people can judge what your colleague has."
       },
       {
        "t": "“You should smile more. It worked for me.”",
-       "why": "This makes the feeling the colleague’s own fault."
+       "why": "It sounds as if the feeling were your colleague’s own fault."
       },
       {
        "t": "“That sounds hard. Would you like help with finding somebody to talk to?”",
        "ok": true,
-       "why": "It takes the colleague seriously, and it offers one concrete step."
+       "why": "You take your colleague seriously, and you offer one concrete step."
       }
      ]
     },
@@ -5233,19 +5233,19 @@ ICA.addUnit({
     {
      "t": "A conditioned stimulus",
      "ok": true,
-     "why": "Yes. They meant nothing at first, and now they announce cold water."
+     "why": "The claps meant nothing to the children at first. Now they announce cold water."
     },
     {
      "t": "An unconditioned stimulus",
-     "why": "That’s the cold water, which causes shivering without learning."
+     "why": "The cold water is the unconditioned stimulus, because it makes the children shiver without any learning."
     },
     {
      "t": "A punishment for being slow to jump",
-     "why": "Nothing here depends on what the children did."
+     "why": "The teacher always claps, whatever the children do, so the claps can’t be a punishment."
     },
     {
      "t": "A model that the children copy",
-     "why": "The children aren’t copying the claps. They’re reacting to them."
+     "why": "The children don’t copy the claps. They react to them by shivering."
     }
    ]
   },
@@ -5257,20 +5257,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Positive punishment",
-     "why": "Punishment would make him mention them less."
+     "why": "A punishment would make Oluwaseun mention his headaches less often."
     },
     {
      "t": "Negative punishment, because the calls were taken away from him",
-     "why": "Something was taken away, but the action increased."
+     "why": "The calls were taken away, but he mentions headaches more. After a punishment, he’d do it less."
     },
     {
      "t": "Negative reinforcement",
      "ok": true,
-     "why": "Right. Something unwelcome ended, and the action increased. The headaches may be quite real, too."
+     "why": "The unwelcome calls stopped, and he now mentions headaches more often. The headaches may be quite real, too."
     },
     {
      "t": "Extinction",
-     "why": "That’s the fading of an action. This one grew."
+     "why": "In extinction, an action slowly fades. Oluwaseun mentions headaches more and more."
     }
    ]
   },
@@ -5282,20 +5282,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“Were the videos long enough for people to feel confident?”",
-     "why": "The feeling isn’t in doubt. The skill is."
+     "why": "We already know that the students feel confident. We don’t know whether they can cook."
     },
     {
      "t": "“Can they cook the dishes better than before?”",
      "ok": true,
-     "why": "Yes. Watching raises confidence more reliably than skill."
+     "why": "Watching videos raises people’s confidence more reliably than their skill, so ask about the cooking."
     },
     {
      "t": "“Was the cook in the videos famous?”",
-     "why": "Fame may bring attention, but it doesn’t show that anyone learned."
+     "why": "People may pay more attention to a famous cook, but that doesn’t show that anyone learned."
     },
     {
      "t": "“Did they copy the useless steps as well as the useful ones, as children do?”",
-     "why": "An interesting question, but it wouldn’t show whether they can cook."
+     "why": "It’s an interesting question, but the answer wouldn’t show whether they can cook."
     }
    ]
   },
@@ -5307,20 +5307,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Very strong, because three people gave the same answer",
-     "why": "They stood together and heard the same leading question. It isn’t three separate answers."
+     "why": "The three stood together and heard the same leading question, so these aren’t three separate answers."
     },
     {
      "t": "Strong, if all three say that they’re completely sure",
-     "why": "After such a question, feeling sure says little."
+     "why": "After a leading question like this, it doesn’t mean much that somebody feels sure."
     },
     {
      "t": "Worthless, because witnesses never remember a face correctly",
-     "why": "They often do. The problem is how they were asked."
+     "why": "Witnesses often do remember a face correctly. The problem here is how the owner asked them."
     },
     {
      "t": "Weak: one photo, a leading question, and no separate accounts",
      "ok": true,
-     "why": "Right. Each of the three could have been avoided."
+     "why": "The owner could have avoided all three of these mistakes."
     }
    ]
   },
@@ -5333,19 +5333,19 @@ ICA.addUnit({
     {
      "t": "The event comes to mind easily, so it feels frequent.",
      "ok": true,
-     "why": "Yes, that’s the availability heuristic. A repair log would tell her how often it happens."
+     "why": "Lucía is using the availability heuristic. A repair log would tell her how often lifts really get stuck."
     },
     {
      "t": "She’s compared lifts with a typical picture of a lift.",
-     "why": "That’s judging by similarity. Here it’s about how easily she remembers."
+     "why": "That would be judging by similarity. Lucía is judging by how easily she remembers a stuck lift."
     },
     {
      "t": "She’s right, because one case is enough to know how common something is.",
-     "why": "One case shows that it can happen, not how often."
+     "why": "One case shows that a lift can get stuck, but not how often it happens."
     },
     {
      "t": "She’s added too many details to the story, so that it has become less likely.",
-     "why": "That’s the conjunction fallacy, and there are no added details here."
+     "why": "Adding details leads to the conjunction fallacy, but Lucía hasn’t added any."
     }
    ]
   },
@@ -5357,20 +5357,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Trying every possible answer until one works",
-     "why": "That’s an algorithm."
+     "why": "Someone who tries every possible answer is using an algorithm."
     },
     {
      "t": "Leaving a problem for a while and coming back to it",
      "ok": true,
-     "why": "Yes. On average, it helps, above all after real work."
+     "why": "On average, a break like this helps, above all after real work on the problem."
     },
     {
      "t": "Using an object in the way it was made to be used",
-     "why": "That’s close to functional fixedness."
+     "why": "If you only see the usual use of an object, that’s close to functional fixedness."
     },
     {
      "t": "Asking a whole group to shout out ideas until the best one is found",
-     "why": "That’s a form of brainstorming."
+     "why": "A group that shouts out ideas is doing a form of brainstorming."
     }
    ]
   },
@@ -5382,20 +5382,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The child has heard “blicked” from an adult before and repeats it now",
-     "why": "The verb is new, so there was nothing to repeat."
+     "why": "The verb *blick* is new, so the child can’t have heard “blicked” from an adult."
     },
     {
      "t": "The child is making an error that needs correcting",
-     "why": "The form is just what English would use for a new verb."
+     "why": "“Blicked” isn’t an error. English forms the past of a new verb in just this way."
     },
     {
      "t": "The child has a rule for the past and uses it on new verbs",
      "ok": true,
-     "why": "Right. It’s the same logic as the wug test."
+     "why": "The child has never heard “blicked”, so it must come from a rule. The wug test works in the same way."
     },
     {
      "t": "The child thinks in pictures and not in words",
-     "why": "The answer tells us about grammar, not about pictures."
+     "why": "The child’s answer tells us about grammar. It doesn’t tell us anything about pictures."
     }
    ]
   },
@@ -5408,19 +5408,19 @@ ICA.addUnit({
     {
      "t": "Genes change too slowly for that. Schooling and living conditions fit better",
      "ok": true,
-     "why": "Right. In Norway, the change even appeared between brothers."
+     "why": "In Norway, the scores even changed between brothers, and genes can’t explain that."
     },
     {
      "t": "Scores have never risen anywhere. The tests just got easier from year to year",
-     "why": "Average results rose in many countries on comparable tasks."
+     "why": "Average results did rise in many countries, and the tasks were comparable."
     },
     {
      "t": "That’s correct, because intelligence is mostly inherited",
-     "why": "An influence of genes within a group doesn’t explain a change over time."
+     "why": "Genes can influence the differences within a group, but that doesn’t explain why scores changed over time."
     },
     {
      "t": "Nobody can compare tests from different years in any way",
-     "why": "Researchers do it by giving the same tasks to different generations."
+     "why": "Researchers can compare the years by giving the same tasks to different generations."
     }
    ]
   },
@@ -5436,16 +5436,16 @@ ICA.addUnit({
     },
     {
      "t": "“Take it, because rewards have never been shown to have any effect on interest.”",
-     "why": "Many experiments did find an effect."
+     "why": "Many experiments did find that rewards can change people’s interest."
     },
     {
      "t": "“It can weaken joy, but choice and praise help, and she may need the money.”",
      "ok": true,
-     "why": "Right. This keeps the finding, its limits and her real life in view."
+     "why": "This reply mentions the research and its limits, and it also thinks of Mina’s real life."
     },
     {
      "t": "“Only children are affected by rewards, so she’s safe.”",
-     "why": "Studies with adults found effects as well."
+     "why": "Studies with adults found this effect too."
     }
    ]
   },
@@ -5457,20 +5457,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It’s a simple signal that starts when the stomach is empty",
-     "why": "The stomach is one sender among several."
+     "why": "The stomach sends signals about hunger, but it isn’t the only one."
     },
     {
      "t": "It’s a habit that has nothing to do with the body",
-     "why": "Hormones and nerves play a large part."
+     "why": "Hormones and nerves play a large part in hunger, so the body does matter."
     },
     {
      "t": "It’s an emotion that people can choose not to have if they try hard enough",
-     "why": "People can’t simply decide not to be hungry."
+     "why": "People can’t just decide not to be hungry."
     },
     {
      "t": "It’s a result of body signals, memory, learning and surroundings",
      "ok": true,
-     "why": "Right. The brain brings all of these together."
+     "why": "The brain brings all of these together, and then we feel hungry or full."
     }
    ]
   },
@@ -5483,19 +5483,19 @@ ICA.addUnit({
     {
      "t": "The same body signals can belong to different emotions, depending on their meaning",
      "ok": true,
-     "why": "Right. This is what appraisal theory would expect."
+     "why": "The students judge the exam differently, so they feel different emotions. Appraisal theory would expect this."
     },
     {
      "t": "One of the two students is hiding or doesn’t notice the true emotion in the heartbeat",
-     "why": "There’s no true emotion hidden in a heartbeat."
+     "why": "A heartbeat doesn’t have one true emotion hidden in it."
     },
     {
      "t": "The heart has nothing to do with emotion",
-     "why": "It takes part. It just doesn’t decide alone."
+     "why": "The heart does take part in emotions, but it doesn’t decide alone which one we feel."
     },
     {
      "t": "Fear and excitement are the same emotion with two names",
-     "why": "They feel different, and they make people want different things."
+     "why": "Fear and excitement feel different, and they make people want different things."
     }
    ]
   },
@@ -5507,20 +5507,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“I’m never sad. I don’t have time for that.”",
-     "why": "This pushes the feeling away."
+     "why": "The speaker is pushing the feeling away instead of accepting it."
     },
     {
      "t": "“I’m sad today. It’s allowed to be there, and I’ll go to work slowly.”",
      "ok": true,
-     "why": "Right. The feeling has a place, and life goes on around it."
+     "why": "The speaker lets the sadness be there and still goes on with the day."
     },
     {
      "t": "“My landlord treats me badly, and I should be fine with it.”",
-     "why": "Accepting a feeling isn’t accepting an unfair situation."
+     "why": "You can accept a feeling without accepting an unfair situation."
     },
     {
      "t": "“I’m sad, and I’ll stay up and think about why until I’ve solved it.”",
-     "why": "This may turn into rumination."
+     "why": "Staying up to think about the sadness may turn into rumination."
     }
    ]
   }
@@ -7004,19 +7004,19 @@ ICA.addUnit({
     {
      "t": "Learning that one event signals another",
      "ok": true,
-     "why": "Right. The body then starts to react to the signal."
+     "why": "Once you’ve learned the signal, your body starts to react to it."
     },
     {
      "t": "Learning by copying what somebody else does",
-     "why": "That’s learning by watching, the topic of Lesson 3."
+     "why": "Learning by copying others is the topic of Lesson 3."
     },
     {
      "t": "Learning by getting a reward after an action",
-     "why": "That’s learning from consequences, in Lesson 2."
+     "why": "Lesson 2 is about this kind of learning, from the consequences of an action."
     },
     {
      "t": "A reflex that babies have when they’re born",
-     "why": "Reflexes need no learning. Conditioning builds on them."
+     "why": "Babies don’t have to learn their reflexes. Conditioning builds on them."
     }
    ]
   },
@@ -7028,20 +7028,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The unconditioned stimulus, because it made the dogs’ mouths water by itself",
-     "why": "That was food. The metronome needed learning first."
+     "why": "The food made the dogs’ mouths water by itself. They had to learn what the metronome meant."
     },
     {
      "t": "The conditioned stimulus",
      "ok": true,
-     "why": "Yes. It meant nothing at first, and then became a signal for food."
+     "why": "The metronome meant nothing to the dogs at first. Then it became a signal for food."
     },
     {
      "t": "The conditioned response",
-     "why": "A response is something the dog does. The metronome is something it hears."
+     "why": "A response is something that the dog does. The metronome is something that it hears."
     },
     {
      "t": "A reward for producing saliva",
-     "why": "The food didn’t depend on what the dog did."
+     "why": "The dogs got food whatever they did, so nothing here was a reward for producing saliva."
     }
    ]
   },
@@ -7053,20 +7053,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "He has heard it too few times for any learning.",
-     "why": "A hundred times a day is plenty."
+     "why": "Oluwaseun hears the chime a hundred times a day, and that’s plenty for learning."
     },
     {
      "t": "Conditioning works on animals such as dogs and bees, but not on adult humans.",
-     "why": "It works in humans too. Think of your phone."
+     "why": "Conditioning works in humans too. Think of how you react to the sound of your phone."
     },
     {
      "t": "The chime doesn’t predict delays.",
      "ok": true,
-     "why": "Right. Delays are just as likely without it, so it gives no news."
+     "why": "Delays are just as likely without the chime, so it doesn’t tell him anything new."
     },
     {
      "t": "Sounds can’t become signals for unpleasant events.",
-     "why": "They can, very easily. This one just doesn’t tell him anything."
+     "why": "Sounds can easily become signals for something unpleasant. This chime just doesn’t tell him anything."
     }
    ]
   },
@@ -7078,20 +7078,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The dog has a taste aversion.",
-     "why": "That’s about food and illness."
+     "why": "A taste aversion is about food and illness, and the dog’s barking has nothing to do with either."
     },
     {
      "t": "The dog’s old learning has been removed from its memory for good.",
-     "why": "Extinction doesn’t delete. The barking could return after a break."
+     "why": "Extinction doesn’t delete what the dog has learned. The barking could return after a break."
     },
     {
      "t": "The squeak has become an unconditioned stimulus.",
-     "why": "It would have to work without learning. It never did."
+     "why": "An unconditioned stimulus works without any learning, and the squeak never did."
     },
     {
      "t": "Extinction: the squeak no longer comes before visitors.",
      "ok": true,
-     "why": "Yes. The signal keeps coming without what it used to announce."
+     "why": "The dog keeps hearing the squeak, but no visitors follow, so it stops reacting."
     }
    ]
   },
@@ -7103,20 +7103,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The study followed hundreds of babies, so it’s strong evidence.",
-     "why": "It had one baby."
+     "why": "The study was about one baby, not hundreds."
     },
     {
      "t": "It was one baby with mixed reactions, so it can’t support a claim about all phobias.",
      "ok": true,
-     "why": "Right. Learning can play a part in fear, but this study can’t carry such a big claim."
+     "why": "Learning can play a part in fear, but a study of one baby isn’t enough for such a big claim."
     },
     {
      "t": "The study is right, but only for people who grew up with animals at home.",
-     "why": "Nothing in the study shows that."
+     "why": "The study doesn’t say anything about growing up with animals."
     },
     {
      "t": "Fears can never be learned, so the study must have been made up.",
-     "why": "The study was real, and fears can be learned. The magazine’s claim is too big."
+     "why": "The study was real, and people can learn fears. But the magazine claims too much."
     }
    ]
   },
@@ -7128,20 +7128,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The candy is a reward, so that the children learn to like the treatment.",
-     "why": "It isn’t a reward for anything they do."
+     "why": "The children don’t have to do anything to get the candy, so it isn’t a reward."
     },
     {
      "t": "The candy makes the medicine work faster.",
-     "why": "The candy has no such effect. The idea is about learning."
+     "why": "The candy doesn’t change how the medicine works. The clinic is thinking about what the children learn."
     },
     {
      "t": "If a dislike forms, it may form for the candy and not for everyday foods.",
      "ok": true,
-     "why": "Yes. A new taste is easily linked with nausea, so it can protect familiar foods."
+     "why": "A new taste is easily linked with nausea, so the candy can protect the foods that the children know."
     },
     {
      "t": "Children who eat candy first can’t form a taste aversion of any kind afterward.",
-     "why": "They can. The hope is that it falls on the candy."
+     "why": "The children can still form a taste aversion. The clinic hopes that it’ll be to the candy."
     }
    ]
   },
@@ -7153,20 +7153,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "They all feel pleasant.",
-     "why": "Often, but what defines them is the effect on behavior."
+     "why": "Reinforcement often feels pleasant, but it’s defined by its effect on behavior."
     },
     {
      "t": "They all add something new to the situation.",
-     "why": "Negative reinforcement takes something away."
+     "why": "Negative reinforcement takes something away, so this isn’t true of all kinds."
     },
     {
      "t": "They all make an action more likely.",
      "ok": true,
-     "why": "Right. “More” is what the word means."
+     "why": "To reinforce an action means to make it more likely."
     },
     {
      "t": "They all come from another person who has planned them.",
-     "why": "Nature does it too. Shade on a hot day needs no planner."
+     "why": "Nature can reinforce an action too. Nobody has to plan the shade that you find on a hot day."
     }
    ]
   },
@@ -7179,19 +7179,19 @@ ICA.addUnit({
     {
      "t": "Rewarding small steps toward a difficult action",
      "ok": true,
-     "why": "Yes. That’s how the pouched rats learn their work."
+     "why": "The pouched rats learn their work in this way, one small step at a time."
     },
     {
      "t": "Taking away a reward until the animal gives up",
-     "why": "Shaping gives rewards for each step."
+     "why": "In shaping, the animal gets a reward for each step."
     },
     {
      "t": "Showing the whole action once and waiting for a perfect copy",
-     "why": "That would be learning by watching, and perfection isn’t needed at the start."
+     "why": "Copying an action that you’ve seen is learning by watching. In shaping, the start doesn’t have to be perfect."
     },
     {
      "t": "Giving the same reward whatever the animal does",
-     "why": "Then the reward would teach nothing in particular."
+     "why": "If the reward always comes, the animal can’t learn which action it’s for."
     }
    ]
   },
@@ -7203,20 +7203,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Positive punishment, because the alarm is awful and wakes her",
-     "why": "Getting up has increased, so it isn’t punishment."
+     "why": "Ana gets up more reliably than before, so the alarm isn’t a punishment."
     },
     {
      "t": "Negative reinforcement",
      "ok": true,
-     "why": "Right. The noise is taken away, and she gets up more reliably."
+     "why": "Getting up makes the noise stop, so Ana does it more reliably."
     },
     {
      "t": "Negative punishment, because something is taken away",
-     "why": "The “taken away” part is right, but the action grows."
+     "why": "It’s true that something is taken away, but Ana gets up more reliably, not less."
     },
     {
      "t": "Positive reinforcement, because silence is pleasant",
-     "why": "Nothing was added. An unpleasant noise ended."
+     "why": "Ana didn’t get anything new. An unpleasant noise stopped."
     }
    ]
   },
@@ -7228,20 +7228,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Mei, because she has collected more stickers in total",
-     "why": "The number isn’t the point. She’ll notice quickly that they’ve stopped."
+     "why": "The number of stickers doesn’t matter here. Mei always got one, so she’ll soon notice that they’ve stopped."
     },
     {
      "t": "Mei, because rewards that always come make an action last forever",
-     "why": "Actions that are always rewarded often fade faster when rewards stop."
+     "why": "If an action was always rewarded, it often fades faster when the rewards stop."
     },
     {
      "t": "Neither, because actions stop as soon as rewards do",
-     "why": "They usually fade over time, and at different speeds."
+     "why": "Actions usually fade over time after the rewards stop, and some fade faster than others."
     },
     {
      "t": "Sam, because days without a sticker are normal for him",
      "ok": true,
-     "why": "Yes. That’s the typical result after partial reinforcement."
+     "why": "Sam was only rewarded now and then. After partial reinforcement like this, people typically keep going longer."
     }
    ]
   },
@@ -7253,20 +7253,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Dopamine has nothing to do with rewards.",
-     "why": "It’s closely involved in learning about rewards."
+     "why": "Dopamine is closely involved in learning about rewards."
     },
     {
      "t": "Dopamine is found only in monkeys, so studies of juice can’t say anything about people.",
-     "why": "People have dopamine too. The studies are useful, with care."
+     "why": "People have dopamine too, so the studies with monkeys are useful if we read them with care."
     },
     {
      "t": "Many dopamine cells react to surprise, better or worse than expected.",
      "ok": true,
-     "why": "Right. “Pleasure chemical” is too simple, and “floods” is drama."
+     "why": "“Pleasure chemical” is too simple, and “floods” makes it sound more dramatic than it is."
     },
     {
      "t": "Phones can’t be rewarding, because nobody can eat them.",
-     "why": "News, jokes and messages from friends are rewarding too."
+     "why": "A reward doesn’t have to be food. News, jokes and messages from friends are rewarding too."
     }
    ]
   },
@@ -7279,19 +7279,19 @@ ICA.addUnit({
     {
      "t": "Be careful: an expected prize may weaken a joy that’s already there.",
      "ok": true,
-     "why": "Yes. That was the pattern for drawing in 1973, and for many later experiments."
+     "why": "Expected prizes weakened children’s interest in drawing in 1973, and many later experiments found the same pattern."
     },
     {
      "t": "Go ahead: prizes always make people love an activity more than before.",
-     "why": "For things that people already enjoy, expected prizes can do the opposite."
+     "why": "When people already enjoy something, an expected prize can make them enjoy it less."
     },
     {
      "t": "Punish children who don’t read, because punishment has no side effects.",
-     "why": "It has several, such as fear and hiding."
+     "why": "Punishment has several side effects, such as fear and hiding."
     },
     {
      "t": "Never say anything kind about reading, because praise works just like a prize.",
-     "why": "Honest praise mostly didn’t do harm in the studies."
+     "why": "In the studies, honest praise mostly didn’t do any harm."
     }
    ]
   },
@@ -7303,20 +7303,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A small copy of a larger machine",
-     "why": "That’s another meaning of the word."
+     "why": "The word “model” can mean that too, but not in observational learning."
     },
     {
      "t": "A person who is paid to look good in advertisements",
-     "why": "They could be a model in this sense too, but only if someone learns from what they do."
+     "why": "These people are models in another sense. They’d only count here if someone learned from what they do."
     },
     {
      "t": "Someone whose actions we learn from",
      "ok": true,
-     "why": "Yes. It can be a person in the room, a voice or a character in a story."
+     "why": "A model can be a person in the room, a voice or a character in a story."
     },
     {
      "t": "The reward that a learner gets for a perfect copy",
-     "why": "A model does something. A reward is a consequence."
+     "why": "A reward is a consequence. A model is somebody who does something that others can learn from."
     }
    ]
   },
@@ -7329,19 +7329,19 @@ ICA.addUnit({
     {
      "t": "Copying steps that clearly do nothing",
      "ok": true,
-     "why": "Right. Children did this even with a clear box."
+     "why": "Children copied useless steps even when a clear box let them see that the steps did nothing."
     },
     {
      "t": "Copying so fast that the learner makes mistakes",
-     "why": "Speed isn’t the point. It’s about useless steps."
+     "why": "Overimitation has nothing to do with speed. It’s about copying useless steps."
     },
     {
      "t": "Copying only people who are famous",
-     "why": "Children copied an ordinary researcher."
+     "why": "In the studies, children copied an ordinary researcher, so the person doesn’t have to be famous."
     },
     {
      "t": "Refusing to copy anything at all unless there’s a good reward for it",
-     "why": "That’s close to the opposite."
+     "why": "Children who overimitate copy too much, so this is close to the opposite."
     }
    ]
   },
@@ -7353,20 +7353,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "She’s learned nothing, or she’d have shown it by now.",
-     "why": "Learning can stay invisible until there’s a reason to show it."
+     "why": "You often can’t see what someone has learned until they have a reason to show it."
     },
     {
      "t": "She can now run the machine as well as he can.",
-     "why": "Watching raises confidence faster than skill. Her hands haven’t tried yet."
+     "why": "Watching raises confidence faster than skill, and Lucía’s hands haven’t tried it yet."
     },
     {
      "t": "She isn’t interested in the work, because interested people ask questions.",
-     "why": "Silence has many reasons. She may be watching closely."
+     "why": "People are silent for many reasons. Lucía may be watching very closely."
     },
     {
      "t": "She may have learned a lot, and a first try will show how much.",
      "ok": true,
-     "why": "Yes. Learning and showing are different, and trying is the test."
+     "why": "You can’t see what Lucía has learned until she tries the machine herself."
     }
    ]
   },
@@ -7378,20 +7378,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Playing the music louder",
-     "why": "That might wake people up, but it won’t hold the steps together."
+     "why": "Louder music might wake people up, but it won’t help them to remember the steps."
     },
     {
      "t": "Cutting it into three short parts, each with a name",
      "ok": true,
-     "why": "Right. Few steps with names are easier to bring back."
+     "why": "It’s easier to remember a few short parts, especially if each one has a name."
     },
     {
      "t": "Offering a prize for the best dancer at the end of the class",
-     "why": "That works on wanting, and the problem here is remembering."
+     "why": "A prize might make people want to dance well, but their problem is remembering the steps."
     },
     {
      "t": "Asking everyone to watch the teacher’s face",
-     "why": "That would pull attention away from the feet."
+     "why": "If they watched the teacher’s face, they’d pay less attention to the feet."
     }
    ]
   },
@@ -7403,20 +7403,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Bandura’s children didn’t copy anything they saw.",
-     "why": "They did copy, often in detail."
+     "why": "The children did copy what they saw, often in detail."
     },
     {
      "t": "The children were tested right after watching, with a toy made for hitting.",
      "ok": true,
-     "why": "Yes. The studies say nothing about how children behave years later."
+     "why": "The studies don’t tell us anything about how the children behaved years later."
     },
     {
      "t": "The study used a film, and films can’t teach children anything.",
-     "why": "Children did learn from the film."
+     "why": "The children did learn from the film."
     },
     {
      "t": "The study was done with chimpanzees, so it can’t be used to talk about human children.",
-     "why": "That was a different study, by Horner and Whiten. Bandura worked with children."
+     "why": "Horner and Whiten studied chimpanzees. Bandura worked with children."
     }
    ]
   },
@@ -7428,20 +7428,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It showed that one group of children is cleverer than the others.",
-     "why": "Copying more or less isn’t a measure of cleverness."
+     "why": "Children who copy more aren’t cleverer or less clever than others."
     },
     {
      "t": "It showed that culture plays no role in how children learn from adults.",
-     "why": "The Aka children’s results point the other way."
+     "why": "The Aka children copied fewer useless steps, so culture does seem to play a role."
     },
     {
      "t": "It showed what’s widely shared and what differs with the way children grow up.",
      "ok": true,
-     "why": "Right. Overimitation is found in many places, but not equally in all."
+     "why": "Researchers find overimitation in many places, but it isn’t equally strong in all of them."
     },
     {
      "t": "It wasn’t useful, because all children are the same.",
-     "why": "That’s exactly what has to be checked, and here it wasn’t quite true."
+     "why": "You can’t know that without checking, and in this study the children weren’t quite the same."
     }
    ]
   },
@@ -7453,20 +7453,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "People forget most new facts within a day.",
-     "why": "That’s about forgetting. This is about change."
+     "why": "Here people don’t just forget something. Their memory of it changes."
     },
     {
      "t": "Later information changes how an event is remembered.",
      "ok": true,
-     "why": "Yes. Even one verb in a question can do it."
+     "why": "Even one verb in a question can change what people remember."
     },
     {
      "t": "Witnesses give false information on purpose to protect a friend or a family member.",
-     "why": "That would be lying. Here people are honest."
+     "why": "That would be lying. In the misinformation effect, people honestly believe what they say."
     },
     {
      "t": "News that’s false spreads faster than news that’s true.",
-     "why": "That’s about sharing news, not about one person’s memory."
+     "why": "The misinformation effect is about one person’s memory, not about how news spreads."
     }
    ]
   },
@@ -7479,19 +7479,19 @@ ICA.addUnit({
     {
      "t": "Mixing up where a piece of knowledge came from",
      "ok": true,
-     "why": "Right: seen, read, dreamed, or told by a friend?"
+     "why": "For example, you may not know if you saw something, read it, dreamed it or heard it from a friend."
     },
     {
      "t": "Using too many sources in a report",
-     "why": "That’s about writing."
+     "why": "Source confusion happens in your memory. It isn’t about writing reports."
     },
     {
      "t": "Not knowing the right word for a thing, though it’s almost on your tongue",
-     "why": "That’s a problem of finding a word."
+     "why": "In that case, you can’t find a word. Source confusion is a different problem."
     },
     {
      "t": "Being unable to learn anything new",
-     "why": "Source confusion happens to people with a perfectly healthy memory."
+     "why": "People with a perfectly healthy memory have source confusion too."
     }
    ]
   },
@@ -7503,20 +7503,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Bring them together, so that they can agree on one version",
-     "why": "They may agree because one took over the other’s details."
+     "why": "The two may only agree because one of them took over the other’s details."
     },
     {
      "t": "Read them the police report, so that they can check their memory against it",
-     "why": "That would put new pieces into their memories."
+     "why": "The report could add new details to what the neighbors remember."
     },
     {
      "t": "Talk to each one alone, with open questions",
      "ok": true,
-     "why": "Yes. Two separate accounts are worth more than one shared one."
+     "why": "Two separate accounts are worth more than one that they’ve agreed on."
     },
     {
      "t": "Ask, “How fast was it racing when it smashed the fence?”",
-     "why": "“Racing” and “smashed” already paint the picture."
+     "why": "“Racing” and “smashed” already suggest that the car was going fast."
     }
    ]
   },
@@ -7528,20 +7528,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The one in court, because she’s had more time to think about it",
-     "why": "Time and praise raise the feeling of being sure, and not the accuracy."
+     "why": "Time and praise make her feel surer, but they don’t make her memory more accurate."
     },
     {
      "t": "The first one",
      "ok": true,
-     "why": "Right. Confidence at a careful first test is the useful kind."
+     "why": "How sure a witness feels is most useful at the first careful test, before anyone has praised them."
     },
     {
      "t": "Neither, because confidence never says anything about accuracy",
-     "why": "At a well-run first test, it does say something."
+     "why": "At a well-run first test, a witness’s confidence does tell us something about accuracy."
     },
     {
      "t": "Both equally, because it’s the same person",
-     "why": "The praise in between has changed how sure she feels."
+     "why": "It’s the same person, but the praise in between has changed how sure she feels."
     }
    ]
   },
@@ -7553,20 +7553,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "More than a third of everyone’s childhood memories are false.",
-     "why": "The study counted people who took on one planted story, not the share of false memories in life."
+     "why": "The study counted how many people took on one planted story. It didn’t count how many of our childhood memories are false."
     },
     {
      "t": "The 1995 study was completely wrong.",
-     "why": "The newer result points the same way."
+     "why": "The newer study found something similar, so the 1995 study wasn’t completely wrong."
     },
     {
      "t": "Nobody should ever trust a childhood memory, especially when it’s about something mild and ordinary.",
-     "why": "Most people didn’t accept the false story. Many childhood memories are right in their gist."
+     "why": "Most people didn’t accept the false story, and many childhood memories are right in their gist."
     },
     {
      "t": "Some people can come to remember a mild event that didn’t happen.",
      "ok": true,
-     "why": "Yes: some, not all, and a mild event."
+     "why": "The study found this in some people, not in all of them, and the event was a mild one."
     }
    ]
   },
@@ -7579,19 +7579,19 @@ ICA.addUnit({
     {
      "t": "Honest memories often keep the gist and lose or change details.",
      "ok": true,
-     "why": "Right. One wrong color doesn’t turn a holiday into a lie."
+     "why": "She got one color wrong, but that doesn’t mean the holiday never happened."
     },
     {
      "t": "Sam is right, because true memories don’t contain mistakes.",
-     "why": "They often do. We rebuild a memory each time."
+     "why": "True memories often contain mistakes, because we rebuild a memory each time."
     },
     {
      "t": "The tent must really have been that color, because she’s so sure about it.",
-     "why": "Feeling sure isn’t proof, above all years later."
+     "why": "People can feel sure and still be wrong, above all years later."
     },
     {
      "t": "She has a serious problem with her memory and should be tested soon.",
-     "why": "A wrong detail is ordinary. It happens to all of us."
+     "why": "Everyone gets a detail wrong now and then, so it isn’t a sign of a serious problem."
     }
    ]
   },
@@ -7603,20 +7603,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A mistake that only untrained people make",
-     "why": "Everyone uses heuristics, and they often work."
+     "why": "Everyone uses heuristics, including experts, and they often work."
     },
     {
      "t": "A simple rule that often works",
      "ok": true,
-     "why": "Yes. It’s quick, usually good enough, and sometimes misleading."
+     "why": "A heuristic is quick and usually good enough, but sometimes it misleads us."
     },
     {
      "t": "A step-by-step method that always gives the right answer",
-     "why": "That’s an algorithm. You’ll meet it in Lesson 6."
+     "why": "A method that always gives the right answer is an algorithm. You’ll meet it in Lesson 6."
     },
     {
      "t": "A part of the brain that makes fast decisions without asking the slow part",
-     "why": "It’s a rule of thinking, not a place."
+     "why": "A heuristic is a rule of thinking, not a place in the brain."
     }
    ]
   },
@@ -7629,19 +7629,19 @@ ICA.addUnit({
     {
      "t": "Judge how common something is by how easily we think of it",
      "ok": true,
-     "why": "Right. Vivid and recent things then seem more common than they are."
+     "why": "We easily remember vivid and recent things, so they seem more common than they are."
     },
     {
      "t": "Choose whatever is available in the nearest shop",
-     "why": "It’s about what’s available in the mind."
+     "why": "“Available” here means that something comes to mind easily, not that a shop has it."
     },
     {
      "t": "Stay with the first number that we hear in a conversation about money",
-     "why": "That’s anchoring."
+     "why": "When the first number pulls our judgment toward it, we call it anchoring."
     },
     {
      "t": "Believe that a small group is larger than the group around it",
-     "why": "That’s the conjunction fallacy."
+     "why": "Believing this would be the conjunction fallacy."
     }
    ]
   },
@@ -7653,20 +7653,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "That shy people can’t work in shops",
-     "why": "They can and do. This would make the mistake worse."
+     "why": "Shy people can and do work in shops. If you forget this, you’ll judge Fatima even more wrongly."
     },
     {
      "t": "That descriptions of people are always false",
-     "why": "The description may be perfectly true."
+     "why": "The description of Fatima may be perfectly true, and the conclusion can still be wrong."
     },
     {
      "t": "That map historians often have terrible handwriting",
-     "why": "Even if it were so, it wouldn’t touch the main problem."
+     "why": "Even if historians had terrible handwriting, the main problem would still be there."
     },
     {
      "t": "That there are far more shop assistants than map historians",
      "ok": true,
-     "why": "Yes. The base rate matters, however well she fits the picture."
+     "why": "The base rate matters, however well Fatima fits our picture of a map historian."
     }
    ]
   },
@@ -7678,20 +7678,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It’ll rain tomorrow.",
-     "why": "All the other forecasts are part of this one, so this is the most likely."
+     "why": "All the other forecasts include rain too, so this one is the most likely."
     },
     {
      "t": "It’ll rain tomorrow, and the bus will be late.",
-     "why": "It’s less likely than rain alone, but there’s one with even more conditions."
+     "why": "This is less likely than rain alone, but another forecast has even more conditions."
     },
     {
      "t": "It’ll rain tomorrow, the bus will be late, and Kenji will forget his umbrella.",
      "ok": true,
-     "why": "Right. Every “and” makes the group of possible days smaller."
+     "why": "Every “and” adds a condition, so fewer days fit the forecast."
     },
     {
      "t": "It’ll rain tomorrow, and Kenji will forget his umbrella.",
-     "why": "Close, but one option asks for this and a late bus as well."
+     "why": "You’re close, but another forecast asks for this and a late bus as well."
     }
    ]
   },
@@ -7703,20 +7703,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Because instinct is never better than chance, in any job",
-     "why": "In some jobs it’s excellent. It depends on patterns and feedback."
+     "why": "In some jobs, instinct is excellent. It depends on whether there are steady patterns and good feedback."
     },
     {
      "t": "Because she never learns how the people she turned down would have done",
      "ok": true,
-     "why": "Yes. Without that feedback, twenty years can pass and little is learned about mistakes."
+     "why": "She only sees the people she hired. Without feedback about the others, she can work for twenty years and learn little about her mistakes."
     },
     {
      "t": "Because twenty years isn’t long enough to learn any skill well",
-     "why": "Time alone isn’t the problem. The feedback is missing."
+     "why": "Twenty years is a long time, but time alone isn’t enough. She doesn’t get the feedback that she’d need."
     },
     {
      "t": "Because she feels very sure, and people who feel sure are always wrong",
-     "why": "Feeling sure is a poor guide in both directions."
+     "why": "Feeling sure doesn’t show that she’s right, but it doesn’t show that she’s wrong either."
     }
    ]
   },
@@ -7728,20 +7728,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Fans always understand statistics better than researchers do.",
-     "why": "The fans were a little bit right, not always better."
+     "why": "The fans turned out to be a little bit right this time, but that doesn’t make them better at statistics."
     },
     {
      "t": "Once a study is famous, its result is settled.",
-     "why": "This one was famous for thirty years before the error was found."
+     "why": "This study was famous for thirty years before somebody found the error in it."
     },
     {
      "t": "Players who have scored once will go on scoring for the rest of the game.",
-     "why": "Nobody found that. Any effect is much smaller."
+     "why": "Nobody found that. If there’s an effect, it’s much smaller."
     },
     {
      "t": "Even experts on mistakes can make one, and checking methods pays off.",
      "ok": true,
-     "why": "Right. A small error in the method had hidden part of the picture."
+     "why": "A small error in the experts’ method had hidden part of the picture for years."
     }
    ]
   },
@@ -7753,20 +7753,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Repairing a tool so that it works again",
-     "why": "“Fix” has another meaning here: being stuck."
+     "why": "“Fixed” doesn’t mean “repaired” here. It means that somebody is stuck on one idea."
     },
     {
      "t": "Seeing only the usual use of a thing",
      "ok": true,
-     "why": "Yes. The box is “for tacks”, so nobody sees a shelf."
+     "why": "People think that the box is for tacks, so they don’t see that it could be a shelf."
     },
     {
      "t": "Going on with a plan because a lot of money has been spent on it",
-     "why": "That’s a different trap, about costs."
+     "why": "That’s a different trap, and it’s about costs."
     },
     {
      "t": "Doing things in a fixed order every morning",
-     "why": "That’s a routine."
+     "why": "Doing things in the same order every morning is a routine."
     }
    ]
   },
@@ -7778,20 +7778,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A guess that’s based on a feeling",
-     "why": "That’s closer to a rule of thumb, or to a simple guess."
+     "why": "A guess like this is closer to a rule of thumb."
     },
     {
      "t": "A method that only computers can follow",
-     "why": "People follow algorithms too, for example in long division."
+     "why": "People follow algorithms too, for example when they do long division."
     },
     {
      "t": "Fixed steps that lead to the answer if you follow them",
      "ok": true,
-     "why": "Right. It’s sure, but it can be slow."
+     "why": "An algorithm gets you to the answer for sure, but it can be slow."
     },
     {
      "t": "A creative idea that comes suddenly after a break, without any effort",
-     "why": "That’s insight, and the effort usually came earlier."
+     "why": "A sudden idea is called an insight, and the effort usually came earlier."
     }
    ]
   },
@@ -7804,19 +7804,19 @@ ICA.addUnit({
     {
      "t": "A mental set",
      "ok": true,
-     "why": "Yes. A solution that worked before hides the others."
+     "why": "Adding staff worked before, so the team doesn’t see any other solutions."
     },
     {
      "t": "Incubation",
-     "why": "That would mean leaving the problem for a while."
+     "why": "Incubation would mean leaving the problem alone for a while."
     },
     {
      "t": "Working backward from the goal",
-     "why": "They haven’t started from the goal. They’ve repeated an old answer."
+     "why": "The team didn’t start from the goal. They just repeated an old answer."
     },
     {
      "t": "Insight, because the answer came to them quickly and without any effort",
-     "why": "Quick isn’t the same as insight. Nothing new was seen here."
+     "why": "The answer came quickly, but it wasn’t new, so it isn’t an insight."
     }
    ]
   },
@@ -7828,20 +7828,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Before you’ve started, so that your mind is fresh",
-     "why": "Then there’s nothing to come back to."
+     "why": "If you haven’t started yet, there’s no problem in your mind to come back to."
     },
     {
      "t": "After a good period of work, with something light in the break",
      "ok": true,
-     "why": "Yes. First the effort, then an easy task."
+     "why": "First you work hard on the problem, and then you do something easy."
     },
     {
      "t": "At any time, if you use the break for another very difficult problem",
-     "why": "Hard tasks in the break helped less."
+     "why": "Breaks helped less when people did a hard task in them."
     },
     {
      "t": "Never, because breaks only help people who are already creative",
-     "why": "The average over many studies was positive."
+     "why": "On average, breaks did help in the many studies that the review looked at."
     }
    ]
   },
@@ -7853,20 +7853,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Agree, because knowledge always blocks new ideas.",
-     "why": "It can block, but it’s also what new ideas are made of."
+     "why": "Knowledge can block new ideas, but people also need it to build them."
     },
     {
      "t": "Disagree, because experts never get stuck on old solutions.",
-     "why": "They do. Strong chess players showed it."
+     "why": "Experts do get stuck sometimes. A study of strong chess players showed it."
     },
     {
      "t": "Agree, but only if the experts have worked there for more than ten years.",
-     "why": "There’s no such line in the research."
+     "why": "The research doesn’t give a number of years after which experience becomes a problem."
     },
     {
      "t": "Mix experts with people from outside.",
      "ok": true,
-     "why": "Right. Experts bring material, and outsiders don’t know “how it’s always been done”."
+     "why": "Experts bring knowledge, and outsiders don’t know “how it’s always been done”."
     }
    ]
   },
@@ -7878,20 +7878,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“Can we add a search box as well, to be on the safe side?”",
-     "why": "That’s one more addition, the habit that the experiments found."
+     "why": "A search box would be one more addition. The experiments found that people have this habit of adding things."
     },
     {
      "t": "“Which competitor’s website can we copy?”",
-     "why": "It may give ideas, but it isn’t the point of these experiments."
+     "why": "Another website may give you ideas, but Adams’s experiments weren’t about copying."
     },
     {
      "t": "“What could we remove?”",
      "ok": true,
-     "why": "Yes. People often overlook taking away, until somebody asks."
+     "why": "People often don’t think of taking something away until somebody asks."
     },
     {
      "t": "“How can we get people to read more carefully?”",
-     "why": "That blames the readers and leaves the problem in place."
+     "why": "This question blames the readers, and the website stays as confusing as before."
     }
    ]
   },
@@ -7903,20 +7903,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Using one word, such as “dog”, for all animals because no other word is known yet",
-     "why": "That’s about the meaning of a word, not about a rule of grammar."
+     "why": "The child has made the meaning of a word too wide. Overgeneralization in this lesson is about rules of grammar."
     },
     {
      "t": "Using a rule where an exception is needed",
      "ok": true,
-     "why": "Right. *Goed* and *mouses* are typical cases."
+     "why": "Children who say *goed* or *mouses* are using a rule that doesn’t fit these words."
     },
     {
      "t": "Mixing two languages in one sentence",
-     "why": "That’s language mixing, and it isn’t an error of this kind."
+     "why": "Mixing two languages is called language mixing, and it isn’t an error of this kind."
     },
     {
      "t": "Repeating syllables such as “bababa” for hours",
-     "why": "That’s babbling."
+     "why": "Repeating syllables like this is called babbling."
     }
    ]
   },
@@ -7928,20 +7928,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "They learn plurals only at school",
-     "why": "The children in the study were very young, and most could do it."
+     "why": "The children in the study were very young, and most of them could already form the plural."
     },
     {
      "t": "They remember every word that adults have said to them",
-     "why": "Nobody had said *wugs* to them."
+     "why": "The children couldn’t remember *wugs*, because nobody had ever said it to them."
     },
     {
      "t": "They prefer funny words to ordinary ones",
-     "why": "The test didn’t compare that."
+     "why": "The test didn’t compare funny words with ordinary ones."
     },
     {
      "t": "They can apply a rule to a word they’ve never heard",
      "ok": true,
-     "why": "Right. That’s why the word had to be new."
+     "why": "Berko needed a new word to be sure that the children were using a rule and not their memory."
     }
    ]
   },
@@ -7954,19 +7954,19 @@ ICA.addUnit({
     {
      "t": "Her hearing tuned in to Persian in her first year",
      "ok": true,
-     "why": "Right. The ear gets better at the contrasts it needs and loses others."
+     "why": "In the first year, hearing gets better at the contrasts that a baby needs and loses others."
     },
     {
      "t": "Babies have better ears, and hearing gets damaged with age",
-     "why": "This isn’t about damage. It’s about which differences matter in the language around you."
+     "why": "Leila’s ears aren’t damaged. She learned to hear the differences that matter in the language around her."
     },
     {
      "t": "Persian has fewer sounds than all other languages",
-     "why": "Every language leaves out some contrasts that others use."
+     "why": "Every language leaves out some contrasts that other languages use, so Persian isn’t special here."
     },
     {
      "t": "Adults don’t pay attention when they listen to foreign languages",
-     "why": "Attention helps a little, but the change starts in the first year of life."
+     "why": "Paying attention helps a little, but the change starts in the first year of life."
     }
    ]
   },
@@ -7978,20 +7978,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Wait until the child is old enough to choose a language",
-     "why": "Waiting is the risk. A first language is learned best early."
+     "why": "Waiting is risky, because people learn a first language best when they’re very young."
     },
     {
      "t": "Use only pictures until the parents sign perfectly",
-     "why": "Learners’ signing is still language, and other signers can help."
+     "why": "The parents’ signing is still language, even if it isn’t perfect, and other signers can help."
     },
     {
      "t": "Give the child an open, full language as early as possible",
      "ok": true,
-     "why": "Right. Early childhood is a sensitive period for a first language."
+     "why": "Early childhood is a sensitive period for a first language, so the child shouldn’t have to wait."
     },
     {
      "t": "Avoid signs, because they stop a child from learning to speak",
-     "why": "The research in this lesson gives no support for keeping signs away from a child."
+     "why": "The research in this lesson doesn’t support keeping signs away from a child."
     }
    ]
   },
@@ -8003,20 +8003,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It must be true, since two languages are harder than one",
-     "why": "That sounds logical, but it has been tested, and the result is unclear."
+     "why": "The idea sounds logical, but researchers have tested it, and the result is unclear."
     },
     {
      "t": "It must be false, since people with two languages easily get confused",
-     "why": "Confusion isn’t what studies find either."
+     "why": "Studies don’t find that people with two languages get confused either."
     },
     {
      "t": "It can’t be tested, because nobody can measure a brain",
-     "why": "Attention and memory tasks have been used in many studies."
+     "why": "Researchers can test this. Many studies have used tasks for attention and memory."
     },
     {
      "t": "An analysis of 152 studies of adults found no clear advantage",
      "ok": true,
-     "why": "Right. A large body of studies weighs more than one small one."
+     "why": "The result of many studies together counts for more than one small study."
     }
    ]
   },
@@ -8028,20 +8028,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Many people can hear a voice in their head when they plan",
-     "why": "This fits the claim. It doesn’t challenge it."
+     "why": "If people hear words while they plan, that fits the claim and doesn’t challenge it."
     },
     {
      "t": "People who have lost most of their language can still solve logic problems",
      "ok": true,
-     "why": "Right. If thought needed sentences, it should disappear with them."
+     "why": "If we needed sentences to think, these people shouldn’t be able to solve logic problems anymore."
     },
     {
      "t": "Children often talk to themselves aloud while they work on a hard puzzle",
-     "why": "Vygotsky used this to show that words can guide thinking."
+     "why": "Vygotsky used this to show that words can guide our thinking, so it doesn’t challenge the claim."
     },
     {
      "t": "Adults who know number words can remember exact amounts",
-     "why": "This shows what words add, so it supports a role for language."
+     "why": "Here words help people to remember, so the finding supports a role for language."
     }
    ]
   },
@@ -8053,20 +8053,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "All the answers were correct",
-     "why": "It isn’t a percentage of correct answers."
+     "why": "An IQ score isn’t a percentage of correct answers."
     },
     {
      "t": "The person has reached the highest level for their age",
-     "why": "Higher scores are possible, and half of the group is above 100."
+     "why": "People can score higher than 100, and half of the group does."
     },
     {
      "t": "An average result for that age group",
      "ok": true,
-     "why": "Right. The average is set at 100 when the test is normed."
+     "why": "When a test is normed, the average for each age group is set at 100."
     },
     {
      "t": "The person’s thinking is as old as their body",
-     "why": "That’s close to an early way of scoring, which is no longer used."
+     "why": "An early way of scoring worked a bit like that, but it’s no longer used."
     }
    ]
   },
@@ -8079,19 +8079,19 @@ ICA.addUnit({
     {
      "t": "A movement that wanted to control who had children",
      "ok": true,
-     "why": "Right. It used science-like claims to justify serious harm."
+     "why": "Eugenics used claims that sounded like science to justify serious harm."
     },
     {
      "t": "A school subject about family health and hygiene in the 1920s",
-     "why": "It influenced schools, but it wasn’t a harmless subject about health."
+     "why": "Eugenics did influence schools, but it wasn’t a harmless subject about health."
     },
     {
      "t": "The study of how genes work inside cells",
-     "why": "That’s genetics, which is a science and not a political program."
+     "why": "The study of genes is called genetics. It’s a science, while eugenics was a political program."
     },
     {
      "t": "A method for giving tests in several languages",
-     "why": "It has nothing to do with translation."
+     "why": "Eugenics has nothing to do with translating tests."
     }
    ]
   },
@@ -8103,20 +8103,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "He has lost five points of intelligence since spring",
-     "why": "A small change like this says nothing about a loss."
+     "why": "A small change like this doesn’t show that he’s lost any intelligence."
     },
     {
      "t": "The second test must have been wrong, so he should ask for his money back",
-     "why": "Both can be good tests. Results always move a little."
+     "why": "Both tests can be good ones. Results always move a little."
     },
     {
      "t": "He should practice until he gets 104 again",
-     "why": "The aim isn’t a number, and nothing here needs repair."
+     "why": "Tomás doesn’t need to reach a certain number, and there’s no problem to repair."
     },
     {
      "t": "Small changes are normal, because each score has a margin",
      "ok": true,
-     "why": "Right. A careful report gives a range for this reason."
+     "why": "Every score has a margin, so a careful report gives a range instead of one number."
     }
    ]
   },
@@ -8128,20 +8128,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Low reliability, because the children will answer differently each day",
-     "why": "They’d probably give the same answers again. That isn’t the problem."
+     "why": "The children would probably give the same answers again, so the test may well be reliable."
     },
     {
      "t": "Low validity, because it measures experience and not reasoning",
      "ok": true,
-     "why": "Right. The question depends on where a child has lived."
+     "why": "The answers depend on where a child has lived, so the test doesn’t really measure reasoning."
     },
     {
      "t": "The Flynn effect, because scores change from country to country",
-     "why": "The Flynn effect is about change over generations."
+     "why": "The Flynn effect is about how scores change over generations."
     },
     {
      "t": "No problem, because all children got the same question",
-     "why": "The same question isn’t equally fair to all of them."
+     "why": "The children all got the same question, but it isn’t equally fair to all of them."
     }
    ]
   },
@@ -8154,19 +8154,19 @@ ICA.addUnit({
     {
      "t": "Causes within a group don’t tell us the cause of a gap between groups",
      "ok": true,
-     "why": "Right. The same seeds grow differently in two kinds of soil."
+     "why": "Think of seeds of the same kind in two kinds of soil. They grow differently, and the reason is the soil."
     },
     {
      "t": "Genes never have any influence on differences between people",
-     "why": "They do play a part. The mistake is in the next step."
+     "why": "Genes do play a part in differences between people. The writer’s mistake comes in the next step."
     },
     {
      "t": "Groups of people can never be compared by their average scores at all",
-     "why": "Averages can be compared. They just don’t show their own cause."
+     "why": "You can compare averages, but they don’t show you what caused the difference."
     },
     {
      "t": "The writer should have used a larger number of people in each group",
-     "why": "A larger group would give a surer average, but still no cause."
+     "why": "With larger groups, the averages would be more certain, but you still wouldn’t know the cause."
     }
    ]
   },
@@ -8178,20 +8178,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Some people score a few points higher on a second try",
-     "why": "That’s about small changes in results."
+     "why": "Small changes like these are normal, and they don’t show that anyone misused a score."
     },
     {
      "t": "A modern test has several parts, such as words, shapes and speed",
-     "why": "That describes the test and not its use."
+     "why": "This fact describes what’s in the test. It doesn’t say how people used the results."
     },
     {
      "t": "Officials used test labels to argue for sterilizing people",
      "ok": true,
-     "why": "Right. A steady number doesn’t make a cruel use valid."
+     "why": "The labels were used for something cruel. Even a reliable score can’t make that use valid."
     },
     {
      "t": "Psychologists compare people with others of the same age",
-     "why": "That’s how a normal score is made."
+     "why": "Comparing people of the same age is the normal way to work out a score."
     }
    ]
   },
@@ -8203,20 +8203,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Doing something because the body needs it to survive",
-     "why": "That’s a need of the body, such as thirst."
+     "why": "Thirst, for example, is a need of the body. Intrinsic motivation is something else."
     },
     {
      "t": "Doing something in order to get a reward or to avoid some trouble",
-     "why": "That’s extrinsic motivation."
+     "why": "If you act for a reward or to avoid trouble, your motivation is extrinsic."
     },
     {
      "t": "Doing something because everybody around you does it",
-     "why": "That’s closer to social influence."
+     "why": "Doing what everybody else does is closer to social influence."
     },
     {
      "t": "Doing something because the activity itself is enjoyable",
      "ok": true,
-     "why": "Right. The reason is in the activity."
+     "why": "People with intrinsic motivation do something because they enjoy the activity itself."
     }
    ]
   },
@@ -8228,20 +8228,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Food, sleep and safety",
-     "why": "These are needs of the body and of safety, and they matter too. The theory is about the mind."
+     "why": "The body needs these things, and they matter too. But this theory is about the needs of the mind."
     },
     {
      "t": "Autonomy, competence and relatedness",
      "ok": true,
-     "why": "Right. It’s about choice, ability and belonging."
+     "why": "People need to have a choice, to feel able to do things and to belong."
     },
     {
      "t": "Money, respect and success at work",
-     "why": "These can be goals, but the theory doesn’t name them as basic needs."
+     "why": "Money, respect and success can be goals, but the theory doesn’t name them as basic needs."
     },
     {
      "t": "Curiosity, courage and patience",
-     "why": "These are qualities of a person and not needs in this theory."
+     "why": "Curiosity, courage and patience are qualities of a person. The theory doesn’t name them as needs."
     }
    ]
   },
@@ -8254,19 +8254,19 @@ ICA.addUnit({
     {
      "t": "Reading began to feel like paid work",
      "ok": true,
-     "why": "Right. An expected reward can weaken an interest that was already there."
+     "why": "An expected reward can weaken an interest that somebody already had."
     },
     {
      "t": "The teenagers forgot how to enjoy a story",
-     "why": "They didn’t lose a skill. The reason for reading changed."
+     "why": "The teenagers didn’t lose a skill. They now had a different reason for reading."
     },
     {
      "t": "The payment was a surprise, and surprises lower interest",
-     "why": "It was promised in advance. Surprise rewards are less risky."
+     "why": "The library had promised the payment, so it wasn’t a surprise. Surprise rewards are less risky."
     },
     {
      "t": "Nobody can like reading at that age",
-     "why": "They liked it before the payment started."
+     "why": "These teenagers did like reading before the payment started."
     }
    ]
   },
@@ -8278,20 +8278,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "One about a subject that he has never heard of",
-     "why": "He can’t see what’s missing, so there’s little to itch."
+     "why": "Jin knows nothing about the subject, so he can’t see what he’s missing."
     },
     {
      "t": "One that he answered correctly this morning",
-     "why": "There’s no gap left."
+     "why": "Jin already knows this answer, so there’s nothing left to find out."
     },
     {
      "t": "One where he has an idea but isn’t sure",
      "ok": true,
-     "why": "Right. A small gap pulls hardest."
+     "why": "Jin knows a little and wants to know the rest. We’re most curious when the gap is small."
     },
     {
      "t": "One that he finds too easy to be interesting",
-     "why": "If he’s sure, he isn’t waiting for the answer."
+     "why": "If Jin is sure of the answer, he isn’t waiting to hear it."
     }
    ]
   },
@@ -8303,20 +8303,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It’s correct, because Maslow drew it this way",
-     "why": "He drew no pyramid, and he said that the order isn’t strict."
+     "why": "Maslow didn’t draw a pyramid, and he said that the order isn’t strict."
     },
     {
      "t": "It’s wrong, because money has no effect on well-being",
-     "why": "Basic needs do matter for well-being."
+     "why": "Money helps to pay for basic needs, and these do matter for well-being."
     },
     {
      "t": "It’s correct for poor countries and wrong for rich ones",
-     "why": "The large survey didn’t find such a split."
+     "why": "The large survey didn’t find such a difference between rich and poor countries."
     },
     {
      "t": "Good relationships matter at every level of income",
      "ok": true,
-     "why": "Right. Needs count side by side."
+     "why": "Friends make life better even when money is short, so nobody has to earn enough first."
     }
    ]
   },
@@ -8328,20 +8328,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The workers had no motivation to begin with",
-     "why": "They reacted strongly to the goal, so they were motivated."
+     "why": "The workers changed what they did because of the goal, so they were motivated."
     },
     {
      "t": "A single number pushed out what it didn’t measure",
      "ok": true,
-     "why": "Right. The goal worked, but it was the wrong goal."
+     "why": "The workers did reach the goal of short calls. But nobody counted whether the callers got help."
     },
     {
      "t": "Goals never change what people really do in their jobs",
-     "why": "This one clearly did."
+     "why": "This goal did change what the workers did. Their calls got shorter."
     },
     {
      "t": "The goal was too easy, so people became bored",
-     "why": "Nothing here suggests that it was easy."
+     "why": "We don’t know that the goal was easy, and boredom wouldn’t explain why the calls got shorter."
     }
    ]
   },
@@ -8354,19 +8354,19 @@ ICA.addUnit({
     {
      "t": "A hormone, mainly from the stomach, that makes people feel hungry",
      "ok": true,
-     "why": "Right. It rises before meals and falls afterward."
+     "why": "Ghrelin rises before meals and falls afterward."
     },
     {
      "t": "A part of the brain that compares all the signals about food and stores",
-     "why": "That describes the hypothalamus."
+     "why": "The part of the brain that compares these signals is the hypothalamus."
     },
     {
      "t": "A vitamin that the body takes from bread and rice",
-     "why": "It’s made by the body and isn’t a nutrient."
+     "why": "The body makes ghrelin itself. It isn’t a nutrient from food."
     },
     {
      "t": "The sound that a stomach makes when it’s empty",
-     "why": "That sound comes from moving muscles, air and liquid."
+     "why": "A stomach makes that sound when its muscles move air and liquid around."
     }
    ]
   },
@@ -8378,20 +8378,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Being thirsty without noticing it",
-     "why": "That’s about thirst."
+     "why": "Satiety is about food, not about thirst."
     },
     {
      "t": "Liking sweet tastes from birth",
-     "why": "That’s a preference and not a feeling after a meal."
+     "why": "Liking sweet tastes is a preference. Satiety is a feeling that you have after eating."
     },
     {
      "t": "The feeling of having had enough",
      "ok": true,
-     "why": "Right. Several signals create it together."
+     "why": "Several signals work together to give you this feeling."
     },
     {
      "t": "Eating with other people",
-     "why": "Company can shape a meal, but it isn’t the meaning of the word."
+     "why": "Other people can influence how you eat, but the word *satiety* doesn’t mean that."
     }
    ]
   },
@@ -8403,20 +8403,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Her stomach can tell the time from the sun",
-     "why": "The body has clocks, but the stomach doesn’t read the sky."
+     "why": "The body does have clocks, but the stomach can’t see where the sun is."
     },
     {
      "t": "Her body has learned to prepare for food at that hour",
      "ok": true,
-     "why": "Right. A usual mealtime becomes a signal."
+     "why": "Carla usually eats at 12:30, so that time has become a signal for her body."
     },
     {
      "t": "She’s only imagining it, so it isn’t real hunger",
-     "why": "Learned hunger is real hunger. The body does prepare."
+     "why": "Learned hunger is real hunger, because the body really does prepare for food."
     },
     {
      "t": "Her leptin runs out every day at 12:30",
-     "why": "Leptin reports on stores over the long term, not by the hour."
+     "why": "Leptin tells the brain about the body’s stores over the long term. It doesn’t change by the hour like this."
     }
    ]
   },
@@ -8428,20 +8428,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "He must be ill, because everyone feels hunger in the stomach",
-     "why": "People differ a lot here. One sentence can’t show an illness."
+     "why": "People feel hunger in very different ways, and one sentence can’t show that Samir is ill."
     },
     {
      "t": "He isn’t telling the truth about it",
-     "why": "There’s no reason to doubt him."
+     "why": "We have no reason to doubt what Samir says about his own body."
     },
     {
      "t": "He has too much leptin and should ask for less of it",
-     "why": "Nobody can tell that from a mood, and it isn’t for us to say."
+     "why": "Nobody can tell that from Samir’s mood, and it isn’t for us to say."
     },
     {
      "t": "People sense the inside of their bodies in different ways",
      "ok": true,
-     "why": "Right. This sense is called interoception."
+     "why": "The sense for what’s happening inside your body is called interoception."
     }
    ]
   },
@@ -8454,19 +8454,19 @@ ICA.addUnit({
     {
      "t": "Ask, with the school, whether the children have enough to eat",
      "ok": true,
-     "why": "Right. Hunger can be a problem of supply and has nothing to do with character."
+     "why": "The children may be hungry because their families can’t buy enough food. That has nothing to do with their character."
     },
     {
      "t": "Tell the children to show more willpower",
-     "why": "Will doesn’t replace food."
+     "why": "If the children are hungry, willpower won’t replace food."
     },
     {
      "t": "Teach them about hormones that cause hunger",
-     "why": "That’s interesting, but it doesn’t help an empty kitchen."
+     "why": "The children may find this interesting, but it won’t help a family with an empty kitchen."
     },
     {
      "t": "Write a list of the children who seem most hungry and read it aloud",
-     "why": "This would hurt them. Help should protect their dignity."
+     "why": "Reading out their names would hurt the children. Help should protect their dignity."
     }
    ]
   },
@@ -8478,20 +8478,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Nothing, because longer meals are always unhealthy",
-     "why": "The study didn’t measure health, and long meals are no illness."
+     "why": "The study didn’t measure health, and a long meal doesn’t mean that somebody is ill."
     },
     {
      "t": "The study should have asked people to eat alone for a year",
-     "why": "That wouldn’t repair the reporter’s sentence."
+     "why": "Even with that study, the reporter’s sentence would still be wrong."
     },
     {
      "t": "The claim is about health, and the study was only about time at the table",
      "ok": true,
-     "why": "Right. The reporter jumped from one thing to another."
+     "why": "The study only measured how long people ate, so the reporter can’t say anything about illness."
     },
     {
      "t": "Company has no influence at all on how people eat",
-     "why": "It does have one. The mistake is the claim about illness."
+     "why": "Company does influence how people eat. The reporter’s mistake is the claim about illness."
     }
    ]
   },
@@ -8503,20 +8503,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The look on a face during an emotion",
-     "why": "That’s the expression."
+     "why": "The look on a face is called the expression."
     },
     {
      "t": "A mild feeling that lasts for several days",
-     "why": "That’s a mood."
+     "why": "A mild feeling that lasts for days is a mood."
     },
     {
      "t": "The body’s reaction to a sudden danger or a loud noise",
-     "why": "That’s one part of an emotion, but it isn’t a judgment."
+     "why": "The body’s reaction is one part of an emotion, but it isn’t a judgment."
     },
     {
      "t": "A quick judgment of what an event means for you",
      "ok": true,
-     "why": "Right. It’s often fast and without words."
+     "why": "You often make this judgment very quickly and without words."
     }
    ]
   },
@@ -8528,20 +8528,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Body and feeling start at the same moment and don’t affect each other",
-     "why": "That’s closer to Cannon."
+     "why": "The idea that body and feeling start together is closer to Cannon’s view."
     },
     {
      "t": "We feel an emotion because we notice our body’s reaction",
      "ok": true,
-     "why": "Right. He wrote that we feel sad because we cry."
+     "why": "James wrote that we feel sad because we cry."
     },
     {
      "t": "Emotions are made only by the culture we grow up in",
-     "why": "He looked at the body, not at culture."
+     "why": "James looked at the body and not at culture."
     },
     {
      "t": "Emotions have no use and disturb clear thinking",
-     "why": "He tried to explain them and didn’t call them useless."
+     "why": "James tried to explain emotions. He didn’t call them useless."
     }
    ]
   },
@@ -8554,19 +8554,19 @@ ICA.addUnit({
     {
      "t": "Excitement left over from the run makes the anger stronger",
      "ok": true,
-     "why": "Right. This smaller claim has held up better than the 1962 study."
+     "why": "Yuki’s body is still excited from the run. This smaller claim has held up better than the 1962 study."
     },
     {
      "t": "Running makes people angry",
-     "why": "Running alone has no fixed emotion."
+     "why": "Running doesn’t bring one fixed emotion with it."
     },
     {
      "t": "Her amygdala was damaged by the run",
-     "why": "A run for a train does no such thing."
+     "why": "Running for a train doesn’t damage anyone’s amygdala."
     },
     {
      "t": "Anger has its own heart rate, which she reached by running",
-     "why": "No emotion has one fixed pattern in the body."
+     "why": "No emotion has one fixed pattern in the body, so anger doesn’t have its own heart rate."
     }
    ]
   },
@@ -8578,20 +8578,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“You’re right. Happy people always smile and speak loudly.”",
-     "why": "People show happiness in many ways."
+     "why": "People show happiness in many ways, and some of them are quiet."
     },
     {
      "t": "“We can’t ever know anything at all about how other people feel.”",
-     "why": "We can ask, and we can listen to what he said."
+     "why": "We can ask the visitor, and we can listen to what he said."
     },
     {
      "t": "“Calm may be how he shows it. Let’s take his words seriously.”",
      "ok": true,
-     "why": "Right. Which kind of happiness people value differs."
+     "why": "People differ in which kind of happiness they value, and for some it’s a calm one."
     },
     {
      "t": "“People from his country don’t have strong feelings.”",
-     "why": "That’s a stereotype, and nothing supports it."
+     "why": "It’s a stereotype to say that people from one country don’t have strong feelings, and nothing supports it."
     }
    ]
   },
@@ -8603,20 +8603,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The cameras are too expensive for small companies",
-     "why": "Price isn’t the main problem."
+     "why": "The price isn’t the main problem with these cameras."
     },
     {
      "t": "Applicants never feel emotions in an interview",
-     "why": "They certainly do."
+     "why": "Applicants certainly do feel emotions in an interview."
     },
     {
      "t": "The pictures aren’t sharp enough to see a small smile in bad light",
-     "why": "Better pictures wouldn’t solve the problem."
+     "why": "Even with sharper pictures, the cameras would still have the main problem."
     },
     {
      "t": "Faces and body signals don’t show one clear emotion each",
      "ok": true,
-     "why": "Right. The basis of the product is weak."
+     "why": "The cameras can’t read something that a face doesn’t clearly show, so the product is built on a weak idea."
     }
    ]
   },
@@ -8628,20 +8628,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "People in many countries color similar body maps for sadness",
-     "why": "This is about reports from the body and not about places in the brain."
+     "why": "The maps show where people say they feel sadness in the body. They don’t tell us about places in the brain."
     },
     {
      "t": "People can be angry about something that happened last year",
-     "why": "A memory could still start one special place."
+     "why": "This would still fit the idea, because a memory could start the one special place for anger."
     },
     {
      "t": "People with a damaged amygdala can still feel panic",
      "ok": true,
-     "why": "Right. If fear were only there, this shouldn’t happen."
+     "why": "If fear were only in the amygdala, people with a damaged amygdala shouldn’t be able to feel panic."
     },
     {
      "t": "Moods last longer than emotions",
-     "why": "This says nothing about places in the brain."
+     "why": "How long a feeling lasts doesn’t tell us where it is in the brain."
     }
    ]
   },
@@ -8653,20 +8653,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Hiding a feeling behind a calm face",
-     "why": "That’s expressive suppression."
+     "why": "Hiding a feeling like this is called expressive suppression."
     },
     {
      "t": "Seeing a difficult situation in a new and kinder way",
-     "why": "That’s changing the meaning, or reappraisal."
+     "why": "Seeing a situation in a new way is called changing the meaning, or reappraisal."
     },
     {
      "t": "Going over the same painful thoughts again and again",
      "ok": true,
-     "why": "Right. It feels useful, but it rarely brings anything new."
+     "why": "Rumination feels useful, but it rarely brings you anything new."
     },
     {
      "t": "Letting a feeling be there without judging it",
-     "why": "That’s accepting a feeling."
+     "why": "Letting a feeling be there without judging it is called accepting it."
     }
    ]
   },
@@ -8679,19 +8679,19 @@ ICA.addUnit({
     {
      "t": "The ways in which people influence what they feel and show",
      "ok": true,
-     "why": "Right. It includes changing a situation, your attention or your view."
+     "why": "You can change the situation, your attention or your view of it, for example."
     },
     {
      "t": "Rules at work about how friendly staff must be to their customers",
-     "why": "Such rules exist, but the term means something wider."
+     "why": "Some workplaces do have such rules, but emotion regulation means much more than that."
     },
     {
      "t": "Getting rid of all unpleasant feelings",
-     "why": "That’s neither possible nor the aim."
+     "why": "Nobody can get rid of all unpleasant feelings, and emotion regulation doesn’t aim for that."
     },
     {
      "t": "A treatment that only a doctor can give",
-     "why": "Everybody does it, many times a day."
+     "why": "Everybody regulates their emotions many times a day, without a doctor."
     }
    ]
   },
@@ -8703,20 +8703,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Shout at the bus stop until the anger is out",
-     "why": "Adding heat doesn’t lower anger on average."
+     "why": "On average, people don’t get less angry by letting their anger out like this."
     },
     {
      "t": "Order herself not to be angry",
-     "why": "An order like this tends to fail, like the one about the white bear."
+     "why": "An order like this tends to fail, like the order not to think of the white bear."
     },
     {
      "t": "Go over all the reasons why buses are always late for her",
-     "why": "This is rumination, and it keeps the anger going."
+     "why": "Nadia would be ruminating, and that would keep her anger going."
     },
     {
      "t": "Look at it differently: “Ten minutes to finish my chapter”",
      "ok": true,
-     "why": "Right. With things that you can’t change, another view often helps."
+     "why": "Nadia can’t make the bus come. When you can’t change something, it often helps to see it differently."
     }
    ]
   },
@@ -8728,20 +8728,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“You have to do it for longer, every day, until it works.”",
-     "why": "Nobody has to. For some people, turning inward isn’t pleasant."
+     "why": "Your cousin doesn’t have to do this. For some people, turning inward isn’t pleasant."
     },
     {
      "t": "“Then try something else, like naming things you can see.”",
      "ok": true,
-     "why": "Right. A tool that doesn’t suit you can stay in the box."
+     "why": "Not every method suits everyone, so your cousin can leave this one and use another."
     },
     {
      "t": "“Then your problem must be very serious.”",
-     "why": "It’s a common experience and says nothing of the kind."
+     "why": "Many people feel worse when they watch their breath. It doesn’t mean that they have a serious problem."
     },
     {
      "t": "“Breathing is the only method with evidence.”",
-     "why": "Several ways have some support, and none suits everybody."
+     "why": "Several methods have some evidence behind them, and none of them suits everybody."
     }
    ]
   },
@@ -8753,20 +8753,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The study must be false, because hiding feelings is always healthy",
-     "why": "One study can be sound and still not hold everywhere."
+     "why": "The study may be a good one and still not be true everywhere."
     },
     {
      "t": "Feelings can’t be studied, so there’s nothing to say",
-     "why": "They can be studied, with care."
+     "why": "Researchers can study feelings if they do it with care."
     },
     {
      "t": "The link may differ between cultures, and a link isn’t a cause",
      "ok": true,
-     "why": "Right. In Hong Kong, students didn’t show the same pattern."
+     "why": "In Hong Kong, for example, students didn’t show the same pattern."
     },
     {
      "t": "The website should have said “always” in place of “never”",
-     "why": "That would be just as much too strong."
+     "why": "“Always hide your feelings” would be too strong as well."
     }
    ]
   },
@@ -8778,20 +8778,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“You’re right, help is for people with much bigger problems than yours.”",
-     "why": "There’s no such entrance test for help."
+     "why": "Ola doesn’t need to have bigger problems than other people before he can ask for help."
     },
     {
      "t": "“Wait another two months, and then see.”",
-     "why": "It has gone on for weeks and changed his life. That’s reason enough now."
+     "why": "Ola has felt low for weeks, and it’s changed his life. He has enough reason to ask for help now."
     },
     {
      "t": "“Just think of all the good things you have.”",
-     "why": "This can sound as if his feeling were ungrateful."
+     "why": "Ola might feel that you’re calling him ungrateful."
     },
     {
      "t": "“It’s lasted for weeks and touches your life. That’s a good reason to ask.”",
      "ok": true,
-     "why": "Right. How long, how strong and how much it disturbs life are what matter."
+     "why": "What matters is how long the feeling lasts, how strong it is and how much it disturbs his life."
     }
    ]
   }

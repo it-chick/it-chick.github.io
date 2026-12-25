@@ -134,28 +134,28 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u4-l1-x9", after:1, type:"sort", q:"Kenji’s survey table has these columns. Sort each one into its kind of data.", buckets:["Quantitative","Categorical","Ordered"], items:[
-      {t:"Minutes spent commuting", b:0, why:"Minutes are numbers you can add and average."},
-      {t:"Favorite bus company", b:1, why:"Companies are groups with no natural order."},
-      {t:"Age band: 18–29, 30–44, 45–64, 65+", b:2, why:"The bands are groups, and they have a natural order from young to old."},
-      {t:"Bus route number, such as 7 or 42", b:1, why:"A route number is a label. Adding route 7 and route 42 means nothing, so treat it as categorical."},
-      {t:"How satisfied: not at all, a little, very", b:2, why:"The answers are groups with a clear order, from least to most satisfied."},
-      {t:"Distance from home to work, in km", b:0, why:"Kilometers are measured amounts you can do arithmetic with."}
+      {t:"Minutes spent commuting", b:0, why:"Minutes are amounts, so you can add them and take an average."},
+      {t:"Favorite bus company", b:1, why:"The companies are groups, and they have no natural order."},
+      {t:"Age band: 18–29, 30–44, 45–64, 65+", b:2, why:"The age bands are groups, and they have a natural order from young to old."},
+      {t:"Bus route number, such as 7 or 42", b:1, why:"A route number is only a label. It means nothing to add route 7 and route 42, so treat the column as categorical."},
+      {t:"How satisfied: not at all, a little, very", b:2, why:"These answers are groups with a clear order, from least to most satisfied."},
+      {t:"Distance from home to work, in km", b:0, why:"Kilometers are measured amounts, so you can do arithmetic with them."}
     ]},
     {id:"t3u4-l1-x1", after:3, type:"mcq", q:"Aoi wants readers to compare the recycling rates of 12 towns as precisely as possible. Which encoding should she use?", options:[
-      {t:"A dot for each town along one shared axis, sorted by rate", ok:true, why:"Position along a shared scale is the most accurately judged encoding, and sorting makes the ranking easy to see."},
+      {t:"A dot for each town along one shared axis, sorted by rate", ok:true, why:"People judge position along a shared scale most accurately. Sorting also makes the ranking easy to see."},
       {t:"A circle for each town, sized by its rate", why:"People judge areas much less accurately than positions, so small differences between towns would be hard to see."},
-      {t:"A map with each town shaded from light to dark, by its recycling rate", why:"Shading comes last in the ranking. It shows broad patterns, not precise comparisons."},
-      {t:"A pie chart with 12 slices", why:"Rates aren’t parts of one whole, and 12 slices are hard to compare by angle."}
+      {t:"A map with each town shaded from light to dark, by its recycling rate", why:"Shading comes last in the ranking. Readers would see broad patterns, but they couldn’t compare towns precisely."},
+      {t:"A pie chart with 12 slices", why:"The 12 rates aren’t parts of one whole, and it’s hard to compare 12 slices by angle."}
     ]},
     {id:"t3u4-l1-x10", after:5, type:"mcq", q:"A charity shows money raised by four regions in 2024 and 2025 as stacked bars, with 2024 at the bottom and 2025 on top. A reader wants to know which region raised the most **in 2025**. Why is that hard?", options:[
-      {t:"The 2025 parts start at different heights, so their lengths must be compared without a shared baseline", ok:true, why:"Right. Only the bottom part (2024) starts from the baseline. Grouped bars, two side by side for each region, would put every bar on the baseline."},
-      {t:"Stacked bars can’t show two years at all", why:"They can show two years. The problem is that the top part floats, so it is hard to compare between regions."},
-      {t:"The bars should be sorted alphabetically by region", why:"Sorting doesn’t fix the floating top parts. The design itself makes them hard to compare."},
-      {t:"The 2025 parts are drawn with the wrong lengths", why:"The lengths are right. They are hard to compare because they don’t start from the same line."}
+      {t:"The 2025 parts start at different heights, so their lengths must be compared without a shared baseline", ok:true, why:"Only the bottom part (2024) starts from the baseline. With grouped bars, two side by side for each region, every bar would start there."},
+      {t:"Stacked bars can’t show two years at all", why:"Stacked bars can show two years. But the top part doesn’t start from the baseline, so it’s hard to compare between regions."},
+      {t:"The bars should be sorted alphabetically by region", why:"In any order, the top parts still start at different heights, so they’re still hard to compare."},
+      {t:"The 2025 parts are drawn with the wrong lengths", why:"The lengths are right. They’re hard to compare because they don’t start from the same line."}
     ]},
     {id:"t3u4-l1-x11", after:3, type:"number", q:"In `bars.py`, a cake with `sold` equal to 37 gets how many `#` signs? (The code uses `\"#\" * (sold[cake] // 2)`.)", answer:18, tol:0, unit:"signs", why:"`37 // 2` divides 37 by 2 and drops the remainder: 18.5 becomes **18**. Each `#` stands for 2 cakes, so a bar of 18 signs means 36 or 37 cakes.", wrongs:[
-      {v:18.5, tol:0, why:"That’s `37 / 2`. The `//` sign drops the part after the decimal point, so the answer is a whole number."},
-      {v:37, tol:0, why:"That would be the bar without `// 2`. The code halves the number first, so each sign stands for 2 cakes."},
+      {v:18.5, tol:0, why:"You worked out `37 / 2`. The `//` sign drops the part after the decimal point, so the answer is a whole number."},
+      {v:37, tol:0, why:"You’d get this bar without `// 2`. The code halves the number first, so each sign stands for 2 cakes."},
       {v:19, tol:0, why:"`//` doesn’t round to the nearest whole number. It always drops the remainder, so 18.5 becomes 18."}
     ]}
    ],
@@ -251,23 +251,23 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t3u4-l1-x3", after:1, type:"number", q:"In the 30-seat council, Party A has 14 seats. How many degrees of the circle should its slice take?", answer:168, tol:0.5, unit:"degrees", why:"A slice’s angle is its share of 360°: 14 ÷ 30 = 0.4667, and 0.4667 × 360° = **168°**. That’s just under half the circle (180°).", wrongs:[
+    {id:"t3u4-l1-x3", after:1, type:"number", q:"In the 30-seat council, Party A has 14 seats. How many degrees of the circle should its slice take?", answer:168, tol:0.5, unit:"degrees", why:"To get the angle, take the party’s share of 360°: 14 ÷ 30 = 0.4667, and 0.4667 × 360° = **168°**. That’s just under half the circle (180°).", wrongs:[
       {v:46.7, tol:0.2, why:"46.7 is A’s share as a percentage (14 ÷ 30 × 100). Multiply the share by 360° instead of 100."},
-      {v:140, tol:0.5, why:"That treats each seat as 10°. With 30 seats, each seat is 360 ÷ 30 = 12°, so 14 seats is 168°."},
-      {v:0.4667, tol:0.01, why:"That’s the share as a fraction. Multiply by 360° to get the angle."}
+      {v:140, tol:0.5, why:"You gave each seat 10°. With 30 seats, each seat gets 360 ÷ 30 = 12°, so 14 seats get 168°."},
+      {v:0.4667, tol:0.01, why:"0.4667 is the share as a fraction. Multiply it by 360° to get the angle."}
     ]},
-    {id:"t3u4-l6-x1", after:2, type:"number", q:"A pie shows how 40 club members voted. 10 voted no. How many degrees should the “no” slice take?", answer:90, tol:0.5, unit:"degrees", why:"Share: 10 ÷ 40 = 0.25 (a quarter). Angle: 0.25 × 360° = **90°**, a right angle.", wrongs:[
+    {id:"t3u4-l6-x1", after:2, type:"number", q:"A pie shows how 40 club members voted. 10 voted no. How many degrees should the “no” slice take?", answer:90, tol:0.5, unit:"degrees", why:"The share is 10 ÷ 40 = 0.25, a quarter. The angle is 0.25 × 360° = **90°**, a right angle.", wrongs:[
       {v:25, tol:0.5, why:"25 is the share as a percentage. Multiply the share, 0.25, by 360 instead of 100."},
-      {v:0.25, tol:0.01, why:"That’s the share. Multiply by 360° to get the angle."},
-      {v:36, tol:0.5, why:"That divides 360 by 10. The share is 10 out of 40, so the angle is 10 ÷ 40 × 360 = 90°."}
+      {v:0.25, tol:0.01, why:"0.25 is the share. Multiply it by 360° to get the angle."},
+      {v:36, tol:0.5, why:"You divided 360 by 10. The share is 10 out of 40, so the angle is 10 ÷ 40 × 360 = 90°."}
     ]},
     {id:"t3u4-l1-x4", after:3, type:"sort", q:"For each dataset, would a pie chart work well, or would bars be better?", buckets:["A pie works well","Use bars instead"], items:[
-      {t:"A club vote: 75% yes, 25% no", b:0, why:"Two parts of one whole, and a simple fraction (three quarters) that a pie shows at a glance."},
-      {t:"Seats of three parties, where two together hold a majority", b:0, why:"Wilke’s own case for a pie: “these slices make more than half” is easy to see."},
-      {t:"Market shares of 11 phone brands", b:1, why:"Too many slices to compare by angle. Sorted bars show the ranking clearly."},
-      {t:"Five departments’ budget shares this year and last year", b:1, why:"Comparing two wholes slice by slice is hard. Side-by-side or stacked bars on a shared axis work better."},
-      {t:"Five nearly equal shares: 21%, 20%, 20%, 20%, 19%", b:1, why:"Near-equal angles are almost impossible to rank. Bars (or a plain table) show the small differences."},
-      {t:"“Check all that apply” answers that add up to 180%", b:1, why:"A pie needs parts of one whole that add to 100%. These answers overlap, so they aren’t slices of anything."}
+      {t:"A club vote: 75% yes, 25% no", b:0, why:"The vote has only two parts, and they make one whole. Readers see three quarters at a glance."},
+      {t:"Seats of three parties, where two together hold a majority", b:0, why:"Wilke himself gives this example for a pie, because it’s easy to see that “these slices make more than half”."},
+      {t:"Market shares of 11 phone brands", b:1, why:"It’s hard to compare 11 slices by angle. Sorted bars show the ranking clearly."},
+      {t:"Five departments’ budget shares this year and last year", b:1, why:"It’s hard to compare two pies slice by slice. Side-by-side or stacked bars on a shared axis work better."},
+      {t:"Five nearly equal shares: 21%, 20%, 20%, 20%, 19%", b:1, why:"When angles are nearly equal, it’s almost impossible to rank them. Bars (or a plain table) show the small differences."},
+      {t:"“Check all that apply” answers that add up to 180%", b:1, why:"The parts of a pie must add up to 100%. People could check several answers here, so the answers overlap and can’t be slices."}
     ]},
     {id:"t3u4-l1-x8", after:3, type:"explain", q:"A friend shows the sales of six products as a pie chart and asks whether product C or D sold more; the two are close. Explain why a sorted bar chart would answer the question better.", hint:"Which encodings do people judge most accurately?", model:"A chart turns numbers into things you can see. People judge positions along a shared scale most accurately. Angles and areas are harder. In the pie, C and D have nearly equal angles and areas, so the difference is hard to see. In a bar chart every bar starts from the same baseline. You compare where the ends fall on one scale, and sorting the bars shows the ranking at a glance. Pies suit a few parts of one whole, not close comparisons.", points:["Says positions on a shared scale are read more accurately than angles or areas", "Explains that the close slices are hard to compare in the pie", "Says bars share a baseline and scale", "Mentions that sorting shows the ranking"]}
    ],
@@ -372,33 +372,33 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t3u4-l7-x1", after:1, type:"number", q:"These are 12 delivery times in minutes: 14, 18, 20, 21, 22, 25, 29, 30, 31, 35, 40, 44. With bins 10 minutes wide (10 to under 20, 20 to under 30, and so on), how many times fall in the bin “20 to under 30”?", answer:5, tol:0, unit:"times", why:"20, 21, 22, 25 and 29 are at least 20 and under 30: **5** times. 30 belongs to the next bin, because each bin stops just before its end.", wrongs:[
-      {v:6, tol:0, why:"That includes 30. A value exactly on the boundary goes in the bin it starts: 30 is in “30 to under 40”."},
-      {v:4, tol:0, why:"That leaves out 20. Each bin includes its own start, so 20 is in “20 to under 30”."},
+    {id:"t3u4-l7-x1", after:1, type:"number", q:"These are 12 delivery times in minutes: 14, 18, 20, 21, 22, 25, 29, 30, 31, 35, 40, 44. With bins 10 minutes wide (10 to under 20, 20 to under 30, and so on), how many times fall in the bin “20 to under 30”?", answer:5, tol:0, unit:"times", why:"20, 21, 22, 25 and 29 are at least 20 and under 30, so there are **5** times. 30 belongs to the next bin, because each bin stops just before its end.", wrongs:[
+      {v:6, tol:0, why:"You included 30. A value on the boundary goes in the bin that starts there, so 30 is in “30 to under 40”."},
+      {v:4, tol:0, why:"You left out 20. Each bin includes its own start, so 20 is in “20 to under 30”."},
       {v:3, tol:0, why:"Count again: 20, 21, 22, 25 and 29 are all at least 20 and under 30."}
     ]},
     {id:"t3u4-l7-x2", after:3, type:"mcq", q:"In `bins.py`, `start` is 10 and `width` is 5. Which waiting time does `start <= w < start + width` count?", options:[
       {t:"10", ok:true, why:"10 is at least 10 and less than 15, so it counts. Each bin includes its start."},
-      {t:"15", why:"15 is not less than 15. It belongs to the next bin, which starts at 15."},
-      {t:"9", why:"9 is less than the start, 10. It belongs to the bin that starts at 5."},
-      {t:"All three", why:"Only values from 10 up to just under 15 count in this bin. 9 and 15 are in the bins on either side."}
+      {t:"15", why:"15 isn’t less than 15, so it doesn’t count here. It belongs to the next bin, which starts at 15."},
+      {t:"9", why:"9 is less than the start, 10, so it belongs to the bin that starts at 5."},
+      {t:"All three", why:"This bin only counts values from 10 up to just under 15. 9 and 15 are in the bins on either side."}
     ]},
     {id:"t3u4-l1-x5", after:3, type:"mcq", q:"Kenji’s histogram of 200 exam scores, made with his app’s default bins, shows one smooth hump. Before writing “the scores have a single peak”, what should he do?", options:[
-      {t:"Redraw it with several bin widths and see if the shape holds", ok:true, why:"Try both narrower and wider bins. Wilke’s rule: always explore several bin widths. Wide default bins can merge two groups into one hump."},
-      {t:"Sort the bars from tallest to shortest", why:"A histogram’s bars follow the number line. Sorting them destroys the distribution."},
-      {t:"Switch to a pie chart of the score bands", why:"A pie hides the order of the bands, which is the whole point of a distribution."},
-      {t:"Nothing: the app’s default bin width is calculated, so it’s correct", why:"Defaults come from a general rule, not from knowing your data. They can hide features."}
+      {t:"Redraw it with several bin widths and see if the shape holds", ok:true, why:"Wide default bins can merge two groups into one hump, so try narrower and wider ones. Wilke’s rule is to always explore several bin widths."},
+      {t:"Sort the bars from tallest to shortest", why:"The bars of a histogram follow the number line. If you sort them, you can’t see the distribution anymore."},
+      {t:"Switch to a pie chart of the score bands", why:"In a pie, you lose the order of the score bands, and you need that order to see a distribution."},
+      {t:"Nothing: the app’s default bin width is calculated, so it’s correct", why:"The app uses a general rule and doesn’t know your data, so its default bins can hide features."}
     ]},
     {id:"t3u4-l7-x3", after:3, type:"number", q:"A sheet has bin starts in C2:C6 (0, 10, 20, 30, 40) and data in A2:A51. D2 holds `=COUNTIFS(A$2:A$51, \">=\"&C2, A$2:A$51, \"<\"&C2+10)` and is copied down to D6. Which cell does the copy in D4 use for its bin start, and what value is in it? Type the value.", answer:20, tol:0, unit:"", why:"When the formula is copied down, `C2` changes with the row: D3 uses C3 and D4 uses **C4**, which holds 20. The data range stays at rows 2 to 51 because of the `$` signs.", wrongs:[
-      {v:0, tol:0, why:"Only D2 uses C2. `C2` has no `$`, so it moves down with the formula: D4 uses C4."},
-      {v:30, tol:0, why:"That would be C5, used by D5. D4 uses C4, which holds 20."},
-      {v:10, tol:0, why:"That would be C3, used by D3. Count the rows: D4 uses C4, which holds 20."}
+      {v:0, tol:0, why:"Only D2 uses C2. `C2` has no `$`, so it moves down with the formula, and D4 uses C4."},
+      {v:30, tol:0, why:"30 is in C5, and D5 uses that cell. D4 uses C4, which holds 20."},
+      {v:10, tol:0, why:"10 is in C3, and D3 uses that cell. Count the rows: D4 uses C4, which holds 20."}
     ]},
     {id:"t3u4-l7-x4", after:4, type:"match", q:"Match each histogram description with the plain-words summary.", pairs:[
-      ["Tall bars around 30 minutes, lower bars either side","One peak, with most values around 30 minutes","A single tall area is one peak."],
-      ["Tall bars at 5–10 and at 25–35 minutes, with almost nothing between","Two groups, at about 5–10 and 25–35 minutes","Two tall areas with a dip between them suggest two groups."],
-      ["Most bars low on the left, then bars fading slowly to the right","A long tail of high values","Bars that fade out slowly on one side form a tail."],
-      ["One bar at 400 minutes, far from all the others","A possible outlier to check","A lone value far from the rest could be real or a typing mistake."]
+      ["Tall bars around 30 minutes, lower bars either side","One peak, with most values around 30 minutes","The histogram has only one tall area, so it has one peak."],
+      ["Tall bars at 5–10 and at 25–35 minutes, with almost nothing between","Two groups, at about 5–10 and 25–35 minutes","There are two tall areas with a dip between them, and that suggests two groups."],
+      ["Most bars low on the left, then bars fading slowly to the right","A long tail of high values","When the bars slowly fade out on one side, we call that side a tail."],
+      ["One bar at 400 minutes, far from all the others","A possible outlier to check","A single value so far from the rest could be real, or it could be a typing mistake."]
     ]}
    ],
    apply:{intro:"Build the full histogram from this lesson in a spreadsheet. Typing 40 values is quicker on a computer.", tasks:[
@@ -487,40 +487,40 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u4-l8-x1", after:1, type:"mcq", q:"Which of these may honestly be drawn as a line chart?", options:[
-      {t:"A city’s rainfall in each month of one year, January to December", ok:true, why:"Months have a real order, and rainfall changes from one month to the next. A line fits."},
-      {t:"Average rent in eight towns, in alphabetical order", why:"Towns have no real order. A line between them invents a trend. Use sorted bars or dots."},
-      {t:"Sales of five cake types", why:"Cake types are unordered categories. Use bars, sorted by value."},
-      {t:"The share of each answer to a single-choice question", why:"Those are parts of one whole, with no order. Use bars, or a pie if there are only a few answers."}
+      {t:"A city’s rainfall in each month of one year, January to December", ok:true, why:"Months have a real order, and the rainfall changes from one month to the next, so a line fits."},
+      {t:"Average rent in eight towns, in alphabetical order", why:"Towns have no real order, so a line between them would invent a trend. Use sorted bars or dots."},
+      {t:"Sales of five cake types", why:"Cake types are categories without an order. Use bars, sorted by value."},
+      {t:"The share of each answer to a single-choice question", why:"The answers are parts of one whole, and they have no order. Use bars, or a pie if there are only a few answers."}
     ]},
     {id:"t3u4-l8-x2", after:2, type:"number", q:"In `panels.py`, how many `#` signs does `\"#\" * round(v / top * 20)` print for `v = 6.0` and `top = 8`?", answer:15, tol:0, unit:"signs", why:"6.0 ÷ 8 = 0.75, and 0.75 × 20 = **15**. The value is three quarters of the top value, so its bar is three quarters of 20 signs.", wrongs:[
-      {v:20, tol:0, why:"20 signs go to a value equal to `top`. 6.0 is less than 8, so its bar is shorter."},
-      {v:6, tol:0, why:"That is the value itself. The code divides by `top` and multiplies by 20 first."},
-      {v:0.75, tol:0, why:"That is 6.0 ÷ 8. Multiply by 20 to get the number of signs."}
+      {v:20, tol:0, why:"Only a value equal to `top` gets 20 signs. 6.0 is less than 8, so its bar is shorter."},
+      {v:6, tol:0, why:"6 is the value itself. The code first divides it by `top` and multiplies by 20."},
+      {v:0.75, tol:0, why:"0.75 is 6.0 ÷ 8. Multiply it by 20 to get the number of signs."}
     ]},
     {id:"t3u4-l1-x2", after:3, type:"match", q:"Match each question with the chart that answers it best.", pairs:[
-      ["Which of 15 clubs raised the most money?","Bars sorted by amount","Amounts for unordered categories: sorting shows the ranking."],
-      ["Life expectancy in 25 countries, all between 60 and 81 years","Dot plot on an axis starting near 60","Bars from zero would all look alike. Dots show only position, so the axis can start near the data."],
-      ["How are 300 delivery times spread out?","Histogram, checked with several bin widths","A distribution of one quantitative variable."],
-      ["How did each energy source’s share change over 20 years?","Stacked bars, one per year","Many wholes in a series over time is what stacked bars do well."],
-      ["Do taller trees have wider trunks?","Scatterplot","Two quantitative variables, one dot per tree."],
-      ["Monthly rainfall in eight cities","Small multiples with shared axes","Eight lines on one chart tangle. One panel per city, with the same axes, is easier to read."]
+      ["Which of 15 clubs raised the most money?","Bars sorted by amount","The clubs have no natural order, so sort the bars by amount. Then the ranking is easy to see."],
+      ["Life expectancy in 25 countries, all between 60 and 81 years","Dot plot on an axis starting near 60","Bars from zero would all look alike. Dots only show position, so their axis can start near the data."],
+      ["How are 300 delivery times spread out?","Histogram, checked with several bin widths","The question asks how one quantitative variable is spread out, and a histogram shows that."],
+      ["How did each energy source’s share change over 20 years?","Stacked bars, one per year","Each year is one whole, split into shares. Stacked bars work well for many wholes over time."],
+      ["Do taller trees have wider trunks?","Scatterplot","The question is about two quantitative variables, height and trunk width. Each tree becomes one dot."],
+      ["Monthly rainfall in eight cities","Small multiples with shared axes","Eight lines on one chart get tangled. One panel for each city, with the same axes, is easier to read."]
     ]},
     {id:"t3u4-l1-x6", after:3, type:"spot", q:"Lucía drafted this plan for the charts in her neighborhood report. Tap each choice that will make a chart harder to read honestly.", ask:"makes it harder to read", parts:[
-      "Chart 1: ", {t:"a bar chart of library loans in 9 neighborhoods", flag:false, why:"Amounts for categories: a bar chart is a sound choice."},
-      ", with ", {t:"the bars in alphabetical order", flag:true, why:"Neighborhoods have no natural order, so sort by value. Alphabetical order hides the ranking."},
-      ", ", {t:"the value axis starting at 0", flag:false, why:"Correct: bars start at zero."},
-      " and ", {t:"a 3D effect with perspective", flag:true, why:"3D makes bars look shorter or longer than they are. Keep it flat."},
-      ". Chart 2: ", {t:"a line joining the neighborhoods from left to right", flag:true, why:"Neighborhoods aren’t ordered, so a line invents a trend between them."},
-      ". Chart 3: ", {t:"a histogram of loan lengths with 7-day bins, also checked with 3-day bins", flag:false, why:"Good practice: trying more than one bin width."},
+      "Chart 1: ", {t:"a bar chart of library loans in 9 neighborhoods", flag:false, why:"The chart shows an amount for each neighborhood, so bars are a good choice."},
+      ", with ", {t:"the bars in alphabetical order", flag:true, why:"Alphabetical order hides the ranking. Neighborhoods have no natural order, so sort them by value."},
+      ", ", {t:"the value axis starting at 0", flag:false, why:"Bars show values by their length, so it’s right to start at zero."},
+      " and ", {t:"a 3D effect with perspective", flag:true, why:"A 3D effect makes bars look shorter or longer than they are, so keep the chart flat."},
+      ". Chart 2: ", {t:"a line joining the neighborhoods from left to right", flag:true, why:"The neighborhoods have no order, so a line between them would invent a trend."},
+      ". Chart 3: ", {t:"a histogram of loan lengths with 7-day bins, also checked with 3-day bins", flag:false, why:"Lucía tries more than one bin width, and that’s good practice."},
       "."
     ]},
     {id:"t3u4-l1-x7", after:3, type:"order", q:"Put the question-first workflow in order.", items:[
-      {t:"Write the question as a sentence", why:"Everything else depends on knowing what the chart must answer."},
-      {t:"List the variables and their kinds", why:"Quantitative, categorical or ordered variables limit which encodings make sense."},
-      {t:"Name the chart family (amounts, parts of a whole, distribution, relationship, change)", why:"The family narrows the choice to a few chart types."},
-      {t:"Sketch and make two possible charts", why:"Comparing two real options beats trusting the first idea or the app’s suggestion."},
-      {t:"Ask what a busy reader would understand in five seconds, and keep the better one", why:"The test of a chart is whether it answers the question quickly and honestly."},
-      {t:"Fix the axes, color and labels", why:"Polish comes last, once the chart type is right."}
+      {t:"Write the question as a sentence", why:"You can only make the other choices when you know what the chart must answer."},
+      {t:"List the variables and their kinds", why:"When you know if your variables are quantitative, categorical or ordered, you know which encodings make sense."},
+      {t:"Name the chart family (amounts, parts of a whole, distribution, relationship, change)", why:"Once you know the family, you only have a few chart types to choose from."},
+      {t:"Sketch and make two possible charts", why:"It’s better to compare two real charts than to trust your first idea or the app’s suggestion."},
+      {t:"Ask what a busy reader would understand in five seconds, and keep the better one", why:"A good chart answers the question quickly and honestly, so test it with a busy reader in mind."},
+      {t:"Fix the axes, color and labels", why:"Leave these details until the end, when you’re sure of the chart type."}
     ]}
    ],
    apply:{intro:"Use the workflow on real charts and real data.", tasks:[
@@ -605,24 +605,24 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t3u4-l2-x9", after:1, type:"number", q:"Two bars show 60 and 50, on an axis that starts at 40. How many times as long does the 60 bar **look**?", answer:2, tol:0, unit:"times", why:"Drawn from 40, the bars are 60 − 40 = 20 and 50 − 40 = 10 units long. 20 ÷ 10 = **2**, so it looks twice as big. Really, 60 ÷ 50 = 1.2: only 20% bigger.", wrongs:[
-      {v:1.2, tol:0.01, why:"1.2 is the true ratio, 60 ÷ 50. The question asks how it looks: the bars start at 40, so they are 20 and 10 units long."},
+    {id:"t3u4-l2-x9", after:1, type:"number", q:"Two bars show 60 and 50, on an axis that starts at 40. How many times as long does the 60 bar **look**?", answer:2, tol:0, unit:"times", why:"The axis starts at 40, so the bars are 60 − 40 = 20 and 50 − 40 = 10 units long. 20 ÷ 10 = **2**, so one looks twice as big. Really, 60 ÷ 50 = 1.2, which is only 20% bigger.", wrongs:[
+      {v:1.2, tol:0.01, why:"1.2 is the true ratio, 60 ÷ 50. The question asks how it looks. The bars start at 40, so they’re 20 and 10 units long."},
       {v:10, tol:0, why:"10 is the difference between the values. Divide the two visible bar lengths: 20 ÷ 10."},
-      {v:1.5, tol:0.01, why:"That divides 60 by 40. The visible lengths are 60 − 40 = 20 and 50 − 40 = 10."}
+      {v:1.5, tol:0.01, why:"You divided 60 by 40. The visible lengths are 60 − 40 = 20 and 50 − 40 = 10."}
     ], hint2:"Bars are drawn from the axis start. How long is each bar above 40?"},
     {id:"t3u4-l2-x1", after:1, type:"mcq", q:"A newspaper’s bar chart of median income in five districts starts its value axis at 50,000. One district’s bar looks a fifth the length of another’s, although their incomes are 55,000 and 75,000. Why is the chart misleading?", options:[
-      {t:"The bars show only the amount above 50,000", ok:true, why:"That is 5,000 against 25,000, so their lengths aren’t in proportion to the incomes. That breaks proportional ink. The real ratio is 55,000 ÷ 75,000 ≈ 0.73, not 0.2."},
-      {t:"Median income should never be shown in a bar chart", why:"Bars suit amounts like median income. The problem is where the bars start."},
-      {t:"The bars should be sorted alphabetically", why:"Sorting by value is better, and sorting has nothing to do with the false impression here."},
-      {t:"Nothing: the ends of the bars are in the right places", why:"The ends are right, but readers judge length. Length here says “one fifth”, which is false."}
+      {t:"The bars show only the amount above 50,000", ok:true, why:"The bars show 5,000 and 25,000, so their lengths aren’t in proportion to the incomes. That breaks proportional ink. The real ratio is 55,000 ÷ 75,000 ≈ 0.73, not 0.2."},
+      {t:"Median income should never be shown in a bar chart", why:"Bars are fine for amounts like median income. The problem is where these bars start."},
+      {t:"The bars should be sorted alphabetically", why:"It’s better to sort by value, but the order of the bars has nothing to do with the false impression here."},
+      {t:"Nothing: the ends of the bars are in the right places", why:"The ends are in the right places, but readers judge the length of a bar. Here the length says “one fifth”, and that’s false."}
     ]},
     {id:"t3u4-l2-x2", after:3, type:"sort", q:"Does each chart need its value axis to start at zero, or is zero optional?", buckets:["Needs a zero baseline","Zero is optional"], items:[
-      {t:"Bar chart of metric tons recycled in six towns", b:0, why:"Bars show value by length, so they start at zero."},
-      {t:"Area chart of a savings balance over time", b:0, why:"The filled area claims to be the value, so it must start at zero."},
-      {t:"Stacked bars of each department’s share of a budget", b:0, why:"Each segment’s length is its share; a non-zero start would distort them."},
-      {t:"Line chart of a child’s height from age 2 to 10", b:1, why:"A line shows value by position. Zero height is far from the data and not meaningful here."},
-      {t:"Dot plot of exam averages between 62 and 78", b:1, why:"Dots show position only, so the axis can start near 60, labeled."},
-      {t:"Scatterplot of rainfall against crop yield", b:1, why:"Both axes are positions. Choose ranges that show the data, and label them."}
+      {t:"Bar chart of metric tons recycled in six towns", b:0, why:"Bars show a value by their length, so they have to start at zero."},
+      {t:"Area chart of a savings balance over time", b:0, why:"Readers take the filled area as the value, so it must start at zero."},
+      {t:"Stacked bars of each department’s share of a budget", b:0, why:"The length of each segment shows a share. If the bars didn’t start at zero, those lengths would be wrong."},
+      {t:"Line chart of a child’s height from age 2 to 10", b:1, why:"A line shows a value by its position. A height of zero is far from the data, and it means nothing for a child."},
+      {t:"Dot plot of exam averages between 62 and 78", b:1, why:"Dots only show position, so the axis can start near 60 if it’s labeled."},
+      {t:"Scatterplot of rainfall against crop yield", b:1, why:"Both axes of a scatterplot show positions. Choose ranges that show the data, and label them."}
     ]},
     {id:"t3u4-l2-x8", after:3, type:"explain", q:"Explain why a bar chart’s value axis must start at zero, but a line chart of a patient’s temperature over a day can start at 36 °C.", model:"Under the principle of proportional ink, shaded areas must be in proportion to the values they show. A bar shows its value by its length, so if the axis starts above zero, the lengths show only the part above the cut-off and differences look exaggerated. A line shows values by position and change by slope; no length or area claims to be the value. Since 0 °C means nothing for a human body, an axis from about 36 to 39 °C makes a fever visible. The axis start should still be labeled.", points:["States the principle of proportional ink", "Explains that a bar’s length is read as its value", "Explains that a line shows values by position and slope, not length", "Says zero is meaningless for body temperature, so zooming in is honest if labeled"]}
    ],
@@ -726,34 +726,34 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t3u4-l2-x3", after:1, type:"number", q:"On a log axis, the gridlines 10, 100, 1,000 and 10,000 are equally spaced, 2 cm apart. How far above 10 is 10,000?", answer:6, tol:0, unit:"cm", why:"From 10 to 10,000 is 10 × 10 × 10: three steps of ×10. Each step is 2 cm, so 3 × 2 = **6 cm**.", wrongs:[
-      {v:3, tol:0, why:"3 is the number of ×10 steps. Multiply by 2 cm per step."},
-      {v:4, tol:0, why:"That is two steps (10 to 1,000). 10,000 is one more step up."},
-      {v:2, tol:0, why:"2 cm is one step (10 to 100). Count the steps from 10 to 10,000: there are three."}
+    {id:"t3u4-l2-x3", after:1, type:"number", q:"On a log axis, the gridlines 10, 100, 1,000 and 10,000 are equally spaced, 2 cm apart. How far above 10 is 10,000?", answer:6, tol:0, unit:"cm", why:"From 10 to 10,000 is 10 × 10 × 10, so you take three steps of ×10. Each step is 2 cm, so 3 × 2 = **6 cm**.", wrongs:[
+      {v:3, tol:0, why:"3 is the number of ×10 steps. Each step is 2 cm, so multiply by 2."},
+      {v:4, tol:0, why:"4 cm is two steps, from 10 to 1,000. You need one more step to reach 10,000."},
+      {v:2, tol:0, why:"2 cm is only one step, from 10 to 100. There are three steps from 10 to 10,000."}
     ]},
     {id:"t3u4-l2-x7", after:3, type:"mcq", q:"Hana counts complaints per month at her community center: some months have 0. She wants a log scale because a few months had over 200. What should she know first?", options:[
-      {t:"Zero can’t be placed on a log scale", ok:true, why:"Those months would disappear or cause an error: zero is infinitely far down a log axis. She could keep a linear axis, or show the zero months separately and say so."},
-      {t:"Log scales only work for money", why:"They work for any positive quantity, especially when values range from tiny to huge."},
-      {t:"She must start the log axis at zero", why:"A log axis can’t include zero at all; it starts at a positive value such as 1."},
-      {t:"Nothing: apps convert zeros automatically", why:"Microsoft’s help says a log scale can’t be used for zero or negative values. Apps may drop such points or warn you."}
+      {t:"Zero can’t be placed on a log scale", ok:true, why:"The months with 0 would disappear or cause an error, because zero is infinitely far down a log axis. She could keep a linear axis, or show the zero months separately and say so."},
+      {t:"Log scales only work for money", why:"Log scales work for any positive quantity, especially when the values range from tiny to huge."},
+      {t:"She must start the log axis at zero", why:"A log axis can’t include zero at all. It starts at a positive value such as 1."},
+      {t:"Nothing: apps convert zeros automatically", why:"Microsoft’s help says that a log scale can’t be used for zero or negative values. Apps may drop such points or warn you."}
     ]},
     {id:"t3u4-l2-x5", after:4, type:"mcq", q:"Dmitri’s chart shows website visits on the left axis and sales in euros on the right. The two lines cross in March, and his slide says “Visits overtook sales in March”. What’s wrong?", options:[
-      {t:"The crossing point depends on the axis ranges he chose", ok:true, why:"With other ranges the lines would cross elsewhere or not at all. Visits and euros have different units, so “overtook” has no meaning. Index both to 100 or use two aligned charts."},
-      {t:"Nothing, as long as both of the axes start at zero", why:"Even with both axes from zero, the right axis’s maximum is a free choice that moves the line up or down."},
-      {t:"He should have used a pie chart", why:"A pie shows parts of a whole, not two series over time."},
-      {t:"Lines can only cross like this when a log scale is used", why:"Lines can cross on any scale. The problem is that this crossing comes from the axis settings."}
+      {t:"The crossing point depends on the axis ranges he chose", ok:true, why:"With other axis ranges, the lines would cross somewhere else or not at all. Visits and euros have different units, so “overtook” means nothing here. Dmitri could index both to 100 or use two aligned charts."},
+      {t:"Nothing, as long as both of the axes start at zero", why:"Even if both axes start at zero, Dmitri can still choose where the right axis ends, and that moves the line up or down."},
+      {t:"He should have used a pie chart", why:"A pie shows the parts of a whole. It can’t show two series over time."},
+      {t:"Lines can only cross like this when a log scale is used", why:"Lines can cross on any scale. The problem is that the axis settings decide where these two cross."}
     ]},
-    {id:"t3u4-l2-x4", after:5, type:"number", q:"Website visits went from 1,000 in week 1 to 2,400 in week 6. Indexed to 100 in week 1, what is the week 6 index?", answer:240, tol:0, unit:"", why:"Index = value ÷ starting value × 100 = 2,400 ÷ 1,000 × 100 = **240**, meaning 2.4 times the week 1 level (a 140% rise).", wrongs:[
-      {v:140, tol:0, why:"140 is the percentage increase. The index includes the starting 100: 100 + 140 = 240."},
+    {id:"t3u4-l2-x4", after:5, type:"number", q:"Website visits went from 1,000 in week 1 to 2,400 in week 6. Indexed to 100 in week 1, what is the week 6 index?", answer:240, tol:0, unit:"", why:"To get the index, divide by the starting value and multiply by 100: 2,400 ÷ 1,000 × 100 = **240**. That’s 2.4 times the week 1 level, a rise of 140%.", wrongs:[
+      {v:140, tol:0, why:"140 is the increase in percent. The index also includes the starting 100, so it’s 100 + 140 = 240."},
       {v:2.4, tol:0, why:"2.4 is the ratio. Multiply by 100 to put it on the index scale."},
-      {v:41.7, tol:0.1, why:"That divides the wrong way round (1,000 ÷ 2,400). Divide the later value by the starting value."}
+      {v:41.7, tol:0.1, why:"You divided the wrong way round (1,000 ÷ 2,400). Divide the later value by the starting value."}
     ]},
     {id:"t3u4-l2-x6", after:5, type:"match", q:"Match each chart problem with its fix.", pairs:[
-      ["Bars of on-time rates between 81% and 93% all look the same","A dot plot with a labeled axis from 80","Dots show position only, so the axis can start near the data."],
-      ["Populations from 500 to 9 million squash every small town flat","A log scale, labeled as such","Values that range from tiny to huge suit a log axis."],
-      ["Two series in different units on left and right axes","Index both to 100, or use two aligned charts","Removes the arbitrary alignment of two axes."],
-      ["Six panels each with their own automatic y-axis","Give all panels the same axis range","Shared axes make panels comparable."],
-      ["A share-price line with the area below shaded from 110","Remove the fill, or include zero","Shading claims the area is the value; without a zero baseline it isn’t."]
+      ["Bars of on-time rates between 81% and 93% all look the same","A dot plot with a labeled axis from 80","Dots only show position, so the axis can start near the data."],
+      ["Populations from 500 to 9 million squash every small town flat","A log scale, labeled as such","When values range from tiny to huge, a log axis lets readers see the small ones too."],
+      ["Two series in different units on left and right axes","Index both to 100, or use two aligned charts","With either fix, the picture no longer depends on how somebody lined up two different axes."],
+      ["Six panels each with their own automatic y-axis","Give all panels the same axis range","If all panels have the same axis, readers can compare them."],
+      ["A share-price line with the area below shaded from 110","Remove the fill, or include zero","With shading, the area seems to show the value. That’s false if the axis doesn’t start at zero."]
     ]}
    ],
    apply:{intro:"Switch a real chart to a log scale and index two series. The first task **needs a computer**. **Phone only?** Instead of the first task, use the log version of `linear.py` from Your turn 2. Change the list to numbers that double, or grow by the same percentage, and check that the bars grow by equal steps.", tasks:[
@@ -842,28 +842,28 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u4-l3-x9", after:1, type:"match", q:"Match each `hsl()` color with its description.", pairs:[
-      ["`hsl(0,0%,50%)`","A middle gray","Saturation 0% means no color, and lightness 50% is halfway between black and white."],
-      ["`hsl(240,80%,30%)`","A strong, dark blue","Hue 240 is blue, 80% is strong, and lightness 30% is dark."],
-      ["`hsl(120,60%,85%)`","A pale green","Hue 120 is green, and lightness 85% is close to white."],
-      ["`hsl(0,90%,50%)`","A strong red","Hue 0 is red, and 90% saturation is close to full color."]
+      ["`hsl(0,0%,50%)`","A middle gray","With a saturation of 0%, there’s no color, and a lightness of 50% is halfway between black and white."],
+      ["`hsl(240,80%,30%)`","A strong, dark blue","Hue 240 is blue. A saturation of 80% makes it strong, and a lightness of 30% makes it dark."],
+      ["`hsl(120,60%,85%)`","A pale green","Hue 120 is green, and a lightness of 85% is close to white."],
+      ["`hsl(0,90%,50%)`","A strong red","Hue 0 is red, and a saturation of 90% is close to full color."]
     ]},
     {id:"t3u4-l3-x1", after:2, type:"sort", q:"Which kind of palette fits each dataset?", buckets:["Qualitative","Sequential","Diverging"], items:[
-      {t:"Six bus companies’ punctuality on one chart", b:0, why:"Companies are unordered groups: distinct hues, none standing out."},
-      {t:"Average rent per square meter in each district", b:1, why:"One quantity from low to high, with no meaningful middle: light to dark."},
-      {t:"Change in rent since last year, from −8% to +15%", b:2, why:"Values run in two directions from a meaningful middle, 0%."},
-      {t:"Percentage voting yes in each area, where 50% decides the result", b:2, why:"50% is a meaningful middle (majority yes or no), so a diverging scale centered on 50% fits."},
-      {t:"Number of street trees per kilometer of road", b:1, why:"Fewer to more, no middle: sequential."},
-      {t:"Three bird species in a scatterplot", b:0, why:"Species are unordered categories."}
+      {t:"Six bus companies’ punctuality on one chart", b:0, why:"The companies are groups without an order. Give them distinct hues, and don’t let one stand out."},
+      {t:"Average rent per square meter in each district", b:1, why:"Rent goes from low to high and has no meaningful middle, so go from light to dark."},
+      {t:"Change in rent since last year, from −8% to +15%", b:2, why:"The values go in two directions from a meaningful middle, 0%."},
+      {t:"Percentage voting yes in each area, where 50% decides the result", b:2, why:"50% is a meaningful middle, because it decides between yes and no. A diverging scale centered on 50% fits."},
+      {t:"Number of street trees per kilometer of road", b:1, why:"The numbers only go from fewer to more, so use a sequential palette."},
+      {t:"Three bird species in a scatterplot", b:0, why:"Bird species are categories without an order."}
     ]},
     {id:"t3u4-l3-x10", after:3, type:"mcq", q:"Kenji’s line chart has 20 regions, each in its own color. His report is about two of them. What is the best fix?", options:[
-      {t:"Color the two regions he discusses, make the other 18 gray, and label the two lines directly", ok:true, why:"A highlight palette sends the eye to the story. Twenty colors are far beyond the three to five that color handles well."},
-      {t:"Use a rainbow scale so every region gets its own color", why:"A rainbow still asks readers to match 20 colors, and suggests an order that regions don’t have."},
-      {t:"Make all 20 colors brighter", why:"Brighter colors don’t make 20 groups easier to tell apart, and large bright areas tire the eye."},
-      {t:"Remove the legend", why:"Without colors that mean something, or labels, readers couldn’t tell any line apart."}
+      {t:"Color the two regions he discusses, make the other 18 gray, and label the two lines directly", ok:true, why:"A highlight palette leads the eye to the two regions in the report. Color only works well for about three to five groups, so 20 is far too many."},
+      {t:"Use a rainbow scale so every region gets its own color", why:"Readers would still have to match 20 colors, and a rainbow suggests an order that regions don’t have."},
+      {t:"Make all 20 colors brighter", why:"Brighter colors don’t make 20 groups easier to tell apart, and large bright areas tire the eyes."},
+      {t:"Remove the legend", why:"If there’s no legend and no labels, readers can’t tell which line is which."}
     ]},
-    {id:"t3u4-l3-x11", after:3, type:"number", q:"A sequential scale has five steps with lightness 90%, 75%, 60%, ?, 30%. For steady steps, what should the fourth lightness be?", answer:45, tol:0, unit:"%", why:"Each step goes down by 15 points: 90, 75, 60, **45**, 30. Steady steps in lightness make equal differences in value look equal.", wrongs:[
-      {v:40, tol:0, why:"That makes the last two steps 20 and 10 points. The steps should all be 15."},
-      {v:50, tol:0, why:"That makes the steps 10 and 20 points. Each step should be 15."},
+    {id:"t3u4-l3-x11", after:3, type:"number", q:"A sequential scale has five steps with lightness 90%, 75%, 60%, ?, 30%. For steady steps, what should the fourth lightness be?", answer:45, tol:0, unit:"%", why:"Each step goes down by 15 points: 90, 75, 60, **45**, 30. When the steps in lightness are steady, equal differences in value look equal.", wrongs:[
+      {v:40, tol:0, why:"With 40, the last two steps would be 20 and 10 points. Every step should be 15."},
+      {v:50, tol:0, why:"With 50, the last two steps would be 10 and 20 points. Every step should be 15."},
       {v:15, tol:0, why:"15 is the size of each step. The fourth lightness is 60 − 15 = 45."}
     ]}
    ],
@@ -962,44 +962,44 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t3u4-l3-x3", after:0, type:"number", q:"Use the figures of about 8% of men and 0.5% of women. Roughly how many people in a group of 1,000 men and 1,000 women would have some color-vision deficiency?", answer:85, tol:1, unit:"people", why:"Men: 8% of 1,000 = 80. Women: 0.5% of 1,000 = 5. Total **85** people, about 4% of the 2,000.", wrongs:[
-      {v:80, tol:0, why:"That’s only the men. Add 0.5% of the 1,000 women: 5 more."},
-      {v:170, tol:1, why:"That applies 8.5% to all 2,000 people. The two percentages apply to different groups of 1,000."},
-      {v:160, tol:0, why:"That applies the men’s 8% to everyone. Women’s rate is much lower, 0.5%."}
+    {id:"t3u4-l3-x3", after:0, type:"number", q:"Use the figures of about 8% of men and 0.5% of women. Roughly how many people in a group of 1,000 men and 1,000 women would have some color-vision deficiency?", answer:85, tol:1, unit:"people", why:"8% of 1,000 men is 80, and 0.5% of 1,000 women is 5. Together that’s **85** people, about 4% of the 2,000.", wrongs:[
+      {v:80, tol:0, why:"You counted only the men. Add 0.5% of the 1,000 women, which is 5 more people."},
+      {v:170, tol:1, why:"You used 8.5% for all 2,000 people. The two percentages belong to two different groups of 1,000."},
+      {v:160, tol:0, why:"You used the men’s 8% for everyone. The rate for women is much lower, 0.5%."}
     ]},
     {id:"t3u4-l3-x4", after:0, type:"mcq", q:"Tomás’s map of change in library visits uses red for falls, green for rises and white for no change. What’s the best improvement?", options:[
-      {t:"Use a color-blind-friendly diverging pair, such as orange to blue", ok:true, why:"Red and green are hard to tell apart for the most common color-vision deficiencies. Keep the light middle at 0% and test the map. A safer pair with balanced darkening keeps the diverging meaning."},
-      {t:"Use a rainbow scale so that every value gets its own distinct color", why:"Rainbow scales have uneven lightness and no clear middle, and they still contain red and green."},
-      {t:"Make the reds and greens brighter", why:"Brightness doesn’t solve red–green confusion; the hues still look alike to many readers."},
-      {t:"Switch to a sequential scale from light to dark green", why:"That loses the two directions. Falls and rises would look like low and high on one scale."}
+      {t:"Use a color-blind-friendly diverging pair, such as orange to blue", ok:true, why:"With the most common color-vision deficiencies, red and green are hard to tell apart. Orange and blue still show the two directions. Keep the light middle at 0%, let both sides darken evenly and test the map."},
+      {t:"Use a rainbow scale so that every value gets its own distinct color", why:"The lightness of a rainbow scale is uneven, and it has no clear middle. It also still contains red and green."},
+      {t:"Make the reds and greens brighter", why:"Brighter reds and greens don’t help, because the two hues still look alike to many readers."},
+      {t:"Switch to a sequential scale from light to dark green", why:"Readers would no longer see two directions. Falls and rises would look like low and high on one scale."}
     ]},
     {id:"t3u4-l3-x2", after:3, type:"mcq", q:"Amara uses the Okabe–Ito palette for a line chart on a white background. One series is drawn as a thin yellow `#F0E442` line. A colleague says it’s hard to see. Why, if the palette is color-blind safe?", options:[
-      {t:"Telling colors apart is a different test from contrast", ok:true, why:"Two separate tests: the yellow’s contrast with white is only about 1.3:1, far below the 3:1 that WCAG asks for graphics. Use a darker color for thin lines on white, or thicken the line and add a darker outline or a direct label."},
-      {t:"The Okabe–Ito palette isn’t really color-blind safe after all", why:"It was designed for exactly that and stays distinguishable for the common types. The problem is contrast with the background."},
-      {t:"Yellow lines are banned by WCAG", why:"No color is banned. WCAG sets contrast ratios, and this yellow on white doesn’t meet 3:1."},
-      {t:"Thin lines always pass contrast checks", why:"The opposite: thin lines look fainter than their color suggests, so they need more contrast, not less."}
+      {t:"Telling colors apart is a different test from contrast", ok:true, why:"These are two separate tests. This yellow has a contrast of only about 1.3:1 with white, and WCAG asks for 3:1 for graphics. Use a darker color for thin lines on white, or thicken the line and add a darker outline or a direct label."},
+      {t:"The Okabe–Ito palette isn’t really color-blind safe after all", why:"The palette was designed for color-blind readers, and it works for the common types. The problem is the contrast with the background."},
+      {t:"Yellow lines are banned by WCAG", why:"WCAG doesn’t ban any color. It sets contrast ratios, and this yellow on white doesn’t reach 3:1."},
+      {t:"Thin lines always pass contrast checks", why:"Thin lines look fainter than their color suggests, so they need more contrast, not less."}
     ]},
     {id:"t3u4-l3-x5", after:4, type:"spot", q:"Ana’s chart plan for a report. Tap each color choice that will cause problems.", ask:"will cause problems", parts:[
-      "Line chart of ", {t:"12 regions, each in its own color, with a legend", flag:true, why:"Far beyond the 3 to 5 groups color handles well. Highlight the regions that matter, gray the rest, and label directly."},
-      "; ", {t:"the legend in alphabetical order", flag:true, why:"Match the legend to the order of the lines, or better, label the lines directly."},
-      ". Bar chart of rainfall: ", {t:"every region in light gray except the two discussed", flag:false, why:"Good: a highlight palette that focuses attention."},
-      ". Map of average temperature: ", {t:"a rainbow scale", flag:true, why:"Uneven lightness creates false boundaries. Use a sequential scale whose lightness changes steadily, such as viridis."},
-      ". Notes: ", {t:"pale yellow text on white", flag:true, why:"Text needs at least 4.5:1 contrast; pale yellow on white is far below."},
-      "; ", {t:"dark gray text, `#595959` on white (7:1)", flag:false, why:"Well above the 4.5:1 text minimum."},
+      "Line chart of ", {t:"12 regions, each in its own color, with a legend", flag:true, why:"Color works well for 3 to 5 groups, and 12 is far more. Highlight the regions that matter, make the rest gray and label the lines directly."},
+      "; ", {t:"the legend in alphabetical order", flag:true, why:"Put the legend in the same order as the lines, or better, label the lines directly."},
+      ". Bar chart of rainfall: ", {t:"every region in light gray except the two discussed", flag:false, why:"Ana uses a highlight palette here, and it draws attention to the two regions she discusses."},
+      ". Map of average temperature: ", {t:"a rainbow scale", flag:true, why:"The uneven lightness of a rainbow creates false boundaries. Use a sequential scale whose lightness changes steadily, such as viridis."},
+      ". Notes: ", {t:"pale yellow text on white", flag:true, why:"Text needs a contrast of at least 4.5:1, and pale yellow on white is far below that."},
+      "; ", {t:"dark gray text, `#595959` on white (7:1)", flag:false, why:"A contrast of 7:1 is well above the 4.5:1 that text needs."},
       "."
     ]},
     {id:"t3u4-l3-x6", after:5, type:"match", q:"Match each color problem with the best fix.", pairs:[
-      ["Readers keep looking back and forth between lines and legend","Label each line at its end","Direct labels remove the matching task."],
-      ["The chart is unreadable when printed in black and white","Add marker shapes or line styles","Redundant coding carries the meaning without color."],
-      ["Light orange bars barely show on white","Use a darker shade of orange","Bars need 3:1 against the background; a darker shade provides it."],
-      ["Two neighboring pie slices look alike","Add contrasting borders and label each slice","W3C’s suggested fixes for neighboring slices: borders, or labels and values."],
-      ["A map of change since last year uses one color from light to dark","Use a diverging scale centered on 0%","Changes run in two directions from a meaningful middle."]
+      ["Readers keep looking back and forth between lines and legend","Label each line at its end","With labels on the lines, readers don’t need to match colors to a legend."],
+      ["The chart is unreadable when printed in black and white","Add marker shapes or line styles","With shapes or line styles, readers can tell the lines apart without any color. This is called redundant coding."],
+      ["Light orange bars barely show on white","Use a darker shade of orange","Bars need a contrast of 3:1 with the background, and a darker shade gets them there."],
+      ["Two neighboring pie slices look alike","Add contrasting borders and label each slice","W3C suggests this for neighboring slices: add borders, or show labels and values."],
+      ["A map of change since last year uses one color from light to dark","Use a diverging scale centered on 0%","The changes go in two directions from a meaningful middle."]
     ]},
     {id:"t3u4-l3-x7", after:5, type:"mcq", q:"Priya’s bar chart of 20 towns colors each bar by which of five regions it’s in. When she simulates the most common red–green deficiency, two of the five region colors look the same. What should she do?", options:[
-      {t:"Change one of the two colors (an Okabe–Ito pair often works), label the regions directly, and check again", ok:true, why:"Fix the clash and add a second clue, so the chart works even if a color pair is confused."},
-      {t:"Ignore it: this deficiency is too rare to matter", why:"Red–green types are the most common color-vision deficiencies, affecting several percent of readers."},
-      {t:"Make all 20 bars the same color", why:"That removes the clash but also removes the regions, which are what the colors were there to show."},
-      {t:"Add a note asking color-blind readers to use a simulator", why:"The designer should fix the chart; readers shouldn’t need special tools."}
+      {t:"Change one of the two colors (an Okabe–Ito pair often works), label the regions directly, and check again", ok:true, why:"Priya fixes the two colors and also adds a second clue. The chart then works even if a reader still mixes up two colors."},
+      {t:"Ignore it: this deficiency is too rare to matter", why:"Red–green types are the most common color-vision deficiencies, and they affect several percent of readers."},
+      {t:"Make all 20 bars the same color", why:"No colors would clash anymore, but readers couldn’t see the regions either, and the colors were there to show them."},
+      {t:"Add a note asking color-blind readers to use a simulator", why:"It’s the designer’s job to fix the chart. Readers shouldn’t need special tools."}
     ]},
     {id:"t3u4-l3-x8", after:5, type:"explain", q:"A line chart uses a red line and a green line for two regions, with a legend in the corner. Explain why it may fail some readers, and how you would fix it.", model:"The most common color-vision deficiencies make reds and greens hard to tell apart, so some readers can’t match each line to the legend. Color is also the only clue, and accessibility guidance says it mustn’t be. I’d label each line directly at its end. I’d add a second clue, such as different marker shapes or line styles. I’d switch to a color-blind-safe pair such as blue and orange, with enough contrast against the background. Then I’d check the chart in grayscale.", points:["Says red and green are hard to tell apart for the most common color-vision deficiencies", "Says color shouldn’t be the only way information is shown", "Suggests direct labels or redundant coding (shapes, line styles)", "Suggests a safer palette and testing in grayscale or a simulator"]}
    ],
@@ -1098,30 +1098,30 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t3u4-l4-x1", after:2, type:"number", q:"A bubble chart shows a town of 10,000 people as a circle of radius 20 mm. To draw a town of 30,000 honestly (area in proportion to population), by what factor should the radius grow? (Two decimal places.)", answer:1.73, tol:0.01, unit:"times", why:"The area must be 3 times bigger, and area grows with the radius times itself, so the radius grows by √3 ≈ **1.73** (to about 34.6 mm).", wrongs:[
-      {v:3, tol:0, why:"Tripling the radius makes the area 3 × 3 = 9 times bigger, so the town would look nine times the size."},
-      {v:9, tol:0, why:"9 is what the area would grow by if the radius tripled. The area should grow by 3."},
-      {v:1.5, tol:0.01, why:"1.5 is half of 3. The factor is the square root of 3, about 1.73."}
+    {id:"t3u4-l4-x1", after:2, type:"number", q:"A bubble chart shows a town of 10,000 people as a circle of radius 20 mm. To draw a town of 30,000 honestly (area in proportion to population), by what factor should the radius grow? (Two decimal places.)", answer:1.73, tol:0.01, unit:"times", why:"The area must be 3 times as big. Area grows with the radius times itself, so the radius grows by √3 ≈ **1.73** (to about 34.6 mm).", wrongs:[
+      {v:3, tol:0, why:"If you triple the radius, the area gets 3 × 3 = 9 times as big, so the town would look nine times the size."},
+      {v:9, tol:0, why:"The area would grow by 9 if the radius tripled. It should only grow by 3."},
+      {v:1.5, tol:0.01, why:"1.5 is half of 3. You need the square root of 3, which is about 1.73."}
     ], hint2:"The area must be 3 times bigger. Which number times itself gives 3?"},
     {id:"t3u4-l4-x2", after:4, type:"spot", q:"A social-media post shares this chart. Tap each feature that misleads.", ask:"misleads", parts:[
-      {t:"A post titled “Club members, 2020 to now”.", flag:false, why:"A neutral title that says what the chart covers. It makes no claim."},
-      " A line of ", {t:"total members since 2020 (a running total)", flag:true, why:"A running total can only rise. Monthly new members might be falling."},
-      ", drawn in ", {t:"3D, as a thick ribbon", flag:true, why:"Perspective distorts heights. Flat 2D is read more accurately."},
-      ", covering ", {t:"every month from 2020 to now", flag:false, why:"Showing the full period is good practice."},
-      ", with ", {t:"the source and date in a note below", flag:false, why:"Good practice."},
-      ", and ", {t:"no y-axis labels", flag:true, why:"Without axis labels, readers can’t tell what scale or units are shown."},
+      {t:"A post titled “Club members, 2020 to now”.", flag:false, why:"The title is neutral. It says what the chart covers and doesn’t claim anything."},
+      " A line of ", {t:"total members since 2020 (a running total)", flag:true, why:"A running total can only rise, even when fewer new members join each month."},
+      ", drawn in ", {t:"3D, as a thick ribbon", flag:true, why:"Perspective distorts the heights. People read a flat 2D chart more accurately."},
+      ", covering ", {t:"every month from 2020 to now", flag:false, why:"Showing the whole period is good practice."},
+      ", with ", {t:"the source and date in a note below", flag:false, why:"The source and date show readers where the data come from."},
+      ", and ", {t:"no y-axis labels", flag:true, why:"If the axis has no labels, readers can’t tell which scale or units it shows."},
       "."
     ]},
     {id:"t3u4-l4-x3", after:4, type:"mcq", q:"A map shades each region by the total number of bicycle thefts last year. The biggest city is darkest. What’s the most important change?", options:[
-      {t:"Shade by thefts per 1,000 residents (or per 1,000 bikes), and say so in the subtitle", ok:true, why:"Totals mostly show where people live. A rate makes regions of different sizes comparable."},
-      {t:"Use a rainbow scale so more detail shows", why:"Rainbow scales add false boundaries, and the totals would still mislead."},
-      {t:"Make the map 3D so big regions stand out", why:"3D distorts, and big regions already dominate. The fix is the measure, not the look."},
+      {t:"Shade by thefts per 1,000 residents (or per 1,000 bikes), and say so in the subtitle", ok:true, why:"Totals mostly show where people live. With a rate, readers can compare regions of different sizes."},
+      {t:"Use a rainbow scale so more detail shows", why:"A rainbow scale adds false boundaries, and the totals would still mislead readers."},
+      {t:"Make the map 3D so big regions stand out", why:"3D distorts the map, and the big regions already stand out too much. Change what the map measures, not how it looks."},
       {t:"Remove the legend to make the map cleaner", why:"Readers need the legend (or labels) to know what the shades mean."}
     ]},
-    {id:"t3u4-l4-x9", after:4, type:"number", q:"A running total of library sign-ups is 25, 45, 60, 70 over four weeks. How many people signed up in week 4?", answer:10, tol:0, unit:"people", why:"Each week’s amount is the gap between totals: 70 − 60 = **10**. The weeks were 25, 20, 15 and 10: sign-ups fell every week.", wrongs:[
-      {v:70, tol:0, why:"70 is the running total after four weeks. Subtract the total before it, 60."},
-      {v:17.5, tol:0.1, why:"That is the average per week (70 ÷ 4). The question asks for week 4 alone: 70 − 60."},
-      {v:15, tol:0, why:"15 is week 3 (60 − 45). Week 4 is 70 − 60."}
+    {id:"t3u4-l4-x9", after:4, type:"number", q:"A running total of library sign-ups is 25, 45, 60, 70 over four weeks. How many people signed up in week 4?", answer:10, tol:0, unit:"people", why:"To get one week’s amount, subtract the total before it: 70 − 60 = **10**. The weeks were 25, 20, 15 and 10, so sign-ups fell every week.", wrongs:[
+      {v:70, tol:0, why:"70 is the running total after four weeks. Subtract the total of the week before, 60."},
+      {v:17.5, tol:0.1, why:"17.5 is the average per week (70 ÷ 4). The question asks only about week 4: 70 − 60."},
+      {v:15, tol:0, why:"15 people signed up in week 3 (60 − 45). For week 4, work out 70 − 60."}
     ]}
    ],
    apply:{intro:"Put the field guide to work on a real chart.", tasks:[
@@ -1206,29 +1206,29 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u4-l4-x4", after:1, type:"number", q:"A sample of 36 people has an average of 50 minutes and a standard deviation of 12 minutes. Using the rule of thumb “95% confidence interval ≈ average ± 2 SE”, what is the lower end of the interval?", answer:46, tol:0.2, unit:"minutes", why:"SE = SD ÷ √n = 12 ÷ √36 = 12 ÷ 6 = 2. The interval is 50 ± 2 × 2 = 50 ± 4, so the lower end is **46**. (More exact methods give about 45.9 to 46.1.)", wrongs:[
-      {v:38, tol:0.2, why:"That subtracts one SD (12). The interval for an average uses the SE, which is SD ÷ √n."},
-      {v:48, tol:0.2, why:"That’s the average − 1 SE. A 95% interval reaches about 2 SE each way."},
-      {v:26, tol:0.2, why:"That’s the average − 2 SD, which describes individuals, not the precision of the average."}
+      {v:38, tol:0.2, why:"You subtracted one SD (12). The interval for an average uses the SE, which is SD ÷ √n."},
+      {v:48, tol:0.2, why:"48 is the average minus 1 SE. A 95% interval reaches about 2 SE in each direction."},
+      {v:26, tol:0.2, why:"26 is the average minus 2 SD. That describes individual people, not how precisely we know the average."}
     ], hint2:"First find the SE: 12 ÷ √36."},
     {id:"t3u4-l4-x8", after:1, type:"explain", q:"A study of 100 commuters finds an average journey of 40 minutes with a standard deviation of 10 minutes. One chart’s error bar runs from 30 to 50 minutes; another’s runs from 39 to 41. Explain how both can be honest, and what each caption must say.", model:"The first bar is the average ± 1 standard deviation. It describes individuals: most commuters’ journeys take roughly 30 to 50 minutes. The second is the average ± 1 standard error, SD ÷ √n = 10 ÷ √100 = 1 minute. It describes how precisely the average is known, not how journeys vary. Same data, different questions. Because bars that look alike can mean very different things, each caption must say what the bars show, such as “±1 SD” or “±1 SE”, or which confidence interval.", points:["Identifies the wide bar as ±1 standard deviation", "Identifies the narrow bar as ±1 standard error and calculates it (10 ÷ √100 = 1)", "Says SD describes individuals and SE the precision of the average", "Says the caption must state what the error bars show"]},
     {id:"t3u4-l4-x7", after:1, type:"mcq", q:"Oluwaseun’s bar chart of average test scores by class has error bars, but the caption says nothing about them. What should the caption add?", options:[
-      {t:"What the bars show, and how many students are in each class", ok:true, why:"Say whether they show SD, SE or a confidence interval, and which level. Wilke’s rule: always say what error bars show. The sample size helps readers judge SE-based bars."},
-      {t:"Nothing: all error bars mean the same thing, so no note is needed", why:"The same data can give bars of very different lengths depending on whether they show SD, SE or an interval."},
-      {t:"The minimum and maximum scores", why:"Error bars rarely show minimum and maximum; if they did, the caption would still need to say so."},
-      {t:"An apology for the uncertainty", why:"Uncertainty is normal. Explaining it is enough."}
+      {t:"What the bars show, and how many students are in each class", ok:true, why:"The caption should say if the bars show SD, SE or a confidence interval, and at which level. Wilke’s rule is to always say what error bars show. With SE-based bars, readers also need the sample size to judge them."},
+      {t:"Nothing: all error bars mean the same thing, so no note is needed", why:"For the same data, the bars can have very different lengths, depending on whether they show SD, SE or an interval."},
+      {t:"The minimum and maximum scores", why:"Error bars rarely show the minimum and maximum. If they did, the caption would still need to say so."},
+      {t:"An apology for the uncertainty", why:"Uncertainty is normal, so nobody needs to apologize for it. Explain what the bars show."}
     ]},
     {id:"t3u4-l4-x5", after:3, type:"mcq", q:"Kaito compares two independent groups. Their 95% confidence intervals overlap slightly. He writes “no difference between the groups”. What’s the best response?", options:[
-      {t:"Overlap doesn’t settle it; check the difference’s interval", ok:true, why:"Work out a range for the difference and see whether it includes 0. As Your turn 2 showed, intervals can overlap while the range for the difference excludes 0. Wilke advises against overlap rules."},
+      {t:"Overlap doesn’t settle it; check the difference’s interval", ok:true, why:"Kaito should work out a range for the difference and see if it includes 0. As Your turn 2 showed, two intervals can overlap while the range for the difference excludes 0. Wilke advises against overlap rules."},
       {t:"He’s right: overlapping intervals always mean no difference", why:"Not always. Two intervals can overlap even when the difference is clear."},
       {t:"He should switch to SD bars, which overlap less", why:"SD bars are longer, not shorter, and they answer a different question."},
-      {t:"He should remove the error bars so the difference is clearer", why:"Hiding uncertainty makes the chart less honest, not clearer."}
+      {t:"He should remove the error bars so the difference is clearer", why:"Without the error bars, readers can’t see the uncertainty, so the chart would be less honest."}
     ]},
     {id:"t3u4-l4-x6", after:3, type:"match", q:"Match each situation with the most suitable way to show uncertainty.", pairs:[
-      ["A scientific paper comparing six group averages","Error bars labeled “95% confidence intervals”","Experts read them quickly; the label says what they are."],
-      ["A public flyer saying how likely a side effect is","100 icons with the affected number shaded","Frequency framing makes a chance concrete."],
-      ["A trend line through 40 points","A shaded confidence band around the line","Shows the range of lines that fit, wider at the ends."],
-      ["A news story on a poll lead of 3 points, where the lead’s margin is ±6","The range in words: “from 3 behind to 9 ahead”","3 − 6 = −3 and 3 + 6 = 9. Plain words stop readers treating the lead as exact, and show the race is too close to call."],
-      ["A dashboard describing how much individual customers spend","Bars or a histogram of the spread of individuals","The question is about individuals, not the precision of an average."]
+      ["A scientific paper comparing six group averages","Error bars labeled “95% confidence intervals”","Experts can read error bars quickly, and the label tells them what the bars show."],
+      ["A public flyer saying how likely a side effect is","100 icons with the affected number shaded","It’s easier to imagine a chance when you see it as a number of people out of 100."],
+      ["A trend line through 40 points","A shaded confidence band around the line","The band shows which lines would fit the points. It’s wider at the ends."],
+      ["A news story on a poll lead of 3 points, where the lead’s margin is ±6","The range in words: “from 3 behind to 9 ahead”","3 − 6 = −3 and 3 + 6 = 9. Plain words stop readers from taking the lead as exact, and they show that the race is too close to call."],
+      ["A dashboard describing how much individual customers spend","Bars or a histogram of the spread of individuals","The dashboard is about individual customers, not about how precisely we know an average."]
     ]}
    ],
    apply:{intro:"Show uncertainty in a chart of your own. The first task **needs a computer**. **Phone only?** Instead of the first task, draw the three intervals as text with `intervals.py` from Your turn 1 (its **Try in Python Lab** button). Add a new first line, `print(\"  6.0       6.5       7.0       7.5       8.0\")`, with 7 spaces between the numbers. In the last line, keep its four spaces at the start and replace the rest with `print(g, \" \" * round((mean - margin - 6) * 20) + \"-\" * round(margin * 20) + \"o\" + \"-\" * round(margin * 20))`. Each hour is 20 characters wide, the `-` signs run from the low end to the high end of the interval, and `o` is the average. Expected: A’s `o` is under 7.0, B’s line starts at the left edge, and C’s line is furthest right. Write your caption saying what the lines show.", tasks:[
@@ -1319,30 +1319,30 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u4-l5-x1", after:0, type:"mcq", q:"Sione’s chart shows that, of five food banks, the one in Eastgate handed out the most parcels every month of 2025. Which main title is best?", options:[
-      {t:"Eastgate handed out the most parcels every month in 2025", ok:true, why:"A statement title: it says the point, and the chart supports it. The subtitle can then give “Parcels per month, five food banks, 2025”."},
-      {t:"Food bank parcels", why:"A label, not a point. Readers must work out the message themselves."},
-      {t:"This chart shows the parcels handed out by five food banks in 2025", why:"Wilke advises against starting with “This figure shows”: it describes the chart instead of saying what it shows."},
-      {t:"Eastgate’s food bank is the best run", why:"The chart shows parcels handed out, not how well a food bank is run. A statement title must be supported by the data."}
+      {t:"Eastgate handed out the most parcels every month in 2025", ok:true, why:"This is a statement title. It says the main point, and the chart supports it. The subtitle can then give “Parcels per month, five food banks, 2025”."},
+      {t:"Food bank parcels", why:"The title only names the topic, so readers must work out the message themselves."},
+      {t:"This chart shows the parcels handed out by five food banks in 2025", why:"Wilke advises against starting with “This figure shows”. The title describes the chart but doesn’t tell readers what they can learn from it."},
+      {t:"Eastgate’s food bank is the best run", why:"The chart shows how many parcels each food bank handed out, not how well it’s run. The data must support a statement title."}
     ]},
     {id:"t3u4-l5-x6", after:0, type:"mcq", q:"Hana’s chart shows that towns with more cycle lanes also have fewer car journeys per person. Her draft title is “Cycle lanes cut car use”. What’s the problem?", options:[
-      {t:"It claims cause, but the chart shows only that the two go together", ok:true, why:"A title like “Towns with more cycle lanes have fewer car journeys” is supported. A claim of cause needs more evidence, such as a before-and-after study."},
-      {t:"Titles should never contain any claim about what the data in the chart show", why:"Statement titles are recommended. The claim just has to be one the chart supports."},
-      {t:"The title is too short", why:"Short is good. The issue is that it claims cause."},
-      {t:"It should start with “This chart shows”", why:"Wilke advises against that opening."}
+      {t:"It claims cause, but the chart shows only that the two go together", ok:true, why:"The chart supports a title like “Towns with more cycle lanes have fewer car journeys”. To claim a cause, you need more evidence, such as a before-and-after study."},
+      {t:"Titles should never contain any claim about what the data in the chart show", why:"Statement titles are a good idea. The chart just has to support the claim."},
+      {t:"The title is too short", why:"Short titles are good. The problem is that this one claims a cause."},
+      {t:"It should start with “This chart shows”", why:"Wilke advises against starting a title this way."}
     ]},
     {id:"t3u4-l5-x2", after:2, type:"sort", q:"Where does each piece of text belong?", buckets:["Main title","Subtitle","Note under the chart"], items:[
-      {t:"Rents rose fastest in the northern districts", b:0, why:"States the point: that’s the main title."},
-      {t:"Median monthly rent, euros, by district, 2020–2025", b:1, why:"What, where, when and units: the subtitle."},
-      {t:"Source: city housing survey, published March 2026", b:2, why:"Source details go in a note below the chart."},
-      {t:"2021 excludes one district because of a survey error", b:2, why:"A method note: important, but not the headline."},
-      {t:"Weekend visitors, thousands, three parks, March–August", b:1, why:"Describes the data, units, place and period."},
-      {t:"Weekend visits to Riverside rose by about half between March and August", b:0, why:"A clear claim the data support: 5.2 to 7.9 thousand is a rise of about 52%."}
+      {t:"Rents rose fastest in the northern districts", b:0, why:"This sentence says the main point of the chart, so it’s the main title."},
+      {t:"Median monthly rent, euros, by district, 2020–2025", b:1, why:"The subtitle says what is measured, where, when and in which units."},
+      {t:"Source: city housing survey, published March 2026", b:2, why:"Details about the source go in a note below the chart."},
+      {t:"2021 excludes one district because of a survey error", b:2, why:"Readers need this information about the method, but it isn’t the main message, so put it in a note."},
+      {t:"Weekend visitors, thousands, three parks, March–August", b:1, why:"This line describes the data, with the units, the place and the period."},
+      {t:"Weekend visits to Riverside rose by about half between March and August", b:0, why:"This is a clear claim, and the data support it. From 5.2 to 7.9 thousand is a rise of about 52%."}
     ]},
     {id:"t3u4-l5-x9", after:2, type:"mcq", q:"A chart shows each district’s change in the share of homes with solar panels, from 12% to 18% in one district. How should the value axis be titled?", options:[
-      {t:"“Change in share of homes (percentage points)”", ok:true, why:"12% to 18% is a change of 6 percentage points (a 50% rise). The axis title must say which kind of change it shows."},
-      {t:"“Change (%)”", why:"Readers can’t tell whether 6 means 6 percentage points or a 6% rise. Say which."},
-      {t:"“Solar”", why:"That names the topic but gives no measure or units."},
-      {t:"No title: the numbers explain themselves", why:"With numbers, give the units. Here the units are the whole question."}
+      {t:"“Change in share of homes (percentage points)”", ok:true, why:"From 12% to 18% is a change of 6 percentage points (a 50% rise). The axis title must say which kind of change it shows."},
+      {t:"“Change (%)”", why:"Readers can’t tell if 6 means 6 percentage points or a rise of 6%, so the title should say it."},
+      {t:"“Solar”", why:"“Solar” names the topic, but it doesn’t say what is measured or in which units."},
+      {t:"No title: the numbers explain themselves", why:"Readers need units with the numbers, and here it’s especially easy to mix up two kinds of change."}
     ]},
     {id:"t3u4-l5-x8", after:2, type:"explain", q:"A chart of the share of buses running on time each month in 2025 is titled “Bus punctuality”. Punctuality rose after a new schedule in April. Explain why the title is weak and what a better title and subtitle would do.", model:"“Bus punctuality” only names the topic, so readers, especially busy ones, must work out the point for themselves. A statement title says what to see, for example “More buses ran on time after the April schedule change”, and it must be true of the chart. A subtitle then gives the details: what was measured, where, when and in what units, such as “Share of buses within 5 minutes of schedule, by month, 2025”. Both belong in the page text too, not only inside the image.", points:["Says the title names the topic but not the point", "Gives a statement title that says what readers should see", "Says the subtitle gives what, where, when and units", "Notes that the title must be supported by the chart (or should be in the text, not only the image)"]}
    ],
@@ -1456,31 +1456,31 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u4-l5-x3", after:0, type:"spot", q:"Lucía wrote this alt text for a bar chart of 2025 book loans at five branches. Tap each part that should be changed.", ask:"should be changed", parts:[
-      {t:"Image of a chart.", flag:true, why:"Screen readers already announce an image. Start with what kind of chart it is and what it shows."},
-      " ", {t:"Bar chart of book loans at five library branches in 2025.", flag:false, why:"Good: chart type, subject and period."},
-      " ", {t:"Central lent the most, 12,400, about twice as many as the next branch, Harbor (6,100).", flag:false, why:"Good: the main message with key numbers."},
-      " ", {t:"The bars are purple and the background is cream.", flag:true, why:"Colors don’t help a reader understand the data unless they carry meaning."},
-      " ", {t:"See the chart for the other numbers.", flag:true, why:"The reader can’t see the chart. Point to a data table instead: “Full figures are in the table below.”"}
+      {t:"Image of a chart.", flag:true, why:"Screen readers already say that it’s an image. Start with what kind of chart it is and what it shows."},
+      " ", {t:"Bar chart of book loans at five library branches in 2025.", flag:false, why:"This sentence gives the chart type, the subject and the period, so keep it."},
+      " ", {t:"Central lent the most, 12,400, about twice as many as the next branch, Harbor (6,100).", flag:false, why:"Here readers get the main message with the key numbers, so keep this sentence."},
+      " ", {t:"The bars are purple and the background is cream.", flag:true, why:"Colors don’t help readers understand the data unless the colors mean something."},
+      " ", {t:"See the chart for the other numbers.", flag:true, why:"The person who uses the alt text can’t see the chart. Point to a data table instead: “Full figures are in the table below.”"}
     ]},
     {id:"t3u4-l5-x7", after:2, type:"mcq", q:"Dmitri is putting a small table of exact values under his chart. Which layout follows Wilke’s table rules?", options:[
-      {t:"No vertical lines, numbers right-aligned, caption above", ok:true, why:"Numbers also share the same decimal places, and text is left-aligned. These are Wilke’s rules: fewer lines, aligned numbers, and table captions above (figure captions go below)."},
-      {t:"A grid of lines around every cell, with everything centered", why:"Lines between every cell add clutter, and centered numbers are hard to compare digit by digit."},
-      {t:"Numbers left-aligned so they line up with the text", why:"Right-aligned numbers with equal decimals let place values line up."},
-      {t:"Caption below the table, as for figures", why:"Tables are read top to bottom like text, so their captions go above."}
+      {t:"No vertical lines, numbers right-aligned, caption above", ok:true, why:"Wilke wants few lines and aligned numbers. The numbers should also have the same decimal places, and text goes on the left. Table captions go above, and figure captions go below."},
+      {t:"A grid of lines around every cell, with everything centered", why:"Lines around every cell make a table look crowded, and centered numbers are hard to compare digit by digit."},
+      {t:"Numbers left-aligned so they line up with the text", why:"If numbers are right-aligned and have the same number of decimals, tens stand under tens and ones under ones."},
+      {t:"Caption below the table, as for figures", why:"People read a table from top to bottom, like text, so its caption goes above."}
     ]},
     {id:"t3u4-l5-x5", after:3, type:"match", q:"Match each situation with the tool that fits best.", pairs:[
-      ["A staff survey with names and comments that must stay private","A spreadsheet on your own device","The data never leave your computer."],
-      ["A quick, clean chart for a public web page, with a color-blind check","Datawrapper (free plan)","Free charts are published with an attribution; it checks palettes for color-blind readers."],
-      ["An animated chart for a public presentation","Flourish (free plan)","Strong on interactive and animated templates; free projects are public when published."],
-      ["An unusual chart type, made without sending the data to a server","RAWGraphs","Runs in the browser and keeps the data on your device."],
-      ["Forty charts that must be rebuilt every month when new data arrive","Python or R code","Code rebuilds every chart the same way each time."]
+      ["A staff survey with names and comments that must stay private","A spreadsheet on your own device","With a spreadsheet on your own device, the data never leave your computer."],
+      ["A quick, clean chart for a public web page, with a color-blind check","Datawrapper (free plan)","Datawrapper can check your palette for color-blind readers. Charts from the free plan are published with an attribution."],
+      ["An animated chart for a public presentation","Flourish (free plan)","Flourish is good at interactive and animated charts. Free projects are public when you publish them."],
+      ["An unusual chart type, made without sending the data to a server","RAWGraphs","RAWGraphs runs in your browser, and the data stay on your device."],
+      ["Forty charts that must be rebuilt every month when new data arrive","Python or R code","Code can rebuild every chart in the same way each month."]
     ]},
     {id:"t3u4-l5-x4", after:4, type:"order", q:"Put these steps for making an accessible chart for a report in a sensible order.", items:[
-      {t:"Write the question and choose the chart type", why:"The chart has to answer the right question first."},
-      {t:"Make the chart, with axes and colors set honestly", why:"Baselines, scales and color come next."},
-      {t:"Add the statement title, subtitle, direct labels, annotations and source note", why:"Once the chart is right, the words say the point and guide the eye to it. Put the titles in the document text, where screen readers and search can use them."},
-      {t:"Check it at phone size, in grayscale and with a contrast checker, and fix what fails", why:"Test what readers will actually see while you can still change the chart."},
-      {t:"Once the chart is final, write the alt text and add the data table", why:"Written last, so they describe exactly what the finished chart shows and says."}
+      {t:"Write the question and choose the chart type", why:"Start here, because the chart has to answer the right question."},
+      {t:"Make the chart, with axes and colors set honestly", why:"Set the baselines, scales and colors before you add any text."},
+      {t:"Add the statement title, subtitle, direct labels, annotations and source note", why:"Once the chart is right, the words say the main point and guide the eye to it. Put the titles in the document text, where screen readers and search can use them."},
+      {t:"Check it at phone size, in grayscale and with a contrast checker, and fix what fails", why:"Test what readers will really see while you can still change the chart."},
+      {t:"Once the chart is final, write the alt text and add the data table", why:"Do this last, so the alt text and the table match the finished chart."}
     ]}
    ],
    apply:{intro:"Finish one chart for every reader. The second task is optional and easier on a computer.", tasks:[
@@ -1496,65 +1496,65 @@ ICA.addUnit({
   checkpoint:["t3u4-q02","t3u4-q05","t3u4-q04","t3u4-q08","t3u4-q10","t3u4-q13","t3u4-q19","t3u4-q22","t3u4-q27","t3u4-q30","t3u4-q35","t3u4-q38"],
   cpBank:[
    {id:"t3u4-cp01", lesson:"t3u4-l7", level:1, q:"Lena has 300 delivery times from a bike courier service. She wants to show whether most deliveries are quick with a long tail of slow ones. Which chart fits best?", options:[
-     {t:"A pie chart with one slice per delivery time", why:"A pie shows parts of one whole and fails with many slices. It can’t show how values spread along a scale."},
-     {t:"A histogram of the delivery times", ok:true, why:"A histogram answers “how are the values spread out?”: where most of the values are and how long the tail is. Try a few bin widths."},
-     {t:"A line chart joining the 300 times in the order recorded", why:"A line suggests change over an ordered axis. It wouldn’t show the shape of the spread."},
-     {t:"A bar chart with one bar per delivery", why:"300 bars show amounts per delivery, not the distribution. A histogram groups values into bins to show the shape."}]},
+     {t:"A pie chart with one slice per delivery time", why:"A pie shows the parts of one whole, and it doesn’t work with many slices. It can’t show how values spread along a scale."},
+     {t:"A histogram of the delivery times", ok:true, why:"A histogram shows how the values are spread out: where most of them are, and how long the tail is. Try a few bin widths."},
+     {t:"A line chart joining the 300 times in the order recorded", why:"A line suggests a change over an ordered axis. Lena couldn’t see the shape of the spread."},
+     {t:"A bar chart with one bar per delivery", why:"With 300 bars, Lena would see the time of each delivery but not the distribution. A histogram groups the values into bins to show the shape."}]},
    {id:"t3u4-cp02", lesson:"t3u4-l1", level:1, q:"A charity wants readers to compare, for each of four regions, the money raised in 2024 with the money raised in 2025. Which chart suits this best?", options:[
-     {t:"Stacked bars, one stack per region", why:"In a stack only the bottom segment is on the baseline, so the year on top is hard to compare. Stacks suit totals."},
-     {t:"One pie per region, split into 2024 and 2025", why:"Two years aren’t parts of one whole, and angles are judged less accurately than bar ends."},
-     {t:"Grouped bars: two bars side by side for each region", ok:true, why:"Side-by-side bars share one baseline, so the two years can be compared within each region by length."},
-     {t:"A line joining the four regions, one line per year", why:"Regions have no natural order, so a line between them invents a trend that isn’t there."}]},
+     {t:"Stacked bars, one stack per region", why:"In a stack, only the bottom segment is on the baseline, so the year on top is hard to compare. Stacks are better for totals."},
+     {t:"One pie per region, split into 2024 and 2025", why:"The two years aren’t parts of one whole, and people judge angles less accurately than the ends of bars."},
+     {t:"Grouped bars: two bars side by side for each region", ok:true, why:"Both bars start from the same baseline, so readers can compare the two years in each region by length."},
+     {t:"A line joining the four regions, one line per year", why:"Regions have no natural order, so a line between them would invent a trend."}]},
    {id:"t3u4-cp03", lesson:"t3u4-l2", level:2, q:"Six schools’ pass rates range from 84% to 91%. Bars from zero look almost identical. A colleague suggests starting the bar axis at 80%. What is the most honest option?", options:[
-     {t:"Start the bars at 80%: it shows the differences clearly", why:"Bar length would then show “distance above 80”, so a school at 88% would look twice as good as one at 84%."},
-     {t:"Keep bars from zero; small differences don’t matter", why:"Sometimes the differences are the story. A different chart can show them honestly."},
-     {t:"Use a 3D bar chart so the differences stand out", why:"3D distorts lengths and doesn’t fix the baseline problem. Flat charts are read more accurately."},
-     {t:"Use a sorted dot plot on an axis labeled from 80%", ok:true, why:"Dots show values by position only, so the axis can start near the data, as long as the start is clearly labeled."}]},
+     {t:"Start the bars at 80%: it shows the differences clearly", why:"The length of a bar would then show “distance above 80”, so a school at 88% would look twice as good as one at 84%."},
+     {t:"Keep bars from zero; small differences don’t matter", why:"Sometimes the small differences are the story, and another kind of chart can show them honestly."},
+     {t:"Use a 3D bar chart so the differences stand out", why:"3D distorts the lengths and doesn’t fix the problem with the baseline. People read flat charts more accurately."},
+     {t:"Use a sorted dot plot on an axis labeled from 80%", ok:true, why:"Dots only show position, so the axis can start near the data, as long as the start is clearly labeled."}]},
    {id:"t3u4-cp04", lesson:"t3u4-l9", level:2, q:"On a log axis, the gridlines 1, 10, 100 and 1,000 are equally spaced, 2 cm apart. How far above the point for 50 is the point for 5,000?", options:[
      {t:"2 cm", why:"One step is ×10. From 50 to 5,000 is ×100, which is two steps."},
-     {t:"4 cm", ok:true, why:"5,000 ÷ 50 = 100 = 10 × 10, so two steps of ×10: 2 × 2 cm = 4 cm. The same ratio is the same distance anywhere."},
-     {t:"6 cm", why:"Three steps would be ×1,000, which would take 50 to 50,000, not 5,000."},
-     {t:"It can’t be found, because 50 and 5,000 aren’t on gridlines", why:"On a log scale, distance depends only on the ratio. Any ×100 covers two gridline steps, wherever it starts."}]},
+     {t:"4 cm", ok:true, why:"5,000 ÷ 50 = 100 = 10 × 10, so you need two steps of ×10: 2 × 2 cm = 4 cm. The same ratio always covers the same distance."},
+     {t:"6 cm", why:"6 cm would be three steps, or ×1,000. That would take you from 50 to 50,000, not 5,000."},
+     {t:"It can’t be found, because 50 and 5,000 aren’t on gridlines", why:"On a log scale, the distance depends only on the ratio. Every ×100 covers two gridline steps, wherever it starts."}]},
    {id:"t3u4-cp05", lesson:"t3u4-l9", level:3, q:"Over a year, a club’s members rose from 250 to 300 and its donations from 8,000 to 12,000. A dual-axis chart shows the lines crossing in May. Which replacement is fairest, and what does it show?", options:[
-     {t:"Both indexed to 100 at the start: members end at 120, donations 150", ok:true, why:"300 ÷ 250 × 100 = 120 and 12,000 ÷ 8,000 × 100 = 150. On one honest axis, donations grew faster (50% against 20%)."},
-     {t:"Keep the dual axis: the May crossing shows donations overtook members", why:"Members and money can’t overtake each other. The crossing point is set by the two axis ranges the designer chose."},
-     {t:"Both indexed to 100: members end at 300, donations at 12,000", why:"Those are the raw values. An index divides by the starting value and multiplies by 100."},
-     {t:"Both on one axis from 0 to 12,000, unindexed", why:"Members (250 to 300) would be a flat line at the bottom. Different units need indexing or separate panels."}]},
+     {t:"Both indexed to 100 at the start: members end at 120, donations 150", ok:true, why:"300 ÷ 250 × 100 = 120 and 12,000 ÷ 8,000 × 100 = 150. On one shared axis, readers see that donations grew faster (50% against 20%)."},
+     {t:"Keep the dual axis: the May crossing shows donations overtook members", why:"Members and money can’t overtake each other. The lines cross in May only because of the two axis ranges that the designer chose."},
+     {t:"Both indexed to 100: members end at 300, donations at 12,000", why:"300 and 12,000 are the raw values. To get an index, divide by the starting value and multiply by 100."},
+     {t:"Both on one axis from 0 to 12,000, unindexed", why:"The members (250 to 300) would be a flat line at the bottom. For different units, you need indexing or separate panels."}]},
    {id:"t3u4-cp06", lesson:"t3u4-l4", level:2, q:"Tariq is mapping reported bike thefts by neighborhood. Neighborhoods differ a lot in population. What should he map, and with which kind of palette?", options:[
-     {t:"Total thefts, with a rainbow palette to show detail", why:"Totals mostly show where people live, and a rainbow’s uneven lightness creates false boundaries."},
-     {t:"Thefts per 1,000 residents, with a diverging palette centered on zero", why:"The rate is right, but a diverging scale needs a meaningful midpoint. Theft rates run from fewer to more, and none is below zero."},
-     {t:"Thefts per 1,000 residents, with a sequential palette", ok:true, why:"A rate makes neighborhoods comparable, and a light-to-dark scale shows fewer to more."},
-     {t:"Total thefts, with a qualitative palette of different hues", why:"Totals mislead on maps, and different hues suggest unordered groups, not amounts."}]},
+     {t:"Total thefts, with a rainbow palette to show detail", why:"Totals mostly show where people live, and the uneven lightness of a rainbow creates false boundaries."},
+     {t:"Thefts per 1,000 residents, with a diverging palette centered on zero", why:"The rate is right, but a diverging scale needs a meaningful middle. Theft rates only go from fewer to more, and none is below zero."},
+     {t:"Thefts per 1,000 residents, with a sequential palette", ok:true, why:"With a rate, readers can compare neighborhoods of different sizes. A scale from light to dark shows fewer to more."},
+     {t:"Total thefts, with a qualitative palette of different hues", why:"Totals are misleading on a map, and different hues suggest groups without an order, not amounts."}]},
    {id:"t3u4-cp07", lesson:"t3u4-l10", level:3, q:"On a near-black background, Okabe–Ito blue has a contrast of about 3.6:1. Pablo uses it for chart lines and for the small axis labels. Which statement is correct under WCAG 2.2?", options:[
-     {t:"Both pass, because Okabe–Ito is a color-blind-safe palette", why:"Color-blind safety and contrast are different tests. Contrast depends on the background, and text has a higher bar."},
-     {t:"The lines pass (3:1 needed), but the small labels fail (4.5:1 needed)", ok:true, why:"Graphical objects need at least 3:1; normal-size text needs 4.5:1. 3.6:1 is enough for lines only."},
-     {t:"Both fail, because everything on a chart needs 4.5:1", why:"The 4.5:1 level is for text. Lines, bars and slices need at least 3:1."},
-     {t:"The labels pass but the lines fail, because lines are thinner", why:"It’s the other way round: text needs the higher ratio (4.5:1), lines need 3:1."}]},
+     {t:"Both pass, because Okabe–Ito is a color-blind-safe palette", why:"Color-blind safety and contrast are two different tests. Contrast depends on the background, and text needs more of it."},
+     {t:"The lines pass (3:1 needed), but the small labels fail (4.5:1 needed)", ok:true, why:"Lines need at least 3:1, and text of normal size needs 4.5:1. A contrast of 3.6:1 is only enough for the lines."},
+     {t:"Both fail, because everything on a chart needs 4.5:1", why:"Only text needs 4.5:1. Lines, bars and slices need at least 3:1."},
+     {t:"The labels pass but the lines fail, because lines are thinner", why:"You have it the other way round. Text needs the higher ratio (4.5:1), and lines need 3:1."}]},
    {id:"t3u4-cp08", lesson:"t3u4-l12", level:2, q:"Raúl’s report includes a chart image whose title and key numbers appear only inside the picture. What change helps screen-reader users most?", options:[
-     {t:"Make the text inside the image bigger, bolder and higher in contrast", why:"Bigger text still can’t be read aloud, searched or resized. It needs to be real text outside the image."},
-     {t:"Put the title in page text, plus short alt text and a data table", ok:true, why:"Text in the page can be read aloud and searched. Alt text gives the message; a table gives the detail."},
-     {t:"Add more colors so the lines are easier to tell apart", why:"Color doesn’t help someone who can’t see the image. They need a text alternative."},
-     {t:"Write alt text that lists every single value in the chart", why:"Alt text should give the type, what it shows and the main message. Full detail belongs in a table."}]},
+     {t:"Make the text inside the image bigger, bolder and higher in contrast", why:"Screen readers still can’t read bigger text aloud, and nobody can search or resize it. Raúl needs real text outside the image."},
+     {t:"Put the title in page text, plus short alt text and a data table", ok:true, why:"Screen readers can read text in the page aloud, and people can search it. The alt text gives the message, and the table gives the details."},
+     {t:"Add more colors so the lines are easier to tell apart", why:"Color doesn’t help someone who can’t see the image. They need the information as text."},
+     {t:"Write alt text that lists every single value in the chart", why:"Alt text should give the chart type, what it shows and the main message. All the details belong in a table."}]},
    {id:"t3u4-cp09", lesson:"t3u4-l4", level:2, q:"An infographic shows a club with 4,000 members as a circle of radius 10 mm. What radius shows a club with 9,000 members honestly, and is this the best encoding?", options:[
-     {t:"22.5 mm; circles are as easy to compare as bars", why:"Multiplying the radius by 2.25 multiplies the area by about 5. And areas are judged less accurately than lengths."},
-     {t:"15 mm; circles are as easy to compare as bars", why:"15 mm is right, but areas are read less accurately than lengths, so bars or dots would be better."},
-     {t:"22.5 mm; though bars would be compared more accurately", why:"Bars would be better, but 22.5 mm scales the radius, not the area. The area would be about 5 times bigger, not 2.25."},
-     {t:"15 mm; though bars would be compared more accurately", ok:true, why:"Radius × √(9,000 ÷ 4,000) = 10 × 1.5 = 15 mm. Even honest areas are harder to compare than bar lengths."}]},
+     {t:"22.5 mm; circles are as easy to compare as bars", why:"If you multiply the radius by 2.25, the area gets about 5 times as big. People also judge areas less accurately than lengths."},
+     {t:"15 mm; circles are as easy to compare as bars", why:"15 mm is right, but people read areas less accurately than lengths, so bars or dots would be better."},
+     {t:"22.5 mm; though bars would be compared more accurately", why:"Bars would be better, but with 22.5 mm you scale the radius, not the area. The area would be about 5 times as big, not 2.25."},
+     {t:"15 mm; though bars would be compared more accurately", ok:true, why:"Radius × √(9,000 ÷ 4,000) = 10 × 1.5 = 15 mm. Even when the areas are right, they’re harder to compare than the lengths of bars."}]},
    {id:"t3u4-cp10", lesson:"t3u4-l11", level:3, q:"A study of 64 people reports a mean of 120 with a standard deviation of 16. Its chart shows an error bar from 104 to 136. What does that bar show?", options:[
-     {t:"The 95% confidence interval for the mean", why:"SE = 16 ÷ √64 = 2, so a 95% interval is about 120 ± 4: 116 to 124. The bar is far wider."},
-     {t:"Mean ± 1 standard error", why:"± 1 SE would be 118 to 122. The bar is 8 times as long as that (√64 = 8)."},
-     {t:"Mean ± 1 standard deviation, describing how individuals vary", ok:true, why:"120 ± 16 = 104 to 136. An SD bar describes the spread of people, not how precisely the mean is known."},
-     {t:"The lowest and highest values in the sample", why:"Error bars usually show an SD, SE or interval. Here 120 ± 16 matches the SD exactly; the caption should say so."}]},
+     {t:"The 95% confidence interval for the mean", why:"SE = 16 ÷ √64 = 2, so a 95% interval is about 120 ± 4, from 116 to 124. The bar in the chart is far wider."},
+     {t:"Mean ± 1 standard error", why:"± 1 SE would go from 118 to 122. The bar in the chart is 8 times as long as that (√64 = 8)."},
+     {t:"Mean ± 1 standard deviation, describing how individuals vary", ok:true, why:"120 ± 16 gives 104 to 136. An SD bar shows how much people differ, not how precisely we know the mean."},
+     {t:"The lowest and highest values in the sample", why:"Error bars usually show an SD, an SE or an interval. Here, 120 ± 16 matches the SD, and the caption should say so."}]},
    {id:"t3u4-cp11", lesson:"t3u4-l4", level:1, q:"A fundraiser’s chart shows a running total of donations: 120, 210, 270 and 300 over four months. Which title describes what happened?", options:[
-     {t:"Donations keep growing, rising every month", why:"The running total rises, but a total of positive amounts can only rise. Each month’s amount is the gap between totals: 120, 90, 60, 30."},
-     {t:"Donations held steady at about 75 a month", why:"75 is the average (300 ÷ 4), but the monthly amounts were 120, 90, 60 and 30: far from steady."},
-     {t:"Each month raised less: 120, 90, 60, then 30", ok:true, why:"Subtract each total from the next: 210 − 120 = 90, 270 − 210 = 60, 300 − 270 = 30. A cumulative line hides the slowdown."},
-     {t:"Monthly donations rose 150%, from 120 to 300", why:"300 is the four-month total, not a month’s donations. The months themselves fell from 120 to 30."}]},
+     {t:"Donations keep growing, rising every month", why:"The running total does rise, but a total of positive amounts can only rise. To get each month’s amount, subtract the total before it: 120, 90, 60, 30."},
+     {t:"Donations held steady at about 75 a month", why:"75 is the average (300 ÷ 4), but the monthly amounts were 120, 90, 60 and 30. They weren’t steady at all."},
+     {t:"Each month raised less: 120, 90, 60, then 30", ok:true, why:"Subtract each total from the next one: 210 − 120 = 90, 270 − 210 = 60, 300 − 270 = 30. You can’t easily see this slowdown in a cumulative line."},
+     {t:"Monthly donations rose 150%, from 120 to 300", why:"300 is the total of all four months, not one month’s donations. The monthly amounts fell from 120 to 30."}]},
    {id:"t3u4-cp12", lesson:"t3u4-l5", level:3, q:"A chart shows a poll: 48% back Plan A and 51% back Plan B. Each figure has a margin of error of about 3 points. Which main title is most honest?", options:[
-     {t:"Plan B has a clear lead over Plan A", why:"A 3-point gap with ±3 margins on each figure isn’t a clear lead. The title must be true of the chart, uncertainty included."},
-     {t:"Plan B wins majority support", why:"51% ± 3 could be below 50%. A statement title shouldn’t claim more than the data can bear."},
-     {t:"Figure 1: poll results for Plans A and B", why:"A label, not a point. Titles should say what to see; here the point is that the race is close."},
-     {t:"Plans A and B are too close to call", ok:true, why:"It states the point, and it fits the uncertainty: the 3-point gap is within the margins of error."}]},
+     {t:"Plan B has a clear lead over Plan A", why:"The gap is 3 points, and each figure has a margin of ±3, so the lead isn’t clear. The title must be true of the chart, with its uncertainty."},
+     {t:"Plan B wins majority support", why:"51% ± 3 could be below 50%. A statement title shouldn’t claim more than the data can support."},
+     {t:"Figure 1: poll results for Plans A and B", why:"This title only names the topic. A title should say what readers can see, and here the point is that the race is close."},
+     {t:"Plans A and B are too close to call", ok:true, why:"The title states the main point, and it fits the uncertainty, because the gap of 3 points is within the margins of error."}]},
   ],
   codex:[
    {id:"chart-types", title:"Choosing a chart type", aka:["chart directory","bar chart","dot plot","histogram","pie chart","stacked bars","scatterplot","line chart","small multiples","heatmap"], tags:["charts","data","visualization"],
@@ -1843,447 +1843,447 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 · What the eye reads best ---- */
    {id:"t3u4-q01", lesson:"t3u4-l1", level:1, q:"According to classic perception experiments, which comparison do people make most accurately?", options:[
-     {t:"Positions along a shared scale", ok:true, why:"Cleveland and McGill’s ranking put position on a common scale first, ahead of length, angle, area and shading."},
+     {t:"Positions along a shared scale", ok:true, why:"Cleveland and McGill put position on a common scale first in their ranking, ahead of length, angle, area and shading."},
      {t:"Areas of circles", why:"Areas came near the bottom of the ranking, below positions, lengths and angles."},
      {t:"Angles of pie slices", why:"Angles came after positions on a shared scale, in the same group as lengths."},
      {t:"Shades of one color", why:"Shading and color strength came last in the ranking."}
    ]},
    {id:"t3u4-q02", lesson:"t3u4-l1", level:2, q:"A bar chart shows donations to 10 charities. Which order makes it easiest to read?", options:[
-     {t:"Sorted from largest to smallest donation", ok:true, why:"Charities have no natural order, so sorting by value shows the ranking at a glance (Wilke’s advice for unordered categories)."},
-     {t:"Alphabetical by charity name", why:"Alphabetical order makes a jagged skyline that hides the ranking."},
-     {t:"In the order the data were typed in", why:"Entry order is arbitrary and tells the reader nothing."},
-     {t:"In random order, so that no charity seems to be favored", why:"Sorting by value isn’t favoritism. It is what makes comparison easy."}
+     {t:"Sorted from largest to smallest donation", ok:true, why:"Charities have no natural order. If you sort them by value, readers see the ranking at a glance. Wilke gives this advice for unordered categories."},
+     {t:"Alphabetical by charity name", why:"In alphabetical order, long and short bars are mixed, and that hides the ranking."},
+     {t:"In the order the data were typed in", why:"Somebody happened to type the data in this order, so it tells readers nothing."},
+     {t:"In random order, so that no charity seems to be favored", why:"Sorting by value doesn’t favor any charity. It makes the donations easy to compare."}
    ]},
    {id:"t3u4-q03", lesson:"t3u4-l1", level:2, q:"Months of rainfall are shown as bars. Should the bars be sorted from wettest to driest?", options:[
-     {t:"No: months have a natural order, so keep it", ok:true, why:"Keep them January to December. Ordered categories keep their order; sorting by value would scramble the seasonal pattern."},
-     {t:"Yes: bars should always be sorted by value", why:"Only unordered categories should be sorted by value."},
-     {t:"Yes, and show the same data as a pie chart as well", why:"Months of rainfall aren’t parts of a meaningful whole, and sorting is still wrong."},
-     {t:"No: put them in alphabetical order", why:"Alphabetical order breaks the calendar order that matters."}
+     {t:"No: months have a natural order, so keep it", ok:true, why:"Keep the months from January to December. If you sorted them by value, readers couldn’t see the pattern of the seasons."},
+     {t:"Yes: bars should always be sorted by value", why:"Only sort by value when the categories have no order of their own."},
+     {t:"Yes, and show the same data as a pie chart as well", why:"The rainfall of the months doesn’t add up to a meaningful whole, so a pie doesn’t fit. It would still be wrong to sort the bars."},
+     {t:"No: put them in alphabetical order", why:"Alphabetical order would break the order of the calendar, and readers need that order."}
    ]},
    {id:"t3u4-q41", lesson:"t3u4-l1", level:2, q:"Mei prints a text bar chart in Python with `print(name, \"#\" * n)`. Her names have different lengths, and a shorter bar seems to end further right than a longer one. What is the fix?", options:[
-     {t:"Pad every name to the same width, for example with `name.ljust(10)`, so all bars start in one column", ok:true, why:"Then every bar starts from a shared baseline, and the ends can be compared on one scale."},
-     {t:"Print the bars in alphabetical order", why:"Order doesn’t change where each bar starts. The bars need a shared starting column."},
-     {t:"Use a different sign, such as `*` instead of `#`", why:"The sign doesn’t matter. The bars start in different columns because the names have different lengths."},
-     {t:"Make every bar twice as long", why:"Longer bars would still start in different places, so the ends would still mislead."}
+     {t:"Pad every name to the same width, for example with `name.ljust(10)`, so all bars start in one column", ok:true, why:"With padding, every bar starts in the same column, so the bars share a baseline and readers can compare where they end."},
+     {t:"Print the bars in alphabetical order", why:"The order doesn’t change where each bar starts. All the bars need to start in the same column."},
+     {t:"Use a different sign, such as `*` instead of `#`", why:"It doesn’t matter which sign Mei uses. The bars start in different columns because the names have different lengths."},
+     {t:"Make every bar twice as long", why:"Longer bars would still start in different places, so readers still couldn’t compare where they end."}
    ]},
    {id:"t3u4-q42", lesson:"t3u4-l1", level:1, q:"A table of club members has a column of postal codes, such as 10115 and 20095. What kind of data is it?", options:[
-     {t:"Categorical: the codes are labels, not amounts", ok:true, why:"Adding or averaging two postal codes means nothing. They name places, so treat them as categories."},
-     {t:"Quantitative, because they are numbers", why:"Being written in digits isn’t enough. Quantitative data are amounts you can do arithmetic with."},
-     {t:"Ordered, because 10115 comes before 20095 in every list", why:"The codes can be sorted, but a bigger code isn’t “more” of anything."},
-     {t:"It isn’t data, because it has no unit", why:"Labels are data too. They are categorical data."}
+     {t:"Categorical: the codes are labels, not amounts", ok:true, why:"It means nothing to add two postal codes or take their average. They’re names for places, so treat them as categories."},
+     {t:"Quantitative, because they are numbers", why:"It isn’t enough that something is written in digits. Quantitative data are amounts, and you can do arithmetic with them."},
+     {t:"Ordered, because 10115 comes before 20095 in every list", why:"You can sort the codes, but a bigger code doesn’t mean “more” of anything."},
+     {t:"It isn’t data, because it has no unit", why:"Labels are data too, and we call them categorical data."}
    ]},
    {id:"t3u4-q43", lesson:"t3u4-l1", level:3, q:"A store wants one chart that shows, for each of five months, its total sales and how much came from online and from in-store. Readers care most about the totals. Which design fits best?", options:[
-     {t:"Stacked bars: one bar per month, with online and in-store stacked", ok:true, why:"When the totals matter most, stacked bars work: every total is read from the baseline. The top part is harder to compare, which is acceptable here."},
-     {t:"A pie chart for each month", why:"Five pies are hard to compare with each other, and pies don’t show totals well."},
-     {t:"Grouped bars only, with no totals", why:"Grouped bars compare the parts, but readers would have to add them up in their heads to see the totals."},
-     {t:"A line chart that joins the online and in-store values month by month", why:"Online and in-store are two categories, not points in time, so a line between them invents a trend."}
+     {t:"Stacked bars: one bar per month, with online and in-store stacked", ok:true, why:"Readers care most about the totals, and they can read every total from the baseline. The top part is harder to compare, but that’s acceptable here."},
+     {t:"A pie chart for each month", why:"It’s hard to compare five pies with each other, and pies don’t show totals well."},
+     {t:"Grouped bars only, with no totals", why:"In grouped bars, readers can compare the parts, but they’d have to add them up in their heads to get the totals."},
+     {t:"A line chart that joins the online and in-store values month by month", why:"Online and in-store are two categories, not points in time, so a line between them would invent a trend."}
    ]},
    /* ---- Lesson 2 · Parts of a whole ---- */
    {id:"t3u4-q05", lesson:"t3u4-l6", level:3, q:"Ana’s team survey asked “Which of these tools do you use? (check all that apply)”. The answers add up to 230%. A colleague suggests a pie chart. What should Ana say?", options:[
-     {t:"A pie needs parts of one whole; these overlap, so use bars", ok:true, why:"Use bars of the percentage choosing each tool. Each person could pick several tools, so the percentages aren’t slices of anything."},
-     {t:"Fine, as long as there are five tools or fewer", why:"The number of slices isn’t the problem; the data aren’t parts of a whole."},
-     {t:"Rescale the percentages so they add up to 100%, then use the pie", why:"That would change the meaning: each figure is the share of people using a tool, not a share of all checks."},
-     {t:"Use a 3D pie so the slices fit", why:"3D distorts, and the data still aren’t parts of one whole."}
+     {t:"A pie needs parts of one whole; these overlap, so use bars", ok:true, why:"Each person could choose several tools, so the percentages aren’t slices of one whole. Use bars that show the percentage for each tool."},
+     {t:"Fine, as long as there are five tools or fewer", why:"It doesn’t matter how many slices there are. The data aren’t parts of one whole."},
+     {t:"Rescale the percentages so they add up to 100%, then use the pie", why:"This would change the meaning. Each figure is the share of people who use a tool, not a share of all checks."},
+     {t:"Use a 3D pie so the slices fit", why:"3D distorts the slices, and the data still aren’t parts of one whole."}
    ]},
    {id:"t3u4-q06", lesson:"t3u4-l6", level:2, q:"In which situation does Wilke argue that a pie chart is the best choice?", options:[
-     {t:"Showing that two smaller parties together hold over half the seats", ok:true, why:"Pies make simple fractions such as “more than half” visible at a glance."},
-     {t:"Comparing the market shares of 15 companies", why:"Too many slices; side-by-side bars work better for many parts."},
-     {t:"Showing how each party’s share of seats changed every year for 20 years", why:"Many sets of proportions or a time series suit stacked bars."},
-     {t:"Comparing five nearly equal shares precisely", why:"Near-equal angles are hard to rank; bars are clearer."}
+     {t:"Showing that two smaller parties together hold over half the seats", ok:true, why:"In a pie, readers can see simple fractions such as “more than half” at a glance."},
+     {t:"Comparing the market shares of 15 companies", why:"15 slices are too many for a pie. Side-by-side bars work better when there are many parts."},
+     {t:"Showing how each party’s share of seats changed every year for 20 years", why:"Stacked bars work better for many sets of shares or for changes over time."},
+     {t:"Comparing five nearly equal shares precisely", why:"When angles are nearly equal, they’re hard to rank. Bars show the difference more clearly."}
    ]},
    {id:"t3u4-q44", lesson:"t3u4-l6", level:2, q:"A household spends 1,200 a month: 600 on rent, 300 on food, 200 on travel and 100 on other things. What angle should the food slice of a pie have?", options:[
-     {t:"90°", ok:true, why:"Share: 300 ÷ 1,200 = 0.25. Angle: 0.25 × 360° = 90°."},
+     {t:"90°", ok:true, why:"The share is 300 ÷ 1,200 = 0.25, so the angle is 0.25 × 360° = 90°."},
      {t:"25°", why:"25 is the share as a percentage. Multiply the share by 360, not by 100."},
-     {t:"300°", why:"That uses the amount itself as the angle. Divide by the whole (1,200) first."},
-     {t:"120°", why:"That would be a third of the circle. Food is a quarter of the spending."}
+     {t:"300°", why:"You used the amount itself as the angle. Divide it by the whole (1,200) first."},
+     {t:"120°", why:"120° would be a third of the circle, but food is a quarter of the spending."}
    ]},
    {id:"t3u4-q45", lesson:"t3u4-l6", level:1, q:"What must be true of the data before a pie chart makes sense?", options:[
-     {t:"The parts must add up to one whole", ok:true, why:"A pie is one whole split into slices. Percentages that overlap or don’t sum to 100% aren’t slices of anything."},
-     {t:"There must be at least ten parts", why:"The opposite: pies work best with a few parts. With many, use bars."},
-     {t:"The values must be close in size", why:"Near-equal slices are hard to compare by angle. That is a reason to use bars."},
-     {t:"The data must be changes over time", why:"Change over time suits a line chart, or stacked bars for many wholes."}
+     {t:"The parts must add up to one whole", ok:true, why:"A pie is one whole, cut into slices. If percentages overlap or don’t add up to 100%, they can’t be slices."},
+     {t:"There must be at least ten parts", why:"Pies work best with only a few parts. If you have many, use bars."},
+     {t:"The values must be close in size", why:"Slices of nearly the same size are hard to compare by angle, so use bars when the values are close."},
+     {t:"The data must be changes over time", why:"For changes over time, use a line chart, or stacked bars if there are many wholes."}
    ]},
    {id:"t3u4-q46", lesson:"t3u4-l6", level:2, q:"In Python, `votes = {\"Yes\": 30, \"No\": 10, \"Unsure\": 20}` and `total = sum(votes.values())`. What is `votes[\"Unsure\"] / total * 360`?", options:[
-     {t:"120.0", ok:true, why:"The total is 30 + 10 + 20 = 60. Unsure is 20 ÷ 60 = one third, and a third of 360° is 120°. Python shows the result of `/` with a decimal point."},
-     {t:"20", why:"That is the number of Unsure votes, not its angle."},
-     {t:"33.3", why:"That is the share as a percentage. The code multiplies by 360, not 100."},
-     {t:"An error, because a dictionary can’t be divided", why:"The code divides one number from the dictionary, `votes[\"Unsure\"]`, by the total. That works."}
+     {t:"120.0", ok:true, why:"The total is 30 + 10 + 20 = 60. Unsure is 20 ÷ 60, or one third, and a third of 360° is 120°. Python shows the result of `/` with a decimal point."},
+     {t:"20", why:"20 is the number of Unsure votes, not the angle."},
+     {t:"33.3", why:"33.3 is the share as a percentage. The code multiplies by 360, not by 100."},
+     {t:"An error, because a dictionary can’t be divided", why:"The code divides `votes[\"Unsure\"]` by the total. That’s one number from the dictionary, so it works."}
    ]},
    {id:"t3u4-q47", lesson:"t3u4-l6", level:3, q:"A report shows its budget split into nine parts as a 3D pie. Two of the parts are 12% and 11%. What is the best redesign?", options:[
-     {t:"Flat bars sorted by share, with each value written on its bar", ok:true, why:"Nine parts are too many for a pie, close values are hard to compare by angle, and 3D distorts the slices. Sorted bars fix all three."},
-     {t:"Keep the pie but make it flat", why:"Flat is better than 3D, but nine slices with close values are still hard to compare."},
-     {t:"A 3D bar chart, so it looks like the old one", why:"3D distorts bars too. Keep charts flat."},
-     {t:"Two pies, one for the five biggest parts and one for the rest", why:"Two wholes that aren’t real wholes would confuse readers more."}
+     {t:"Flat bars sorted by share, with each value written on its bar", ok:true, why:"Nine parts are too many for a pie, close values are hard to compare by angle, and 3D distorts the slices. Sorted bars solve all three problems."},
+     {t:"Keep the pie but make it flat", why:"A flat pie is better than a 3D one, but nine slices with close values are still hard to compare."},
+     {t:"A 3D bar chart, so it looks like the old one", why:"3D distorts bars too, so keep the chart flat."},
+     {t:"Two pies, one for the five biggest parts and one for the rest", why:"The budget is one whole. If you split it into two pies, readers would be even more confused."}
    ]},
    /* ---- Lesson 3 · Histograms ---- */
    {id:"t3u4-q04", lesson:"t3u4-l7", level:1, q:"What is the main risk of using only your app’s default bin width for a histogram?", options:[
-     {t:"It may hide or invent features, such as merging two groups into one hump", ok:true, why:"Wilke: always explore several bin widths. Too wide hides features; too narrow makes noise look like features."},
-     {t:"Histograms can’t be made with default settings", why:"They can; the defaults just aren’t guaranteed to suit your data."},
-     {t:"The bars won’t start at zero", why:"Histogram bars count values from zero whatever the bin width."},
-     {t:"There is no risk: the default width is always calculated from the data itself", why:"Default rules are general. They don’t know which features matter in your data."}
+     {t:"It may hide or invent features, such as merging two groups into one hump", ok:true, why:"If bins are too wide, they hide features. If they’re too narrow, random noise looks like a feature. Wilke says you should always explore several bin widths."},
+     {t:"Histograms can’t be made with default settings", why:"You can make histograms with the default settings, but the defaults may not suit your data."},
+     {t:"The bars won’t start at zero", why:"The bars of a histogram show counts, and they start at zero with any bin width."},
+     {t:"There is no risk: the default width is always calculated from the data itself", why:"The default comes from a general rule, and that rule doesn’t know which features matter in your data."}
    ]},
    {id:"t3u4-q48", lesson:"t3u4-l7", level:1, q:"In a histogram, what is a bin?", options:[
-     {t:"One range of values, such as 10 to under 20, whose count becomes one bar", ok:true, why:"The number line is split into equal ranges, and each bar shows how many values fall into its range."},
-     {t:"One single value from the data", why:"A bar chart might show single values. A histogram groups values into ranges."},
-     {t:"The space between two bars", why:"Histogram bars touch. A bin is the range a bar covers."},
-     {t:"A category, such as a town name", why:"Categories belong in bar charts. Bins are ranges of a quantitative variable."}
+     {t:"One range of values, such as 10 to under 20, whose count becomes one bar", ok:true, why:"A histogram splits the number line into equal ranges. Each bar shows how many values fall into its range."},
+     {t:"One single value from the data", why:"A bar chart may show single values, but a histogram groups values into ranges."},
+     {t:"The space between two bars", why:"The bars of a histogram touch each other. A bin is the range that a bar covers."},
+     {t:"A category, such as a town name", why:"Categories belong in bar charts. A bin is a range of a quantitative variable."}
    ]},
    {id:"t3u4-q49", lesson:"t3u4-l7", level:2, q:"Bins are 5 wide and each includes its start but not its end. The data are 15, 17, 19, 20 and 24. How many values are in the bin that starts at 15?", options:[
-     {t:"3", ok:true, why:"15, 17 and 19 are at least 15 and under 20. 20 starts the next bin."},
-     {t:"4", why:"That counts 20. A value exactly on the boundary goes in the bin that starts there."},
-     {t:"2", why:"That leaves out 15. Each bin includes its own start."},
-     {t:"5", why:"24 and 20 are 20 or more, so they belong to the bin that starts at 20."}
+     {t:"3", ok:true, why:"15, 17 and 19 are at least 15 and under 20, so they count. 20 starts the next bin."},
+     {t:"4", why:"You counted 20 too. A value on the boundary goes in the bin that starts there."},
+     {t:"2", why:"You left out 15. Each bin includes its own start."},
+     {t:"5", why:"You counted all the values. 20 and 24 belong to the bin that starts at 20."}
    ]},
    {id:"t3u4-q50", lesson:"t3u4-l7", level:2, q:"What does `range(0, 30, 10)` give in Python?", options:[
-     {t:"0, 10, 20", ok:true, why:"It starts at 0, steps by 10, and stops before 30."},
-     {t:"0, 10, 20, 30", why:"`range()` stops before its end value, so 30 is not included."},
-     {t:"10, 20, 30", why:"It starts at the first number, 0."},
-     {t:"0 to 30 in steps of 1", why:"The third number, 10, is the step."}
+     {t:"0, 10, 20", ok:true, why:"`range()` starts at 0, goes up in steps of 10 and stops before 30."},
+     {t:"0, 10, 20, 30", why:"`range()` stops before its end value, so 30 isn’t included."},
+     {t:"10, 20, 30", why:"The first number says where `range()` starts, and here that’s 0."},
+     {t:"0 to 30 in steps of 1", why:"The third number is the step, and here it’s 10."}
    ]},
    {id:"t3u4-q51", lesson:"t3u4-l7", level:3, q:"Priya’s histogram of 500 delivery times uses 1-minute bins. It looks like a comb: tall and short bars side by side, with no clear shape. What should she try?", options:[
-     {t:"Wider bins, such as 5 or 10 minutes, and compare the shapes", ok:true, why:"Bins that are too narrow turn random ups and downs into spikes. Wider bins show the main shape. Try a few and report the one she uses."},
-     {t:"Even narrower bins, such as half a minute", why:"Narrower bins would make the comb worse."},
-     {t:"Sort the bars from tallest to shortest", why:"Histogram bars must stay in number order."},
+     {t:"Wider bins, such as 5 or 10 minutes, and compare the shapes", ok:true, why:"If bins are too narrow, random ups and downs turn into spikes. Wider bins show the main shape. Priya should try a few and report the one she uses."},
+     {t:"Even narrower bins, such as half a minute", why:"With narrower bins, the comb would look even worse."},
+     {t:"Sort the bars from tallest to shortest", why:"The bars of a histogram must stay in the order of the numbers."},
      {t:"A pie chart of the 500 times", why:"A pie can’t show how values are spread along a number line."}
    ]},
    {id:"t3u4-q52", lesson:"t3u4-l7", level:3, q:"A histogram of library visit lengths shows two clear peaks, one at about 10 minutes and one at about 60. What is the best next step?", options:[
-     {t:"Look for a reason in the data, such as two kinds of visitor", ok:true, why:"Two peaks suggest two groups, for example people returning books and people studying. The chart shows the groups; finding out why takes more questions."},
-     {t:"Report that the typical visit is 35 minutes, halfway between", why:"Few visits may last about 35 minutes. An average between two groups can describe almost nobody."},
-     {t:"Use wider bins until the two peaks merge", why:"Hiding a real feature makes the chart less honest. Try widths to check the peaks are real, not to remove them."},
-     {t:"Delete the visits around 60 minutes as outliers", why:"A whole group isn’t an outlier. Removing it would change the data."}
+     {t:"Look for a reason in the data, such as two kinds of visitor", ok:true, why:"Two peaks suggest two groups, for example people who return books and people who study. The chart only shows the groups, so you need more questions to find out why."},
+     {t:"Report that the typical visit is 35 minutes, halfway between", why:"Maybe very few visits last about 35 minutes. If there are two groups, the average between them can describe almost nobody."},
+     {t:"Use wider bins until the two peaks merge", why:"If you hide a real feature, the chart is less honest. Try several widths to check that the peaks are real, not to remove them."},
+     {t:"Delete the visits around 60 minutes as outliers", why:"A whole group of visits isn’t an outlier. If you deleted it, you’d change the data."}
    ]},
    /* ---- Lesson 4 · Lines, scatterplots and small multiples ---- */
    {id:"t3u4-q07", lesson:"t3u4-l8", level:3, q:"Kenji draws a line chart with towns along the bottom in alphabetical order and average rent up the side. Why is the line misleading?", options:[
-     {t:"Joining points suggests an order, but towns have none", ok:true, why:"The line invents a trend. Lines suit ordered values such as time. For towns, use sorted bars or dots."},
-     {t:"Rent should be shown with a pie chart", why:"Rents aren’t parts of a whole."},
-     {t:"The y-axis must start at zero for every line chart like this", why:"The problem here is joining unordered categories, whatever the axis does."},
-     {t:"Lines can only show one town", why:"Lines can show many series; the problem is what the bottom axis represents."}
+     {t:"Joining points suggests an order, but towns have none", ok:true, why:"A line suggests an order, such as time, so this one invents a trend. For towns, use sorted bars or dots."},
+     {t:"Rent should be shown with a pie chart", why:"The rents of different towns aren’t parts of a whole."},
+     {t:"The y-axis must start at zero for every line chart like this", why:"It doesn’t matter here where the axis starts. The problem is that the line joins categories without an order."},
+     {t:"Lines can only show one town", why:"A line chart can show many series. The problem is what Kenji put on the bottom axis."}
    ]},
    {id:"t3u4-q08", lesson:"t3u4-l8", level:3, q:"Mei has monthly visitor numbers for eight museums. Her single line chart with eight colors is a tangle. What is the best alternative?", options:[
-     {t:"Small multiples: one small chart per museum, with the same axes", ok:true, why:"Put the panels in a meaningful order. Small multiples untangle many series; shared axes keep them comparable (Wilke, Chapter 21)."},
-     {t:"Give each panel its own automatic y-axis so every line fills its box", why:"Different scales make every museum look equally busy and changeable."},
-     {t:"A pie chart for each month", why:"Twelve pies of eight slices would be even harder to compare."},
-     {t:"Make the chart 3D so the lines separate", why:"3D adds distortion without separating the information."}
+     {t:"Small multiples: one small chart per museum, with the same axes", ok:true, why:"With one panel for each museum, the lines no longer get tangled. Shared axes keep the panels comparable (Wilke, Chapter 21). Put the panels in a meaningful order."},
+     {t:"Give each panel its own automatic y-axis so every line fills its box", why:"With different scales, every museum looks equally busy, and every change looks equally big."},
+     {t:"A pie chart for each month", why:"Twelve pies with eight slices each would be even harder to compare."},
+     {t:"Make the chart 3D so the lines separate", why:"3D adds distortion, and the lines would still be a tangle."}
    ]},
    {id:"t3u4-q15", lesson:"t3u4-l8", level:3, q:"Fatima shows nine small charts, one per region, each with its own automatic y-axis. A reader concludes every region grew by a similar amount. What went wrong?", options:[
-     {t:"Different axis ranges made every change fill its panel", ok:true, why:"Shared axes would show the real differences. Wilke’s advice: use the same axis ranges in small multiples, or warn readers in the caption."},
-     {t:"She should have used nine pie charts", why:"Pies don’t show change over time well, and the comparison problem would remain."},
-     {t:"Small multiples are always misleading", why:"They’re very useful, with shared axes."},
-     {t:"The panels should have been in alphabetical order of region", why:"Order matters, but the misleading impression comes from the unequal axes."}
+     {t:"Different axis ranges made every change fill its panel", ok:true, why:"With shared axes, the reader would see the real differences. Wilke’s advice is to use the same axis ranges in small multiples, or to warn readers in the caption."},
+     {t:"She should have used nine pie charts", why:"Pies don’t show change over time well, and the panels would still be hard to compare."},
+     {t:"Small multiples are always misleading", why:"Small multiples are very useful if they share the same axes."},
+     {t:"The panels should have been in alphabetical order of region", why:"The order does matter, but the reader got the wrong idea because the axes were different."}
    ]},
    {id:"t3u4-q53", lesson:"t3u4-l8", level:1, q:"In a scatterplot of 50 students, what does each dot stand for?", options:[
-     {t:"One student, placed by two of their measurements", ok:true, why:"Each dot is one record. Its position across shows one quantity and its position up shows the other."},
-     {t:"The average of all 50 students", why:"An average would be one point. A scatterplot shows every record."},
-     {t:"One category, such as a class", why:"Categories suit bars. A scatterplot shows two quantities per record."},
-     {t:"A change from one year to the next", why:"Change over time is a line chart’s job."}
+     {t:"One student, placed by two of their measurements", ok:true, why:"Each dot is one student. Its position across shows one quantity, and its position up shows the other."},
+     {t:"The average of all 50 students", why:"The average would be only one point. A scatterplot shows every student."},
+     {t:"One category, such as a class", why:"Bars are better for categories. A scatterplot shows two quantities for each record."},
+     {t:"A change from one year to the next", why:"For a change over time, you’d use a line chart."}
    ]},
    {id:"t3u4-q54", lesson:"t3u4-l8", level:2, q:"Suppose a scatterplot shows that towns with more parks have fewer hospital visits per person. What can you honestly say?", options:[
-     {t:"Towns with more parks tend to have fewer hospital visits per person", ok:true, why:"That describes what the dots show: the two go together. It doesn’t claim that parks cause the difference."},
-     {t:"Building parks reduces hospital visits", why:"That is a claim about cause. Something else, such as income, might drive both."},
-     {t:"Parks and hospital visits are unrelated", why:"The dots show a pattern, so they are related in this data."},
-     {t:"Nothing, because a scatterplot can’t show any relationship between two variables", why:"Showing whether two quantities go together is exactly what scatterplots are for."}
+     {t:"Towns with more parks tend to have fewer hospital visits per person", ok:true, why:"You only describe what the dots show, that the two go together. You don’t claim that the parks cause the difference."},
+     {t:"Building parks reduces hospital visits", why:"This sentence claims a cause. Something else, such as income, might affect both."},
+     {t:"Parks and hospital visits are unrelated", why:"The dots show a pattern, so the two are related in this data."},
+     {t:"Nothing, because a scatterplot can’t show any relationship between two variables", why:"People use scatterplots to see whether two quantities go together, and in this one they do."}
    ]},
    {id:"t3u4-q55", lesson:"t3u4-l8", level:2, q:"Tomás’s app recommends a line chart for his table of five product names and their sales. What should he do?", options:[
-     {t:"Use sorted bars instead, because product names have no order", ok:true, why:"The app sees the shape of the table, not the question. A line through unordered products would invent a trend."},
-     {t:"Accept it, because the app chose it from the data", why:"Recommended charts are a starting point only. Check them against your question."},
-     {t:"Use a line chart but sort the products alphabetically", why:"Alphabetical order is still not a real order, so the line still means nothing."},
-     {t:"Use a scatterplot of the product names against sales", why:"A scatterplot needs two quantities. Product names are categories."}
+     {t:"Use sorted bars instead, because product names have no order", ok:true, why:"The app sees the shape of the table, but it doesn’t know the question. A line through products without an order would invent a trend."},
+     {t:"Accept it, because the app chose it from the data", why:"A recommended chart is only a starting point. Check if it answers your question."},
+     {t:"Use a line chart but sort the products alphabetically", why:"Alphabetical order still isn’t a real order, so the line would still mean nothing."},
+     {t:"Use a scatterplot of the product names against sales", why:"A scatterplot needs two quantities, but product names are categories."}
    ]},
    /* ---- Lesson 5 · Where the axis starts ---- */
    {id:"t3u4-q09", lesson:"t3u4-l2", level:1, q:"What does the principle of proportional ink say?", options:[
-     {t:"Shaded areas must be in proportion to the values they show", ok:true, why:"That’s Bergstrom and West’s principle as Wilke states it, and the reason bars start at zero."},
-     {t:"Every chart should use as little ink as possible", why:"That’s a different idea (less decoration), not proportional ink."},
-     {t:"Each color should cover the same area", why:"The principle is about areas matching values, not equal color areas."},
-     {t:"Axes should be drawn in proportion to the size of the page", why:"It is about shaded marks, not page layout."}
+     {t:"Shaded areas must be in proportion to the values they show", ok:true, why:"Wilke describes this principle, which comes from Bergstrom and West. It’s also the reason why bars start at zero."},
+     {t:"Every chart should use as little ink as possible", why:"You’re thinking of a different idea, about using less decoration. Proportional ink says something else."},
+     {t:"Each color should cover the same area", why:"The principle says that areas should match the values, not that every color needs the same area."},
+     {t:"Axes should be drawn in proportion to the size of the page", why:"Proportional ink is about shaded marks, not about the layout of the page."}
    ]},
    {id:"t3u4-q10", lesson:"t3u4-l2", level:2, q:"Which chart may honestly use a value axis that starts well above zero?", options:[
-     {t:"A line chart of a runner’s best 5 km time, between 24 and 27 minutes, over a year", ok:true, why:"A line shows value by position, and a time near 0 minutes is impossible for this runner. Label the range."},
-     {t:"A bar chart of liters of water used by five households", why:"Bars show value by length, so they need a zero baseline."},
-     {t:"An area chart of the money in a club’s account", why:"The filled area claims to be the value, so it must start at zero."},
-     {t:"A stacked bar of how a day’s hours are spent", why:"Segment lengths are the hours; a non-zero start distorts them."}
+     {t:"A line chart of a runner’s best 5 km time, between 24 and 27 minutes, over a year", ok:true, why:"A line shows a value by its position, and this runner could never have a time near 0 minutes. Label the range."},
+     {t:"A bar chart of liters of water used by five households", why:"Bars show a value by their length, so they need to start at zero."},
+     {t:"An area chart of the money in a club’s account", why:"Readers take the filled area as the value, so it must start at zero."},
+     {t:"A stacked bar of how a day’s hours are spent", why:"The length of each segment shows the hours. If the axis doesn’t start at zero, the lengths are wrong."}
    ]},
    {id:"t3u4-q16", lesson:"t3u4-l2", level:3, q:"Priya’s dot plot of ten countries’ life expectancy uses an axis from 70 to 85 years. A colleague says “axes must start at zero”. Who is right?", options:[
-     {t:"Priya, if the axis is labeled: dots show values by position", ok:true, why:"Dots don’t use length, so zero isn’t required. Proportional ink applies to lengths and areas. Dot plots exist partly so the axis can start near the data."},
-     {t:"The colleague: every chart axis must include zero, whatever it shows", why:"Only bars and filled areas need zero."},
-     {t:"Neither: she should use a pie chart", why:"Life expectancies aren’t parts of a whole."},
-     {t:"The colleague, unless she switches to 3D", why:"3D would add distortion, and it isn’t needed."}
+     {t:"Priya, if the axis is labeled: dots show values by position", ok:true, why:"Dots don’t show a value by length, so the axis doesn’t need zero. Proportional ink is about lengths and areas. One reason to use dot plots is that the axis can start near the data."},
+     {t:"The colleague: every chart axis must include zero, whatever it shows", why:"Only bars and filled areas have to start at zero."},
+     {t:"Neither: she should use a pie chart", why:"The life expectancies of ten countries aren’t parts of a whole."},
+     {t:"The colleague, unless she switches to 3D", why:"3D would distort the chart, and Priya doesn’t need it."}
    ]},
    {id:"t3u4-q56", lesson:"t3u4-l2", level:2, q:"Bars of 30 and 24 are drawn on an axis that starts at 20. How many times as long does the 30 bar look, and how many times bigger is it really?", options:[
-     {t:"It looks 2.5 times as long; it is really 1.25 times as big", ok:true, why:"From 20, the bars are 10 and 4 long: 10 ÷ 4 = 2.5. Really, 30 ÷ 24 = 1.25."},
-     {t:"It looks 1.25 times as long; it is really 2.5 times as big", why:"That swaps the two. The cut-off axis makes the difference look bigger, not smaller."},
-     {t:"It looks and is 1.25 times as big", why:"That would be true with a zero baseline. From 20, the visible lengths are 10 and 4."},
-     {t:"It looks 6 times as long", why:"6 is the difference between the values, not a ratio."}
+     {t:"It looks 2.5 times as long; it is really 1.25 times as big", ok:true, why:"From 20, the bars are 10 and 4 long, and 10 ÷ 4 = 2.5. The real ratio is 30 ÷ 24 = 1.25."},
+     {t:"It looks 1.25 times as long; it is really 2.5 times as big", why:"You swapped the two numbers. The cut-off axis makes the difference look bigger, not smaller."},
+     {t:"It looks and is 1.25 times as big", why:"You’d be right if the axis started at zero. From 20, the visible lengths are 10 and 4."},
+     {t:"It looks 6 times as long", why:"6 is the difference between the values, not the ratio."}
    ]},
    {id:"t3u4-q57", lesson:"t3u4-l2", level:2, q:"A store’s sales rose from 20,000 to 20,600, a 3% rise. The owner wants a chart that shows the rise honestly. Which is best?", options:[
-     {t:"A single bar of the change, +600, starting at zero", ok:true, why:"If the change is the story, chart the change. A bar of +600 from zero is honest proportional ink."},
-     {t:"Two bars on an axis starting at 19,900", why:"From 19,900 the bars are 100 and 700 long, so the rise looks seven times as big."},
-     {t:"Two 3D bars, so the difference stands out", why:"3D distorts lengths and doesn’t fix the baseline."},
-     {t:"An area chart starting at 19,000", why:"A filled area must start at zero, or it exaggerates the change."}
+     {t:"A single bar of the change, +600, starting at zero", ok:true, why:"If the change is the story, draw the change. A bar of +600 that starts at zero follows proportional ink."},
+     {t:"Two bars on an axis starting at 19,900", why:"From 19,900, the bars are 100 and 700 long, so the new sales look seven times as big."},
+     {t:"Two 3D bars, so the difference stands out", why:"3D distorts the lengths, and it doesn’t fix the baseline."},
+     {t:"An area chart starting at 19,000", why:"A filled area must start at zero, or the change looks bigger than it is."}
    ]},
    {id:"t3u4-q58", lesson:"t3u4-l2", level:3, q:"A line chart of a share price starts its axis at 110 and shades the area under the line. A small fall looks like a collapse. What is the problem?", options:[
-     {t:"The shading turns the line into an area, and an area must start at zero", ok:true, why:"A line may start near the data, but shading claims the area is the value. Drop the fill, or use a range that includes zero."},
-     {t:"Share prices can’t be shown as lines", why:"Lines suit prices over time. The shading is the problem."},
-     {t:"The axis should start at exactly 100", why:"Any start above zero has the same problem once the area is shaded."},
-     {t:"There is no problem: lines may always start near the data", why:"Lines may, but a shaded area is no longer just a line."}
+     {t:"The shading turns the line into an area, and an area must start at zero", ok:true, why:"A line may start near the data, but with shading, the area seems to show the value. Leave out the fill, or use a range that includes zero."},
+     {t:"Share prices can’t be shown as lines", why:"A line works well for prices over time. The problem is the shading."},
+     {t:"The axis should start at exactly 100", why:"Once the area is shaded, any start above zero causes the same problem."},
+     {t:"There is no problem: lines may always start near the data", why:"A line may start near the data, but with the shading it’s no longer just a line."}
    ]},
    /* ---- Lesson 6 · Log scales and indexes ---- */
    {id:"t3u4-q11", lesson:"t3u4-l9", level:2, q:"On a log axis, 1, 10, 100, 1,000 and 10,000 are equally spaced. Which value lies halfway between 10 and 1,000?", options:[
-     {t:"100", ok:true, why:"Halfway on a log scale means the same factor twice: 10 × 10 = 100, and 100 × 10 = 1,000. Two equal steps of ×10."},
-     {t:"505", why:"505 is halfway on a linear scale (the average of 10 and 1,000)."},
-     {t:"500", why:"500 is close to the linear midpoint, not the log one."},
-     {t:"20", why:"20 is only ×2 above 10. Halfway needs the same factor on both sides: ×10 and ×10."}
+     {t:"100", ok:true, why:"Halfway on a log scale means the same factor twice: 10 × 10 = 100, and 100 × 10 = 1,000. Both steps are ×10."},
+     {t:"505", why:"505 is halfway on a linear scale, because it’s the average of 10 and 1,000."},
+     {t:"500", why:"500 is close to the middle of a linear scale, but not of a log scale."},
+     {t:"20", why:"From 10 to 20 is only ×2. For the middle, you need the same factor on both sides, ×10 and ×10."}
    ]},
    {id:"t3u4-q12", lesson:"t3u4-l9", level:1, q:"Which of these can’t be shown on a log scale?", options:[
-     {t:"A value of zero", ok:true, why:"Zero is infinitely far down a log axis. Microsoft’s help notes that a log scale can’t be used for zero or negative values."},
-     {t:"A value of 0.5", why:"Values between 0 and 1 are fine. They are drawn below the gridline for 1."},
-     {t:"A value of 1,000,000", why:"Very large values are exactly what log scales handle well."},
-     {t:"A value of 1", why:"1 can be shown. It is where a ratio of “no change” is drawn, with 2 and 0.5 the same distance either side."}
+     {t:"A value of zero", ok:true, why:"Zero is infinitely far down a log axis. Microsoft’s help also says that a log scale can’t be used for zero or negative values."},
+     {t:"A value of 0.5", why:"A log scale can show values between 0 and 1. They’re drawn below the gridline for 1."},
+     {t:"A value of 1,000,000", why:"Log scales handle very large values well."},
+     {t:"A value of 1", why:"A log scale can show 1. For ratios, 1 means “no change”, and 2 and 0.5 are the same distance on either side of it."}
    ]},
    {id:"t3u4-q13", lesson:"t3u4-l9", level:3, q:"Tomás’s chart has café visits on the left axis and rainfall in mm on the right. The lines move almost together, and his caption says rain brings customers. What would make the chart more honest?", options:[
-     {t:"Use separate aligned charts, and don’t claim cause", ok:true, why:"A scatterplot also works. With two axes, where the lines appear depends on the chosen ranges, and moving together isn’t proof of cause."},
-     {t:"Start both axes at zero, and then keep the caption as it is", why:"Even from zero, the right axis’s maximum is a free choice, and the claim of cause is still unsupported."},
-     {t:"Use a log scale for both axes", why:"Log scales don’t remove the arbitrary alignment of two axes."},
-     {t:"Make the rainfall line thicker", why:"Line thickness doesn’t change the underlying problem."}
+     {t:"Use separate aligned charts, and don’t claim cause", ok:true, why:"Tomás could also use a scatterplot. With two axes, the position of the lines depends on the ranges he chose. And when two things move together, that doesn’t prove that one causes the other."},
+     {t:"Start both axes at zero, and then keep the caption as it is", why:"Even if both axes start at zero, he can still choose where the right one ends. The chart also doesn’t support his claim of a cause."},
+     {t:"Use a log scale for both axes", why:"On log scales, Tomás would still choose how the two axes line up."},
+     {t:"Make the rainfall line thicker", why:"A thicker line doesn’t change anything about the two axes or the claim."}
    ]},
    {id:"t3u4-q14", lesson:"t3u4-l9", level:2, q:"A choir had 80 members in January and 92 in June. What is the June index if January is set to 100?", options:[
-     {t:"115", ok:true, why:"92 ÷ 80 × 100 = 115, a 15% rise."},
-     {t:"12", why:"12 is the increase in members, not the index."},
-     {t:"15", why:"15 is the percentage rise; the index adds it to the starting 100."},
-     {t:"1.15", why:"That’s the ratio; multiply by 100 for the index."}
+     {t:"115", ok:true, why:"92 ÷ 80 × 100 = 115, so the choir grew by 15%."},
+     {t:"12", why:"12 is how many members joined, not the index."},
+     {t:"15", why:"15 is the rise in percent. For the index, add it to the starting 100."},
+     {t:"1.15", why:"1.15 is the ratio. Multiply it by 100 to get the index."}
    ]},
    {id:"t3u4-q59", lesson:"t3u4-l9", level:2, q:"On a log axis with gridlines at 1, 10, 100 and 1,000, the point for 20 is 1.5 cm below the point for 200. How far below 2,000 is 200?", options:[
-     {t:"1.5 cm", ok:true, why:"200 to 2,000 is ×10, the same ratio as 20 to 200. Equal ratios are equal distances on a log axis."},
-     {t:"15 cm", why:"That treats the axis as linear. On a log axis, distance depends on the ratio, not the difference."},
-     {t:"3 cm", why:"That would be two steps of ×10, from 20 to 2,000."},
-     {t:"It can’t be worked out", why:"On a log axis the same ratio always gives the same distance, so it can."}
+     {t:"1.5 cm", ok:true, why:"From 200 to 2,000 is ×10, the same ratio as from 20 to 200. On a log axis, equal ratios have equal distances."},
+     {t:"15 cm", why:"You treated the axis as linear. On a log axis, the distance depends on the ratio, not on the difference."},
+     {t:"3 cm", why:"3 cm would be two steps of ×10, from 20 to 2,000."},
+     {t:"It can’t be worked out", why:"You can work it out, because on a log axis the same ratio always has the same distance."}
    ]},
    {id:"t3u4-q60", lesson:"t3u4-l9", level:2, q:"In Python, what does `math.log2(400 / 50)` give (after `import math`)?", options:[
-     {t:"3.0", ok:true, why:"400 ÷ 50 = 8, and 50 doubles three times to reach 400 (100, 200, 400). `log2` counts doublings."},
-     {t:"8.0", why:"8 is 400 ÷ 50. `log2` counts how many doublings make 8: three."},
-     {t:"350", why:"That is the difference, 400 − 50. Log scales are about ratios."},
+     {t:"3.0", ok:true, why:"400 ÷ 50 = 8. If you double 50 three times, you get to 400 (100, 200, 400), and `log2` counts these doublings."},
+     {t:"8.0", why:"8 is 400 ÷ 50. `log2` counts how many doublings make 8, and that’s three."},
+     {t:"350", why:"350 is the difference, 400 − 50. Log scales are about ratios."},
      {t:"An error, because log2 needs whole numbers", why:"`math.log2` works with any positive number."}
    ]},
    /* ---- Lesson 7 · Color with a job ---- */
    {id:"t3u4-q17", lesson:"t3u4-l3", level:1, q:"What kind of palette suits a map of change in population since the last census, where some areas grew and some shrank?", options:[
-     {t:"A diverging palette centered on 0% change", ok:true, why:"Values run in two directions from a meaningful middle."},
-     {t:"A qualitative palette of unrelated hues, one for each area", why:"Qualitative palettes are for unordered groups; they can’t show more or less."},
-     {t:"A rainbow palette", why:"Rainbows have uneven lightness and no clear middle."},
-     {t:"A single color for every area", why:"That would hide the data altogether."}
+     {t:"A diverging palette centered on 0% change", ok:true, why:"Some areas grew and some shrank, so the values go in two directions from a meaningful middle."},
+     {t:"A qualitative palette of unrelated hues, one for each area", why:"Qualitative palettes are for groups without an order. They can’t show more or less."},
+     {t:"A rainbow palette", why:"A rainbow has uneven lightness and no clear middle."},
+     {t:"A single color for every area", why:"If every area had the same color, readers couldn’t see the data at all."}
    ]},
    {id:"t3u4-q19", lesson:"t3u4-l3", level:2, q:"Why does Wilke recommend against rainbow color scales for values?", options:[
-     {t:"Their lightness changes unevenly, creating false boundaries", ok:true, why:"This also hides real changes. A good sequential scale changes lightness steadily, so differences in color match differences in value."},
-     {t:"They use too few colors", why:"They use many; the problem is how lightness changes across them."},
-     {t:"They can’t be printed", why:"They can be printed; in grayscale they just make no sense."},
-     {t:"Accessibility rules don’t allow rainbow colors on published charts", why:"No rule bans colors. The problem is the uneven lightness."}
+     {t:"Their lightness changes unevenly, creating false boundaries", ok:true, why:"The uneven lightness also hides real changes. In a good sequential scale, the lightness changes steadily, so differences in color match differences in value."},
+     {t:"They use too few colors", why:"Rainbow scales use many colors. The problem is how the lightness changes from one to the next."},
+     {t:"They can’t be printed", why:"You can print them, but in grayscale they make no sense."},
+     {t:"Accessibility rules don’t allow rainbow colors on published charts", why:"No rule bans any colors. The problem is the uneven lightness."}
    ]},
    {id:"t3u4-q61", lesson:"t3u4-l3", level:1, q:"In `hsl(30, 80%, 50%)`, what does the `30` set?", options:[
-     {t:"The hue: an orange on the color wheel", ok:true, why:"The first number is the hue, from 0 to 360 around the wheel. 0 is red and 30 is an orange."},
-     {t:"The lightness: how close the color is to white", why:"Lightness is the third number, here 50%."},
-     {t:"The saturation", why:"Saturation is the second number, here 80%."},
+     {t:"The hue: an orange on the color wheel", ok:true, why:"The first number is the hue, from 0 to 360 around the wheel. 0 is red, and 30 is an orange."},
+     {t:"The lightness: how close the color is to white", why:"The third number sets the lightness, and here it’s 50%."},
+     {t:"The saturation", why:"The second number sets the saturation, and here it’s 80%."},
      {t:"The size of the bar", why:"`hsl()` only describes a color."}
    ]},
    {id:"t3u4-q62", lesson:"t3u4-l3", level:2, q:"Which set of colors makes a sequential palette?", options:[
-     {t:"`hsl(150,50%,85%)`, `hsl(150,50%,65%)`, `hsl(150,50%,45%)`", ok:true, why:"One hue, and the lightness falls in steady steps of 20: light to dark reads as low to high."},
-     {t:"`hsl(0,60%,60%)`, `hsl(120,60%,60%)`, `hsl(240,60%,60%)`", why:"Three different hues at the same lightness: that is a qualitative palette for unordered groups."},
-     {t:"`hsl(0,0%,80%)`, `hsl(0,0%,80%)`, `hsl(20,80%,50%)`", why:"Two grays and one strong color: that is a highlight palette."},
-     {t:"`hsl(160,90%,50%)`, `hsl(200,60%,30%)`, `hsl(100,70%,70%)`", why:"The lightness goes 50, 30, 70: up and down, like a rainbow. It doesn’t read as low to high."}
+     {t:"`hsl(150,50%,85%)`, `hsl(150,50%,65%)`, `hsl(150,50%,45%)`", ok:true, why:"There’s one hue, and the lightness falls in steady steps of 20. Readers understand light to dark as low to high."},
+     {t:"`hsl(0,60%,60%)`, `hsl(120,60%,60%)`, `hsl(240,60%,60%)`", why:"These are three different hues with the same lightness, so they make a qualitative palette for groups without an order."},
+     {t:"`hsl(0,0%,80%)`, `hsl(0,0%,80%)`, `hsl(20,80%,50%)`", why:"Two grays and one strong color make a highlight palette."},
+     {t:"`hsl(160,90%,50%)`, `hsl(200,60%,30%)`, `hsl(100,70%,70%)`", why:"The lightness goes up and down (50, 30, 70), like in a rainbow, so readers can’t see it as low to high."}
    ]},
    {id:"t3u4-q63", lesson:"t3u4-l3", level:2, q:"A diverging scale shows test scores, with its light middle at 63, the average of one class. Readers think the middle means “pass”. What should change?", options:[
-     {t:"Put the middle at a value that means something to readers, such as the pass mark, and say what it is", ok:true, why:"A diverging scale draws attention to its middle, so the middle must be meaningful and labeled."},
-     {t:"Switch to a rainbow scale", why:"A rainbow adds false boundaries and still has no meaningful middle."},
-     {t:"Make one side darker than the other", why:"Both sides should darken at the same rate, or one direction looks more extreme."},
-     {t:"Remove the legend", why:"Readers need the legend to know what the middle means."}
+     {t:"Put the middle at a value that means something to readers, such as the pass mark, and say what it is", ok:true, why:"Readers look at the middle of a diverging scale, so it must mean something to them and have a label."},
+     {t:"Switch to a rainbow scale", why:"A rainbow adds false boundaries, and it still has no meaningful middle."},
+     {t:"Make one side darker than the other", why:"Both sides should darken at the same rate. If they don’t, one direction looks more extreme."},
+     {t:"Remove the legend", why:"Without the legend, readers can’t find out what the middle means."}
    ]},
    {id:"t3u4-q64", lesson:"t3u4-l3", level:3, q:"Sione’s bar chart shows the rainfall of 12 towns. His article is about one town, Kerrow. All bars are bright, different colors. What would help readers most?", options:[
-     {t:"Gray bars for 11 towns and one strong color for Kerrow", ok:true, why:"A highlight palette sends the eye to the town the article is about. The bars don’t need different colors to be told apart: each has a label."},
-     {t:"A sequential palette from light to dark across the 12 towns", why:"The bar lengths already show the amounts. Shading them again adds nothing and doesn’t point to Kerrow."},
-     {t:"Even brighter colors for every bar", why:"Twelve bright colors compete with each other, and none stands out."},
-     {t:"A pie chart with 12 slices", why:"Rainfall in different towns isn’t parts of a whole, and 12 slices are too many."}
+     {t:"Gray bars for 11 towns and one strong color for Kerrow", ok:true, why:"A highlight palette leads the eye to the town in the article. Each bar has a label, so readers don’t need different colors to tell the bars apart."},
+     {t:"A sequential palette from light to dark across the 12 towns", why:"The lengths of the bars already show the amounts. The shades would add nothing, and they wouldn’t point to Kerrow."},
+     {t:"Even brighter colors for every bar", why:"If all twelve bars are bright, no bar stands out."},
+     {t:"A pie chart with 12 slices", why:"The rainfall of different towns isn’t part of one whole, and 12 slices are too many."}
    ]},
    /* ---- Lesson 8 · Color everyone can see ---- */
    {id:"t3u4-q18", lesson:"t3u4-l10", level:1, q:"About what share of people have some form of color-vision deficiency, according to Wilke and UK government guidance?", options:[
      {t:"About 8% of men and 0.5% of women", ok:true, why:"Both sources give these figures. They come mainly from people of Northern European ancestry (most other populations have lower rates). Red–green types are the most common."},
-     {t:"About 50% of everyone", why:"Far too high."},
-     {t:"About 0.01% of people", why:"Far too low; it’s several percent of men."},
-     {t:"Only people over 70", why:"Most color-vision deficiency is inherited and present from birth."}
+     {t:"About 50% of everyone", why:"50% is far too high."},
+     {t:"About 0.01% of people", why:"This is far too low. Several percent of men have a color-vision deficiency."},
+     {t:"Only people over 70", why:"Most people with a color-vision deficiency inherited it and have had it since birth."}
    ]},
    {id:"t3u4-q20", lesson:"t3u4-l10", level:2, q:"Under WCAG, what contrast should the lines in a line chart have against the background?", options:[
-     {t:"At least 3:1", ok:true, why:"Graphics that readers need to understand the content need 3:1. W3C notes that lines need it against the background but not against each other."},
-     {t:"At least 4.5:1", why:"4.5:1 is the minimum for normal-size text, including axis labels."},
-     {t:"At least 21:1", why:"21:1 is the maximum possible (black on white), not a requirement."},
-     {t:"No requirement applies to charts", why:"The contrast rule for graphics covers chart lines and bars."}
+     {t:"At least 3:1", ok:true, why:"Graphics need 3:1 if readers must see them to understand the content. W3C notes that lines need this contrast with the background but not with each other."},
+     {t:"At least 4.5:1", why:"Text of normal size needs at least 4.5:1, and that includes axis labels."},
+     {t:"At least 21:1", why:"21:1 is the highest contrast there is (black on white). Nobody requires that much."},
+     {t:"No requirement applies to charts", why:"WCAG has a contrast rule for graphics, and it covers the lines and bars in charts."}
    ]},
    {id:"t3u4-q21", lesson:"t3u4-l10", level:3, q:"Oluwaseun’s scatterplot shows three species using color only. In grayscale the species can’t be told apart. What’s the most effective fix?", options:[
-     {t:"Give each species its own marker shape and a direct label", ok:true, why:"Redundant coding (Wilke, Chapter 20) keeps the meaning without color."},
-     {t:"Use brighter and more saturated versions of the same colors", why:"Brightness alone may not survive grayscale or color-vision deficiency."},
-     {t:"Add more colors", why:"More colors make matching harder, not easier."},
-     {t:"Remove the legend", why:"Without a replacement such as direct labels, readers lose the key entirely."}
+     {t:"Give each species its own marker shape and a direct label", ok:true, why:"With shapes and labels, readers can tell the species apart without color. This is redundant coding (Wilke, Chapter 20)."},
+     {t:"Use brighter and more saturated versions of the same colors", why:"Brighter colors may still look the same in grayscale or to people with a color-vision deficiency."},
+     {t:"Add more colors", why:"With more colors, it gets harder to match each one to its species."},
+     {t:"Remove the legend", why:"If you remove the legend and don’t add direct labels, readers can’t know what any color means."}
    ]},
    {id:"t3u4-q22", lesson:"t3u4-l10", level:3, q:"Lucía uses Okabe–Ito colors for thin lines on a white background and is told the chart fails contrast checks. Which statement is correct?", options:[
-     {t:"Color-blind-safe colors can still have low contrast on white", ok:true, why:"Telling colors apart and seeing marks against the background are separate tests. Yellow, orange and sky blue are all below 3:1 on white (1.32:1, 2.25:1 and 2.31:1)."},
-     {t:"Okabe–Ito colors always pass contrast checks", why:"Several fall below 3:1 on white; blue and black pass."},
-     {t:"Contrast doesn’t apply to lines", why:"The contrast rule for graphics applies to lines that readers need to understand the chart."},
-     {t:"Thin lines need less contrast than thick ones, so they pass anyway", why:"Thin lines look fainter, so they need at least as much contrast."}
+     {t:"Color-blind-safe colors can still have low contrast on white", ok:true, why:"It’s one test to tell colors apart, and another to see marks against the background. Yellow, orange and sky blue are all below 3:1 on white (1.32:1, 2.25:1 and 2.31:1)."},
+     {t:"Okabe–Ito colors always pass contrast checks", why:"Several of these colors are below 3:1 on white. Blue and black pass."},
+     {t:"Contrast doesn’t apply to lines", why:"The contrast rule for graphics covers lines, if readers need them to understand the chart."},
+     {t:"Thin lines need less contrast than thick ones, so they pass anyway", why:"Thin lines look fainter, so they need at least as much contrast as thick ones."}
    ]},
    {id:"t3u4-q23", lesson:"t3u4-l10", level:2, q:"Software listed the legend for four lines alphabetically, but the lines run top to bottom in a different order. What does Wilke recommend?", options:[
-     {t:"Reorder the legend to match the lines, or use direct labels", ok:true, why:"Matching the order readers see (or removing the legend) cuts the effort of matching colors to names."},
-     {t:"Keep alphabetical order, because it is the standard for legends", why:"Software uses it by default, but it fights the order readers see."},
-     {t:"Add more colors to the legend", why:"More colors don’t solve the matching problem."},
-     {t:"Move the legend inside the chart area", why:"Position isn’t the issue; order is."}
+     {t:"Reorder the legend to match the lines, or use direct labels", ok:true, why:"If the legend has the same order as the lines, or if there’s no legend at all, it’s easier to match colors and names."},
+     {t:"Keep alphabetical order, because it is the standard for legends", why:"Software uses alphabetical order by default, but readers see the lines in another order."},
+     {t:"Add more colors to the legend", why:"More colors don’t help readers match the names to the lines."},
+     {t:"Move the legend inside the chart area", why:"It doesn’t matter much where the legend is. The problem is its order."}
    ]},
    {id:"t3u4-q24", lesson:"t3u4-l10", level:3, q:"A pie chart has two neighboring slices in light blue and light green that are hard to tell apart. Which fix follows W3C’s guidance on contrast for graphics?", options:[
-     {t:"Add contrasting borders, or label each slice", ok:true, why:"Labels should give each slice’s name and value. In W3C’s examples, borders give the needed contrast, and visible labels and values carry the same information."},
-     {t:"Make the pie 3D so the slices separate", why:"3D distorts slice sizes and doesn’t fix the contrast."},
-     {t:"Use a rainbow of seven bright colors instead of two", why:"More colors create more neighboring pairs to confuse."},
-     {t:"Nothing: pie charts are exempt", why:"Only displays where the color itself is the measurement, such as some heat maps, count as exempt."}
+     {t:"Add contrasting borders, or label each slice", ok:true, why:"Each label should give the slice’s name and value. In W3C’s examples, borders add the contrast that’s needed, and visible labels and values give the same information."},
+     {t:"Make the pie 3D so the slices separate", why:"3D distorts the sizes of the slices, and it doesn’t fix the contrast."},
+     {t:"Use a rainbow of seven bright colors instead of two", why:"With more colors, there are more neighboring slices that readers could mix up."},
+     {t:"Nothing: pie charts are exempt", why:"A graphic is only exempt if the color itself is the measurement, as in some heat maps."}
    ]},
    /* ---- Lesson 9 · Chart tricks ---- */
    {id:"t3u4-q25", lesson:"t3u4-l4", level:2, q:"A chart shows one country’s exports as a circle and another’s, twice as big, as a circle with twice the radius. How much bigger is the second circle’s area, the thing readers judge?", options:[
-     {t:"Four times bigger, because area grows with the radius times itself", ok:true, why:"2 × 2 = 4. For an honest doubling, the radius should grow by √2 ≈ 1.41."},
-     {t:"Exactly twice as big", why:"Twice the radius gives 2 × 2 = 4 times the area."},
-     {t:"About 1.41 times bigger", why:"That’s the radius factor for an honest doubling, not what this chart did."},
-     {t:"Eight times bigger", why:"That would be the volume of a ball, not the area of a flat circle."}
+     {t:"Four times bigger, because area grows with the radius times itself", ok:true, why:"2 × 2 = 4, so the area is four times as big. To double the area, the radius should grow by √2 ≈ 1.41."},
+     {t:"Exactly twice as big", why:"If the radius doubles, the area gets 2 × 2 = 4 times as big."},
+     {t:"About 1.41 times bigger", why:"1.41 is how much the radius should have grown to double the area. This chart did something else."},
+     {t:"Eight times bigger", why:"Eight times would be right for the volume of a ball, not for the area of a flat circle."}
    ]},
    {id:"t3u4-q26", lesson:"t3u4-l4", level:1, q:"A club’s running total of new members is 50, 85, 105, 110 over four months. Why can this chart mislead?", options:[
-     {t:"The line keeps rising although each month brought fewer new members", ok:true, why:"The months were 50, 35, 20 and 5. A running total of positive numbers can only rise, so it looks like growth."},
-     {t:"It starts at 50, which exaggerates the growth", why:"The start isn’t the problem. A running total hides how each month’s figure changes."},
-     {t:"It uses too many colors", why:"Color isn’t the issue."},
-     {t:"It can’t show time", why:"It does show time; it hides changes in each month’s figure."}
+     {t:"The line keeps rising although each month brought fewer new members", ok:true, why:"The new members per month were 50, 35, 20 and 5. A running total of positive numbers can only rise, so it looks like growth."},
+     {t:"It starts at 50, which exaggerates the growth", why:"It isn’t a problem that the line starts at 50. But a running total hides how each month’s figure changes."},
+     {t:"It uses too many colors", why:"The number of colors has nothing to do with the problem."},
+     {t:"It can’t show time", why:"The chart does show time, but it hides how each month’s figure changes."}
    ]},
    {id:"t3u4-q27", lesson:"t3u4-l4", level:3, q:"A council map shades districts by the total number of library members. The largest district is darkest and the headline says it has “the most engaged readers”. What’s the flaw?", options:[
-     {t:"Totals mostly reflect population; a rate would show engagement", ok:true, why:"Mapping totals mainly shows where people live. Rates, such as members per 1,000 residents, make districts comparable."},
-     {t:"Library members can’t be mapped", why:"They can; the issue is totals against rates."},
-     {t:"The map needs a 3D effect", why:"3D would distort further."},
-     {t:"The darkest color should be red, so the busiest district stands out", why:"The color choice doesn’t fix the wrong measure."}
+     {t:"Totals mostly reflect population; a rate would show engagement", ok:true, why:"A map of totals mainly shows where people live. With rates, such as members per 1,000 residents, readers can compare the districts."},
+     {t:"Library members can’t be mapped", why:"You can map library members. The question is whether you map totals or rates."},
+     {t:"The map needs a 3D effect", why:"A 3D effect would distort the map even more."},
+     {t:"The darkest color should be red, so the busiest district stands out", why:"Another color doesn’t help if the map measures the wrong thing."}
    ]},
    {id:"t3u4-q65", lesson:"t3u4-l4", level:1, q:"What is √49?", options:[
      {t:"7", ok:true, why:"7 × 7 = 49, so the square root of 49 is 7."},
-     {t:"24.5", why:"That is 49 ÷ 2. A square root is the number that, multiplied by itself, gives 49."},
-     {t:"2,401", why:"That is 49 × 49. The square root goes the other way."},
+     {t:"24.5", why:"You divided 49 by 2. The square root is the number that gives 49 when you multiply it by itself."},
+     {t:"2,401", why:"You worked out 49 × 49. The square root goes the other way."},
      {t:"9", why:"9 × 9 = 81, not 49."}
    ]},
    {id:"t3u4-q66", lesson:"t3u4-l4", level:2, q:"A circle of radius 12 mm shows 100 visitors. Which radius shows 400 visitors honestly?", options:[
-     {t:"24 mm", ok:true, why:"400 ÷ 100 = 4, and √4 = 2, so the radius doubles: 12 × 2 = 24 mm. The area is then 4 times bigger, like the value."},
-     {t:"48 mm", why:"Multiplying the radius by 4 makes the area 16 times bigger."},
-     {t:"16 mm", why:"That adds 4 mm. The radius must be multiplied by √4 = 2."},
-     {t:"12 mm, with a label saying 400", why:"Same-size circles for different values break proportional ink, even with labels."}
+     {t:"24 mm", ok:true, why:"400 ÷ 100 = 4, and √4 = 2, so the radius doubles: 12 × 2 = 24 mm. The area is then 4 times as big, like the value."},
+     {t:"48 mm", why:"If you multiply the radius by 4, the area gets 16 times as big."},
+     {t:"16 mm", why:"You added 4 mm. Multiply the radius by √4 = 2 instead."},
+     {t:"12 mm, with a label saying 400", why:"If different values get circles of the same size, the chart breaks proportional ink, even with labels."}
    ]},
    {id:"t3u4-q67", lesson:"t3u4-l4", level:3, q:"A chart of house prices starts in the year prices crashed and shows a steep rise since. What is the best question to ask?", options:[
-     {t:"Why does it start there, and what does a longer series show?", ok:true, why:"A start date picked in a low year makes any recovery look dramatic. Showing the full available period, or explaining the start, is the honest fix."},
-     {t:"Is the line chart in 3D?", why:"3D would be a problem too, but the start date is what shapes this story."},
-     {t:"Why isn’t it a pie chart?", why:"Prices over time suit a line chart. The window is the issue."},
-     {t:"Are the bars sorted?", why:"It is a line over time, so there is nothing to sort."}
+     {t:"Why does it start there, and what does a longer series show?", ok:true, why:"If a chart starts in a low year, any recovery looks dramatic. The chart should show the full period, or explain why it starts there."},
+     {t:"Is the line chart in 3D?", why:"3D would be a problem too, but in this chart the start date has the biggest effect on the story."},
+     {t:"Why isn’t it a pie chart?", why:"A line chart is right for prices over time. The question is which years it shows."},
+     {t:"Are the bars sorted?", why:"The chart is a line over time, so there are no bars to sort."}
    ]},
    /* ---- Lesson 10 · Showing uncertainty ---- */
    {id:"t3u4-q28", lesson:"t3u4-l11", level:2, q:"For 16 people, the standard deviation of daily screen time is 2.4 hours. What is the standard error of the average?", options:[
      {t:"0.6 hours", ok:true, why:"SE = SD ÷ √n = 2.4 ÷ √16 = 2.4 ÷ 4 = 0.6."},
-     {t:"2.4 hours", why:"That’s the SD itself; the SE divides by √n."},
-     {t:"0.15 hours", why:"That divides by n (16) instead of √n (4)."},
-     {t:"9.6 hours", why:"That multiplies by √n instead of dividing."}
+     {t:"2.4 hours", why:"2.4 hours is the SD itself. To get the SE, divide it by √n."},
+     {t:"0.15 hours", why:"You divided by n (16). Divide by √n (4) instead."},
+     {t:"9.6 hours", why:"You multiplied by √n, but you need to divide by it."}
    ]},
    {id:"t3u4-q29", lesson:"t3u4-l11", level:1, q:"According to Wilke, what must you always do when a chart has error bars?", options:[
-     {t:"Say what they show", ok:true, why:"For example, 95% confidence intervals or ± 1 SD. The same data give very different bars depending on what they show."},
-     {t:"Make them the same color as the bars", why:"Color is a design choice; the label is the requirement."},
-     {t:"Add caps to the ends", why:"Caps are a matter of taste, Wilke says."},
-     {t:"Draw them only above the bar", why:"Error bars usually extend both ways; what matters is the label."}
+     {t:"Say what they show", ok:true, why:"For example, they may show 95% confidence intervals or ± 1 SD. For the same data, the bars look very different depending on what they show."},
+     {t:"Make them the same color as the bars", why:"You can choose the color, but you always have to say what the error bars show."},
+     {t:"Add caps to the ends", why:"Wilke says that caps are a matter of taste."},
+     {t:"Draw them only above the bar", why:"Error bars usually go in both directions, and it’s more important to say what they show."}
    ]},
    {id:"t3u4-q30", lesson:"t3u4-l11", level:3, q:"Two independent groups have averages of 40 and 46, each with a 95% margin of ±4. Their ranges overlap. Using “margin of the difference ≈ 1.41 × the margin”, what is the range for the difference?", options:[
-     {t:"About 0.4 to 11.6, which excludes 0, so the data suggest a real difference despite the overlap", ok:true, why:"The difference is 6 and its margin is about 1.41 × 4 ≈ 5.64, so 6 ± 5.64 ≈ 0.4 to 11.6."},
-     {t:"Exactly 0, because the ranges overlap", why:"Overlap doesn’t make the difference zero; the estimated difference is 6."},
-     {t:"From −2 to 14, which includes 0", why:"That adds the two margins (8). For independent groups, the margin of the difference is about 1.41 × 4, not 4 + 4."},
-     {t:"It can’t be worked out from this information", why:"The averages and the margins are enough, using the 1.41 rule."}
+     {t:"About 0.4 to 11.6, which excludes 0, so the data suggest a real difference despite the overlap", ok:true, why:"The difference is 6, and its margin is about 1.41 × 4 ≈ 5.64. So the range is 6 ± 5.64, or about 0.4 to 11.6."},
+     {t:"Exactly 0, because the ranges overlap", why:"The ranges overlap, but that doesn’t make the difference zero. The estimated difference is 6."},
+     {t:"From −2 to 14, which includes 0", why:"You added the two margins (8). For independent groups, the margin of the difference is about 1.41 × 4, not 4 + 4."},
+     {t:"It can’t be worked out from this information", why:"With the 1.41 rule, the averages and the margins are enough to work it out."}
    ]},
    {id:"t3u4-q31", lesson:"t3u4-l11", level:2, q:"A forecast says there’s a 10% chance of a flood this year. Which display is most likely to give the public an accurate feel for it?", options:[
-     {t:"A grid of 100 squares with 10 shaded", ok:true, why:"The shaded squares are scattered. Frequency framing makes a chance concrete: unlikely, but clearly possible (Wilke, Section 16.1)."},
-     {t:"A single bar reaching 10% on a 0–100% axis", why:"Wilke notes that a chance drawn as a bar or dot doesn’t help most people grasp what it means."},
-     {t:"The number 0.1 in large type", why:"A bare decimal is the least intuitive form for most readers."},
-     {t:"A 3D pie with a thin slice", why:"3D distorts slice sizes."}
+     {t:"A grid of 100 squares with 10 shaded", ok:true, why:"The shaded squares are scattered over the grid. People can see that a flood is unlikely but clearly possible (Wilke, Section 16.1)."},
+     {t:"A single bar reaching 10% on a 0–100% axis", why:"Wilke notes that a bar or a dot doesn’t help most people understand what a chance means."},
+     {t:"The number 0.1 in large type", why:"For most readers, a decimal like 0.1 is the hardest form to understand."},
+     {t:"A 3D pie with a thin slice", why:"3D distorts the sizes of the slices."}
    ]},
    {id:"t3u4-q32", lesson:"t3u4-l11", level:3, q:"Dmitri adds “standard error” error bars to his bar chart using his spreadsheet’s built-in button. Every bar gets the same size bar, though his groups have different sample sizes. Why?", options:[
-     {t:"The button uses the plotted values, not each group’s raw data", ok:true, why:"He should calculate each margin and enter custom values. In Excel and LibreOffice Calc the built-in SD and SE options use the series’ plotted values. Custom values or a cell range fix it."},
-     {t:"Standard errors are always equal for every group in a bar chart", why:"They depend on each group’s SD and sample size."},
-     {t:"Error bars only work on line charts", why:"Error bars work on bar charts too."},
-     {t:"His groups must all have the same average", why:"The equal bars come from how the button calculates, not from the averages."}
+     {t:"The button uses the plotted values, not each group’s raw data", ok:true, why:"In Excel and LibreOffice Calc, the built-in SD and SE options use the plotted values of the series. Dmitri should calculate each margin himself and enter it as a custom value or a cell range."},
+     {t:"Standard errors are always equal for every group in a bar chart", why:"A standard error depends on the SD and the sample size of each group."},
+     {t:"Error bars only work on line charts", why:"You can use error bars on bar charts too."},
+     {t:"His groups must all have the same average", why:"The averages don’t matter here. The bars are equal because of how the button calculates them."}
    ]},
    {id:"t3u4-q68", lesson:"t3u4-l11", level:2, q:"Suppose a survey finds people walk 6,200 steps a day on average, with a 95% margin of ±400. Which caption gives general readers the most honest picture?", options:[
-     {t:"“Between about 5,800 and 6,600 steps a day, most likely around 6,200”", ok:true, why:"6,200 − 400 = 5,800 and 6,200 + 400 = 6,600. A range in words shows that the figure is an estimate."},
-     {t:"“People walk exactly 6,200 steps a day”", why:"The survey estimates the average; “exactly” hides the uncertainty."},
-     {t:"“People walk between 5,800 and 6,600 steps every day”", why:"The range is for the average, not for every person or every day. Individuals vary much more."},
+     {t:"“Between about 5,800 and 6,600 steps a day, most likely around 6,200”", ok:true, why:"6,200 − 400 = 5,800 and 6,200 + 400 = 6,600. With a range in words, readers understand that the figure is an estimate."},
+     {t:"“People walk exactly 6,200 steps a day”", why:"The survey only estimates the average, and the word “exactly” hides the uncertainty."},
+     {t:"“People walk between 5,800 and 6,600 steps every day”", why:"The range is for the average, not for every person or every day. Individual people vary much more."},
      {t:"“About 6,200 steps, give or take 4,000”", why:"The margin is 400, not 4,000."}
    ]},
    /* ---- Lesson 11 · Titles and notes ---- */
    {id:"t3u4-q33", lesson:"t3u4-l5", level:1, q:"What should a chart’s subtitle contain, according to UK government guidance?", options:[
-     {t:"What the data are, the place and the time period", ok:true, why:"The main title states the point; the subtitle says what, where and when."},
-     {t:"The author’s name and job title", why:"Authorship belongs elsewhere."},
-     {t:"A repeat of the main title in different words", why:"The subtitle adds information; it doesn’t repeat the title."},
-     {t:"The colors used for each series and what they stand for", why:"Colors are explained by labels or a legend, not the subtitle."}
+     {t:"What the data are, the place and the time period", ok:true, why:"The main title says the point, and the subtitle says what, where and when."},
+     {t:"The author’s name and job title", why:"The author’s name belongs somewhere else."},
+     {t:"A repeat of the main title in different words", why:"The subtitle should add new information, not repeat the title."},
+     {t:"The colors used for each series and what they stand for", why:"Labels or a legend explain the colors, so they don’t need to be in the subtitle."}
    ]},
    {id:"t3u4-q35", lesson:"t3u4-l5", level:3, q:"Amara’s chart shows that schools with breakfast clubs had higher average attendance. Her title is “Breakfast clubs raise attendance”. What’s the best revision?", options:[
-     {t:"“Schools with breakfast clubs had higher attendance”", ok:true, why:"Unless a study design shows cause, a statement title must match the evidence. A comparison like this shows that the two go together, not cause."},
-     {t:"“Breakfast clubs definitely raise attendance”", why:"Stronger wording makes the unsupported claim of cause worse."},
-     {t:"“Figure 2”", why:"A label tells readers nothing; a supported statement is better."},
-     {t:"“This chart shows attendance”", why:"Wilke advises against “This figure shows…” titles."}
+     {t:"“Schools with breakfast clubs had higher attendance”", ok:true, why:"A comparison like this only shows that the two go together, not that one causes the other. A statement title must match the evidence, unless the study was designed to show a cause."},
+     {t:"“Breakfast clubs definitely raise attendance”", why:"The chart doesn’t support a cause, and “definitely” makes the claim even stronger."},
+     {t:"“Figure 2”", why:"“Figure 2” tells readers nothing. A statement that the data support is better."},
+     {t:"“This chart shows attendance”", why:"Wilke advises against titles like “This figure shows…”."}
    ]},
    {id:"t3u4-q40", lesson:"t3u4-l5", level:2, q:"How many annotations does this unit suggest for a typical chart?", options:[
-     {t:"One to three, each next to what it explains", ok:true, why:"A few well-placed notes guide the eye; many compete with each other."},
-     {t:"One for every data point", why:"That crowds the chart and hides the point."},
-     {t:"None: annotations are biased", why:"Accurate annotations help readers; they’re part of honest communication."},
-     {t:"At least ten, so that nothing on the chart is missed", why:"Too many notes overwhelm the reader."}
+     {t:"One to three, each next to what it explains", ok:true, why:"A few notes in the right places guide the eye. If there are many, readers don’t know where to look."},
+     {t:"One for every data point", why:"With a note at every point, the chart gets crowded, and readers can’t find the main message."},
+     {t:"None: annotations are biased", why:"Accurate annotations help readers, and they’re part of honest communication."},
+     {t:"At least ten, so that nothing on the chart is missed", why:"Ten notes are too much for a reader to take in."}
    ]},
    {id:"t3u4-q69", lesson:"t3u4-l5", level:2, q:"A chart shows weekly sales from January to June 2026, but the last week only covers three days. Where should that fact go?", options:[
-     {t:"In a method note under the chart, such as “The last week covers three days only”", ok:true, why:"Partial periods change what readers see, so they need a note. It isn’t the point of the chart, so it doesn’t belong in the title."},
-     {t:"In the main title", why:"The main title states the point. A method detail belongs in a note."},
-     {t:"Nowhere: readers can work it out", why:"They can’t. The short week will look like a sudden fall."},
-     {t:"In the legend", why:"The legend explains colors or symbols, not how the data were counted."}
+     {t:"In a method note under the chart, such as “The last week covers three days only”", ok:true, why:"The short week changes what readers see, so they need a note. It isn’t the main point of the chart, so it doesn’t belong in the title."},
+     {t:"In the main title", why:"The main title says the point of the chart. A detail about the method belongs in a note."},
+     {t:"Nowhere: readers can work it out", why:"Readers can’t know this. The short week will look like a sudden fall in sales."},
+     {t:"In the legend", why:"A legend explains colors or symbols, not how the data were counted."}
    ]},
    {id:"t3u4-q70", lesson:"t3u4-l5", level:2, q:"A chart has the subtitle “Visits per month, 2025” and a statement title. Which axis title is best for the value axis?", options:[
-     {t:"“Visits (thousands)”", ok:true, why:"It names the variable and the units, so 4.2 clearly means 4,200 visits."},
-     {t:"“Numbers”", why:"It gives neither the variable nor the units."},
-     {t:"“Visits rose in December”", why:"That is a statement for the title or an annotation, not an axis title."},
-     {t:"No title, because the subtitle says “visits”", why:"The subtitle doesn’t say the units. Readers can’t tell whether 4.2 means 4.2 or 4,200."}
+     {t:"“Visits (thousands)”", ok:true, why:"This title names the variable and the units, so readers know that 4.2 means 4,200 visits."},
+     {t:"“Numbers”", why:"“Numbers” doesn’t name the variable or the units."},
+     {t:"“Visits rose in December”", why:"This sentence says what happened, so use it as a title or an annotation, not on an axis."},
+     {t:"No title, because the subtitle says “visits”", why:"The subtitle doesn’t give the units, so readers can’t tell if 4.2 means 4.2 or 4,200."}
    ]},
    {id:"t3u4-q71", lesson:"t3u4-l5", level:3, q:"A line chart of members has a dashed horizontal line at 500. Readers ask what it means. What is the fix?", options:[
-     {t:"Label the line directly, for example “Target: 500 members”", ok:true, why:"A reference line needs a label next to it, so readers know why it is there."},
-     {t:"Remove the line", why:"A target line can be useful. It just needs a label."},
-     {t:"Make the line red so it stands out", why:"Color draws attention, but it doesn’t explain what the line is."},
-     {t:"Explain it in the source note", why:"Notes far from the line make the eye travel. Put the label next to it."}
+     {t:"Label the line directly, for example “Target: 500 members”", ok:true, why:"With a label next to the line, readers know why it’s there."},
+     {t:"Remove the line", why:"A target line can be useful, but it needs a label."},
+     {t:"Make the line red so it stands out", why:"Red would draw attention to the line, but readers still wouldn’t know what it means."},
+     {t:"Explain it in the source note", why:"If the note is far from the line, readers have to look back and forth. Put the label next to the line."}
    ]},
    /* ---- Lesson 12 · Alt text, tables and tools ---- */
    {id:"t3u4-q34", lesson:"t3u4-l12", level:2, q:"Which is the best alt text for a bar chart of four swimming pools’ visits?", options:[
-     {t:"Bar chart of visits to four city pools in 2025. Lakeside had the most (48,000), about three times as many as Elm Road (16,000); full figures are in the table below.", ok:true, why:"Chart type, subject, period, main message, key numbers and a pointer to the table."},
-     {t:"Chart", why:"Says nothing about the content or message."},
-     {t:"Image of blue bars on a white background", why:"Describes the look, not the data."},
-     {t:"See chart above", why:"The reader can’t see it; that’s why alt text exists."}
+     {t:"Bar chart of visits to four city pools in 2025. Lakeside had the most (48,000), about three times as many as Elm Road (16,000); full figures are in the table below.", ok:true, why:"This text gives the chart type, the subject, the period, the main message and key numbers, and it points to the table."},
+     {t:"Chart", why:"“Chart” says nothing about the content or the message."},
+     {t:"Image of blue bars on a white background", why:"This describes what the chart looks like, but not the data."},
+     {t:"See chart above", why:"The person who needs the alt text can’t see the chart."}
    ]},
    {id:"t3u4-q36", lesson:"t3u4-l12", level:2, q:"Why does UK guidance suggest putting chart titles in the page or document text rather than only inside the chart image?", options:[
-     {t:"Page text can be read aloud, resized and searched", ok:true, why:"Screen readers can read page text, but not text inside an image. Keeping titles and key numbers as real text makes them accessible."},
-     {t:"Images can’t contain text", why:"They can; it just isn’t accessible."},
-     {t:"Titles inside images break the chart’s colors", why:"Color isn’t the reason."},
-     {t:"It makes the image file smaller and faster to load", why:"File size isn’t the reason given."}
+     {t:"Page text can be read aloud, resized and searched", ok:true, why:"Screen readers can read the text of a page, but not the text inside an image. If titles and key numbers are real text, more people can use them."},
+     {t:"Images can’t contain text", why:"Images can contain text, but it isn’t accessible."},
+     {t:"Titles inside images break the chart’s colors", why:"The guidance doesn’t suggest this because of the colors."},
+     {t:"It makes the image file smaller and faster to load", why:"The guidance gives another reason, not the size of the file."}
    ]},
    {id:"t3u4-q37", lesson:"t3u4-l12", level:1, q:"According to Wilke’s table rules, how should a column of numbers be aligned?", options:[
-     {t:"Right-aligned, with the same number of decimal places", ok:true, why:"Place values line up, making numbers easy to compare."},
-     {t:"Centered", why:"Centered numbers don’t line up by place value."},
-     {t:"Left-aligned like text, so every number starts in the same column", why:"Left alignment is for text columns."},
-     {t:"Alternating left and right for variety", why:"Consistency is the point."}
+     {t:"Right-aligned, with the same number of decimal places", ok:true, why:"Ones stand under ones and tens under tens, so the numbers are easy to compare."},
+     {t:"Centered", why:"When numbers are centered, ones and tens don’t line up."},
+     {t:"Left-aligned like text, so every number starts in the same column", why:"Left alignment is good for columns of text, but not for numbers."},
+     {t:"Alternating left and right for variety", why:"All the numbers in a column should be aligned in the same way."}
    ]},
    {id:"t3u4-q38", lesson:"t3u4-l12", level:3, q:"Fatima must chart a staff survey containing names and free-text comments. Which approach best protects the data?", options:[
-     {t:"Make the chart on her own device, using only summary figures", ok:true, why:"A spreadsheet or a browser-only tool works. The personal data never leave her computer, and only totals appear in the chart."},
-     {t:"Upload the full file to a free online tool and publish the chart", why:"That shares personal data with a company, and some free plans make published work public."},
-     {t:"Paste the names into the chart’s source note", why:"That publishes personal data."},
-     {t:"Email the file to a friend with a chart tool", why:"That shares personal data without need or permission."}
+     {t:"Make the chart on her own device, using only summary figures", ok:true, why:"Fatima can use a spreadsheet or a browser-only tool. The personal data never leave her computer, and the chart only shows totals."},
+     {t:"Upload the full file to a free online tool and publish the chart", why:"Fatima would share personal data with a company, and some free plans make published work public."},
+     {t:"Paste the names into the chart’s source note", why:"Everyone who sees the chart would see the names too."},
+     {t:"Email the file to a friend with a chart tool", why:"Fatima would share personal data without any need or permission."}
    ]},
    {id:"t3u4-q39", lesson:"t3u4-l12", level:2, q:"Before you publish a chart with any free online tool, what should you check?", options:[
-     {t:"What the free plan makes public, what credit it adds, and its export formats", ok:true, why:"Free plans differ and change. Some make published charts public or add a credit line; some limit exports to images."},
-     {t:"Nothing: free online chart tools always keep your data and your charts private", why:"Some free plans make everything you publish public."},
-     {t:"Only the colors of its default theme", why:"Colors matter, but the plan’s terms decide who sees your chart and data."},
-     {t:"Whether it works without the internet", why:"Online tools need the internet; the important questions are about privacy, attribution and export."}
+     {t:"What the free plan makes public, what credit it adds, and its export formats", ok:true, why:"Free plans differ, and they change. Some make published charts public or add a credit line, and some only let you export images."},
+     {t:"Nothing: free online chart tools always keep your data and your charts private", why:"Some free plans make everything that you publish public."},
+     {t:"Only the colors of its default theme", why:"Colors matter too, but the terms of the plan decide who sees your chart and your data."},
+     {t:"Whether it works without the internet", why:"Online tools always need the internet. It’s more important to check privacy, attribution and export."}
    ]},
    {id:"t3u4-q72", lesson:"t3u4-l12", level:2, q:"A Python program builds a chart’s alt text from the data. After new data arrive, it prints “Hill had the most, about 1.0 times as many as Bay”. What should you do?", options:[
-     {t:"Read it and rewrite the clumsy part before publishing, for example “Hill and Bay had almost the same number”", ok:true, why:"Code keeps the text in step with the data, but a person still checks that it reads well and says the right thing."},
-     {t:"Publish it: code can’t make mistakes", why:"The numbers are right, but “1.0 times as many” is confusing. Always read generated text."},
-     {t:"Delete the alt text", why:"Readers who can’t see the chart still need it."},
-     {t:"Add the colors of the bars to the alt text", why:"Colors don’t fix the clumsy sentence, and they rarely help."}
+     {t:"Read it and rewrite the clumsy part before publishing, for example “Hill and Bay had almost the same number”", ok:true, why:"The code updates the text when the data change, but a person still has to check that it reads well and says the right thing."},
+     {t:"Publish it: code can’t make mistakes", why:"The numbers are right, but “1.0 times as many” is confusing. Always read the text that a program writes."},
+     {t:"Delete the alt text", why:"Readers who can’t see the chart still need the alt text."},
+     {t:"Add the colors of the bars to the alt text", why:"The clumsy sentence would still be there, and the colors of the bars rarely help anyone."}
    ]}
   ]
 });

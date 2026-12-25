@@ -587,7 +587,7 @@ ICA.addUnit({
       ],
       "done": "Five notes, and the first one again."
      },
-     "why": "C, D, E, G, A leaves out F and B. Those two make the tiny steps E–F and B–C, so this scale has no tiny steps at all."
+     "why": "Scale 1 is C, D, E, G, A, so it leaves out F and B. Those two notes make the tiny steps E–F and B–C, and without them this scale has no tiny steps at all."
     },
     {
      "id": "m1u6-l1-x2",
@@ -662,11 +662,11 @@ ICA.addUnit({
       {
        "t": "Sound 2",
        "ok": true,
-       "why": "It has two pairs of close neighbors, like Scale 2."
+       "why": "Sound 2 has two pairs of notes that are close neighbors, like Scale 2."
       },
       {
        "t": "Sound 1",
-       "why": "All its steps are medium or wide, like the black keys."
+       "why": "All the steps in Sound 1 are medium or wide, like the black keys."
       },
       {
        "t": "Both",
@@ -687,22 +687,22 @@ ICA.addUnit({
       [
        "Gōng",
        "The first of five note names in China",
-       "Any of the five can be the home note."
+       "Gōng is the first name in the list, but any of the five notes can be the home note."
       ],
       [
        "Miyako-bushi",
        "A five-note type described in Japan",
-       "It has two small steps."
+       "Miyako-bushi has five notes, and two of its steps are small."
       ],
       [
        "Tizita",
        "An Ethiopian qeñet, and a song of memory",
-       "The word also means memory or longing."
+       "The word *tizita* also means memory or longing."
       ],
       [
        "Wassoulou",
        "Songs from southern Mali, often with a harp",
-       "Many of the melodies use five notes."
+       "Many Wassoulou melodies use five notes."
       ]
      ]
     },
@@ -714,15 +714,15 @@ ICA.addUnit({
      "answer": 6,
      "tol": 0,
      "unit": "sounds",
-     "why": "Five different notes, plus the first one again: 5 + 1 = 6.",
+     "why": "You hear the five different notes and then the first one again: 5 + 1 = 6.",
      "wrongs": [
       {
        "v": 5,
-       "why": "That’s the number of **different** notes. The last sound repeats the first, an octave higher."
+       "why": "You counted the **different** notes. The last sound repeats the first one, an octave higher."
       },
       {
        "v": 8,
-       "why": "Eight is for a seven-note scale with its first note repeated."
+       "why": "You’d hear eight sounds in a seven-note scale with its first note repeated."
       }
      ],
      "hint2": "Count the last note too."
@@ -737,25 +737,25 @@ ICA.addUnit({
       {
        "t": "A pentatonic scale has five notes in each octave.",
        "flag": false,
-       "why": "That’s what the word means."
+       "why": "The word “pentatonic” means this, so this part is fine."
       },
       " ",
       {
        "t": "It’s the one scale of all Asian music.",
        "flag": true,
-       "why": "Asia has a huge number of scales, and five-note scales are also used far from Asia."
+       "why": "Asia has a huge number of scales, and people also use five-note scales far from Asia."
       },
       " ",
       {
        "t": "There are several kinds of five-note scales.",
        "flag": false,
-       "why": "C D E G A and E F A B C are two of them."
+       "why": "This part is fine. C D E G A and E F A B C are two different kinds."
       },
       " ",
       {
        "t": "They’re an early, unfinished form of the seven-note scale.",
        "flag": true,
-       "why": "They’re complete systems, used by choice."
+       "why": "Five-note scales are complete systems, and people use them by choice."
       }
      ]
     },
@@ -777,27 +777,27 @@ ICA.addUnit({
       {
        "t": "F",
        "b": 1,
-       "why": "F is skipped the whole time."
+       "why": "The tune skips F the whole time."
       },
       {
        "t": "G",
        "b": 0,
-       "why": "The very first note is a low G."
+       "why": "The tune starts on a low G."
       },
       {
        "t": "A",
        "b": 0,
-       "why": "A is the highest note, in the middle of the verse."
+       "why": "A is the highest note of the tune, in the middle of the verse."
       },
       {
        "t": "B",
        "b": 1,
-       "why": "B is skipped, too."
+       "why": "The tune skips B, too."
       },
       {
        "t": "E",
        "b": 0,
-       "why": "E comes in the first line."
+       "why": "You played E in the first line."
       }
      ]
     },
@@ -1356,7 +1356,7 @@ ICA.addUnit({
       {
        "t": "Pair 1",
        "ok": true,
-       "why": "The second note is half a piano step above the first."
+       "why": "The second note in Pair 1 is half a piano step above the first."
       },
       {
        "t": "Both pairs",
@@ -1373,22 +1373,22 @@ ICA.addUnit({
       [
        "Jins",
        "Arab: a small block of notes",
-       "A maqam is built from several of them."
+       "Musicians put several of these blocks together to build a maqam."
       ],
       [
        "Seyir",
        "Turkish: the path of a melody",
-       "It says where to begin and how to travel."
+       "The seyir tells a player where to begin and how to travel through the notes."
       ],
       [
        "Gusheh",
        "Persian: one short melody in the radif",
-       "The word means “corner”."
+       "The word *gusheh* means “corner”."
       ],
       [
        "Taqsim",
        "Arab: a solo without a fixed beat",
-       "The player explores a maqam and returns home."
+       "In a taqsim, the player explores a maqam and then returns home."
       ]
      ]
     },
@@ -1400,15 +1400,15 @@ ICA.addUnit({
      "answer": 5,
      "tol": 0,
      "unit": "commas",
-     "why": "9 + 8 + 5 + 9 + 9 + 8 = 48, and 53 − 48 = 5.",
+     "why": "Add the six steps you know: 9 + 8 + 5 + 9 + 9 + 8 = 48. Then 53 − 48 = 5.",
      "wrongs": [
       {
        "v": 9,
-       "why": "With 9, the total would be 57. An octave has 53."
+       "why": "If the last step had 9 commas, the total would be 57. An octave has 53."
       },
       {
        "v": 4,
-       "why": "That makes 52. Add the six steps again: they make 48."
+       "why": "If the last step had 4 commas, the total would be 52. Add the six steps again: they make 48."
       }
      ],
      "hint2": "Add the six steps, then take the sum away from 53."
@@ -1426,27 +1426,27 @@ ICA.addUnit({
       {
        "t": "Which notes are used",
        "b": 0,
-       "why": "A list of notes is exactly what a scale is."
+       "why": "A scale is a list of notes, so it tells you this."
       },
       {
        "t": "Where a melody likes to begin and rest",
        "b": 1,
-       "why": "That’s part of the path, such as the Turkish seyir."
+       "why": "This is part of the melody’s path, such as the Turkish seyir. A list of notes doesn’t show it."
       },
       {
        "t": "How many notes there are in an octave",
        "b": 0,
-       "why": "You can count them in the list."
+       "why": "You can count the notes in the scale."
       },
       {
        "t": "Which short melodies a player has learned",
        "b": 1,
-       "why": "In Iran, that’s the radif."
+       "why": "In Iran, players learn these melodies in the radif. A scale doesn’t contain them."
       },
       {
        "t": "Which related modes to visit on the way",
        "b": 1,
-       "why": "A good taqsim travels and comes home."
+       "why": "In a good taqsim, the player visits related modes and then comes home. A list of notes doesn’t tell you which ones."
       }
      ]
     },
@@ -1520,16 +1520,16 @@ ICA.addUnit({
      "options": [
       {
        "t": "Note 1",
-       "why": "That’s E♭. It’s a little too low."
+       "why": "Note 1 is E♭. It’s a little too low."
       },
       {
        "t": "Note 3",
-       "why": "That’s the piano’s E. It’s a little too high."
+       "why": "Note 3 is the piano’s E. It’s a little too high."
       },
       {
        "t": "Note 2",
        "ok": true,
-       "why": "It’s the in-between note, lower than the piano’s E and higher than E♭."
+       "why": "The third note of the tune is in between. It’s lower than the piano’s E and higher than E♭."
       }
      ]
     },
@@ -1543,25 +1543,25 @@ ICA.addUnit({
       {
        "t": "Persian students learn a collection of melodies called the radif.",
        "flag": false,
-       "why": "It passes from master to student."
+       "why": "This is right. Masters pass the radif on to their students."
       },
       " ",
       {
        "t": "The players use notes between the piano keys because their instruments are badly tuned.",
        "flag": true,
-       "why": "The notes are chosen with great care."
+       "why": "The players choose these notes with great care."
       },
       " ",
       {
        "t": "Maqam and dastgah are two spellings of one word.",
        "flag": true,
-       "why": "They’re different words, for different systems."
+       "why": "Maqam and dastgah are different words, and they name different systems."
       },
       " ",
       {
        "t": "The exact height of such a note can change from city to city.",
        "flag": false,
-       "why": "Region, melody and player all matter."
+       "why": "This is right. The height depends on the region, the melody and the player."
       }
      ]
     },
@@ -1573,19 +1573,19 @@ ICA.addUnit({
      "items": [
       {
        "t": "E♭ on the piano",
-       "why": "It’s the lowest of the four."
+       "why": "E♭ is the lowest of the four notes."
       },
       {
        "t": "The third note of Rast in our Arab sketch",
-       "why": "It’s halfway between E♭ and E."
+       "why": "In our Arab sketch, this note is halfway between E♭ and E."
       },
       {
        "t": "The third note of Rast in Turkish theory",
-       "why": "It’s just below the piano’s E."
+       "why": "In Turkish theory, this note is just below the piano’s E."
       },
       {
        "t": "E on the piano",
-       "why": "It’s the highest of the four."
+       "why": "E on the piano is the highest of the four notes."
       }
      ]
     }
@@ -2393,7 +2393,7 @@ ICA.addUnit({
       ],
       "done": "Sa, re, ga, pa, dha, sa."
      },
-     "why": "Bhupali leaves out ma and ni. These are its notes. The raga itself begins when you know how to lean on ga and how to move."
+     "why": "Bhupali leaves out ma and ni, so you played its notes. The raga itself begins when you know how to lean on ga and how to move."
     },
     {
      "id": "m1u6-l3-x2",
@@ -2403,7 +2403,7 @@ ICA.addUnit({
      "tap": "M:4/4\nL:1/4\nK:C clef=perc stafflines=1\nB4|B4|z4|B4|]",
      "scoreAlt": "Four bars of four beats. A clap on the first beat of bars 1, 2 and 4. Bar 3 is silent.",
      "bpm": 96,
-     "why": "Tintal has four groups of four. The third group starts with a wave, so the hand is silent on beat 9. That silence tells everyone where they are."
+     "why": "Tintal has four groups of four. The third group starts with a wave, so the hand is silent on beat 9. When the clap is missing, everyone knows where they are."
     },
     {
      "id": "m1u6-l3-x3",
@@ -2418,32 +2418,32 @@ ICA.addUnit({
       {
        "t": "A phrase that everyone recognizes",
        "b": 0,
-       "why": "Typical phrases are part of a raga."
+       "why": "A raga has typical phrases that listeners recognize."
       },
       {
        "t": "A cycle of 16 beats",
        "b": 1,
-       "why": "That’s tintal."
+       "why": "The cycle of 16 beats is called tintal, and it’s a tala."
       },
       {
        "t": "Notes to lean on",
        "b": 0,
-       "why": "Bhupali leans on ga, for example."
+       "why": "Each raga has notes that you lean on. In Bhupali, for example, it’s ga."
       },
       {
        "t": "Sam, the beat where everyone meets",
        "b": 1,
-       "why": "It’s beat 1 of the cycle."
+       "why": "Sam is beat 1 of the cycle, so it belongs to the tala."
       },
       {
        "t": "A time of day",
        "b": 0,
-       "why": "Many Hindustani ragas have one."
+       "why": "Many Hindustani ragas belong to a certain time of day."
       },
       {
        "t": "Claps and waves",
        "b": 1,
-       "why": "They show where you are in the cycle."
+       "why": "The claps and waves show where you are in the cycle."
       }
      ]
     },
@@ -2455,23 +2455,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Clap, then count three fingers",
-       "why": "That’s beats 1 to 4."
+       "why": "The round begins here, with beats 1 to 4."
       },
       {
        "t": "Clap for the second time",
-       "why": "Beat 5."
+       "why": "The second clap is on beat 5."
       },
       {
        "t": "Wave for the first time",
-       "why": "Beat 6."
+       "why": "The first wave is on beat 6."
       },
       {
        "t": "Clap for the third time",
-       "why": "Beat 7."
+       "why": "The third clap is on beat 7."
       },
       {
        "t": "Wave for the last time",
-       "why": "Beat 8. Then the round starts again."
+       "why": "The last wave is on beat 8. Then the round starts again."
       }
      ]
     },
@@ -2483,15 +2483,15 @@ ICA.addUnit({
      "answer": 12,
      "tol": 0,
      "unit": "claps",
-     "why": "There are 3 claps in each round (beats 1, 5 and 7), and 4 × 3 = 12.",
+     "why": "Each round has 3 claps (on beats 1, 5 and 7), and the song goes around four times: 4 × 3 = 12.",
      "wrongs": [
       {
        "v": 32,
-       "why": "That’s all the beats: 4 × 8. Only three beats in each round are claps."
+       "why": "You counted all the beats: 4 × 8. Only three beats in each round are claps."
       },
       {
        "v": 20,
-       "why": "That counts the waves, too. There are two in each round."
+       "why": "You counted the waves, too. There are two in each round."
       }
      ],
      "hint2": "How many claps are in one round?"
@@ -2565,15 +2565,15 @@ ICA.addUnit({
       {
        "t": "The highest note",
        "ok": true,
-       "why": "The line climbs to its top note and stays there."
+       "why": "The melody climbs to its top note and stays there."
       },
       {
        "t": "The lowest note",
-       "why": "The line touches it only at the start."
+       "why": "The melody touches its lowest note only at the start."
       },
       {
        "t": "A note in the middle",
-       "why": "It passes through the middle quickly."
+       "why": "The melody passes quickly through the notes in the middle."
       }
      ]
     },
@@ -4178,7 +4178,7 @@ ICA.addUnit({
      "tap": "M:4/4\nL:1/8\nK:C clef=perc stafflines=1\nB3 B3 B2|z2 B2 B4|B3 B3 B2|z2 B2 B4|]",
      "scoreAlt": "The clave pattern, twice: three strokes in one bar, two in the next.",
      "bpm": 92,
-     "why": "Three strokes, then two. In the first bar, the second stroke comes just after beat 2. That small surprise gives the pattern its pull."
+     "why": "The pattern has three strokes and then two. In the first bar, the second stroke comes just after beat 2. You don’t expect it there, and this makes the rhythm pull you along."
     },
     {
      "id": "m1u6-l4-x3",
@@ -4366,12 +4366,12 @@ ICA.addUnit({
      "options": [
       {
        "t": "Sound 2",
-       "why": "The high and low drums are both there, but they always play together."
+       "why": "In Sound 2, you hear both the high and the low drum, but they always play together."
       },
       {
        "t": "Sound 1",
        "ok": true,
-       "why": "Two even beats and three even beats share the same length of time."
+       "why": "In Sound 1, one drum plays two even beats while the other plays three in the same time."
       },
       {
        "t": "Both",
@@ -4391,11 +4391,11 @@ ICA.addUnit({
      "wrongs": [
       {
        "v": 1,
-       "why": "They do meet on pulse 1. Look at the middle of the round, too."
+       "why": "They do meet on pulse 1. Look in the middle of the round, too."
       },
       {
        "v": 4,
-       "why": "That’s how many beats the slower part has. Most of them fall between the beats of the other part."
+       "why": "You gave the number of beats in the slower part. Most of them fall between the beats of the other part."
       }
      ],
      "hint2": "Write 1 to 12. Mark every third number from 1, and every second number from 1."
@@ -4410,25 +4410,25 @@ ICA.addUnit({
       {
        "t": "African music spread to the Americas because it was popular with travelers.",
        "flag": true,
-       "why": "Millions of people were taken by force and enslaved. They kept and remade their music."
+       "why": "The label hides what happened. Millions of people were taken by force and enslaved, and they kept and remade their music."
       },
       " ",
       {
        "t": "In South Carolina, a law of the 1700s banned enslaved people from using drums.",
        "flag": false,
-       "why": "It came after an uprising in 1739."
+       "why": "This is right. The law came after an uprising in 1739."
       },
       " ",
       {
        "t": "African music is mostly rhythm.",
        "flag": true,
-       "why": "Kofi Agawu and others show how much that picture leaves out: melody, harmony, words, whole traditions."
+       "why": "Kofi Agawu and others show how much is missing here: melody, harmony, words, and whole traditions."
       },
       " ",
       {
        "t": "Samba de roda comes from Bahia, in Brazil.",
        "flag": false,
-       "why": "It’s from the Recôncavo, a region in the state of Bahia."
+       "why": "This is right. Samba de roda is from the Recôncavo, a region in the state of Bahia."
       }
      ]
     },
@@ -4441,22 +4441,22 @@ ICA.addUnit({
       [
        "Gankogui",
        "A double iron bell",
-       "Its pattern guides the whole Ewe ensemble."
+       "The pattern of this bell guides the whole Ewe ensemble."
       ],
       [
        "Axatse",
        "A rattle",
-       "It’s part of the Ewe ensemble, too."
+       "The axatse plays in the Ewe ensemble, together with the bell."
       ],
       [
        "Claves",
        "Two hardwood sticks",
-       "They play the pattern that a Cuban band follows."
+       "The claves play the pattern that a Cuban band follows."
       ],
       [
        "Samba de roda",
        "A circle of song, clapping and dance",
-       "It’s from Bahia, Brazil."
+       "People sing, clap and dance in a circle. Samba de roda is from Bahia, Brazil."
       ]
      ]
     },
@@ -5527,16 +5527,16 @@ ICA.addUnit({
      "options": [
       {
        "t": "Sketch 2",
-       "why": "All its steps are the same size."
+       "why": "In Sketch 2, all the steps are the same size."
       },
       {
        "t": "Both",
-       "why": "In one of them, every step is the same."
+       "why": "In one of the sketches, every step is the same."
       },
       {
        "t": "Sketch 1",
        "ok": true,
-       "why": "Small and large steps are mixed, which is the idea of pélog."
+       "why": "Sketch 1 mixes small and large steps, as pélog does."
       }
      ]
     },
@@ -5548,7 +5548,7 @@ ICA.addUnit({
      "tap": "M:4/4\nL:1/4\nK:C clef=perc stafflines=1\nz4|z3 B|z4|z3 B|]",
      "scoreAlt": "Four bars of four beats. The only strokes come on the last beat of bar 2 and of bar 4.",
      "bpm": 92,
-     "why": "The gong comes at the end of the cycle and completes it. Two taps in sixteen beats is all you need."
+     "why": "The gong comes at the end of the cycle and completes it. In sixteen beats, you only tap twice."
     },
     {
      "id": "m1u6-l5-x3",
@@ -5558,15 +5558,15 @@ ICA.addUnit({
      "answer": 3,
      "tol": 0,
      "unit": "notes",
-     "why": "The gaps are 2, 5 and 7. That’s 8 − 5 = 3 notes.",
+     "why": "Polos leaves gaps on 2, 5 and 7, and sangsih plays there: 8 − 5 = 3 notes.",
      "wrongs": [
       {
        "v": 5,
-       "why": "That’s the number of notes in polos."
+       "why": "You counted the notes that polos plays."
       },
       {
        "v": 8,
-       "why": "That’s the whole line, both parts together."
+       "why": "You counted the whole line, with both parts together."
       }
      ],
      "hint2": "Write 1 to 8, and cross out the polos notes."
@@ -5580,22 +5580,22 @@ ICA.addUnit({
       [
        "Laras",
        "A tuning system",
-       "Sléndro and pélog are the two main ones."
+       "The two main tuning systems are sléndro and pélog."
       ],
       [
        "Ombak",
        "The wave between two close notes",
-       "Balinese instruments are often tuned in pairs."
+       "Balinese instruments are often tuned in pairs, with a small difference, so you hear this wave."
       ],
       [
        "Kotekan",
        "Two parts that lock into one line",
-       "The parts are polos and sangsih."
+       "The two parts are called polos and sangsih."
       ],
       [
        "Kendhang",
        "The drums that guide the speed",
-       "They signal changes to everyone."
+       "The drummers show everyone when the music is going to change."
       ]
      ]
     },
@@ -5612,27 +5612,27 @@ ICA.addUnit({
       {
        "t": "Five notes in an octave",
        "b": 0,
-       "why": "Sléndro has five."
+       "why": "Sléndro has five notes in an octave."
       },
       {
        "t": "Seven notes in an octave",
        "b": 1,
-       "why": "Pélog has seven."
+       "why": "Pélog has seven notes in an octave."
       },
       {
        "t": "Steps of roughly similar size",
        "b": 0,
-       "why": "They’re similar, but not exactly equal in real sets."
+       "why": "The steps in sléndro are similar, but in real sets they aren’t completely equal."
       },
       {
        "t": "Clearly small and clearly large steps",
        "b": 1,
-       "why": "That mix is typical of pélog."
+       "why": "Pélog typically mixes small and large steps."
       },
       {
        "t": "Most pieces choose five of its notes at a time",
        "b": 1,
-       "why": "Pieces usually use a group of five from the seven."
+       "why": "Pélog has seven notes, but a piece usually uses a group of five."
       }
      ]
     },
@@ -5644,7 +5644,7 @@ ICA.addUnit({
      "options": [
       {
        "t": "Yes, both must match exactly",
-       "why": "Then the wave in the sound would disappear."
+       "why": "If both match, the wave in the sound disappears."
       },
       {
        "t": "Yes, tune both to a piano",
@@ -5653,11 +5653,11 @@ ICA.addUnit({
       {
        "t": "No, that’s the shimmer",
        "ok": true,
-       "why": "The pair is tuned apart on purpose, to make ombak."
+       "why": "The makers tune the pair a little apart on purpose. This makes the ombak."
       },
       {
        "t": "No, nobody can hear it",
-       "why": "People hear it clearly, as a quick trembling."
+       "why": "People hear the difference clearly, as a quick trembling."
       }
      ]
     },
@@ -5671,25 +5671,25 @@ ICA.addUnit({
       {
        "t": "The big gong completes each long cycle.",
        "flag": false,
-       "why": "The cycle leads toward the gong."
+       "why": "This is right. The whole cycle leads toward the big gong."
       },
       " ",
       {
        "t": "All gamelans in Indonesia share one exact tuning.",
        "flag": true,
-       "why": "Each set is tuned to itself."
+       "why": "Each gamelan is tuned to itself, so the sets are different."
       },
       " ",
       {
        "t": "Java and Bali have different styles.",
        "flag": false,
-       "why": "They differ in speed, tuning, repertoire and more."
+       "why": "This is right. The two styles differ in speed, tuning, repertoire and more."
       },
       " ",
       {
        "t": "Balinese players are fast because each one plays every note alone.",
        "flag": true,
-       "why": "Two players share the line, and their parts interlock."
+       "why": "Two players share the fast line, and their parts interlock."
       }
      ]
     }
@@ -6448,27 +6448,27 @@ ICA.addUnit({
       {
        "t": "A family moves to another country and still sings its wedding songs",
        "b": 0,
-       "why": "People moved, and their music came with them."
+       "why": "The family moved, and their music came with them."
       },
       {
        "t": "Two musicians from different traditions invite each other to play",
        "b": 1,
-       "why": "Both sides said yes."
+       "why": "Both musicians said yes, so they’re sharing."
       },
       {
        "t": "A company releases a singer’s melody under another person’s name",
        "b": 2,
-       "why": "There’s no credit and no permission."
+       "why": "The company doesn’t name the singer, and nobody gave permission."
       },
       {
        "t": "Enslaved people keep the rhythms of their homelands",
        "b": 0,
-       "why": "They carried the music, although they were moved by force."
+       "why": "These people were moved by force, but they carried their music with them."
       },
       {
        "t": "A teacher shows visitors a dance, and is glad that they learn it",
        "b": 1,
-       "why": "The teacher chose to give it."
+       "why": "The teacher chose to give the dance to the visitors."
       }
      ]
     },
@@ -6481,22 +6481,22 @@ ICA.addUnit({
       [
        "Credit",
        "Are the right people named?",
-       "“Traditional” can hide a name."
+       "The word “traditional” on a recording can hide a person’s name."
       ],
       [
        "Consent",
        "Did they say yes?",
-       "A name on the cover doesn’t mean that someone was asked."
+       "Even if there’s a name on the cover, maybe nobody asked that person."
       ],
       [
        "Money",
        "Do they get a fair share?",
-       "One small payment may not be fair for a world hit."
+       "If a song becomes a world hit, one small payment may not be fair."
       ],
       [
        "Return",
        "Can the community hear its own recordings?",
-       "Archives can give copies and control back."
+       "Archives can give copies back to the community, and control as well."
       ]
      ]
     },
@@ -6508,23 +6508,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Solomon Linda records the song in Johannesburg",
-       "why": "That was in 1939."
+       "why": "Linda recorded “Mbube” in 1939."
       },
       {
        "t": "American folk singers sing it as “Wimoweh”",
-       "why": "That was in the 1950s."
+       "why": "The American folk singers sang it in the 1950s."
       },
       {
        "t": "“The Lion Sleeps Tonight” becomes a hit",
-       "why": "That was in 1961."
+       "why": "The song became a hit in 1961."
       },
       {
        "t": "Linda dies poor",
-       "why": "That was in 1962."
+       "why": "Linda died in 1962, a year after the hit."
       },
       {
        "t": "His family reaches a settlement",
-       "why": "That was in 2006."
+       "why": "The family reached the settlement in 2006, many years after his death."
       }
      ]
     },
@@ -6673,7 +6673,7 @@ ICA.addUnit({
       },
       {
        "t": "The instrument sound",
-       "why": "The first is like a piano, the second like a flute."
+       "why": "The first sketch sounds like a piano, and the second sounds like a flute."
       },
       {
        "t": "The beat behind it",
@@ -6682,7 +6682,7 @@ ICA.addUnit({
       {
        "t": "The melody",
        "ok": true,
-       "why": "The notes go up and down in the same way both times."
+       "why": "The notes of the melody go up and down in the same way both times."
       }
      ]
     },
@@ -6721,25 +6721,25 @@ ICA.addUnit({
       {
        "t": "Singer: unknown native woman.",
        "flag": true,
-       "why": "Find her name with the community. If it can’t be found, say that it wasn’t written down, in respectful words."
+       "why": "The archive should try to find her name with the community. If that isn’t possible, it can say in respectful words that nobody wrote it down."
       },
       " ",
       {
        "t": "Copies were given to the community in 2015.",
        "flag": false,
-       "why": "That’s a real step toward return."
+       "why": "This is good. When an archive gives copies back, it’s a real step toward return."
       },
       " ",
       {
        "t": "Everyone may use this ceremonial song for any purpose.",
        "flag": true,
-       "why": "Ceremonial songs may be only for certain people or times. The community should decide."
+       "why": "Some ceremonial songs are only for certain people or times, so the community should decide."
       },
       " ",
       {
        "t": "The description was written together with members of the community.",
        "flag": false,
-       "why": "They know what the song means."
+       "why": "This is good, because the members of the community know what the song means."
       }
      ]
     },
@@ -6826,16 +6826,16 @@ ICA.addUnit({
    "options": [
     {
      "t": "It comes from China",
-     "why": "Five-note scales are used in many parts of the world."
+     "why": "People use five-note scales in many parts of the world."
     },
     {
      "t": "It has five notes in each octave",
      "ok": true,
-     "why": "*Penta* is Greek for five."
+     "why": "*Penta* is the Greek word for five."
     },
     {
      "t": "It’s played only on black keys",
-     "why": "The black keys give one example. There are many others."
+     "why": "The black keys are only one example of a pentatonic scale. There are many others."
     },
     {
      "t": "It’s made for beginners",
@@ -6851,20 +6851,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "C, D, E, F, G, A, B",
-     "why": "That’s seven different notes."
+     "why": "This set has seven different notes."
     },
     {
      "t": "C, E, G",
-     "why": "That’s only three different notes."
+     "why": "This set has only three different notes."
     },
     {
      "t": "C, D, E, G, A",
      "ok": true,
-     "why": "Five different notes."
+     "why": "This set has five different notes, so it’s pentatonic."
     },
     {
      "t": "C, D, E, F, G, A",
-     "why": "That’s six different notes."
+     "why": "This set has six different notes."
     }
    ]
   },
@@ -6876,7 +6876,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "The number of notes",
-     "why": "Both have five."
+     "why": "Both scales have five notes, so this isn’t the difference."
     },
     {
      "t": "The loudness of the notes",
@@ -6889,7 +6889,7 @@ ICA.addUnit({
     {
      "t": "The sizes of the steps",
      "ok": true,
-     "why": "The second one has two tiny steps, E–F and B–C. The first has none."
+     "why": "The second scale has two tiny steps, E–F and B–C. The first one has none."
     }
    ]
   },
@@ -6935,19 +6935,19 @@ ICA.addUnit({
     {
      "t": "5",
      "ok": true,
-     "why": "The sixth sound is the first note again, an octave higher."
+     "why": "You hear five different notes. The sixth sound is the first note again, an octave higher."
     },
     {
      "t": "7",
-     "why": "That would be a scale such as C to C on all the white keys."
+     "why": "You’d hear seven different notes from C to C on all the white keys."
     },
     {
      "t": "3",
-     "why": "Listen again, and count on your fingers."
+     "why": "There are more than three. Listen again, and count on your fingers."
     },
     {
      "t": "12",
-     "why": "That would be every key on the piano, one after another."
+     "why": "You’d hear twelve if someone played every key on the piano, one after another."
     }
    ]
   },
@@ -6959,20 +6959,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Each mode adds two new notes",
-     "why": "Some music does add notes, but that isn’t what makes these modes."
+     "why": "Some music does add notes, but these modes don’t come from that."
     },
     {
      "t": "Any of them can be the home note",
      "ok": true,
-     "why": "The same five notes feel different when another one is home."
+     "why": "The five notes stay the same, but they feel different when another one is home."
     },
     {
      "t": "Each mode is played at its own speed",
-     "why": "Speed doesn’t decide the mode."
+     "why": "You can play a mode at any speed."
     },
     {
      "t": "Each mode belongs to one instrument only",
-     "why": "Many instruments can play every mode."
+     "why": "Many instruments can play all of these modes."
     }
    ]
   },
@@ -6984,20 +6984,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "One of them must be written down wrongly",
-     "why": "Both can be right. Notes on paper leave a lot out."
+     "why": "Both can be written correctly. Notes on paper leave a lot out."
     },
     {
      "t": "Five notes sound random without chords",
-     "why": "Both styles are full of clear, singable melodies."
+     "why": "Both styles are full of clear melodies that you can sing."
     },
     {
      "t": "Ornaments, rhythm, language and voice differ",
      "ok": true,
-     "why": "The notes are only one part of a musical style."
+     "why": "The two styles share their notes, but the notes are only one part of a musical style."
     },
     {
      "t": "Scottish music doesn’t really use five-note tunes",
-     "why": "Many Scottish tunes do, such as “Auld Lang Syne”."
+     "why": "Many Scottish tunes do use five notes, such as “Auld Lang Syne”."
     }
    ]
   },
@@ -7017,7 +7017,7 @@ ICA.addUnit({
     },
     {
      "t": "Sa, re, ga",
-     "why": "These are note names from South Asia."
+     "why": "These three are note names from South Asia."
     },
     {
      "t": "Maqam, makam, dastgah",
@@ -7035,19 +7035,19 @@ ICA.addUnit({
     {
      "t": "An interval smaller than a half step",
      "ok": true,
-     "why": "It’s smaller than the step between two neighboring piano keys."
+     "why": "A microtone is smaller than the step between two neighboring piano keys."
     },
     {
      "t": "A very quiet note",
-     "why": "The word is about pitch, not loudness."
+     "why": "A microtone has to do with pitch, not loudness."
     },
     {
      "t": "A very short note",
-     "why": "The word is about pitch, not length."
+     "why": "A microtone has to do with pitch, not length."
     },
     {
      "t": "The highest note on a piano",
-     "why": "That’s a very high C."
+     "why": "The highest note on a piano is a very high C."
     }
    ]
   },
@@ -7059,20 +7059,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It has more strings than a piano",
-     "why": "A piano has far more strings."
+     "why": "A piano has far more strings than an oud."
     },
     {
      "t": "It has no frets, so a finger can stop anywhere",
      "ok": true,
-     "why": "The player’s ear decides exactly where."
+     "why": "On an oud, the player listens and decides where to put the finger."
     },
     {
      "t": "It’s played much more softly",
-     "why": "Loudness doesn’t decide which notes are possible."
+     "why": "You can play loudly or softly on both, but this doesn’t change which notes are possible."
     },
     {
      "t": "It’s always tuned one step higher than a piano",
-     "why": "A higher tuning wouldn’t add notes between the keys."
+     "why": "If you tuned an oud higher, you still wouldn’t get new notes between the keys."
     }
    ]
   },
@@ -7084,20 +7084,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A drum with two heads",
-     "why": "It isn’t an instrument."
+     "why": "The radif isn’t an instrument."
     },
     {
      "t": "A scale with 24 equal steps",
-     "why": "It’s made of melodies, not of equal steps."
+     "why": "The radif is made of melodies, not of equal steps."
     },
     {
      "t": "A collection of melodies that students learn",
      "ok": true,
-     "why": "The short melodies are called gushehs."
+     "why": "The short melodies in the radif are called gushehs."
     },
     {
      "t": "A chart of exact note heights for every player",
-     "why": "Heights vary with the player and the melody."
+     "why": "There’s no chart like this, because the heights vary with the player and the melody."
     }
    ]
   },
@@ -7130,7 +7130,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "The notes are all the same",
-     "why": "They rise a little each time."
+     "why": "The notes aren’t the same. They rise a little each time."
     },
     {
      "t": "The notes jump by an octave",
@@ -7138,12 +7138,12 @@ ICA.addUnit({
     },
     {
      "t": "The notes go down",
-     "why": "They go up a little each time."
+     "why": "The notes go up a little each time."
     },
     {
      "t": "The steps are smaller than piano steps",
      "ok": true,
-     "why": "From E♭ to E is one piano step. Here it’s cut in two."
+     "why": "On a piano, there’s only one step from E♭ to E. Here you hear a note in the middle of it."
     }
    ]
   },
@@ -7156,19 +7156,19 @@ ICA.addUnit({
     {
      "t": "Theory and practice can differ",
      "ok": true,
-     "why": "A theory describes the music. It doesn’t control every player’s ear."
+     "why": "A theory describes the music, but good players also use their ears."
     },
     {
      "t": "The great players were wrong",
-     "why": "Their recordings are part of what the tradition is."
+     "why": "The recordings of great players are part of the tradition, too."
     },
     {
      "t": "The recordings must be damaged",
-     "why": "Damage wouldn’t move one note and leave the rest in place."
+     "why": "A damaged recording wouldn’t change one note and leave the others in place."
     },
     {
      "t": "The book must be about Arab music",
-     "why": "Turkish theory can differ from Turkish practice, too."
+     "why": "The book can be about Turkish music. Even there, theory and practice sometimes differ."
     }
    ]
   },
@@ -7180,12 +7180,12 @@ ICA.addUnit({
    "options": [
     {
      "t": "8",
-     "why": "That’s adi tala."
+     "why": "Adi tala has eight beats, not tintal."
     },
     {
      "t": "16",
      "ok": true,
-     "why": "Four groups of four."
+     "why": "Tintal has four groups of four beats."
     },
     {
      "t": "12",
@@ -7193,7 +7193,7 @@ ICA.addUnit({
     },
     {
      "t": "7",
-     "why": "Seven-beat cycles exist, but tintal isn’t one of them."
+     "why": "There are cycles with seven beats, but tintal isn’t one of them."
     }
    ]
   },
@@ -7205,7 +7205,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "A set of notes with a mood",
-     "why": "That’s closer to a raga."
+     "why": "A set of notes with a mood is closer to a raga."
     },
     {
      "t": "A long-necked lute",
@@ -7214,11 +7214,11 @@ ICA.addUnit({
     {
      "t": "A cycle of beats",
      "ok": true,
-     "why": "It goes around again and again, and beat 1 is where everyone meets."
+     "why": "The cycle goes around again and again, and everyone meets on beat 1."
     },
     {
      "t": "A teacher of singing",
-     "why": "A teacher can be called a guru or an ustad."
+     "why": "A teacher can be called a guru or an ustad, but not a tala."
     }
    ]
   },
@@ -7230,20 +7230,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Bhupali is written in another country’s notation",
-     "why": "Notation doesn’t make a raga. Both are Hindustani ragas."
+     "why": "Notation doesn’t make a raga, and both of these are Hindustani ragas."
     },
     {
      "t": "Deshkar is always played one octave lower",
-     "why": "A raga isn’t tied to a fixed height."
+     "why": "A raga doesn’t have a fixed height. You can start it higher or lower."
     },
     {
      "t": "Bhupali is for drums, and Deshkar is for voice",
-     "why": "Singers and instrument players can use both."
+     "why": "You can sing both ragas or play them on instruments."
     },
     {
      "t": "Different notes to lean on, and different phrases",
      "ok": true,
-     "why": "Bhupali leans on ga, and Deshkar on dha."
+     "why": "In Bhupali, players lean on ga, and in Deshkar on dha."
     }
    ]
   },
@@ -7260,15 +7260,15 @@ ICA.addUnit({
     },
     {
      "t": "1, 3 and 5",
-     "why": "Beat 3 is a finger count."
+     "why": "On beat 3, you count with a finger."
     },
     {
      "t": "1, 5 and 13",
-     "why": "Those are the claps of tintal."
+     "why": "On these beats, you’d clap for tintal."
     },
     {
      "t": "2, 4, 6 and 8",
-     "why": "Beats 6 and 8 are waves."
+     "why": "On beats 6 and 8, you wave."
     }
    ]
   },
@@ -7280,20 +7280,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It lets the drummer rest a hand for the next song",
-     "why": "The pattern has a musical purpose, inside each round."
+     "why": "The pattern isn’t there to rest the hand. It helps the music inside each round."
     },
     {
      "t": "They hear where they are without counting",
      "ok": true,
-     "why": "The change in sound marks the third part of the cycle."
+     "why": "When the low sound disappears, everyone hears that they’re in the third part of the cycle."
     },
     {
      "t": "It makes the music four beats shorter",
-     "why": "The beats are still there. Only the low sound is missing."
+     "why": "The beats are still there, and only the low sound is missing."
     },
     {
      "t": "It tells the singer to change to a new raga",
-     "why": "The raga stays. The cycle just goes on."
+     "why": "The raga stays the same, and the cycle goes on."
     }
    ]
   },
@@ -7418,12 +7418,12 @@ ICA.addUnit({
     },
     {
      "t": "A melody begins",
-     "why": "There are only drum sounds here."
+     "why": "You only hear drum sounds here, no melody."
     },
     {
      "t": "The low sound drops out for a while",
      "ok": true,
-     "why": "It’s missing on beats 10 to 13, and then returns."
+     "why": "The low sound is missing on beats 10 to 13, and then it returns."
     },
     {
      "t": "The drum stops completely",
@@ -7439,20 +7439,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The lead drum",
-     "why": "The lead drum has another job: it “talks” to the dancers."
+     "why": "The lead drum has a different job: it “talks” to the dancers."
     },
     {
      "t": "A wooden flute",
-     "why": "It’s made of iron, and it’s struck."
+     "why": "A gankogui is made of iron, and the player strikes it."
     },
     {
      "t": "A dance step",
-     "why": "It’s an instrument, although the dancers listen to it."
+     "why": "The dancers listen to the gankogui, but it’s an instrument."
     },
     {
      "t": "A double iron bell",
      "ok": true,
-     "why": "Its short pattern guides everyone."
+     "why": "This bell plays a short pattern that guides everyone."
     }
    ]
   },
@@ -7465,19 +7465,19 @@ ICA.addUnit({
     {
      "t": "Different rhythms at the same time",
      "ok": true,
-     "why": "For example, three even beats against two."
+     "why": "In a polyrhythm, you can hear three even beats against two, for example."
     },
     {
      "t": "One rhythm played by many people",
-     "why": "That’s playing together, in unison."
+     "why": "If many people play one rhythm, they’re playing in unison."
     },
     {
      "t": "A rhythm that gets faster and faster",
-     "why": "That’s a change of speed."
+     "why": "If a rhythm gets faster and faster, the speed changes, but it’s still one rhythm."
     },
     {
      "t": "A song with several verses",
-     "why": "That’s about the form of a song."
+     "why": "Verses are part of a song’s form, not its rhythm."
     }
    ]
   },
@@ -7489,20 +7489,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "5",
-     "why": "3 + 2 is 5, but the first beat is shared."
+     "why": "You added 3 + 2, but the two parts share the first beat."
     },
     {
      "t": "4",
      "ok": true,
-     "why": "Together, three, two, three: the first beat is shared."
+     "why": "You hear both together, then three, two, three. The two parts share the first beat."
     },
     {
      "t": "6",
-     "why": "Six is the number of small pulses. Two of them are silent."
+     "why": "There are six small pulses in a round, but two of them are silent."
     },
     {
      "t": "2",
-     "why": "The part with two beats is only half of the story."
+     "why": "You counted only the part with two beats. The other part has beats, too."
     }
    ]
   },
@@ -7514,20 +7514,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Drums were too costly to make",
-     "why": "The law was about control, not about cost."
+     "why": "The law was meant to control people. It had nothing to do with the cost."
     },
     {
      "t": "Nobody could play them well",
-     "why": "Many people had great skill."
+     "why": "Many people played the drums with great skill."
     },
     {
      "t": "Drums could call people together",
      "ok": true,
-     "why": "There had been an uprising, and enslavers feared another."
+     "why": "There had just been an uprising, and enslavers feared that people would use drums to call others to a new one."
     },
     {
      "t": "The churches wanted more organs",
-     "why": "The law followed an uprising against slavery."
+     "why": "The law had nothing to do with churches. It followed an uprising against slavery."
     }
    ]
   },
@@ -7539,20 +7539,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Learning African music from African teachers and performers",
-     "why": "That’s a good way to learn."
+     "why": "Agawu wouldn’t warn against this, because it’s a good way to learn."
     },
     {
      "t": "Writing about any music with the help of numbers or diagrams at all",
-     "why": "Diagrams can help. The danger is a picture that’s far too small."
+     "why": "Numbers and diagrams can help. The danger is a picture of African music that’s far too small."
     },
     {
      "t": "Listening to recordings that were made outside Ghana",
-     "why": "Recordings from many places are worth hearing."
+     "why": "It’s worth listening to recordings from many places."
     },
     {
      "t": "Treating “African music” as one thing, and as only rhythm",
      "ok": true,
-     "why": "A continent has thousands of kinds of music, with melody, harmony and words."
+     "why": "Africa is a whole continent with thousands of kinds of music. They have melody, harmony and words, too."
     }
    ]
   },
@@ -7702,19 +7702,19 @@ ICA.addUnit({
     {
      "t": "5",
      "ok": true,
-     "why": "Three strokes, and then two."
+     "why": "You hear three strokes and then two."
     },
     {
      "t": "3",
-     "why": "That’s only the first half."
+     "why": "You counted only the first half of the pattern."
     },
     {
      "t": "8",
-     "why": "Eight is the number of slow beats in the pattern."
+     "why": "The pattern has eight slow beats, but not a stroke on every one."
     },
     {
      "t": "10",
-     "why": "That’s both rounds together."
+     "why": "You counted the strokes of both rounds together."
     }
    ]
   },
@@ -7731,15 +7731,15 @@ ICA.addUnit({
     {
      "t": "Two tuning systems",
      "ok": true,
-     "why": "A full Javanese gamelan has instruments for both."
+     "why": "A full Javanese gamelan has instruments for both tunings."
     },
     {
      "t": "Two kinds of drum",
-     "why": "The drums are called kendhang."
+     "why": "The drums in a gamelan are called kendhang."
     },
     {
      "t": "Two famous composers",
-     "why": "They’re tunings, or *laras*."
+     "why": "Sléndro and pélog aren’t people. They’re tunings, or *laras*."
     }
    ]
   },
@@ -7751,20 +7751,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Only at the start of a concert",
-     "why": "It returns at the end of each long cycle."
+     "why": "The big gong sounds again and again during the music, not just once."
     },
     {
      "t": "On every beat",
-     "why": "The big gong is saved for the most important point."
+     "why": "The big gong is much rarer. Players save it for the most important point."
     },
     {
      "t": "At the end",
      "ok": true,
-     "why": "The cycle leads toward it, and it completes the round."
+     "why": "The whole cycle leads toward the big gong, and its sound completes the round."
     },
     {
      "t": "Wherever the player likes",
-     "why": "Its place in the cycle is fixed."
+     "why": "The big gong has a fixed place in the cycle."
     }
    ]
   },
@@ -7776,15 +7776,15 @@ ICA.addUnit({
    "options": [
     {
      "t": "The metal would lose its sound",
-     "why": "Moving it doesn’t change its sound."
+     "why": "The metal sounds the same after you move it."
     },
     {
      "t": "Each set has a different number of players",
-     "why": "The problem is pitch, not people."
+     "why": "The number of players doesn’t matter here. The problem is the pitch."
     },
     {
      "t": "The law in Indonesia forbids it",
-     "why": "The reason is musical."
+     "why": "No law forbids it. The reason is musical."
     },
     {
      "t": "Each set is tuned only to itself",
@@ -7822,19 +7822,19 @@ ICA.addUnit({
     {
      "t": "It trembles, like a fast wave",
      "ok": true,
-     "why": "Two notes that are very close make a wave. In Bali it’s called ombak."
+     "why": "Two notes that are very close together make a wave. In Bali, it’s called ombak."
     },
     {
      "t": "It gets much louder and then stops at once",
-     "why": "It fades slowly, as metal does."
+     "why": "The pair fades slowly, as metal does."
     },
     {
      "t": "It’s an octave higher than the first",
-     "why": "The height is nearly the same."
+     "why": "The pair has nearly the same height as the first note."
     },
     {
      "t": "It’s a chord with three clearly different notes",
-     "why": "There are only two, and they’re almost the same."
+     "why": "You hear only two notes, and they’re almost the same."
     }
    ]
   },
@@ -7846,12 +7846,12 @@ ICA.addUnit({
    "options": [
     {
      "t": "1, 3, 5 and 7",
-     "why": "Polos already plays on 1, 5 and 7."
+     "why": "Sangsih can’t play on 1, 5 and 7, because polos already plays there."
     },
     {
      "t": "3, 6 and 8",
      "ok": true,
-     "why": "Together they cover every number from 1 to 8."
+     "why": "Now the two parts together cover every number from 1 to 8."
     },
     {
      "t": "2, 4, 6 and 8",
@@ -7859,7 +7859,7 @@ ICA.addUnit({
     },
     {
      "t": "3 and 6",
-     "why": "The 8 is still empty."
+     "why": "Nobody plays on 8 yet, so there’s still a gap."
     }
    ]
   },
@@ -7871,20 +7871,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The older one must be right",
-     "why": "Age doesn’t decide it."
+     "why": "A gamelan isn’t right just because it’s older."
     },
     {
      "t": "The one closer to a piano is right",
-     "why": "A piano is one design, not the judge of all others."
+     "why": "A piano has only one of many possible tunings. You can’t use it to judge all the others."
     },
     {
      "t": "Each one is in tune with itself",
      "ok": true,
-     "why": "There’s no single standard that all sets must match."
+     "why": "Each gamelan has its own tuning. There’s no single standard that all sets must match."
     },
     {
      "t": "Both are out of tune",
-     "why": "Makers tune each set with great care."
+     "why": "Makers tune each set with great care, so neither is out of tune."
     }
    ]
   },
@@ -7896,20 +7896,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The people on it are named",
-     "why": "That’s credit."
+     "why": "If the people are named, they get credit."
     },
     {
      "t": "The people on it are paid",
-     "why": "That’s about money."
+     "why": "Paying people answers the question about money."
     },
     {
      "t": "The recording is very old",
-     "why": "Age isn’t permission."
+     "why": "A recording can be very old, and you may still need permission."
     },
     {
      "t": "The people on it said yes",
      "ok": true,
-     "why": "They were asked, and they agreed."
+     "why": "Someone asked the people on the recording, and they agreed."
     }
    ]
   },
@@ -7922,19 +7922,19 @@ ICA.addUnit({
     {
      "t": "A piece of a recording used in a new one",
      "ok": true,
-     "why": "It can carry a real person’s voice into the new work."
+     "why": "With a sample, you may hear a real person’s voice in the new work."
     },
     {
      "t": "A free gift from a music shop",
-     "why": "That’s another meaning of the word."
+     "why": "The word can mean this in a shop, but in music it has another meaning."
     },
     {
      "t": "The first page of a score",
-     "why": "A page isn’t a sound."
+     "why": "The page of a score is paper. A sample is a sound."
     },
     {
      "t": "A song that’s sung by many people at once",
-     "why": "That’s closer to a choir."
+     "why": "Many people who sing together are a choir."
     }
    ]
   },
@@ -7946,20 +7946,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Solomon Linda recorded the song",
-     "why": "That was in 1939."
+     "why": "Linda recorded the song in 1939."
     },
     {
      "t": "Linda’s family reached a settlement",
      "ok": true,
-     "why": "He was recognized as a co-writer, and the family received a share."
+     "why": "In the settlement, Linda was recognized as a co-writer, and his family received a share."
     },
     {
      "t": "The song was forgotten",
-     "why": "It was still world-famous."
+     "why": "People didn’t forget the song. It was still world-famous."
     },
     {
      "t": "A court banned the song everywhere",
-     "why": "The song is still sung."
+     "why": "No court banned the song, and people still sing it."
     }
    ]
   },
@@ -7971,20 +7971,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Consent is there. Credit and money are missing.",
-     "why": "Nobody asked her, so there’s no consent."
+     "why": "Nobody asked her, so she didn’t give consent."
     },
     {
      "t": "All three are there, because her name is in the film.",
-     "why": "A name answers only the question about credit."
+     "why": "Her name in the film only gives her credit. Look at the other two questions."
     },
     {
      "t": "Credit is there. Consent and money are missing.",
      "ok": true,
-     "why": "She’s named, but that’s only one of the three."
+     "why": "The film names her, so she gets credit. But nobody asked her or paid her."
     },
     {
      "t": "Money is there. Credit and consent are missing.",
-     "why": "She wasn’t paid, and she is named."
+     "why": "She wasn’t paid, but the film does name her."
     }
    ]
   },
@@ -7996,20 +7996,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Old recordings aren’t interesting to anyone",
-     "why": "They can mean a great deal, for example for a language."
+     "why": "Old recordings can mean a great deal to people, for example if they want to save a language."
     },
     {
      "t": "Digital copies can be played only once",
-     "why": "Copies can be played as often as you like."
+     "why": "You can play digital copies as often as you like."
     },
     {
      "t": "Archives aren’t allowed to share any recordings",
-     "why": "Many recordings are shared, with the right permission."
+     "why": "Archives do share many recordings, with the right permission."
     },
     {
      "t": "Some songs are only for certain people or times",
      "ok": true,
-     "why": "The people who know the songs should decide."
+     "why": "The people who know the songs should decide who may hear them."
     }
    ]
   },
@@ -8022,19 +8022,19 @@ ICA.addUnit({
     {
      "t": "The recording has real singers",
      "ok": true,
-     "why": "A song can be old, but the voice belongs to somebody, and a community may have its own rules."
+     "why": "The song may be old, but the voice on the recording belongs to somebody. A community may also have its own rules."
     },
     {
      "t": "Traditional songs are never old",
-     "why": "Many are very old."
+     "why": "Many traditional songs are very old."
     },
     {
      "t": "Producers can’t use any song at all",
-     "why": "They can, with credit, consent and fair pay."
+     "why": "Producers can use songs with credit, consent and fair pay."
     },
     {
      "t": "Only songs with sheet music can be used",
-     "why": "Written notes don’t decide it."
+     "why": "A song can be used with or without sheet music, so this isn’t the weak point."
     }
    ]
   }
@@ -8048,20 +8048,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "They’re all C, D, E, G, A",
-     "why": "E, F, A, B, C is a very different one."
+     "why": "E, F, A, B, C is a five-note scale too, and it’s very different."
     },
     {
      "t": "There are many kinds",
      "ok": true,
-     "why": "They can have very different steps and tunings."
+     "why": "Five-note scales can have very different steps and tunings."
     },
     {
      "t": "They’re found only in Asia",
-     "why": "They’re used in Africa, Europe, the Americas and elsewhere, too."
+     "why": "People use five-note scales in Africa, Europe, the Americas and elsewhere, too."
     },
     {
      "t": "They were a step toward seven notes",
-     "why": "They’re complete systems, not an early version."
+     "why": "Five-note scales aren’t an early version of anything. They’re complete systems."
     }
    ]
   },
@@ -8073,20 +8073,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Black keys are quieter than white ones",
-     "why": "They’re just as loud."
+     "why": "Black keys are just as loud as white ones."
     },
     {
      "t": "Black keys all play the same note",
-     "why": "They play five different notes in each octave."
+     "why": "In each octave, the black keys play five different notes."
     },
     {
      "t": "No two black keys are direct neighbors",
      "ok": true,
-     "why": "The sharpest clashes come from neighboring keys."
+     "why": "Keys that are direct neighbors clash the most, and there are no such pairs among the black keys."
     },
     {
      "t": "Black keys are tuned between the white keys’ notes by ear",
-     "why": "They’re part of the same twelve equal steps."
+     "why": "The black keys are part of the same twelve equal steps as the white ones."
     }
    ]
   },
@@ -8098,20 +8098,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A solo without a fixed beat",
-     "why": "That’s a taqsim."
+     "why": "A solo without a fixed beat is a taqsim."
     },
     {
      "t": "A lute without frets",
-     "why": "That’s an oud."
+     "why": "The lute without frets is an oud."
     },
     {
      "t": "A shared joy in music",
-     "why": "That’s tarab."
+     "why": "The shared joy in music is called tarab."
     },
     {
      "t": "A small block of notes",
      "ok": true,
-     "why": "Several of them build a maqam."
+     "why": "Several of these blocks together build a maqam."
     }
    ]
   },
@@ -8124,19 +8124,19 @@ ICA.addUnit({
     {
      "t": "Their traditions differ",
      "ok": true,
-     "why": "Arab maqam and Turkish makam are separate systems, and both have a Rast."
+     "why": "Arab maqam and Turkish makam are separate systems. Both have a Rast, but it isn’t the same."
     },
     {
      "t": "One of them can’t hear well",
-     "why": "Each is right in their own tradition."
+     "why": "Both teachers hear well. Each one is right in their own tradition."
     },
     {
      "t": "Rast has no third note",
-     "why": "It does, and it’s the most talked-about note in it."
+     "why": "Rast does have a third note, and people talk about it more than any other note in it."
     },
     {
      "t": "One of them is playing dastgah Shur by mistake",
-     "why": "Shur belongs to Persian music, and it’s another set of notes."
+     "why": "Shur belongs to Persian music, and it has a different set of notes."
     }
    ]
   },
@@ -8148,20 +8148,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Asking for a different song",
-     "why": "The movements follow the beats."
+     "why": "The movements follow the beats, so they aren’t a request."
     },
     {
      "t": "Keeping the tala",
      "ok": true,
-     "why": "The hand pattern shows the place in the cycle."
+     "why": "The pattern of the hand shows where you are in the cycle."
     },
     {
      "t": "Showing the notes of the raga",
-     "why": "The movements show time, not notes."
+     "why": "The hand movements show the time, not the notes."
     },
     {
      "t": "Telling the musicians that the concert must end soon",
-     "why": "They’re following the music with joy."
+     "why": "Nobody wants the concert to end. These people are following the music with joy."
     }
    ]
   },
@@ -8173,16 +8173,16 @@ ICA.addUnit({
    "options": [
     {
      "t": "The names of the notes",
-     "why": "A book can give you those."
+     "why": "You can learn the names of the notes from a book."
     },
     {
      "t": "How many notes there are in the raga",
-     "why": "You can count them on the page."
+     "why": "You can count the notes on the page."
     },
     {
      "t": "How the notes move and which ones to lean on",
      "ok": true,
-     "why": "Phrases, slides and weight make the raga."
+     "why": "A raga needs its phrases and slides, and it matters which notes you lean on. You have to hear this."
     },
     {
      "t": "Which piano keys come closest to the notes",
@@ -8198,20 +8198,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The conductor’s stick",
-     "why": "There’s no conductor with a stick."
+     "why": "An Ewe ensemble doesn’t have a conductor with a stick."
     },
     {
      "t": "The sheet music",
-     "why": "The music is mostly learned by ear and by speaking patterns."
+     "why": "People mostly learn this music by ear and by speaking the patterns."
     },
     {
      "t": "The highest singer",
-     "why": "Singers listen to the bell, too."
+     "why": "The singers listen for their place in the music, too."
     },
     {
      "t": "The bell pattern",
      "ok": true,
-     "why": "It repeats, and everyone places their part against it."
+     "why": "The bell pattern repeats, and everyone places their part against it."
     }
    ]
   },
@@ -8224,19 +8224,19 @@ ICA.addUnit({
     {
      "t": "It hides that people were taken by force",
      "ok": true,
-     "why": "About 12.5 million people were forced onto ships."
+     "why": "The rhythms didn’t just spread by themselves. About 12.5 million people were forced onto ships."
     },
     {
      "t": "The rhythms came from Europe alone",
-     "why": "Many came with people from West and Central Africa."
+     "why": "Many of these rhythms came with people from West and Central Africa."
     },
     {
      "t": "No African music reached the Americas",
-     "why": "It did, and it helped to create many new styles."
+     "why": "African music did reach the Americas, and it helped to create many new styles."
     },
     {
      "t": "The Americas had no music of their own before that",
-     "why": "Indigenous peoples had, and have, rich music."
+     "why": "Indigenous peoples had rich music long before, and they still do."
     }
    ]
   },
@@ -8253,7 +8253,7 @@ ICA.addUnit({
     {
      "t": "Kotekan: two parts that interlock",
      "ok": true,
-     "why": "Polos and sangsih make one fast line."
+     "why": "The two parts, polos and sangsih, make one fast line together."
     },
     {
      "t": "Laras: a drum that gives signals",
@@ -8261,7 +8261,7 @@ ICA.addUnit({
     },
     {
      "t": "Kendhang: a tuning with seven notes",
-     "why": "Kendhang are drums. The seven-note tuning is pélog."
+     "why": "Kendhang are drums. The tuning with seven notes is pélog."
     }
    ]
   },
@@ -8273,20 +8273,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Nothing at all",
-     "why": "The special color of the set would be gone."
+     "why": "The set would lose its special color."
     },
     {
      "t": "The number of instruments",
-     "why": "That would stay the same."
+     "why": "The museum would still have all the instruments."
     },
     {
      "t": "The set’s own voice",
      "ok": true,
-     "why": "Its tuning is part of what makes it itself."
+     "why": "No other gamelan has the same tuning, so this set would no longer sound like itself."
     },
     {
      "t": "The chance to play long pieces of music on it",
-     "why": "Length has nothing to do with tuning."
+     "why": "You can play long pieces in any tuning."
     }
    ]
   },
@@ -8298,20 +8298,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A company sells a singer’s tune under a new name",
-     "why": "That’s taking."
+     "why": "The company takes the tune and hides who sang it."
     },
     {
      "t": "A film uses a voice and calls it “tribal chant”",
-     "why": "Nobody is named, and nobody was asked."
+     "why": "The film names nobody, and nobody was asked."
     },
     {
      "t": "A song is copied from an archive without a word to the family",
-     "why": "There’s no consent."
+     "why": "Nobody asked the family, so there’s no consent."
     },
     {
      "t": "A teacher invites guests to learn a song",
      "ok": true,
-     "why": "The people whose song it is chose to give it."
+     "why": "The teacher chooses to give the song to the guests."
     }
    ]
   },
@@ -8324,19 +8324,19 @@ ICA.addUnit({
     {
      "t": "The singers’ names, their community, the place and the archive",
      "ok": true,
-     "why": "It names the people first, and others can find the source."
+     "why": "The credit line names the people first, and it helps others find the source."
     },
     {
      "t": "“Traditional”",
-     "why": "That hides the singers."
+     "why": "The word “Traditional” alone hides the singers."
     },
     {
      "t": "“Music: unknown, from the internet, all rights belong to the owners”",
-     "why": "It names nobody, and it isn’t permission."
+     "why": "This line names nobody, and it doesn’t give you permission."
     },
     {
      "t": "“Field recording, found and edited by me, with thanks to everybody involved”",
-     "why": "It names only you."
+     "why": "This line only talks about you. The singers aren’t named."
     }
    ]
   }

@@ -28,10 +28,10 @@ ICA.addUnit({
       level:1,
       q:"A choir’s website is online, its computers work, and its asset list has 20 lines. All of them are machines. Which kind of thing is most clearly missing?",
       options:[
-        {t:"The size and the weight of each machine", why:"These facts rarely help anyone."},
-        {t:"Machines that belong to the singers", why:"They belong to the singers, not to the choir."},
-        {t:"Accounts, contracts and web addresses", ok:true, why:"The website alone needs at least one of each."},
-        {t:"Machines that the choir may buy next year", why:"A list shows what exists now."}
+        {t:"The size and the weight of each machine", why:"Hardly anyone ever needs to know how big or heavy a machine is."},
+        {t:"Machines that belong to the singers", why:"The singers’ own machines don’t belong to the choir, so they don’t go on its list."},
+        {t:"Accounts, contracts and web addresses", ok:true, why:"The choir’s website alone needs an account, a contract and a web address, and none of them are on the list."},
+        {t:"Machines that the choir may buy next year", why:"An asset list shows what the choir has now. It isn’t a shopping plan."}
       ]
     },
     {
@@ -40,10 +40,10 @@ ICA.addUnit({
       level:1,
       q:"In a zoo’s system, “Animal keeper” can write feeding notes. What is “Animal keeper” in this sentence?",
       options:[
-        {t:"A role, held by several people", ok:true, why:"Everyone who does this job gets the same permissions."},
-        {t:"A permission, held by one role", why:"The permission is “can write feeding notes.”"},
-        {t:"An account, held by one person", why:"An account would have one person’s name."},
-        {t:"A directory, held by the IT team", why:"A directory is the whole list of accounts."}
+        {t:"A role, held by several people", ok:true, why:"“Animal keeper” is a job that several people do, and they all get the same permissions."},
+        {t:"A permission, held by one role", why:"The permission in this sentence is “can write feeding notes.”"},
+        {t:"An account, held by one person", why:"An account belongs to one person and would have that person’s name."},
+        {t:"A directory, held by the IT team", why:"A directory is the whole list of accounts, not one entry in it."}
       ]
     },
     {
@@ -52,10 +52,10 @@ ICA.addUnit({
       level:1,
       q:"A bakery’s oven, lights and card reader all stop in the same second. What should you look for first?",
       options:[
-        {t:"Three separate faults, one in each machine", why:"Possible, but very unlikely in the same second."},
-        {t:"A person who pressed three wrong buttons", why:"Nothing suggests that, and blame isn’t a first step."},
-        {t:"A new version of the card reader’s program", why:"It couldn’t stop the lights."},
-        {t:"One thing that all three of them depend on", ok:true, why:"Electricity is the best first guess."}
+        {t:"Three separate faults, one in each machine", why:"Three faults are possible, but it’s very unlikely that they’d all happen in the same second."},
+        {t:"A person who pressed three wrong buttons", why:"The story doesn’t mention anyone pressing buttons, and looking for someone to blame isn’t a good first step."},
+        {t:"A new version of the card reader’s program", why:"A new version of that program could stop the card reader, but it couldn’t stop the lights."},
+        {t:"One thing that all three of them depend on", ok:true, why:"The oven, the lights and the card reader all need electricity, so check that first."}
       ]
     },
     {
@@ -64,10 +64,10 @@ ICA.addUnit({
       level:2,
       q:"A museum’s audio guide tells visitors that Room 6 shows coins. The coins moved to Room 9 in May. The guide’s program and devices work perfectly. What should be repaired?",
       options:[
-        {t:"The devices, since visitors hear the wrong room", why:"They play exactly what they were given."},
-        {t:"The data, and the process for changing it when things move", ok:true, why:"The fact is old, and nobody had the job of changing it."},
-        {t:"The program, since it should know where the coins are kept now", why:"A program knows only what someone enters."},
-        {t:"The visitors’ habits, since they could read the signs", why:"Visitors did nothing wrong."}
+        {t:"The devices, since visitors hear the wrong room", why:"The devices play the information that they were given, so they’re working."},
+        {t:"The data, and the process for changing it when things move", ok:true, why:"The room number in the guide is old, because nobody had the job of changing it when the coins moved."},
+        {t:"The program, since it should know where the coins are kept now", why:"A program only knows what someone enters. Nobody told it that the coins had moved."},
+        {t:"The visitors’ habits, since they could read the signs", why:"The visitors listened to the guide, as they should. They did nothing wrong."}
       ]
     },
     {
@@ -79,14 +79,14 @@ ICA.addUnit({
         {
           t:"“The website works. Email, grades and library refuse our sign-in since 7:50.”",
           ok:true,
-          why:"It shows what fails, what works and since when. That points to the directory."
+          why:"This message says what fails, what works and when it started. IT can see from it that the directory may be the problem."
         },
         {
           t:"“The library program is broken again. Please repair it before the first lesson.”",
-          why:"It names only one of three problems, so IT may look in the wrong place."
+          why:"This message names only one of the three problems, so IT may look in the wrong place."
         },
-        {t:"“We think that the internet is down, because we can’t open anything today.”", why:"The website opens, so the internet connection works."},
-        {t:"“Three programs need an update. Could you install them during the lunch break?”", why:"This is a guess about the cause, not a description."}
+        {t:"“We think that the internet is down, because we can’t open anything today.”", why:"The school’s website opens, so the internet connection works."},
+        {t:"“Three programs need an update. Could you install them during the lunch break?”", why:"The message guesses at a cause. It doesn’t describe what is happening."}
       ]
     },
     {
@@ -95,10 +95,10 @@ ICA.addUnit({
       level:2,
       q:"An employee moves from the ticket office of a theater to its costume room. He will help the ticket office on two more Saturdays. What should the theater do?",
       options:[
-        {t:"Remove the ticket access today, since he has a new job", why:"Then he couldn’t help on the two Saturdays."},
-        {t:"Give him the costume access after the two Saturdays", why:"He needs it now, for his new job."},
-        {t:"Add the costume access, and end the ticket access after the second Saturday", ok:true, why:"The overlap has a reason and a date."},
-        {t:"Keep both kinds of access, since theaters are often short of staff in the evenings", why:"“Just in case” is how access creep starts."}
+        {t:"Remove the ticket access today, since he has a new job", why:"If the theater removes the ticket access today, he can’t help on the two Saturdays."},
+        {t:"Give him the costume access after the two Saturdays", why:"He’s starting his new job now, so he needs the costume access now."},
+        {t:"Add the costume access, and end the ticket access after the second Saturday", ok:true, why:"He has both kinds of access for a short time only. There’s a reason for it and a date when it ends."},
+        {t:"Keep both kinds of access, since theaters are often short of staff in the evenings", why:"If people keep access “just in case,” they collect more and more of it. This is how access creep starts."}
       ]
     },
     {
@@ -107,10 +107,10 @@ ICA.addUnit({
       level:2,
       q:"A choir compares two programs for four years. **A:** no start fee, $25 a month. **B:** $700 at the start, $100 a year. Which statement is right?",
       options:[
-        {t:"A costs $100 in total, so it is much cheaper", why:"25 × 4 counts four months. Four years are 48 months."},
-        {t:"B costs $800 in total, so it is $400 cheaper", why:"That counts only one year of the yearly cost."},
-        {t:"Both cost the same over the four years", why:"A costs $1,200, and B costs $1,100."},
-        {t:"B costs $1,100 in total, so it is $100 cheaper", ok:true, why:"A: 25 × 48 = $1,200. B: 700 + 4 × 100 = $1,100."}
+        {t:"A costs $100 in total, so it is much cheaper", why:"You calculated 25 × 4, which is only four months. Four years are 48 months."},
+        {t:"B costs $800 in total, so it is $400 cheaper", why:"You counted the yearly cost only once, but the choir pays it four times."},
+        {t:"Both cost the same over the four years", why:"The totals are different. Over four years, A costs $1,200 and B costs $1,100."},
+        {t:"B costs $1,100 in total, so it is $100 cheaper", ok:true, why:"A costs 25 × 48 = $1,200. B costs 700 + 4 × 100 = $1,100, so B is $100 cheaper."}
       ]
     },
     {
@@ -119,10 +119,10 @@ ICA.addUnit({
       level:2,
       q:"A pet clinic’s cleaner needs the room plan for the evening. The plan is in a program that also shows owners’ addresses. What is the best solution?",
       options:[
-        {t:"Give the cleaner a sign-in with full access for the evenings", why:"Full access is far more than the work needs."},
-        {t:"Give the cleaner a role that can see the room plan only", ok:true, why:"The work is possible, and the addresses stay private."},
-        {t:"Let the cleaner use the receptionist’s account after 6:00 p.m.", why:"Then nobody can tell who did what."},
-        {t:"Tell the cleaner to guess which rooms are free in the evening", why:"The need is real, and guessing causes new problems."}
+        {t:"Give the cleaner a sign-in with full access for the evenings", why:"The cleaner only needs the room plan, and full access gives far more than that."},
+        {t:"Give the cleaner a role that can see the room plan only", ok:true, why:"The cleaner can do the work, and the owners’ addresses stay private."},
+        {t:"Let the cleaner use the receptionist’s account after 6:00 p.m.", why:"If two people use one account, nobody can tell who did what."},
+        {t:"Tell the cleaner to guess which rooms are free in the evening", why:"The cleaner really needs this information, and guessing would cause new problems."}
       ]
     },
     {
@@ -131,14 +131,14 @@ ICA.addUnit({
       level:3,
       q:"A sports club’s only web address is paid for by the secretary’s private card. The secretary is moving abroad next month. The club’s IT helper wants to disable the secretary’s account on the last day. What is still missing?",
       options:[
-        {t:"Nothing, since a disabled account can’t do any harm", why:"The account is safe. The web address isn’t."},
-        {t:"A longer password for the secretary’s account until then", why:"It doesn’t help with the payment."},
+        {t:"Nothing, since a disabled account can’t do any harm", why:"Disabling the account makes it safe, but the web address still depends on the secretary’s card."},
+        {t:"A longer password for the secretary’s account until then", why:"A longer password doesn’t change who pays for the web address."},
         {
           t:"A new payer and a new contact for the web address",
           ok:true,
-          why:"This joins two lessons: a leaver’s checklist, and assets that nobody can touch."
+          why:"The secretary pays for the web address, so somebody else has to take over before the move. A leaver’s checklist should include assets like this, which nobody can touch."
         },
-        {t:"A second web address, in case the first one is blocked", why:"It costs money and leaves the first problem open."}
+        {t:"A second web address, in case the first one is blocked", why:"A second address costs money, and the club could still lose the first one."}
       ]
     },
     {
@@ -147,13 +147,13 @@ ICA.addUnit({
       level:3,
       q:"A small hotel moves its bookings from a paper book to an online program. The owner wants to throw the book away. Which advice is the most useful?",
       options:[
-        {t:"Keep writing every booking in both places from now on", why:"Two official places will soon disagree."},
-        {t:"Go back to the book, since paper never has an outage", why:"Paper can get lost or wet, and guests can’t book online."},
-        {t:"Throw it away, since the supplier promises a safe service", why:"A good supplier can have a bad day too."},
+        {t:"Keep writing every booking in both places from now on", why:"With two official places, the book and the program will soon say different things."},
+        {t:"Go back to the book, since paper never has an outage", why:"A paper book can get lost or wet, and guests can’t use it to book online."},
+        {t:"Throw it away, since the supplier promises a safe service", why:"Even a good supplier can have a bad day, and then the hotel would have nothing to work with."},
         {
           t:"Print tomorrow’s guest list each evening, and keep blank forms",
           ok:true,
-          why:"The program is the official place, and there is a way to go on by hand."
+          why:"The program is the one official place for bookings. With the printed list and the blank forms, the hotel can go on by hand if the program stops."
         }
       ]
     },
@@ -166,11 +166,11 @@ ICA.addUnit({
         {
           t:"Write down how it works, and train a second person this year",
           ok:true,
-          why:"The archivist is a single point of failure, and a year is enough time to change that."
+          why:"Only the archivist knows the program, so she’s a single point of failure. The museum has a year to change that, and this is enough time."
         },
-        {t:"Wait, because a program that works well doesn’t need any attention", why:"In a year, nobody will be able to repair it."},
-        {t:"Ask her to work for free after she retires, whenever something breaks", why:"That isn’t fair to her, and she may be ill or away."},
-        {t:"Turn off the program today, since programs made by one person are unsafe", why:"That stops the museum’s work for no reason."}
+        {t:"Wait, because a program that works well doesn’t need any attention", why:"The program works now, but when the archivist has gone, nobody will be able to repair it."},
+        {t:"Ask her to work for free after she retires, whenever something breaks", why:"It wouldn’t be fair to her, and she may be ill or away when something breaks."},
+        {t:"Turn off the program today, since programs made by one person are unsafe", why:"The program works well. If the museum turns it off, its work stops for no reason."}
       ]
     },
     {
@@ -179,10 +179,10 @@ ICA.addUnit({
       level:3,
       q:"A clinic wants fewer missed appointments. It buys new tablets for the front desk. After three months, nothing has changed. A nurse says, “Nobody has had the job of sending reminders since June.” What does this show?",
       options:[
-        {t:"The tablets were too cheap to make a difference", why:"The price of the tablets has nothing to do with reminders."},
-        {t:"The clinic changed the hardware, but the process had failed", ok:true, why:"The missing part was a person with a clear job."},
-        {t:"Patients pay no attention to reminders of any kind from a clinic", why:"No reminders have been sent, so we can’t know that."},
-        {t:"The nurse should have sent all of the reminders herself", why:"Nobody gave her that job. Blame doesn’t repair the gap."}
+        {t:"The tablets were too cheap to make a difference", why:"Reminders weren’t sent because nobody had that job. The price of the tablets didn’t change this."},
+        {t:"The clinic changed the hardware, but the process had failed", ok:true, why:"The clinic needed a person whose job was to send the reminders, and new tablets couldn’t replace that."},
+        {t:"Patients pay no attention to reminders of any kind from a clinic", why:"No reminders have been sent since June, so we can’t know how patients would react to them."},
+        {t:"The nurse should have sent all of the reminders herself", why:"Nobody gave the nurse that job, and blaming her won’t get the reminders sent."}
       ]
     }
   ],
@@ -352,12 +352,12 @@ ICA.addUnit({
           q:"An IT assistant’s week has six jobs in it. Sort them by the kind of work.",
           buckets:["Support", "Upkeep", "Change"],
           items:[
-            {t:"Helping a teacher open a file before her class", b:0, why:"One person needs help now."},
-            {t:"Installing this month’s updates in the evening", b:1, why:"It prevents problems. Nobody has asked for it."},
-            {t:"Planning Wi-Fi for a room that isn’t built yet", b:2, why:"Something new is coming."},
-            {t:"Testing that last night’s backup can be read", b:1, why:"The test comes before the bad day."},
-            {t:"Finding out why one printer prints blank pages", b:0, why:"Something has stopped working for somebody."},
-            {t:"Moving the photo archive to a new online service", b:2, why:"An old system is being replaced."}
+            {t:"Helping a teacher open a file before her class", b:0, why:"One person has a problem now, and the assistant helps her. This kind of work is support."},
+            {t:"Installing this month’s updates in the evening", b:1, why:"Nobody has asked for the updates, but they prevent problems later."},
+            {t:"Planning Wi-Fi for a room that isn’t built yet", b:2, why:"The room is new, so the assistant is preparing for something that doesn’t exist yet."},
+            {t:"Testing that last night’s backup can be read", b:1, why:"The assistant tests the backup before anyone needs it, so it will work on a bad day."},
+            {t:"Finding out why one printer prints blank pages", b:0, why:"The printer has stopped working for somebody, and the assistant looks for the reason."},
+            {t:"Moving the photo archive to a new online service", b:2, why:"The new service replaces an old system."}
           ]
         },
         {
@@ -368,15 +368,15 @@ ICA.addUnit({
           options:[
             {
               t:"Whether the club’s computers need a new antivirus program",
-              why:"The computers work. A program on them would not stop the website for people everywhere."
+              why:"The computers work. An antivirus program on them wouldn’t stop the website for people everywhere."
             },
             {
               t:"Whether the club’s web address was renewed on time",
               ok:true,
-              why:"The website and the email share one name. If the name runs out, both can stop while every machine is healthy."
+              why:"The website and the email share one web address. If it runs out, both can stop although every machine is fine."
             },
-            {t:"Whether somebody has changed the Wi-Fi password", why:"The connection is fine, and the website doesn’t depend on the club’s Wi-Fi."},
-            {t:"Whether the website has too many pictures on it", why:"That can make a page slow. It doesn’t stop email."}
+            {t:"Whether somebody has changed the Wi-Fi password", why:"The internet connection is fine, and the website doesn’t depend on the club’s Wi-Fi."},
+            {t:"Whether the website has too many pictures on it", why:"Too many pictures can make a page slow, but they don’t stop email."}
           ]
         },
         {
@@ -387,18 +387,18 @@ ICA.addUnit({
           ask:"shows a risk nobody is looking after",
           parts:[
             "Laptop, front desk. ",
-            {t:"Bought last year, gets updates.", flag:false, why:"This line is healthy."},
+            {t:"Bought last year, gets updates.", flag:false, why:"This machine is quite new and gets updates, so there’s no risk here."},
             " Music account. ",
-            {t:"Only a former teacher knows the password, and he left in May.", flag:true, why:"The school depends on an account that it can’t reach."},
+            {t:"Only a former teacher knows the password, and he left in May.", flag:true, why:"The school depends on an account that it can’t open anymore."},
             " Web address. ",
-            {t:"Renews March 1; reminders go to the shared mailbox.", flag:false, why:"A date, and more than one reader. This is good."},
+            {t:"Renews March 1; reminders go to the shared mailbox.", flag:false, why:"This line is good. It has a date, and more than one person reads the reminders."},
             " Card reader. ",
-            {t:"Rented; the number to call is on the wall.", flag:false, why:"Someone can act when it fails."},
+            {t:"Rented; the number to call is on the wall.", flag:false, why:"If this machine fails, everyone can see whom to call."},
             " Studio computer. ",
             {
               t:"No updates since 2023; the door to it is never locked.",
               flag:true,
-              why:"An old computer without fixes, open to anyone. Somebody should own this line."
+              why:"This computer is old, it gets no more fixes and anyone can walk in and use it. Somebody should be responsible for it."
             }
           ]
         },
@@ -408,10 +408,10 @@ ICA.addUnit({
           type:"match",
           q:"Match each question from a community center with the person or group who can answer it.",
           pairs:[
-            ["The projector in Room 4 has no picture", "IT", "This is a device that IT looks after."],
-            ["Is this teacher still on the staff?", "The person who keeps the staff list", "IT acts on the list. It doesn’t decide what is in it."],
-            ["May we spend $900?", "The director", "Spending is a decision about money, not about technology."],
-            ["Is Thursday’s pottery class canceled?", "The class organizer", "The system shows the decision. A person makes it."],
+            ["The projector in Room 4 has no picture", "IT", "The projector is a device, and IT looks after devices."],
+            ["Is this teacher still on the staff?", "The person who keeps the staff list", "IT uses the staff list, but it doesn’t decide who is on it."],
+            ["May we spend $900?", "The director", "This question is about money, not about technology, so the director decides."],
+            ["Is Thursday’s pottery class canceled?", "The class organizer", "The system only shows whether the class is canceled. The organizer makes the decision."],
             ["Why is the online booking system slow for all its customers?", "The company that makes it", "The center rents the system, so the supplier has to repair it."]
           ]
         },
@@ -421,10 +421,10 @@ ICA.addUnit({
           type:"mcq",
           q:"For six months, a small college stops all upkeep so that its two IT people can answer requests faster. What will most likely happen?",
           options:[
-            {t:"Requests will fall, because people get their answers sooner", why:"Fast answers don’t stop old machines from failing."},
-            {t:"Nothing will change, because upkeep is invisible work", why:"It is invisible because it prevents problems. The problems are easy to see."},
-            {t:"Requests will rise, because more things will start to fail", ok:true, why:"Missed updates and unread warnings come back later as repairs."},
-            {t:"Costs will fall for good, because fewer hours are needed", why:"The hours come back, often at a worse time."}
+            {t:"Requests will fall, because people get their answers sooner", why:"Fast answers are nice, but old machines will still fail without upkeep."},
+            {t:"Nothing will change, because upkeep is invisible work", why:"You don’t notice upkeep because it prevents problems. When it stops, you’ll notice the problems."},
+            {t:"Requests will rise, because more things will start to fail", ok:true, why:"Without upkeep, updates are missed and nobody reads the warnings. Later, these things come back as repairs."},
+            {t:"Costs will fall for good, because fewer hours are needed", why:"The college will need the hours later for repairs, often at a worse time."}
           ]
         },
         {
@@ -647,11 +647,11 @@ ICA.addUnit({
           type:"match",
           q:"A small library lends books. Match each thing with its part of the system.",
           pairs:[
-            ["The scanner at the desk", "Hardware", "You can hold it in your hand."],
-            ["The lending program", "Software", "Instructions that the computer follows."],
-            ["“Due on May 4”", "Data", "A fact that the system keeps."],
-            ["The librarian", "People", "Someone who uses the system and makes decisions."],
-            ["“Call after two late weeks”", "Process", "A rule about who does what, and when."]
+            ["The scanner at the desk", "Hardware", "You can hold a scanner in your hand, so it’s hardware."],
+            ["The lending program", "Software", "A program is a set of instructions that the computer follows."],
+            ["“Due on May 4”", "Data", "The date is a fact that the system keeps."],
+            ["The librarian", "People", "The librarian uses the system and makes decisions."],
+            ["“Call after two late weeks”", "Process", "This is a rule about who does what, and when."]
           ]
         },
         {
@@ -661,12 +661,12 @@ ICA.addUnit({
           q:"A clinic’s reminder messages didn’t go out on Monday. Sort each possible cause.",
           buckets:["Technology (hardware or software)", "Data", "People or process"],
           items:[
-            {t:"The messaging program shows an error on every computer", b:0, why:"The same error everywhere points to the program."},
-            {t:"The phone numbers have one digit missing", b:1, why:"The program worked, but with wrong facts."},
-            {t:"Only one receptionist knows how to send them, and he was away", b:2, why:"No second person had the job. That is a gap in the process."},
-            {t:"The office’s network box has lost power", b:0, why:"Without the machine, nothing can leave the building."},
-            {t:"The appointments were saved under the wrong month", b:1, why:"The facts in the system are wrong."},
-            {t:"The new employee thought that messages go out by themselves", b:2, why:"Nobody explained the task."}
+            {t:"The messaging program shows an error on every computer", b:0, why:"Every computer shows the same error, so the problem is probably in the program."},
+            {t:"The phone numbers have one digit missing", b:1, why:"The program did its part, but the phone numbers in it were wrong."},
+            {t:"Only one receptionist knows how to send them, and he was away", b:2, why:"No second person knew how to send the messages. This is a gap in the process."},
+            {t:"The office’s network box has lost power", b:0, why:"The network box is a machine. Without it, no message can leave the building."},
+            {t:"The appointments were saved under the wrong month", b:1, why:"The appointments are in the system, but under the wrong month, so its facts are wrong."},
+            {t:"The new employee thought that messages go out by themselves", b:2, why:"Nobody explained to the new employee that somebody has to send the messages."}
           ]
         },
         {
@@ -675,10 +675,10 @@ ICA.addUnit({
           type:"mcq",
           q:"A gym’s bill says $420. The customer normally pays $42. The program multiplied the price and the visits correctly. Where did the problem most likely start?",
           options:[
-            {t:"In the software, because a program made the bill", why:"The sum was right for the numbers it was given."},
-            {t:"In the hardware, because old computers calculate badly", why:"Old computers may be slow. They don’t get simple sums wrong."},
-            {t:"In the data, because a wrong number was typed in", ok:true, why:"A correct sum with a wrong number gives a wrong bill."},
-            {t:"In the customer’s bank, because it changed the amount", why:"The wrong amount was already on the bill."}
+            {t:"In the software, because a program made the bill", why:"The program calculated correctly with the numbers that it was given."},
+            {t:"In the hardware, because old computers calculate badly", why:"Old computers may be slow, but they don’t get simple sums wrong."},
+            {t:"In the data, because a wrong number was typed in", ok:true, why:"The program multiplied correctly, but someone had typed in a wrong number. This made the bill wrong."},
+            {t:"In the customer’s bank, because it changed the amount", why:"The wrong amount was already on the bill, before any bank saw it."}
           ]
         },
         {
@@ -688,17 +688,17 @@ ICA.addUnit({
           q:"This is an instruction for closing a shop. Tap the words that make it **hard to follow**.",
           ask:"makes the instruction hard to follow",
           parts:[
-            {t:"At 7:00 p.m.,", flag:false, why:"A clear time helps."},
+            {t:"At 7:00 p.m.,", flag:false, why:"“At 7:00 p.m.” is a clear time, and this helps."},
             " ",
-            {t:"someone", flag:true, why:"Nobody knows that it is their job."},
+            {t:"someone", flag:true, why:"If the instruction says “someone,” nobody knows that it’s their job."},
             " locks the back door. ",
-            {t:"The shift leader", flag:false, why:"One clear role: this step has an owner."},
+            {t:"The shift leader", flag:false, why:"“The shift leader” is one clear role, so everyone knows who does this step."},
             " counts the money and ",
-            {t:"writes the total in the blue book.", flag:false, why:"The place is clear."},
+            {t:"writes the total in the blue book.", flag:false, why:"Everyone knows where to write the total."},
             " The alarm ",
-            {t:"should be switched on in good time.", flag:true, why:"“Should” and “in good time” don’t say who or when."},
+            {t:"should be switched on in good time.", flag:true, why:"“Should be switched on” doesn’t say who does it, and “in good time” doesn’t say when."},
             " If the shift leader is away, ",
-            {t:"the assistant manager does these steps.", flag:false, why:"A second person is ready."}
+            {t:"the assistant manager does these steps.", flag:false, why:"The instruction names a second person who can do these steps."}
           ]
         },
         {
@@ -710,11 +710,11 @@ ICA.addUnit({
             {
               t:"Find out why the notes are needed, and make allergies easier to see",
               ok:true,
-              why:"The notes show a real need. The goal is that nobody needs them."
+              why:"The notes show that the nurses really need to see allergies quickly. If the program shows them clearly, nobody will need notes."
             },
-            {t:"Take the notes away, because private facts must not be on a screen", why:"The worry is right, but removing them first could hurt a patient."},
-            {t:"Leave the notes there, because the nurses have solved the problem", why:"Notes fall off, and other people can read them."},
-            {t:"Buy a larger screen, so that there is more space for the notes", why:"That makes the workaround bigger."}
+            {t:"Take the notes away, because private facts must not be on a screen", why:"The worry about privacy is right. But if the notes go first, a patient could get hurt."},
+            {t:"Leave the notes there, because the nurses have solved the problem", why:"The notes can fall off, and other people can read them."},
+            {t:"Buy a larger screen, so that there is more space for the notes", why:"A larger screen only makes room for more notes. The allergies would still take four clicks."}
           ]
         },
         {
@@ -946,11 +946,11 @@ ICA.addUnit({
           type:"match",
           q:"Match each workplace with its **core** system.",
           pairs:[
-            ["A public library", "Loans and returns", "Lending is what the library exists for."],
-            ["A dental clinic", "Appointments and patient records", "Without them, the dentist doesn’t know who is next or what they need."],
-            ["A supermarket", "Prices, stock and tills", "It can’t sell without prices."],
-            ["A bus company", "Routes, buses and drivers", "The day begins with who drives what, and where."],
-            ["A language school", "Classes, students and teachers", "Everything else in the school depends on the class plan."]
+            ["A public library", "Loans and returns", "A library exists to lend books, so loans and returns come first."],
+            ["A dental clinic", "Appointments and patient records", "Without this system, the dentist doesn’t know who is next or what they need."],
+            ["A supermarket", "Prices, stock and tills", "A supermarket can’t sell anything if it doesn’t know the prices."],
+            ["A bus company", "Routes, buses and drivers", "Every day begins with who drives which bus, and where."],
+            ["A language school", "Classes, students and teachers", "Everything else in a language school depends on the class plan."]
           ]
         },
         {
@@ -959,10 +959,10 @@ ICA.addUnit({
           type:"mcq",
           q:"At 8:30 a.m., you can’t open your email, your shared files or the program for vacation requests. The news website opens normally. What is the most likely place of the problem?",
           options:[
-            {t:"The internet connection of the whole building", why:"The news website opens, so the connection works."},
-            {t:"The sign-in service that all three programs trust", ok:true, why:"Three programs, one shared gate. The gate is the best first guess."},
-            {t:"Three separate faults that began the same morning", why:"Possible, but very unlikely. Look for the thing they share."},
-            {t:"Your screen, which needs to be connected again", why:"You can see the news website, so the screen works."}
+            {t:"The internet connection of the whole building", why:"The news website opens normally, so the internet connection works."},
+            {t:"The sign-in service that all three programs trust", ok:true, why:"You sign in to all three programs through the same service. If it stops, all three are closed to you, so check it first."},
+            {t:"Three separate faults that began the same morning", why:"Three faults on one morning are possible, but very unlikely. Look for something that the three programs share."},
+            {t:"Your screen, which needs to be connected again", why:"You can see the news website on your screen, so the screen works."}
           ]
         },
         {
@@ -973,11 +973,11 @@ ICA.addUnit({
           answer:84000000,
           tol:0,
           unit:"copies",
-          why:"100 × 840,000 = 84,000,000. A hundred short replies become 84 million emails. That is many times more than the 3 to 5 million of a normal day.",
+          why:"100 × 840,000 = 84,000,000. A hundred short replies become 84 million emails, many times more than the 3 to 5 million of a normal day.",
           wrongs:[
-            {v:840100, tol:0, why:"You added the replies. Each reply goes to everyone, so multiply."},
-            {v:8400000, tol:0, why:"One zero is missing: 100 × 840,000 has two more zeros than 840,000."},
-            {v:840000, tol:0, why:"That is the number for one reply. There are 100."}
+            {v:840100, tol:0, why:"You added the 100 replies. Each reply goes to all 840,000 accounts, so multiply."},
+            {v:8400000, tol:0, why:"You’re missing one zero. When you multiply 840,000 by 100, you add two zeros."},
+            {v:840000, tol:0, why:"You have the number of copies for one reply, but 100 people replied."}
           ],
           hint2:"Each reply goes to all 840,000 accounts."
         },
@@ -988,12 +988,12 @@ ICA.addUnit({
           q:"A theater agrees on its official places. Sort each fact.",
           buckets:["Ticket system", "Staff list", "Shared calendar"],
           items:[
-            {t:"Seat 14B is sold for tonight", b:0, why:"Sales are the ticket system’s job."},
-            {t:"The stage manager’s mobile number", b:1, why:"Facts about staff belong in one staff list."},
-            {t:"The stage is closed for painting on Tuesday", b:2, why:"Everyone plans around it, so it goes in the shared calendar."},
-            {t:"How many people are coming on Friday", b:0, why:"The number comes from the tickets sold."},
+            {t:"Seat 14B is sold for tonight", b:0, why:"The ticket system records every ticket that is sold."},
+            {t:"The stage manager’s mobile number", b:1, why:"A phone number is a fact about a staff member, so it belongs in the staff list."},
+            {t:"The stage is closed for painting on Tuesday", b:2, why:"Everyone has to plan around the painting, so it goes in the shared calendar."},
+            {t:"How many people are coming on Friday", b:0, why:"The ticket system knows how many tickets were sold for Friday."},
             {t:"The new ticket seller starts work on May 3", b:1, why:"The staff list says who works there, and from when."},
-            {t:"The fire practice is at 11:00 a.m.", b:2, why:"This is a shared event with a time."}
+            {t:"The fire practice is at 11:00 a.m.", b:2, why:"The fire practice is for everyone and has a fixed time."}
           ]
         },
         {
@@ -1003,15 +1003,15 @@ ICA.addUnit({
           q:"An events manager describes how he plans a big event. Tap the parts that will probably cause **two versions of the truth**.",
           ask:"will probably cause two versions of the truth",
           parts:[
-            {t:"I check the rooms in the booking system.", flag:false, why:"He reads the official place."},
+            {t:"I check the rooms in the booking system.", flag:false, why:"He looks in the official place, so he sees the right rooms."},
             " ",
-            {t:"Then I copy them into my own spreadsheet for the whole month.", flag:true, why:"If a room changes tomorrow, his copy will be wrong."},
+            {t:"Then I copy them into my own spreadsheet for the whole month.", flag:true, why:"If a room changes tomorrow, his spreadsheet will still show the old one."},
             " ",
-            {t:"I send the volunteers a link to the volunteer list.", flag:false, why:"A link always shows the newest version."},
+            {t:"I send the volunteers a link to the volunteer list.", flag:false, why:"When the volunteers open the link, they always see the newest list."},
             " ",
-            {t:"If a volunteer changes her day, I write it on my hand.", flag:true, why:"The official list never hears about it."},
+            {t:"If a volunteer changes her day, I write it on my hand.", flag:true, why:"The change is only on his hand, and the official list stays wrong."},
             " ",
-            {t:"At the end, I thank everyone by name.", flag:false, why:"Kind, and safe for the data."}
+            {t:"At the end, I thank everyone by name.", flag:false, why:"Thanking people is kind, and it doesn’t change any data."}
           ]
         },
         {
@@ -1230,12 +1230,12 @@ ICA.addUnit({
           q:"A swimming pool has a computer system. Sort each item.",
           buckets:["Account", "Role", "Permission"],
           items:[
-            {t:"A sign-in with one lifeguard’s name on it", b:0, why:"It says who this person is."},
-            {t:"“Lifeguard”", b:1, why:"A job that several people do."},
-            {t:"“May close a lane”", b:2, why:"One action."},
-            {t:"“Ticket desk”", b:1, why:"Another job with its own set of permissions."},
-            {t:"“May see the staff phone list”", b:2, why:"One thing that somebody is allowed to see."},
-            {t:"The sign-in that you alone use every morning", b:0, why:"It belongs to one person."}
+            {t:"A sign-in with one lifeguard’s name on it", b:0, why:"The sign-in tells the system who this person is."},
+            {t:"“Lifeguard”", b:1, why:"“Lifeguard” is a job that several people do."},
+            {t:"“May close a lane”", b:2, why:"Closing a lane is one action that somebody is allowed to do."},
+            {t:"“Ticket desk”", b:1, why:"“Ticket desk” is a job too, and it has its own set of permissions."},
+            {t:"“May see the staff phone list”", b:2, why:"Seeing the phone list is one thing that somebody is allowed to do."},
+            {t:"The sign-in that you alone use every morning", b:0, why:"The sign-in belongs to one person, you."}
           ]
         },
         {
@@ -1244,10 +1244,10 @@ ICA.addUnit({
           type:"mcq",
           q:"A teacher signs in to his school’s system without a problem. When he clicks on “Exam questions,” he sees “Access denied.” What does the message tell him?",
           options:[
-            {t:"His password is wrong, and he has to change it", why:"He is already signed in, so the password was right."},
-            {t:"Somebody has stolen his account and locked him out", why:"Nothing suggests that. He can still use the system."},
-            {t:"His role has no permission to open that part", ok:true, why:"The system knows who he is. This action isn’t on his role’s list."},
-            {t:"The system is broken, and he should restart it", why:"It is working exactly as it was set up."}
+            {t:"His password is wrong, and he has to change it", why:"He has already signed in, so his password was right."},
+            {t:"Somebody has stolen his account and locked him out", why:"The teacher signed in without a problem, so nobody has locked him out."},
+            {t:"His role has no permission to open that part", ok:true, why:"The system knows who he is, but his role isn’t allowed to open this part."},
+            {t:"The system is broken, and he should restart it", why:"The system isn’t broken. It’s set up to keep some people out of this part."}
           ]
         },
         {
@@ -1256,10 +1256,10 @@ ICA.addUnit({
           type:"mcq",
           q:"A clinic has 12 nurses with the role “Nurse.” From today, nurses may also order bandages in the system. What is the best way to set this up?",
           options:[
-            {t:"Add the permission to the role “Nurse,” once", ok:true, why:"All 12 get it now, and so will the next nurse who starts."},
-            {t:"Add the permission to each of the 12 accounts", why:"It works today. The thirteenth nurse will be forgotten."},
-            {t:"Create one shared account for ordering bandages", why:"Then nobody can see who ordered what."},
-            {t:"Make all of the nurses administrators of the system", why:"They would be able to change far more than orders."}
+            {t:"Add the permission to the role “Nurse,” once", ok:true, why:"When the role gets the permission, all 12 nurses have it. The next nurse who starts will have it too."},
+            {t:"Add the permission to each of the 12 accounts", why:"This works today, but somebody will probably forget the thirteenth nurse."},
+            {t:"Create one shared account for ordering bandages", why:"If everyone uses one account, nobody can see who ordered what."},
+            {t:"Make all of the nurses administrators of the system", why:"As administrators, the nurses could change far more than orders."}
           ]
         },
         {
@@ -1268,11 +1268,11 @@ ICA.addUnit({
           type:"order",
           q:"A volunteer needs access to one folder for a two-month project. Put the steps in a good order.",
           items:[
-            {t:"Ask what the volunteer needs to do in the folder", why:"The need comes first. It decides everything else."},
-            {t:"Ask the person who is responsible for the folder", why:"The owner of the information says yes or no."},
-            {t:"Give the smallest access that works, for that folder only", why:"Now you know what to give, and that it is approved."},
-            {t:"Write down the end date, and set a reminder", why:"Do this on the same day, or it will be forgotten."},
-            {t:"Remove the access when the project ends", why:"This closes the circle."}
+            {t:"Ask what the volunteer needs to do in the folder", why:"First you have to know what the volunteer needs, because every later step depends on it."},
+            {t:"Ask the person who is responsible for the folder", why:"The person who is responsible for the folder decides if the volunteer may have access."},
+            {t:"Give the smallest access that works, for that folder only", why:"By now, you know what the volunteer needs and that it’s approved."},
+            {t:"Write down the end date, and set a reminder", why:"Do this on the same day, or you’ll probably forget it."},
+            {t:"Remove the access when the project ends", why:"The project is over, so the volunteer doesn’t need the access anymore."}
           ]
         },
         {
@@ -1282,15 +1282,15 @@ ICA.addUnit({
           q:"This is a note from the office of a sports club. Tap the parts that a careful IT person would want to change.",
           ask:"should be changed",
           parts:[
-            {t:"Each trainer has their own account.", flag:false, why:"Good. You can see who did what."},
+            {t:"Each trainer has their own account.", flag:false, why:"This is good. When everyone has their own account, you can see who did what."},
             " ",
-            {t:"We all use the president’s admin account to send the newsletter.", flag:true, why:"A very powerful account, shared, for a small job."},
+            {t:"We all use the president’s admin account to send the newsletter.", flag:true, why:"Several people share a very powerful account, and they only use it for a small job."},
             " ",
-            {t:"Trainers can see only their own teams.", flag:false, why:"They have what their work needs."},
+            {t:"Trainers can see only their own teams.", flag:false, why:"The trainers can see what they need for their work, and no more."},
             " ",
-            {t:"One trainer stopped in June, but he can still open the members’ list.", flag:true, why:"He no longer has a role in the club."},
+            {t:"One trainer stopped in June, but he can still open the members’ list.", flag:true, why:"This trainer left in June and has no role in the club now, so he shouldn’t see the members’ list."},
             " ",
-            {t:"The treasurer is the only one who can change payments.", flag:false, why:"It fits the job."}
+            {t:"The treasurer is the only one who can change payments.", flag:false, why:"The treasurer looks after the money, so this permission fits the job."}
           ]
         },
         {
@@ -1524,11 +1524,11 @@ ICA.addUnit({
           type:"order",
           q:"A new teacher starts on Monday. Put the steps in order.",
           items:[
-            {t:"Add the teacher to the staff list", why:"Everything else depends on the official list."},
-            {t:"Tell IT the name, the role and the start date", why:"IT can act only when it knows."},
-            {t:"Make the account and give it the role “Teacher”", why:"The role is known now, so the permissions follow."},
-            {t:"The teacher signs in and chooses a password", why:"Only the teacher should know it, so this waits for day one."},
-            {t:"Ask at the end of the week what is missing", why:"Needs show up after a few days of real work."}
+            {t:"Add the teacher to the staff list", why:"The staff list is the official place, and all the other steps depend on it."},
+            {t:"Tell IT the name, the role and the start date", why:"IT can only act when it knows who is coming, in which role and when."},
+            {t:"Make the account and give it the role “Teacher”", why:"IT knows the role now, so the account can get the right permissions."},
+            {t:"The teacher signs in and chooses a password", why:"Only the teacher should know the password, so this step has to wait for the first day."},
+            {t:"Ask at the end of the week what is missing", why:"After a few days of real work, the teacher knows what is missing."}
           ]
         },
         {
@@ -1539,11 +1539,11 @@ ICA.addUnit({
           answer:3,
           tol:0,
           unit:"accounts",
-          why:"18 + 9 = 27 people. 34 − 27 = 7 accounts without a person. 7 − 4 = 3 to look into.",
+          why:"18 + 9 = 27 people need an account. 34 − 27 = 7 accounts don’t belong to a person. Four of them have a good reason, so 7 − 4 = 3 are still unexplained.",
           wrongs:[
-            {v:7, tol:0, why:"That is before you take away the four accounts with a good reason."},
-            {v:12, tol:0, why:"The nine volunteers need accounts too. Add them to the staff first."},
-            {v:16, tol:0, why:"You took away only the staff. Volunteers and the four explained accounts count too."}
+            {v:7, tol:0, why:"You found the accounts without a person. Now take away the four accounts that have a good reason."},
+            {v:12, tol:0, why:"The nine volunteers need accounts too, so add them to the staff first."},
+            {v:16, tol:0, why:"You only took away the 18 staff. Take away the volunteers and the four explained accounts as well."}
           ],
           hint2:"First add the people: 18 + 9."
         },
@@ -1553,10 +1553,10 @@ ICA.addUnit({
           type:"mcq",
           q:"An employee moves from a hospital’s kitchen to its archive on June 1. She still has to train the new cook until June 14. What should happen to her kitchen access?",
           options:[
-            {t:"It should end on June 1, because her job has changed", why:"Then she couldn’t train the cook."},
-            {t:"It should stay, in case the kitchen needs her one day", why:"That is how access creep starts."},
-            {t:"It should go to the new cook, together with her password", why:"The new cook needs an account of their own."},
-            {t:"It should end on June 14, and the date should be written down", ok:true, why:"The overlap has a reason and an end."}
+            {t:"It should end on June 1, because her job has changed", why:"If her access ends on June 1, she can’t train the cook."},
+            {t:"It should stay, in case the kitchen needs her one day", why:"If people keep access in case they need it one day, access creep starts."},
+            {t:"It should go to the new cook, together with her password", why:"The new cook needs an account of their own, not hers."},
+            {t:"It should end on June 14, and the date should be written down", ok:true, why:"She needs the kitchen access until June 14 for the training. The date is written down, so nobody will forget to end it."}
           ]
         },
         {
@@ -1566,12 +1566,12 @@ ICA.addUnit({
           q:"A designer leaves a small company. Sort each task.",
           buckets:["Close", "Keep", "Hand over"],
           items:[
-            {t:"Disable the account at the end of the last day", b:0, why:"Nobody should use it after that."},
-            {t:"Save the finished logos in the company’s folder", b:1, why:"The work belongs to the company, and customers may ask for it."},
-            {t:"Tell customers who will answer them now", b:2, why:"Questions keep coming after someone leaves."},
-            {t:"Cancel the door card", b:0, why:"A card opens doors just as an account does."},
-            {t:"Explain the half-finished poster to a coworker", b:2, why:"The knowledge goes from one person to another."},
-            {t:"Store the mail for the time that the rules allow", b:1, why:"Somebody may need it, for a limited time."}
+            {t:"Disable the account at the end of the last day", b:0, why:"The designer has left, so nobody should use the account anymore."},
+            {t:"Save the finished logos in the company’s folder", b:1, why:"The logos belong to the company, and customers may ask for them later."},
+            {t:"Tell customers who will answer them now", b:2, why:"Customers will still have questions after the designer has left."},
+            {t:"Cancel the door card", b:0, why:"A door card opens doors, so it has to stop working like the account."},
+            {t:"Explain the half-finished poster to a coworker", b:2, why:"The designer’s knowledge goes to the coworker, who can then finish the poster."},
+            {t:"Store the mail for the time that the rules allow", b:1, why:"Somebody may still need the mail, but the rules set a limit for how long."}
           ]
         },
         {
@@ -1581,18 +1581,18 @@ ICA.addUnit({
           q:"This is a message about a leaver. Tap the parts that **leave a door open**.",
           ask:"leaves a door open",
           parts:[
-            {t:"Our designer’s last day is Friday, and he finishes at 4:00 p.m.", flag:false, why:"A clear date and hour."},
+            {t:"Our designer’s last day is Friday, and he finishes at 4:00 p.m.", flag:false, why:"The message gives a clear date and time."},
             " ",
-            {t:"We’ll disable his account on Friday at 4:00 p.m.", flag:false, why:"Closed on time."},
+            {t:"We’ll disable his account on Friday at 4:00 p.m.", flag:false, why:"The account closes at the same time that his last day ends."},
             " ",
-            {t:"He can keep his staff card as a souvenir.", flag:true, why:"A card that still works opens the building. Cancel it, and give him a photo of it."},
+            {t:"He can keep his staff card as a souvenir.", flag:true, why:"If the card still works, it opens the building. Cancel it, and give him a photo of it instead."},
             " ",
-            {t:"The office manager will answer his customers from Monday.", flag:false, why:"The work has a new owner."},
+            {t:"The office manager will answer his customers from Monday.", flag:false, why:"His customers will have someone new to talk to from Monday."},
             " ",
             {
               t:"The alarm code stays the same, because everyone is used to it.",
               flag:true,
-              why:"The designer knows it. Shared codes have to change when someone leaves."
+              why:"The designer knows this code. When someone leaves, shared codes have to change."
             }
           ]
         },
@@ -1831,12 +1831,12 @@ ICA.addUnit({
           q:"Sort each statement by the way of getting a system that it fits best.",
           buckets:["Build", "Buy and run it", "Subscribe"],
           items:[
-            {t:"“If we stop paying, we can’t open it.”", b:2, why:"The program runs on the supplier’s machines."},
-            {t:"“It does exactly what we asked for, and nobody else has it.”", b:0, why:"It was made for one organization."},
-            {t:"“It is on our own server, and we decide when to update it.”", b:1, why:"A finished program, run at home."},
-            {t:"“The new version was there on Monday. Nobody asked us.”", b:2, why:"The supplier decides on changes."},
-            {t:"“The person who wrote it has left, and nobody understands it.”", b:0, why:"This is the classic danger of a program made for you alone."},
-            {t:"“We paid once, and the 2021 version still works here.”", b:1, why:"You keep what you bought, although it may get no more fixes."}
+            {t:"“If we stop paying, we can’t open it.”", b:2, why:"With a subscription, the program runs on the supplier’s machines. If you stop paying, you lose access."},
+            {t:"“It does exactly what we asked for, and nobody else has it.”", b:0, why:"The program was made for this one organization."},
+            {t:"“It is on our own server, and we decide when to update it.”", b:1, why:"The organization bought a finished program and runs it on its own server."},
+            {t:"“The new version was there on Monday. Nobody asked us.”", b:2, why:"With a subscription, the supplier decides when the program changes."},
+            {t:"“The person who wrote it has left, and nobody understands it.”", b:0, why:"This can easily happen when a program is made only for you."},
+            {t:"“We paid once, and the 2021 version still works here.”", b:1, why:"You can keep a program that you bought, although it may not get any more fixes."}
           ]
         },
         {
@@ -1847,11 +1847,11 @@ ICA.addUnit({
           answer:280,
           tol:0,
           unit:"dollars",
-          why:"Subscribe: 45 × 36 = $1,620. Buy: 1,300 + 3 × 200 = $1,900. The difference is 1,900 − 1,620 = $280, so subscribing is a little cheaper after three years.",
+          why:"The subscription costs 45 × 36 = $1,620. Buying costs 1,300 + 3 × 200 = $1,900. The difference is 1,900 − 1,620 = $280, so subscribing is a little cheaper after three years.",
           wrongs:[
-            {v:320, tol:0, why:"That is the difference without the support costs. Add $200 for each of the three years."},
-            {v:1165, tol:0, why:"You used three months, not three years: 1,300 − 135. There are 36 months."},
-            {v:1765, tol:0, why:"The support is right, but you counted the subscription for only three months."}
+            {v:320, tol:0, why:"You left out the support costs. Add $200 for each of the three years."},
+            {v:1165, tol:0, why:"You calculated 1,300 − 135, which is only three months of the subscription. Three years are 36 months. Don’t forget the support either."},
+            {v:1765, tol:0, why:"You got the support right, but you counted only three months of the subscription."}
           ],
           hint2:"Three years are 36 months. Work out both totals first."
         },
@@ -1861,10 +1861,10 @@ ICA.addUnit({
           type:"mcq",
           q:"A dentist’s office wants to buy a finished program. The office always prints bills on blue paper, and the program can’t set a paper color. The seller offers a special version for $4,000. What is the best first question?",
           options:[
-            {t:"“Can we pay the $4,000 in monthly parts?”", why:"This skips the real question: is the change needed at all?"},
-            {t:"“Is the blue paper a real need, or only a habit?”", ok:true, why:"If it is a habit, white paper saves $4,000 and future trouble."},
-            {t:"“Can we build our own program, with blue paper?”", why:"That would cost far more, for the same small wish."},
-            {t:"“Is there a darker blue that the program accepts?”", why:"The color isn’t what matters here."}
+            {t:"“Can we pay the $4,000 in monthly parts?”", why:"Monthly parts don’t help if the change isn’t needed at all. The office should ask that first."},
+            {t:"“Is the blue paper a real need, or only a habit?”", ok:true, why:"If the blue paper is only a habit, the office can use white paper. It would save $4,000 and future trouble."},
+            {t:"“Can we build our own program, with blue paper?”", why:"A program of their own would cost far more, and it’s still only about blue paper."},
+            {t:"“Is there a darker blue that the program accepts?”", why:"The program can’t set any paper color, and it isn’t clear that the color matters at all."}
           ]
         },
         {
@@ -1873,11 +1873,11 @@ ICA.addUnit({
           type:"order",
           q:"A theater wants to test its exit plan for a ticket system. Put the steps in order.",
           items:[
-            {t:"Ask the system for a full export", why:"You need something to test."},
-            {t:"Open the file in a different program", why:"An export that only the old program can read doesn’t help."},
-            {t:"Compare it with ten bookings you can see on the screen", why:"A small sample shows quickly what is missing."},
-            {t:"Tell the supplier what was missing", why:"Now you can say exactly what you need."},
-            {t:"Write the result and the date in the asset list", why:"Next year’s test starts from here."}
+            {t:"Ask the system for a full export", why:"You need the exported file first, or you have nothing to test."},
+            {t:"Open the file in a different program", why:"If only the old program can read the file, the export doesn’t help you."},
+            {t:"Compare it with ten bookings you can see on the screen", why:"With a small sample like this, you quickly see what is missing."},
+            {t:"Tell the supplier what was missing", why:"After the comparison, you can tell the supplier what you need."},
+            {t:"Write the result and the date in the asset list", why:"When you test again next year, you can start from these notes."}
           ]
         },
         {
@@ -1887,15 +1887,15 @@ ICA.addUnit({
           q:"A sales page describes a program for clubs. Tap the parts where you should **ask a question before you sign**.",
           ask:"needs a question before you sign",
           parts:[
-            {t:"It costs $20 a month for up to 200 members.", flag:false, why:"A clear price with a clear limit."},
+            {t:"It costs $20 a month for up to 200 members.", flag:false, why:"The page gives a clear price and a clear limit."},
             " ",
-            {t:"You can cancel, and your data will be available for a limited time.", flag:true, why:"How long is “limited”? Two weeks may be too short."},
+            {t:"You can cancel, and your data will be available for a limited time.", flag:true, why:"“Limited” could mean only two weeks, and that may be too short. Ask how long it is."},
             " ",
-            {t:"You can download your member list as a CSV table.", flag:false, why:"An open format. Good."},
+            {t:"You can download your member list as a CSV table.", flag:false, why:"This is good. CSV is an open format, so other programs can read the list."},
             " ",
-            {t:"Other data can be provided in our own format.", flag:true, why:"Which data, and can any other program read it?"},
+            {t:"Other data can be provided in our own format.", flag:true, why:"Ask which data they mean, and if any other program can read their format."},
             " ",
-            {t:"Help is available by email from Monday to Friday.", flag:false, why:"Clear. You know what you get."}
+            {t:"Help is available by email from Monday to Friday.", flag:false, why:"This line tells you clearly when and how you’ll get help."}
           ]
         },
         {
@@ -2143,14 +2143,14 @@ ICA.addUnit({
           type:"mcq",
           q:"In the July 2024 case, some Windows computers with the same security program had no problem at all. Which computer was probably safe?",
           options:[
-            {t:"One that was used only by a very careful person", why:"The update came by itself. Nobody had to click on anything."},
+            {t:"One that was used only by a very careful person", why:"The update came by itself. Even a very careful person couldn’t stop it, because nobody had to click on anything."},
             {
               t:"One that was switched off until 06:00 UTC that morning",
               ok:true,
-              why:"The faulty update was taken back at 05:27 UTC, so this computer never got it."
+              why:"The faulty update was taken back at 05:27 UTC, so a computer that was off until 06:00 never got it."
             },
-            {t:"One that had a newer and faster processor inside", why:"The speed of a computer had nothing to do with it."},
-            {t:"One that had never been attacked by criminals before", why:"This wasn’t an attack. It was a faulty update."}
+            {t:"One that had a newer and faster processor inside", why:"Fast computers got the faulty update too. The speed had nothing to do with it."},
+            {t:"One that had never been attacked by criminals before", why:"A faulty update caused the problem, not an attack."}
           ]
         },
         {
@@ -2159,10 +2159,10 @@ ICA.addUnit({
           type:"mcq",
           q:"A travel agency has six computers, two internet lines and a spare printer. All bookings go through one website, and only one agent knows the password. What is the single point of failure that is easiest to repair today?",
           options:[
-            {t:"The two internet lines, since both of them could fail", why:"There are two, so one failure can be survived."},
-            {t:"The six computers, since they are all getting older", why:"If one stops, five still work."},
-            {t:"The printer, since the agency has only one spare", why:"There is already a spare."},
-            {t:"The password, since only one person knows it", ok:true, why:"If that agent is ill, all bookings stop. A second account solves it in minutes."}
+            {t:"The two internet lines, since both of them could fail", why:"The agency has two lines, so it can still work if one of them fails."},
+            {t:"The six computers, since they are all getting older", why:"If one computer stops, the agency still has five others."},
+            {t:"The printer, since the agency has only one spare", why:"If the printer stops, the agency can use the spare one."},
+            {t:"The password, since only one person knows it", ok:true, why:"If that agent is ill, nobody can make bookings. A second account solves the problem in minutes."}
           ]
         },
         {
@@ -2172,12 +2172,12 @@ ICA.addUnit({
           q:"A center’s booking system has stopped. What does the paper-day folder cover?",
           buckets:["The folder helps", "The folder can’t help"],
           items:[
-            {t:"A teacher needs the names for her 10:00 class", b:0, why:"Yesterday’s printout has them."},
-            {t:"Somebody wants to know about a booking from 9:00 last night", b:1, why:"The list was printed at 5:00 p.m., before that booking."},
-            {t:"A visitor wants to book a room for next week", b:0, why:"There is a blank form. Check for double bookings later."},
-            {t:"The front desk needs the supplier’s phone number", b:0, why:"It is on the page of numbers."},
-            {t:"Someone asks how many people came last year", b:1, why:"Old numbers are only in the system. This can wait."},
-            {t:"A new employee wants to know who writes the messages", b:0, why:"The page of steps says so."}
+            {t:"A teacher needs the names for her 10:00 class", b:0, why:"The names are on yesterday’s printout, which is in the folder."},
+            {t:"Somebody wants to know about a booking from 9:00 last night", b:1, why:"The list was printed at 5:00 p.m., so a booking from 9:00 p.m. isn’t on it."},
+            {t:"A visitor wants to book a room for next week", b:0, why:"The visitor can fill in a blank form. Check later that nobody else has booked the same room."},
+            {t:"The front desk needs the supplier’s phone number", b:0, why:"The folder has a page with important numbers, and the supplier’s is on it."},
+            {t:"Someone asks how many people came last year", b:1, why:"Last year’s numbers are only in the system, but this question can wait."},
+            {t:"A new employee wants to know who writes the messages", b:0, why:"The page of steps in the folder says who writes the messages."}
           ]
         },
         {
@@ -2186,11 +2186,11 @@ ICA.addUnit({
           type:"order",
           q:"A library’s lending system stops at 2:00 p.m. Put the first steps in a good order.",
           items:[
-            {t:"Check a second computer, to see how far the problem goes", why:"You need this fact for every later step."},
-            {t:"Call the supplier, and say what you have seen", why:"Now you can describe it well, and they can begin."},
-            {t:"Tell the staff what is down, what works and when you’ll write again", why:"Nobody wastes time, and nobody else calls the supplier."},
-            {t:"Lend books with the paper form", why:"The work goes on in a slower way."},
-            {t:"Type in the paper forms when the system is back", why:"The official place must be complete again."}
+            {t:"Check a second computer, to see how far the problem goes", why:"For every later step, you need to know if one computer has the problem or all of them."},
+            {t:"Call the supplier, and say what you have seen", why:"You’ve seen how far the problem goes, so you can describe it well. The supplier can then start work."},
+            {t:"Tell the staff what is down, what works and when you’ll write again", why:"When the staff know this, nobody wastes time and nobody else calls the supplier."},
+            {t:"Lend books with the paper form", why:"Lending is slower on paper, but the library can go on."},
+            {t:"Type in the paper forms when the system is back", why:"The system is the official place for loans, so it has to be complete again."}
           ]
         },
         {
@@ -2200,15 +2200,15 @@ ICA.addUnit({
           q:"This is a message to all staff during an outage. Tap the parts that **need to be improved**.",
           ask:"needs to be improved",
           parts:[
-            {t:"The booking system has been down since 9:10 a.m.", flag:false, why:"What, and since when. Clear."},
+            {t:"The booking system has been down since 9:10 a.m.", flag:false, why:"This line is clear. It says what is down and since when."},
             " ",
-            {t:"Email, doors and the café work normally.", flag:false, why:"It says what still works."},
+            {t:"Email, doors and the café work normally.", flag:false, why:"People also need to know what still works."},
             " ",
-            {t:"Everything will be fine very soon.", flag:true, why:"It is a promise without a fact. Say what you know."},
+            {t:"Everything will be fine very soon.", flag:true, why:"Nobody can be sure of this yet. Say only what you know."},
             " ",
-            {t:"Please use the paper forms in the folder at the front desk.", flag:false, why:"People know what to do."},
+            {t:"Please use the paper forms in the folder at the front desk.", flag:false, why:"This line tells people what to do in the meantime."},
             " ",
-            {t:"I’ll write again when there is something to say.", flag:true, why:"People will call to ask. Give a time, even if there may be no news."}
+            {t:"I’ll write again when there is something to say.", flag:true, why:"Without a time, people will call to ask. Say when you’ll write again, even if there may be no news."}
           ]
         },
         {
@@ -2217,10 +2217,10 @@ ICA.addUnit({
           type:"mcq",
           q:"A school asks its teams how long they can manage without each system. The kitchen says two hours for the allergy list. The office says one week for the photo archive. What follows from this?",
           options:[
-            {t:"The allergy list needs a printed copy that is always up to date", ok:true, why:"It is needed first, and a mistake could hurt a child."},
-            {t:"The photo archive needs a second server as soon as possible", why:"One week is fine, so it can wait."},
-            {t:"Both systems need the same plan, so that it is fair", why:"Fairness isn’t the question. The harm is very different."},
-            {t:"The IT team should give its own numbers for both systems", why:"The people who do the work know best how long they can wait."}
+            {t:"The allergy list needs a printed copy that is always up to date", ok:true, why:"The kitchen needs this list before anything else, and a mistake could hurt a child."},
+            {t:"The photo archive needs a second server as soon as possible", why:"The office can manage for a week without the photo archive, so it can wait."},
+            {t:"Both systems need the same plan, so that it is fair", why:"A missing allergy list can do much more harm than a missing photo archive, so the plans should be different."},
+            {t:"The IT team should give its own numbers for both systems", why:"The kitchen and the office know best how long they can wait, because they do the work."}
           ]
         },
         {
@@ -2313,8 +2313,8 @@ ICA.addUnit({
       level:1,
       q:"In IT, what is an **asset**?",
       options:[
-        {t:"Anything expensive that has a plug", why:"Price and plugs don’t decide it. An account can be an asset."},
-        {t:"Anything that has value for the organization", ok:true, why:"Devices count, and so do programs, accounts and information."},
+        {t:"Anything expensive that has a plug", why:"An asset doesn’t have to be expensive or have a plug. An account can be an asset too."},
+        {t:"Anything that has value for the organization", ok:true, why:"Devices are assets, and so are programs, accounts and information."},
         {t:"Any device that is less than five years old and works", why:"Old devices are assets too, and they often need the most care."},
         {t:"Any program that the IT team wrote itself", why:"Most assets were made by somebody else."}
       ]
@@ -2325,10 +2325,10 @@ ICA.addUnit({
       level:1,
       q:"Which job is **upkeep**?",
       options:[
-        {t:"Showing a new teacher how to use the projector", why:"That is support for one person."},
-        {t:"Choosing a new booking system for next year", why:"That is change."},
-        {t:"Repairing a till that stopped at lunchtime", why:"That is support. The failure has already happened."},
-        {t:"Testing the backups before anyone needs them", ok:true, why:"It keeps things working before they fail."}
+        {t:"Showing a new teacher how to use the projector", why:"The teacher needs help, so this is support for one person."},
+        {t:"Choosing a new booking system for next year", why:"A new booking system is a change."},
+        {t:"Repairing a till that stopped at lunchtime", why:"The till has already failed, so repairing it is support."},
+        {t:"Testing the backups before anyone needs them", ok:true, why:"Testing backups is upkeep. It keeps things working before they fail."}
       ]
     },
     {
@@ -2337,10 +2337,10 @@ ICA.addUnit({
       level:2,
       q:"You make an asset list for a bakery. You write down the oven computer, two laptops and a printer. What is the most important thing to add?",
       options:[
-        {t:"The accounts and contracts the bakery depends on", ok:true, why:"You listed only things you can touch. The rest can stop the bakery too."},
-        {t:"The colors and sizes of the laptops and the printer", why:"These details help nobody on a bad day."},
-        {t:"The names of customers who like the bakery’s website", why:"That is private information, and it doesn’t belong in an asset list."},
-        {t:"The prices of newer laptops in three different shops", why:"Useful when buying, but it isn’t something the bakery has."}
+        {t:"The accounts and contracts the bakery depends on", ok:true, why:"Your list has only things that you can touch. A lost account or a contract that has ended can stop the bakery too."},
+        {t:"The colors and sizes of the laptops and the printer", why:"If something goes wrong, colors and sizes don’t help anybody."},
+        {t:"The names of customers who like the bakery’s website", why:"Customers’ names are private information, and they don’t belong in an asset list."},
+        {t:"The prices of newer laptops in three different shops", why:"The prices are useful when you want to buy a laptop, but the bakery doesn’t have these laptops."}
       ]
     },
     {
@@ -2349,10 +2349,10 @@ ICA.addUnit({
       level:2,
       q:"The reminder for a yearly software license goes to one employee, who is about to leave. What is the best fix?",
       options:[
-        {t:"Ask the employee to remember it after leaving", why:"The bakery, school or office can’t depend on a person who has gone."},
-        {t:"Cancel the license, because it is a risk", why:"The program is needed. The reminder is the problem."},
-        {t:"Send reminders to a shared mailbox that two people read", ok:true, why:"The date no longer depends on one person."},
-        {t:"Write the date on a paper note and give it to the director", why:"One note and one person: this is the same problem again."}
+        {t:"Ask the employee to remember it after leaving", why:"You can’t depend on somebody who has already left."},
+        {t:"Cancel the license, because it is a risk", why:"People still need the program. Only the reminder is a problem."},
+        {t:"Send reminders to a shared mailbox that two people read", ok:true, why:"Two people see the reminder, so it doesn’t matter if one of them leaves."},
+        {t:"Write the date on a paper note and give it to the director", why:"The reminder would still depend on one person, and now also on one piece of paper."}
       ]
     },
     {
@@ -2363,11 +2363,11 @@ ICA.addUnit({
       options:[
         {
           t:"The company that hosts the website, since the page is on its computers",
-          why:"The host keeps the page available. It doesn’t know the clinic’s hours."
+          why:"The host makes sure that people can open the page. It doesn’t know when the clinic is open."
         },
-        {t:"The IT team, since every problem on a screen belongs to IT", why:"The system works. The information in it is wrong."},
-        {t:"Nobody yet, because patients can call the clinic and ask", why:"The wrong hours will mislead the next patient too."},
-        {t:"The person at the clinic who decides the hours", ok:true, why:"IT looks after the system. The clinic owns the information."}
+        {t:"The IT team, since every problem on a screen belongs to IT", why:"The system works, but the information in it is wrong. IT doesn’t decide the opening hours."},
+        {t:"Nobody yet, because patients can call the clinic and ask", why:"If nobody corrects the hours, they’ll mislead the next patient too."},
+        {t:"The person at the clinic who decides the hours", ok:true, why:"IT looks after the system, but the clinic is responsible for the information in it."}
       ]
     },
     {
@@ -2376,10 +2376,10 @@ ICA.addUnit({
       level:3,
       q:"A museum has one IT person. She spends all day on requests. The number of requests has grown each month, although nothing new was bought. Which explanation fits best?",
       options:[
-        {t:"Visitors to the museum are using its Wi-Fi too much", why:"That could slow the Wi-Fi, but it doesn’t explain requests of every kind."},
-        {t:"Upkeep has been waiting, so more things now fail", ok:true, why:"Time spent only on support leaves none for prevention, and support grows."},
-        {t:"The museum’s staff have become less careful with devices", why:"Possible, but nothing in the case suggests it, and it blames people first."},
-        {t:"The IT person answers too quickly, so people ask more", why:"Fast answers may add a few questions. They don’t make things break."}
+        {t:"Visitors to the museum are using its Wi-Fi too much", why:"This could make the Wi-Fi slow, but it doesn’t explain so many different requests."},
+        {t:"Upkeep has been waiting, so more things now fail", ok:true, why:"She spends all her time on requests, so there’s none left for upkeep. More things fail, and she gets even more requests."},
+        {t:"The museum’s staff have become less careful with devices", why:"It’s possible, but the story doesn’t mention it. It also puts the blame on people first."},
+        {t:"The IT person answers too quickly, so people ask more", why:"People may ask a few more questions when they get fast answers, but this doesn’t make things break."}
       ]
     },
     {
@@ -2388,10 +2388,10 @@ ICA.addUnit({
       level:1,
       q:"Which of these is **data** in a library’s lending system?",
       options:[
-        {t:"The scanner that reads the cards", why:"That is hardware."},
-        {t:"The date a book must come back", ok:true, why:"It is a fact that the system keeps."},
-        {t:"The rule for damaged books", why:"That is part of the process."},
-        {t:"The program at the desk", why:"That is software."}
+        {t:"The scanner that reads the cards", why:"You can touch the scanner, so it’s hardware."},
+        {t:"The date a book must come back", ok:true, why:"The date is a fact that the system keeps."},
+        {t:"The rule for damaged books", why:"A rule is part of the process."},
+        {t:"The program at the desk", why:"A program is software."}
       ]
     },
     {
@@ -2400,10 +2400,10 @@ ICA.addUnit({
       level:1,
       q:"What is a **workaround**?",
       options:[
-        {t:"A plan for replacing old computers", why:"That is a change project."},
-        {t:"A second copy of an important file", why:"That is a backup."},
-        {t:"An unofficial way to get a job done", ok:true, why:"People use it when the official way is broken or slow."},
-        {t:"A long test before a new system starts its work", why:"Testing is part of a project."}
+        {t:"A plan for replacing old computers", why:"A plan to replace old computers is a change project."},
+        {t:"A second copy of an important file", why:"A second copy of a file is a backup."},
+        {t:"An unofficial way to get a job done", ok:true, why:"People use a workaround when the official way is broken or slow."},
+        {t:"A long test before a new system starts its work", why:"A test like this is part of a project."}
       ]
     },
     {
@@ -2412,10 +2412,10 @@ ICA.addUnit({
       level:2,
       q:"Two families arrive for the same party room. The program worked, and both bookings were typed correctly. One was in the program, and one was in a paper book. Which part failed?",
       options:[
-        {t:"Data, because one of the two names was wrong", why:"Both bookings were typed correctly."},
-        {t:"Hardware, because the paper book isn’t a computer", why:"Paper can work well if everyone uses the same book."},
-        {t:"Software, because it accepted a double booking", why:"The program never saw the second booking."},
-        {t:"Process, because there were two places to book", ok:true, why:"One official place would have shown that the room was taken."}
+        {t:"Data, because one of the two names was wrong", why:"Both bookings were typed correctly, so the names weren’t the problem."},
+        {t:"Hardware, because the paper book isn’t a computer", why:"The book isn’t the problem. Paper can work well if everyone uses the same book."},
+        {t:"Software, because it accepted a double booking", why:"The program never saw the second booking, because it was in the paper book."},
+        {t:"Process, because there were two places to book", ok:true, why:"With one official place for bookings, everyone would have seen that the room was taken."}
       ]
     },
     {
@@ -2424,10 +2424,10 @@ ICA.addUnit({
       level:2,
       q:"Which process line is the easiest to follow?",
       options:[
-        {t:"“Keys should always be returned as soon as possible.”", why:"It doesn’t say who, when or where."},
-        {t:"“The last teacher puts the keys in the red box by 9:00 p.m.”", ok:true, why:"Who, what, where and when are all there."},
-        {t:"“Everybody is responsible for the keys when the building closes.”", why:"When everybody has a job, often nobody does it."},
-        {t:"“Please remember how important it is to look after the keys.”", why:"It is a wish. It gives no step."}
+        {t:"“Keys should always be returned as soon as possible.”", why:"This line doesn’t say who returns the keys, when or where."},
+        {t:"“The last teacher puts the keys in the red box by 9:00 p.m.”", ok:true, why:"This line tells you who does what, where and when."},
+        {t:"“Everybody is responsible for the keys when the building closes.”", why:"When everybody has a job, often nobody does it, because each person thinks that someone else will."},
+        {t:"“Please remember how important it is to look after the keys.”", why:"The line only asks people to remember something. It doesn’t give them a step to follow."}
       ]
     },
     {
@@ -2436,10 +2436,10 @@ ICA.addUnit({
       level:3,
       q:"After a new till program arrives, a shop’s staff add up sales on paper each evening, “to be safe.” The paper total and the program’s total have differed twice. What should the owner do first?",
       options:[
-        {t:"Stop the paper totals, since the program can’t be wrong", why:"The program could be wrong, or the data could be. The paper found a difference."},
+        {t:"Stop the paper totals, since the program can’t be wrong", why:"The program could be wrong, or somebody could have typed in a wrong number. The paper totals helped to find the difference."},
         {t:"Go back to the old till, since the new one has failed", why:"It isn’t clear yet that the program caused the difference."},
-        {t:"Compare the two days, sale by sale, to find the cause", ok:true, why:"The paper is a useful check. The difference shows where to look."},
-        {t:"Ask the staff to trust new technology more in the future", why:"Their check found something. Trust won’t explain the numbers."}
+        {t:"Compare the two days, sale by sale, to find the cause", ok:true, why:"The paper totals are a useful check. If the owner compares each sale, the cause will show up."},
+        {t:"Ask the staff to trust new technology more in the future", why:"The staff found a real difference, and trust won’t explain it."}
       ]
     },
     {
@@ -2448,10 +2448,10 @@ ICA.addUnit({
       level:3,
       q:"A school buys a new program for grades. In the first week, half the grades are missing. The program passes every test, and the network is fine. Which question is the most useful?",
       options:[
-        {t:"Can the school get a refund for the new program?", why:"It is too early. The program may be fine."},
-        {t:"Who had the job of moving the old grades across?", ok:true, why:"The technology is healthy, so look at data and process next."},
+        {t:"Can the school get a refund for the new program?", why:"It’s too early for a refund, because the program may be fine."},
+        {t:"Who had the job of moving the old grades across?", ok:true, why:"The program and the network work, so the school should look at the data and the process next. Maybe nobody had this job."},
         {t:"Which computer in the building is the slowest one?", why:"A slow computer doesn’t make half of the grades disappear."},
-        {t:"Would a larger network help the program to work?", why:"The network is fine, so a larger one changes nothing."}
+        {t:"Would a larger network help the program to work?", why:"The network is already fine, so a larger one wouldn’t change anything."}
       ]
     },
     {
@@ -2460,10 +2460,10 @@ ICA.addUnit({
       level:1,
       q:"What is the **core system** of an organization?",
       options:[
-        {t:"The newest program that it has bought", why:"New isn’t the same as central."},
-        {t:"The one that supports what the place exists for", ok:true, why:"Loans for a library, patients for a clinic."},
-        {t:"The most expensive machine in the whole of the building", why:"The price doesn’t show how much the work depends on it."},
-        {t:"The program that the IT team uses most", why:"The IT team’s own tools are usually not the core work."}
+        {t:"The newest program that it has bought", why:"A new program isn’t always an important one for the organization."},
+        {t:"The one that supports what the place exists for", ok:true, why:"For a library, the core system looks after loans. For a clinic, it looks after patients."},
+        {t:"The most expensive machine in the whole of the building", why:"A machine can be very expensive, but the work may hardly depend on it."},
+        {t:"The program that the IT team uses most", why:"The IT team’s own tools usually don’t support the core work of the organization."}
       ]
     },
     {
@@ -2472,10 +2472,10 @@ ICA.addUnit({
       level:1,
       q:"With **single sign-on**, what do the connected programs receive?",
       options:[
-        {t:"A copy of your password, to check it again", why:"The programs never see the password. That is one of the advantages."},
-        {t:"A list of all the other programs that you use", why:"They don’t need it."},
-        {t:"An answer from the directory about who you are", ok:true, why:"They trust this answer and let you in."},
-        {t:"A new password that they invent for each day", why:"Nothing like that is needed."}
+        {t:"A copy of your password, to check it again", why:"The programs never see your password, and this is one of the advantages of single sign-on."},
+        {t:"A list of all the other programs that you use", why:"A program doesn’t need to know which other programs you use."},
+        {t:"An answer from the directory about who you are", ok:true, why:"The directory tells the programs who you are. They trust this answer and let you in."},
+        {t:"A new password that they invent for each day", why:"With single sign-on, nobody has to invent new passwords."}
       ]
     },
     {
@@ -2484,10 +2484,10 @@ ICA.addUnit({
       level:2,
       q:"A museum’s website says it opens at 9:00. The poster says 10:00. The staff agree that the shared calendar is official, and it says 10:00. What comes next?",
       options:[
-        {t:"Change the calendar to 9:00, since more people read the website", why:"The number of readers doesn’t make a fact right."},
-        {t:"Leave both, since visitors can call the museum and ask", why:"Visitors who believe the website will wait outside."},
-        {t:"Remove the hours from every place, so nothing can be wrong", why:"Then nobody knows when to come."},
-        {t:"Correct the website, since the calendar is the official place", ok:true, why:"The official place wins, and the copies follow it."}
+        {t:"Change the calendar to 9:00, since more people read the website", why:"Many people read the website, but this doesn’t make 9:00 the right time."},
+        {t:"Leave both, since visitors can call the museum and ask", why:"Visitors who believe the website will come at 9:00 and wait outside."},
+        {t:"Remove the hours from every place, so nothing can be wrong", why:"If the hours aren’t written anywhere, nobody knows when to come."},
+        {t:"Correct the website, since the calendar is the official place", ok:true, why:"The staff agreed that the calendar is official, so the website has to show the same time."}
       ]
     },
     {
@@ -2499,11 +2499,11 @@ ICA.addUnit({
         {
           t:"“I can’t open files or email, but websites work. My coworker has the same problem.”",
           ok:true,
-          why:"It shows what fails, what works and who else is affected."
+          why:"The message says what fails, what works and who else has the problem."
         },
-        {t:"“Nothing works today, and I have an important meeting. Please hurry!”", why:"The hurry is real, but the message has no clue."},
-        {t:"“I think that the server is broken again, like it was last month.”", why:"It is a guess. The facts would help more."},
-        {t:"“Is there a problem with the computers this morning, or is it only me?”", why:"Friendly, but it doesn’t say what you saw."}
+        {t:"“Nothing works today, and I have an important meeting. Please hurry!”", why:"You can see that the person is in a hurry, but IT doesn’t learn what is wrong."},
+        {t:"“I think that the server is broken again, like it was last month.”", why:"The person is guessing. IT would learn more from what they can see on the screen."},
+        {t:"“Is there a problem with the computers this morning, or is it only me?”", why:"This message is friendly, but it doesn’t say what the person saw."}
       ]
     },
     {
@@ -2512,10 +2512,10 @@ ICA.addUnit({
       level:3,
       q:"A shop connects its website to its stock program, so changes travel by themselves. Someone types 100 lamps in place of 10. What is the most likely result?",
       options:[
-        {t:"The website refuses the number, because it knows the shop has 10", why:"The website trusts the stock program. It has no other source."},
-        {t:"Nothing happens until a person copies the number to the website", why:"The systems are connected. Nobody has to copy anything."},
-        {t:"The website sells lamps that the shop doesn’t have", ok:true, why:"A connection carries wrong facts as fast as right ones."},
-        {t:"The stock program corrects the mistake during the night", why:"It can’t know how many lamps are on the shelf."}
+        {t:"The website refuses the number, because it knows the shop has 10", why:"The website gets its numbers from the stock program and trusts them. It has no other source."},
+        {t:"Nothing happens until a person copies the number to the website", why:"The two systems are connected, so nobody has to copy anything."},
+        {t:"The website sells lamps that the shop doesn’t have", ok:true, why:"The connection sends every change to the website, and wrong numbers travel as fast as right ones."},
+        {t:"The stock program corrects the mistake during the night", why:"The program can’t know how many lamps are really on the shelf."}
       ]
     },
     {
@@ -2527,10 +2527,10 @@ ICA.addUnit({
         {
           t:"Make one place official, name a keeper, and update the others from it",
           ok:true,
-          why:"One official place with a person: corrections now have somewhere to go."
+          why:"With one official place and one keeper, everyone knows where to send a correction."
         },
-        {t:"Ask everyone to check their own private spreadsheet at the end of each month", why:"Five copies would still disagree between checks."},
-        {t:"Buy a better printer, so that the addresses are easier to read", why:"The addresses are old, not hard to read."},
+        {t:"Ask everyone to check their own private spreadsheet at the end of each month", why:"There would still be five copies, and they’d show different addresses between the checks."},
+        {t:"Buy a better printer, so that the addresses are easier to read", why:"People can read the addresses. The problem is that the addresses are old."},
         {t:"Combine all of the lists into a sixth list that has every address", why:"The old addresses would be in the new list too."}
       ]
     },
@@ -2540,10 +2540,10 @@ ICA.addUnit({
       level:1,
       q:"What is a **permission**?",
       options:[
-        {t:"A person’s name and password in a system", why:"That is part of an account."},
-        {t:"One thing that a role is allowed to do", ok:true, why:"For example: “may change a booking.”"},
-        {t:"A letter that a new employee must sign", why:"That is a contract or an agreement."},
-        {t:"The job title of a person in a company", why:"A job is close to a role, not to one action."}
+        {t:"A person’s name and password in a system", why:"A name and a password are part of an account."},
+        {t:"One thing that a role is allowed to do", ok:true, why:"“May change a booking” is an example of a permission."},
+        {t:"A letter that a new employee must sign", why:"A letter that you sign is a contract or an agreement."},
+        {t:"The job title of a person in a company", why:"A job title is more like a role. A permission is only one action."}
       ]
     },
     {
@@ -2552,10 +2552,10 @@ ICA.addUnit({
       level:1,
       q:"Who should say yes before someone gets access to a folder with staff salaries?",
       options:[
-        {t:"The IT person who knows how to do it", why:"IT turns the key. It doesn’t own the information."},
-        {t:"The person who wants to read the folder", why:"Wanting it isn’t enough."},
-        {t:"Any manager who happens to be available that morning", why:"A manager from another area doesn’t own this information."},
-        {t:"The person who is responsible for the salaries", ok:true, why:"The owner of the information decides."}
+        {t:"The IT person who knows how to do it", why:"IT gives the access, but the information doesn’t belong to IT."},
+        {t:"The person who wants to read the folder", why:"It isn’t enough that somebody wants to read the folder."},
+        {t:"Any manager who happens to be available that morning", why:"A manager from another area isn’t responsible for this information."},
+        {t:"The person who is responsible for the salaries", ok:true, why:"The person who is responsible for the information decides who may see it."}
       ]
     },
     {
@@ -2564,10 +2564,10 @@ ICA.addUnit({
       level:2,
       q:"A hotel’s cleaners need to mark rooms as clean. The program also shows guests’ card details. What should the role “Cleaner” be able to do?",
       options:[
-        {t:"Mark rooms as clean, without seeing card details", ok:true, why:"It has what the work needs, and nothing more."},
-        {t:"See everything, because cleaners work in every room", why:"They enter the rooms. They don’t need the guests’ payment data."},
-        {t:"See everything, but promise not to look at the cards", why:"A promise is weaker than not having the access."},
-        {t:"Nothing at all, because the program has private data", why:"Then they couldn’t do their work."}
+        {t:"Mark rooms as clean, without seeing card details", ok:true, why:"With this role, the cleaners can do their work and see nothing more than they need."},
+        {t:"See everything, because cleaners work in every room", why:"The cleaners go into every room, but they don’t need the guests’ card details for that."},
+        {t:"See everything, but promise not to look at the cards", why:"People can break a promise. It’s safer if they don’t have the access at all."},
+        {t:"Nothing at all, because the program has private data", why:"Without any access, the cleaners couldn’t mark the rooms, and that’s part of their work."}
       ]
     },
     {
@@ -2576,10 +2576,10 @@ ICA.addUnit({
       level:2,
       q:"Two people at a school both need admin rights for IT work. What is the best setup?",
       options:[
-        {t:"One admin account that both of them share", why:"Nobody can tell who made a change."},
-        {t:"Admin rights on the accounts they read email with", why:"One bad link would then reach the powerful account."},
-        {t:"A separate admin account for each of them", ok:true, why:"Each change has a name, and daily work stays on a normal account."},
-        {t:"Admin rights for all the teachers, to share the work", why:"More powerful accounts mean more ways for things to go wrong."}
+        {t:"One admin account that both of them share", why:"If they share one account, nobody can tell who made a change."},
+        {t:"Admin rights on the accounts they read email with", why:"If they clicked on one bad link in an email, an attacker could reach the powerful account."},
+        {t:"A separate admin account for each of them", ok:true, why:"You can see who made each change, and they do their daily work with a normal account."},
+        {t:"Admin rights for all the teachers, to share the work", why:"With more powerful accounts, there are more ways for things to go wrong."}
       ]
     },
     {
@@ -2588,10 +2588,10 @@ ICA.addUnit({
       level:3,
       q:"An office counts its accounts. The role “Manager” has 31 accounts, and the office has 9 managers. Which is the best first step?",
       options:[
-        {t:"Delete the role, so that nobody has too much access", why:"The nine real managers would lose what they need."},
-        {t:"Go through the 31 accounts with someone who knows the staff", ok:true, why:"Some are leavers, some changed jobs, some may have a good reason."},
-        {t:"Hire more managers, so that the two numbers agree", why:"The number of accounts should follow the staff, not lead it."},
-        {t:"Ask all 31 people to choose a stronger password", why:"A strong password on an unneeded account is still an unneeded account."}
+        {t:"Delete the role, so that nobody has too much access", why:"If the role is deleted, the nine real managers lose what they need."},
+        {t:"Go through the 31 accounts with someone who knows the staff", ok:true, why:"Some of these people have left, and some have changed jobs. Others may have a good reason for the role."},
+        {t:"Hire more managers, so that the two numbers agree", why:"The office doesn’t need more managers. The accounts have to match the staff, not the other way around."},
+        {t:"Ask all 31 people to choose a stronger password", why:"Some of these accounts may not be needed at all, and a stronger password doesn’t change that."}
       ]
     },
     {
@@ -2600,10 +2600,10 @@ ICA.addUnit({
       level:3,
       q:"A sales team asks for access to the full customer database, because it needs the number of new customers each Monday. What is the best reply?",
       options:[
-        {t:"Give the access, since the team works for the same company", why:"Working there isn’t a reason to see every customer’s details."},
-        {t:"Refuse, since customer data is private and can’t be shared", why:"A total number reveals nobody’s details. The need is reasonable."},
-        {t:"Give the access for one Monday, to see if there are problems", why:"One Monday is enough to copy every record."},
-        {t:"Send the team an automatic report with that number", ok:true, why:"The team needs an answer, not a door to the whole database."}
+        {t:"Give the access, since the team works for the same company", why:"The team works for the company, but that’s no reason to see every customer’s details."},
+        {t:"Refuse, since customer data is private and can’t be shared", why:"The team only needs a total, which doesn’t show any customer’s details. It’s a reasonable wish."},
+        {t:"Give the access for one Monday, to see if there are problems", why:"In one Monday, somebody could copy every record."},
+        {t:"Send the team an automatic report with that number", ok:true, why:"The team only needs one number. With the report, it gets the number and doesn’t need to open the database."}
       ]
     },
     {
@@ -2612,10 +2612,10 @@ ICA.addUnit({
       level:1,
       q:"What is **access creep**?",
       options:[
-        {t:"A stranger who tries many passwords at night", why:"That is an attack on a sign-in."},
-        {t:"A slow computer that opens files late", why:"That is a problem of speed."},
-        {t:"Access that grows because old parts are never removed", ok:true, why:"It often happens when people change jobs."},
-        {t:"A rule that gives every new person the same access", why:"That is a poor way to set up roles, but it isn’t creep."}
+        {t:"A stranger who tries many passwords at night", why:"A stranger who tries many passwords is attacking a sign-in."},
+        {t:"A slow computer that opens files late", why:"A computer that opens files late has a problem with speed."},
+        {t:"Access that grows because old parts are never removed", ok:true, why:"This often happens when people change jobs. They get new access and keep the old access too."},
+        {t:"A rule that gives every new person the same access", why:"It’s a poor way to set up roles, but access creep means something else."}
       ]
     },
     {
@@ -2624,10 +2624,10 @@ ICA.addUnit({
       level:1,
       q:"Why do IT teams usually **disable** an account before they delete it?",
       options:[
-        {t:"The files are kept, and a mistake can be undone", ok:true, why:"The account can’t be used, but nothing is lost yet."},
-        {t:"A disabled account still lets the person read mail", why:"It doesn’t. Nobody can sign in."},
-        {t:"Deleting an account is against the law everywhere", why:"Rules differ, and many accounts are deleted in the end."},
-        {t:"Disabling is the only way to change a password", why:"A password can be changed while the account is open."}
+        {t:"The files are kept, and a mistake can be undone", ok:true, why:"Nobody can use a disabled account, but nothing is lost yet. If it was a mistake, you can undo it."},
+        {t:"A disabled account still lets the person read mail", why:"Nobody can sign in to a disabled account, so the person can’t read mail either."},
+        {t:"Deleting an account is against the law everywhere", why:"The rules are different from place to place, and many accounts are deleted in the end."},
+        {t:"Disabling is the only way to change a password", why:"You can also change a password while the account is open."}
       ]
     },
     {
@@ -2637,9 +2637,9 @@ ICA.addUnit({
       q:"In a small firm, IT often hears about leavers two weeks late. What is the best repair?",
       options:[
         {t:"Ask IT to walk through the offices and look for empty desks", why:"Empty desks don’t tell you who has left for good."},
-        {t:"Make all passwords longer, so that old accounts are safer", why:"The former employees know their own long passwords."},
-        {t:"Close every account in summer and open it again in the fall", why:"That hurts everybody, and leavers stay active for months."},
-        {t:"Have the staff list’s keeper tell IT when a date is fixed", ok:true, why:"The person who knows first starts the process."}
+        {t:"Make all passwords longer, so that old accounts are safer", why:"The former employees know their own passwords, so longer ones don’t help."},
+        {t:"Close every account in summer and open it again in the fall", why:"This causes trouble for everybody, and people who leave could still use their accounts for months."},
+        {t:"Have the staff list’s keeper tell IT when a date is fixed", ok:true, why:"The keeper of the staff list knows first that somebody is leaving, so this person can tell IT in time."}
       ]
     },
     {
@@ -2648,10 +2648,10 @@ ICA.addUnit({
       level:2,
       q:"An employee leaves a shop. Her account is disabled on time. Three people use one password for the supplier’s website, and she was one of them. What is still missing?",
       options:[
-        {t:"The shared password has to be changed", ok:true, why:"Disabling her account doesn’t touch a password she remembers."},
-        {t:"The supplier has to close down its website", why:"The website is fine. One password is the problem."},
-        {t:"Her account has to be opened again for a week", why:"That would open a second door."},
-        {t:"The other two people have to stop using the site", why:"They still need it for their work."}
+        {t:"The shared password has to be changed", ok:true, why:"She still remembers the shared password, and disabling her account doesn’t change it."},
+        {t:"The supplier has to close down its website", why:"The supplier’s website is fine. The problem is the password that she knows."},
+        {t:"Her account has to be opened again for a week", why:"If her account opens again, she has two ways in, not one."},
+        {t:"The other two people have to stop using the site", why:"The other two people still need the site for their work."}
       ]
     },
     {
@@ -2660,10 +2660,10 @@ ICA.addUnit({
       level:3,
       q:"A school has 60 people on its staff list and 71 open accounts. The principal wants to delete the extra 11 today. What do you advise?",
       options:[
-        {t:"Delete them today, since every extra account is a danger", why:"Some may run a printer or a shared mailbox. Things could stop."},
-        {t:"Look at each one, then disable those that nobody can explain", ok:true, why:"Some have a reason. The others can be closed safely."},
-        {t:"Leave them, since 11 accounts is a small number", why:"One open administrator account can be enough for an attacker."},
-        {t:"Add 11 names to the staff list, so that the numbers agree", why:"The list must follow the people, not the accounts."}
+        {t:"Delete them today, since every extra account is a danger", why:"Some of these accounts may run a printer or a shared mailbox, and those would stop."},
+        {t:"Look at each one, then disable those that nobody can explain", ok:true, why:"Some of the accounts have a good reason. The others can be closed safely."},
+        {t:"Leave them, since 11 accounts is a small number", why:"One open administrator account can be enough for an attacker, so 11 is not a small number."},
+        {t:"Add 11 names to the staff list, so that the numbers agree", why:"The accounts should match the people who work there, so the staff list isn’t what needs to change."}
       ]
     },
     {
@@ -2672,10 +2672,10 @@ ICA.addUnit({
       level:3,
       q:"An employee has worked in four departments of a city office in ten years. His manager says, “He is our most trusted employee, so his access is fine.” What does the manager miss?",
       options:[
-        {t:"Trusted employees should never have any access at all", why:"They need what their work needs."},
-        {t:"Trust grows with time, so he needs even more access", why:"Time in a job isn’t a reason for more access."},
-        {t:"Anyone who gets his password gets four departments", ok:true, why:"Trust in him doesn’t protect his account from others."},
-        {t:"Ten years is the longest time an account can be used", why:"There is no such general limit."}
+        {t:"Trusted employees should never have any access at all", why:"Trusted employees also need access to the things that they work with."},
+        {t:"Trust grows with time, so he needs even more access", why:"A long time in a job isn’t a reason for more access."},
+        {t:"Anyone who gets his password gets four departments", ok:true, why:"The manager can trust him, but someone else could still get his password. That person could then open all four departments."},
+        {t:"Ten years is the longest time an account can be used", why:"There’s no general limit for how long an account can be used."}
       ]
     },
     {
@@ -2684,10 +2684,10 @@ ICA.addUnit({
       level:1,
       q:"What usually happens when you stop paying for a **subscription** to an online program?",
       options:[
-        {t:"The supplier sends you the program to keep", why:"You paid to use it, not to own it."},
-        {t:"The program continues, but without new colors", why:"The access ends, not the decoration."},
-        {t:"You can no longer use it", ok:true, why:"The program runs on the supplier’s machines."},
-        {t:"Your organization must build a copy", why:"Nobody has to do that. You need another choice, though."}
+        {t:"The supplier sends you the program to keep", why:"You paid to use the program, but you don’t own it."},
+        {t:"The program continues, but without new colors", why:"The supplier ends your access to the whole program, not only to the colors."},
+        {t:"You can no longer use it", ok:true, why:"The program runs on the supplier’s machines, so the supplier can end your access."},
+        {t:"Your organization must build a copy", why:"Nobody has to build a copy, but you’ll need another program."}
       ]
     },
     {
@@ -2696,10 +2696,10 @@ ICA.addUnit({
       level:1,
       q:"What is an **exit plan** for a system?",
       options:[
-        {t:"A written way to leave it with your information", ok:true, why:"You prepare it on a calm day, before you need it."},
-        {t:"A map of the doors in the server room", why:"That is for a real fire."},
-        {t:"A list of the people who left the company", why:"That belongs to the life of accounts."},
-        {t:"A price for using the system one more year", why:"That is a renewal offer."}
+        {t:"A written way to leave it with your information", ok:true, why:"You write an exit plan on a calm day, before you need it."},
+        {t:"A map of the doors in the server room", why:"A map of the doors helps when there’s a real fire."},
+        {t:"A list of the people who left the company", why:"You need this list when you close accounts, not when you leave a system."},
+        {t:"A price for using the system one more year", why:"A price for one more year is a renewal offer."}
       ]
     },
     {
@@ -2708,10 +2708,10 @@ ICA.addUnit({
       level:2,
       q:"A club pays $30 a month for a program. Another program costs $900 once, with nothing more to pay. After how many months have they cost the same?",
       options:[
-        {t:"12 months", why:"12 × 30 = $360. That is far below $900."},
-        {t:"24 months", why:"24 × 30 = $720. You aren’t there yet."},
-        {t:"30 months", ok:true, why:"30 × 30 = $900. After that, the subscription costs more."},
-        {t:"90 months", why:"90 × 30 = $2,700. You divided 900 by 10, not by 30."}
+        {t:"12 months", why:"12 × 30 = $360, which is far below $900."},
+        {t:"24 months", why:"24 × 30 = $720, which is still less than $900."},
+        {t:"30 months", ok:true, why:"30 × 30 = $900. After 30 months, the subscription costs more."},
+        {t:"90 months", why:"90 × 30 = $2,700, which is too much. You divided 900 by 10, not by 30."}
       ]
     },
     {
@@ -2720,9 +2720,9 @@ ICA.addUnit({
       level:2,
       q:"Which need is the strongest reason to **build** a program?",
       options:[
-        {t:"The office wants to choose its own background color", why:"Many finished programs can do that."},
-        {t:"The work is unusual, and no finished program supports it", ok:true, why:"This is the part that makes the organization special."},
-        {t:"The staff have heard that building is always cheaper", why:"It is usually the most expensive way."},
+        {t:"The office wants to choose its own background color", why:"In many finished programs, you can choose the background color."},
+        {t:"The work is unusual, and no finished program supports it", ok:true, why:"If the work is unusual and there’s no program for it, building one can be worth it."},
+        {t:"The staff have heard that building is always cheaper", why:"Building a program is usually the most expensive way."},
         {t:"The director would like to have the program next week", why:"Building takes longer than buying or subscribing."}
       ]
     },
@@ -2732,10 +2732,10 @@ ICA.addUnit({
       level:3,
       q:"A clinic tests the export from its booking program. The names and times are there. The patients’ language needs are missing. What is the best next step?",
       options:[
-        {t:"Accept it, since names and times are the main thing", why:"The interpreter won’t be booked after a move."},
-        {t:"Cancel the contract today and look for a new program", why:"That is much too fast. You found the gap in time to solve it."},
-        {t:"Copy all the language needs by hand into a private file", why:"A private copy gets old, and it holds patients’ details."},
-        {t:"Ask the supplier to include them, and test again", ok:true, why:"The gap is known early, and the test shows when it is closed."}
+        {t:"Accept it, since names and times are the main thing", why:"If the language needs are missing after a move, nobody will book the interpreter."},
+        {t:"Cancel the contract today and look for a new program", why:"The clinic doesn’t need to hurry. It found the gap early enough to solve it."},
+        {t:"Copy all the language needs by hand into a private file", why:"A private copy soon gets old, and it has patients’ details in it."},
+        {t:"Ask the supplier to include them, and test again", ok:true, why:"The clinic found the gap early. A second test will show if the supplier has closed it."}
       ]
     },
     {
@@ -2744,10 +2744,10 @@ ICA.addUnit({
       level:3,
       q:"A manager finds that her team uses a free online tool with customer addresses in it. Nobody asked IT. Which reaction will help most in the long run?",
       options:[
-        {t:"Forbid all free tools, and name the team in a meeting", why:"People will hide the next tool better."},
-        {t:"Ignore it, because the team’s work gets done faster", why:"The addresses are still in a place that nobody checked."},
-        {t:"Learn what the team needed, and offer a checked tool", ok:true, why:"It meets the need, and next time they will ask."},
-        {t:"Pay for the tool, because paid tools are always safe", why:"Paying doesn’t answer who can see the addresses."}
+        {t:"Forbid all free tools, and name the team in a meeting", why:"If the manager does this, people will hide the next tool better."},
+        {t:"Ignore it, because the team’s work gets done faster", why:"The customers’ addresses would still be in a place that nobody has checked."},
+        {t:"Learn what the team needed, and offer a checked tool", ok:true, why:"The team gets what it needs, and next time it will probably ask first."},
+        {t:"Pay for the tool, because paid tools are always safe", why:"Even if you pay for a tool, you still don’t know who can see the addresses."}
       ]
     },
     {
@@ -2756,10 +2756,10 @@ ICA.addUnit({
       level:1,
       q:"What is a **single point of failure**?",
       options:[
-        {t:"The first mistake that a new employee makes", why:"It is about how things are arranged, not about one person’s mistakes."},
+        {t:"The first mistake that a new employee makes", why:"A single point of failure is a part of how things are arranged. It has nothing to do with one person’s mistakes."},
         {t:"A part that others need, and that has no replacement", ok:true, why:"If it stops, everything that depends on it stops too."},
-        {t:"A system that stops at the same time every day", why:"That is a regular fault. It may affect nothing else."},
-        {t:"The person who is to blame when a system stops", why:"Blame isn’t part of the idea."}
+        {t:"A system that stops at the same time every day", why:"A system that stops every day has a regular fault. It may not affect anything else."},
+        {t:"The person who is to blame when a system stops", why:"The words describe a weak place in a system, not a person who did something wrong."}
       ]
     },
     {
@@ -2768,10 +2768,10 @@ ICA.addUnit({
       level:1,
       q:"What is a **manual fallback**?",
       options:[
-        {t:"A book that explains every button of a program", why:"That is a user guide."},
-        {t:"A second computer that starts by itself", why:"That is a spare machine, and it isn’t manual."},
-        {t:"A way to do the work by hand while a system is down", ok:true, why:"Paper forms and phone calls are examples."},
-        {t:"A report that is written after a problem", why:"That comes later."}
+        {t:"A book that explains every button of a program", why:"A book that explains every button is a user guide."},
+        {t:"A second computer that starts by itself", why:"A second computer is a spare machine. It starts by itself, so nothing about it is manual."},
+        {t:"A way to do the work by hand while a system is down", ok:true, why:"With paper forms or phone calls, for example, people can go on while the system is down."},
+        {t:"A report that is written after a problem", why:"A report is written later, when the problem is over."}
       ]
     },
     {
@@ -2780,10 +2780,10 @@ ICA.addUnit({
       level:2,
       q:"At a pool, the ticket program is online and the door lock works by itself. The internet stops. What can the pool still do?",
       options:[
-        {t:"Open its doors, and write tickets by hand", ok:true, why:"The lock doesn’t need the internet, and paper can replace the program for a day."},
-        {t:"Sell tickets normally, but keep the doors closed", why:"It is the other way around."},
-        {t:"Nothing, since all modern systems need the internet", why:"The lock in this case works by itself."},
-        {t:"Everything, since the program will wait for the internet", why:"The program is online, so the staff can’t reach it."}
+        {t:"Open its doors, and write tickets by hand", ok:true, why:"The door lock works without the internet, and the staff can write tickets on paper for a day."},
+        {t:"Sell tickets normally, but keep the doors closed", why:"The lock works by itself, so the doors can open. The ticket program is the part that needs the internet."},
+        {t:"Nothing, since all modern systems need the internet", why:"The door lock at this pool works by itself, without the internet."},
+        {t:"Everything, since the program will wait for the internet", why:"The ticket program is online, so the staff can’t open it now."}
       ]
     },
     {
@@ -2792,10 +2792,10 @@ ICA.addUnit({
       level:2,
       q:"Where should a small office keep its plan for a day without computers?",
       options:[
-        {t:"On the shared drive, in a folder that everyone can open", why:"On that day, nobody can open the drive."},
-        {t:"In the head of the IT person, who knows the systems best", why:"That person may be on vacation."},
-        {t:"In an email to all staff, sent when the problem begins", why:"Email may be part of the problem."},
-        {t:"On paper, in a place that the staff know", ok:true, why:"Paper works on the day when the computers don’t."}
+        {t:"On the shared drive, in a folder that everyone can open", why:"On a day without computers, nobody can open the shared drive."},
+        {t:"In the head of the IT person, who knows the systems best", why:"The IT person may be on vacation on that day."},
+        {t:"In an email to all staff, sent when the problem begins", why:"Email may have stopped too, so the plan wouldn’t reach anyone."},
+        {t:"On paper, in a place that the staff know", ok:true, why:"You can still read a paper plan when the computers don’t work."}
       ]
     },
     {
@@ -2804,10 +2804,10 @@ ICA.addUnit({
       level:3,
       q:"A company sends an update to all of its customers’ computers in the same minute. Which change would limit the harm of a hidden mistake the most?",
       options:[
-        {t:"Send the update at night, when fewer people are watching", why:"It is always daytime somewhere, and the mistake reaches everyone."},
-        {t:"Send it first to a small group, then to more", ok:true, why:"A mistake stops a few computers, and the rest never receive it."},
-        {t:"Send a friendly email that explains the update", why:"Good manners don’t stop a crash."},
-        {t:"Send the update twice, in case the first copy is bad", why:"The second copy has the same mistake."}
+        {t:"Send the update at night, when fewer people are watching", why:"It’s always daytime somewhere, and the mistake would still reach everyone."},
+        {t:"Send it first to a small group, then to more", ok:true, why:"If there’s a mistake, only a few computers stop. The rest never get the update."},
+        {t:"Send a friendly email that explains the update", why:"A friendly email is nice, but it doesn’t stop a crash."},
+        {t:"Send the update twice, in case the first copy is bad", why:"The second copy would have the same mistake."}
       ]
     },
     {
@@ -2816,10 +2816,10 @@ ICA.addUnit({
       level:3,
       q:"A clinic had an outage. In the meeting afterward, the manager asks, “Who caused this?” Everybody is silent. Which question would teach the clinic more?",
       options:[
-        {t:"“Who will promise that it won’t happen again?”", why:"Nobody can promise that, and the silence will continue."},
-        {t:"“Why didn’t anyone tell me about it earlier?”", why:"It still looks for a person to blame."},
-        {t:"“Which of you was working at the front desk?”", why:"People will hear an accusation."},
-        {t:"“What did we see first, and what would have helped?”", ok:true, why:"It asks for facts and ideas, and it is safe to answer."}
+        {t:"“Who will promise that it won’t happen again?”", why:"Nobody can promise that, so everybody will stay silent."},
+        {t:"“Why didn’t anyone tell me about it earlier?”", why:"The manager would still be looking for a person to blame."},
+        {t:"“Which of you was working at the front desk?”", why:"People will feel that somebody is being accused."},
+        {t:"“What did we see first, and what would have helped?”", ok:true, why:"This question asks for facts and ideas, so nobody has to be afraid to answer."}
       ]
     }
   ],

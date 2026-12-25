@@ -194,11 +194,11 @@ ICA.addUnit({
      buckets:["Text file", "Binary file"],
      items:[
       {t:"`members.csv`", b:0, why:"A CSV is a table written as plain text, so any text editor can show it."},
-      {t:"`report.py`", b:0, why:"Python programs are plain text, which is why you can type them in any editor."},
-      {t:"`notes.txt`", b:0, why:"`.txt` files hold readable characters only."},
-      {t:"`vacation.jpg`", b:1, why:"A photo’s bytes describe colors of pixels. Only an image app can turn them into a picture."},
-      {t:"`letter.docx`", b:1, why:"A Word document is a packed binary file. A text editor shows nonsense characters."},
-      {t:"`song.mp3`", b:1, why:"Sound is stored as binary data that only a music app can play."}
+      {t:"`report.py`", b:0, why:"Python programs are plain text, so you can write and read them in any text editor."},
+      {t:"`notes.txt`", b:0, why:"A `.txt` file holds only readable characters."},
+      {t:"`vacation.jpg`", b:1, why:"The bytes in a photo describe the colors of its pixels. You need an image app to turn them into a picture."},
+      {t:"`letter.docx`", b:1, why:"A Word document is a packed binary file, so a text editor shows nonsense characters."},
+      {t:"`song.mp3`", b:1, why:"A song is stored as binary data, and only a music app can play it."}
      ]
     },
     {
@@ -207,11 +207,11 @@ ICA.addUnit({
      after:1,
      q:"Match each part of `with open(\"log.txt\", \"w\", encoding=\"utf-8\") as f:` with its job.",
      pairs:[
-      ["`\"log.txt\"`", "The name of the file to open", "The first thing `open()` needs is which file."],
-      ["`\"w\"`", "The mode: write from scratch", "The mode decides what happens to the file when it is opened."],
-      ["`encoding=\"utf-8\"`", "How characters are turned into bytes", "UTF-8 can store every writing system, so letters such as é survive."],
-      ["`as f`", "A short name for the file object", "You use it in the block below, as in `f.write(…)`."],
-      ["`with … :`", "Closes the file when the block ends", "That is the job of a with statement: reliable clean-up, even after an error."]
+      ["`\"log.txt\"`", "The name of the file to open", "`open()` first needs to know which file you mean, so the name comes first."],
+      ["`\"w\"`", "The mode: write from scratch", "The mode decides what happens to the file when it’s opened. With `\"w\"` you start with an empty file."],
+      ["`encoding=\"utf-8\"`", "How characters are turned into bytes", "UTF-8 can store every writing system, so letters such as é are saved correctly."],
+      ["`as f`", "A short name for the file object", "You use the name `f` in the block below, for example in `f.write(…)`."],
+      ["`with … :`", "Closes the file when the block ends", "A `with` statement always closes the file at the end of the block, even after an error."]
      ]
     },
     {
@@ -222,14 +222,14 @@ ICA.addUnit({
      answer:2,
      tol:0,
      unit:"lines",
-     why:"`write()` adds no line break of its own. The text in the file is `apples`, a line break, then `pearsplums` and a line break. That is **2** lines: `apples` and `pearsplums`.",
+     why:"`write()` doesn’t add a line break by itself. The file contains `apples`, a line break, then `pearsplums` and another line break. That makes **2** lines: `apples` and `pearsplums`.",
      wrongs:[
       {
        v:3,
        tol:0,
-       why:"That counts one line per `write()`. But `write()` only starts a new line where the text has `\\n`, and `\"pears\"` has none, so pears and plums are joined."
+       why:"You counted one line for each `write()`. But `write()` only starts a new line where the text has `\\n`. There’s none in `\"pears\"`, so pears and plums are joined."
       },
-      {v:1, tol:0, why:"The first string ends with `\\n`, so `apples` is on a line of its own."}
+      {v:1, tol:0, why:"The first string ends with `\\n`, so `apples` is on its own line and the rest starts on a new one."}
      ]
     },
     {
@@ -241,14 +241,14 @@ ICA.addUnit({
       {
        t:"The Lab empties its folder before every run, so the file is gone",
        ok:true,
-       why:"Right. In the Lab, a program that reads a file must write it first, in the same program. On a computer the file would still be there."
+       why:"The Lab starts every run with an empty folder, so a program that reads a file has to write it first, in the same program. On Kenji’s own computer the file would still be there."
       },
       {
        t:"He forgot `encoding=\"utf-8\"` when reading",
-       why:"A missing encoding can garble letters, but it doesn’t make a file disappear. `FileNotFoundError` means there is no file with that name."
+       why:"Without the encoding, some letters might look garbled, but the file wouldn’t disappear. `FileNotFoundError` means there’s no file with that name."
       },
-      {t:"Files written with `\"w\"` can only be read once", why:"A file can be read as often as you like. The file isn’t there because the Lab cleared its folder."},
-      {t:"The `with` block deleted the file when it closed it", why:"Closing a file saves it; it doesn’t delete it. The Lab’s fresh folder for every run is the reason."}
+      {t:"Files written with `\"w\"` can only be read once", why:"You can read a file as often as you like. This one is missing because the Lab cleared its folder."},
+      {t:"The `with` block deleted the file when it closed it", why:"When `with` closes a file, the file is saved, not deleted. It’s missing because the Lab starts every run with an empty folder."}
      ]
     }
    ],
@@ -435,12 +435,12 @@ ICA.addUnit({
      q:"Sort each path: does it work from any folder (absolute), or does it depend on the working directory (relative)?",
      buckets:["Absolute", "Relative"],
      items:[
-      {t:"`C:\\Users\\Hana\\Documents\\budget.csv`", b:0, why:"It starts with a drive letter, so it names the full chain from the top of the C: drive."},
-      {t:"`/home/kenji/photos/cat.jpg`", b:0, why:"On Linux and macOS a path starting with `/` begins at the very top of the file system."},
-      {t:"`notes/shopping.txt`", b:1, why:"No drive and no leading slash: Python looks for a `notes` folder inside the working directory."},
-      {t:"`shopping.txt`", b:1, why:"A bare file name is the most relative path of all: it only means “in the working directory”."},
-      {t:"`../data/members.csv`", b:1, why:"`..` means “the folder above the working directory”, so where this ends up depends on where you start."},
-      {t:"`/Users/amara/club/minutes.txt`", b:0, why:"A macOS path starting with `/`: it works the same from any folder."}
+      {t:"`C:\\Users\\Hana\\Documents\\budget.csv`", b:0, why:"This path starts with a drive letter, so it gives the whole way from the top of the C: drive."},
+      {t:"`/home/kenji/photos/cat.jpg`", b:0, why:"On Linux and macOS, a path that starts with `/` begins at the very top of the file system."},
+      {t:"`notes/shopping.txt`", b:1, why:"This path has no drive and no slash at the start, so Python looks for a `notes` folder inside the working directory."},
+      {t:"`shopping.txt`", b:1, why:"With only a file name, Python looks in the working directory. No path is more relative than this one."},
+      {t:"`../data/members.csv`", b:1, why:"`..` means “the folder above the working directory”, so the path leads somewhere else if you start in a different folder."},
+      {t:"`/Users/amara/club/minutes.txt`", b:0, why:"This macOS path starts with `/`, so it works the same from any folder."}
      ]
     },
     {
@@ -452,11 +452,11 @@ ICA.addUnit({
       {
        t:"The working directory in the terminal",
        ok:true,
-       why:"Right. A relative path like `data/members.txt` is relative to the working directory, not to the script. Printing `Path.cwd()` and `Path(\"data/members.txt\").resolve()` shows where Python is looking."
+       why:"Python looks for a relative path like `data/members.txt` from the working directory, not from the script’s folder. Priya can print `Path.cwd()` and `Path(\"data/members.txt\").resolve()` to see where Python is looking."
       },
       {
        t:"Whether the file is too big for Python to open",
-       why:"Size gives other errors, if any. `FileNotFoundError` means Python looked in a place where there was no such file."
+       why:"If a file were too big, Priya would get a different error, if any. `FileNotFoundError` means there was no such file in the place where Python looked."
       },
       {
        t:"Whether she needs `\"a\"` mode instead of `\"r\"`",
@@ -464,7 +464,7 @@ ICA.addUnit({
       },
       {
        t:"Whether the terminal needs the file to be opened in an editor first",
-       why:"Files don’t need to be open anywhere else. The difference is which folder each way of running starts from."
+       why:"A file doesn’t have to be open in another program. The difference is the folder that each way of running starts from."
       }
      ]
     },
@@ -474,11 +474,11 @@ ICA.addUnit({
      type:"match",
      q:"`p = Path(\"club\") / \"2026\" / \"minutes.txt\"`. Match each expression with what it gives (shown as text, on macOS or Linux).",
      pairs:[
-      ["`p.name`", "`minutes.txt`", "`.name` is the last part of the path: the file’s full name."],
-      ["`p.stem`", "`minutes`", "`.stem` is the name without the extension."],
-      ["`p.suffix`", "`.txt`", "`.suffix` is the extension, including its dot."],
-      ["`p.parent`", "`club/2026`", "`.parent` is everything except the last part: the folder that holds the file."],
-      ["`p`", "`club/2026/minutes.txt`", "The `/` operator joined the three parts with the system’s separator (a backslash on Windows)."]
+      ["`p.name`", "`minutes.txt`", "`.name` is the last part of the path, which is the file’s full name."],
+      ["`p.stem`", "`minutes`", "`.stem` is the file’s name without the extension."],
+      ["`p.suffix`", "`.txt`", "`.suffix` is the extension, and the dot is part of it."],
+      ["`p.parent`", "`club/2026`", "`.parent` is everything except the last part, so it’s the folder that holds the file."],
+      ["`p`", "`club/2026/minutes.txt`", "The `/` operator joined the three parts with the system’s own separator (on Windows that’s a backslash)."]
      ]
     },
     {
@@ -489,10 +489,10 @@ ICA.addUnit({
      answer:3,
      tol:0,
      unit:"lines",
-     why:"In an ordinary string, `\\n` means a new line, and this path has it **twice**: in `\\new` and in `\\notes`. So the output is `D:`, then `ew`, then `otes.txt`: **3** lines.",
+     why:"In an ordinary string, `\\n` means a new line. This path has it **twice**, in `\\new` and in `\\notes`. So Python prints `D:`, then `ew`, then `otes.txt`, and that makes **3** lines.",
      wrongs:[
-      {v:1, tol:0, why:"That would be true for a raw string, `r\"D:\\new\\notes.txt\"`. In an ordinary string, each `\\n` starts a new line."},
-      {v:2, tol:0, why:"Look again: both `\\new` and `\\notes` begin with a backslash and an n. Each one starts a new line."}
+      {v:1, tol:0, why:"You’d get one line with a raw string, `r\"D:\\new\\notes.txt\"`. In an ordinary string, each `\\n` starts a new line."},
+      {v:2, tol:0, why:"Look at the path again. Both `\\new` and `\\notes` begin with a backslash and an n, and each of them starts a new line."}
      ]
     }
    ],
@@ -723,19 +723,19 @@ ICA.addUnit({
       {
        t:"`with open(\"log.txt\", \"a\", encoding=\"utf-8\") as f:`",
        ok:true,
-       why:"Right. Append mode adds to the end and keeps what’s there, and creates the file on the very first run."
+       why:"Append mode adds the new line at the end and keeps everything that’s already there. It also creates the file on the very first run."
       },
       {
        t:"`with open(\"log.txt\", \"w\", encoding=\"utf-8\") as f:`",
-       why:"`\"w\"` empties the file every time it’s opened, so the log would only ever hold the latest line."
+       why:"`\"w\"` empties the file every time it’s opened, so Kenji’s log would only ever have the latest line."
       },
       {
        t:"`with open(\"log.txt\", \"x\", encoding=\"utf-8\") as f:`",
-       why:"`\"x\"` only creates new files. The second run would stop with `FileExistsError` because the log already exists."
+       why:"`\"x\"` only creates new files. On the second run the log already exists, so the script would stop with `FileExistsError`."
       },
       {
        t:"`with open(\"log.txt\", encoding=\"utf-8\") as f:`",
-       why:"With no mode this opens for reading (`\"r\"`), so `f.write()` would fail. It also fails on the first run, when there is no file yet."
+       why:"Without a mode, the file is opened for reading (`\"r\"`), so `f.write()` would fail. The first run would fail too, because there’s no file yet."
       }
      ]
     },
@@ -747,11 +747,11 @@ ICA.addUnit({
      answer:2,
      tol:0,
      unit:"lines",
-     why:"Step 1: 2 lines. Step 2 appends: 5. Step 3 opens with `\"w\"`, which empties the file, then writes 1 line: 1. Step 4 appends: **2**.",
+     why:"After step 1 there are 2 lines, and step 2 adds three more, so there are 5. In step 3, `\"w\"` empties the file and then writes 1 line. Step 4 adds one more, which makes **2**.",
      wrongs:[
-      {v:7, tol:0, why:"That adds every line up, as if every mode appended. The `\"w\"` in step 3 empties the file first."},
-      {v:1, tol:0, why:"That stops after step 3. Step 4 opens with `\"a\"`, which keeps that line and adds another."},
-      {v:6, tol:0, why:"That treats only the first `\"w\"` as starting fresh. The `\"w\"` in step 3 wipes the file too."}
+      {v:7, tol:0, why:"You added up all the lines, as if every mode appended. The `\"w\"` in step 3 empties the file first."},
+      {v:1, tol:0, why:"You stopped after step 3. Step 4 opens the file with `\"a\"`, so it keeps that line and adds another one."},
+      {v:6, tol:0, why:"You emptied the file only for the first `\"w\"`. The `\"w\"` in step 3 empties it too."}
      ]
     },
     {
@@ -780,26 +780,26 @@ ICA.addUnit({
       {
        t:"folder = Path(\"C:\\Users\\Fatima\\menu\")",
        flag:true,
-       why:"In an ordinary string, `\\U` starts a Unicode escape, so this is a SyntaxError. Use `Path(\"C:/Users/Fatima/menu\")` or a raw string `r\"…\"`."
+       why:"In an ordinary string, `\\U` starts a Unicode escape, so Python stops with a SyntaxError. Use `Path(\"C:/Users/Fatima/menu\")` or a raw string `r\"…\"`."
       },
       "\n",
-      {t:"folder.mkdir(exist_ok=True)", flag:false, why:"Fine: it makes the folder, and `exist_ok=True` means a second run doesn’t fail."},
+      {t:"folder.mkdir(exist_ok=True)", flag:false, why:"This line is fine. It makes the folder, and because of `exist_ok=True` a second run doesn’t fail."},
       "\n",
       {
        t:"with open(folder / \"menu.txt\", \"w\") as f:",
        flag:true,
-       why:"No `encoding=\"utf-8\"`. On a computer whose default isn’t UTF-8, the “è” and “û” in “Crème brûlée” may be saved in another encoding. Then reading the file back as UTF-8 stops with a `UnicodeDecodeError` or shows garbled text."
+       why:"The line has no `encoding=\"utf-8\"`. If the computer’s default isn’t UTF-8, the “è” and “û” in “Crème brûlée” may be saved in another encoding. When the file is then read as UTF-8, Python stops with a `UnicodeDecodeError` or shows garbled text."
       },
       "\n",
-      {t:"    f.write(\"Crème brûlée\\n\")", flag:false, why:"Fine: the string ends with `\\n`, so the next item starts on a new line."},
+      {t:"    f.write(\"Crème brûlée\\n\")", flag:false, why:"This line is fine. The string ends with `\\n`, so the next item starts on a new line."},
       "\n",
       {
        t:"with open(folder / \"menu.txt\", \"w\", encoding=\"utf-8\") as f:",
        flag:true,
-       why:"Opening the same file again with `\"w\"` empties it, so the crème brûlée line is lost. To add more, use `\"a\"`, or write everything inside one `with` block."
+       why:"When the same file is opened again with `\"w\"`, it’s emptied, and the crème brûlée line is lost. To add more, use `\"a\"`, or write everything inside one `with` block."
       },
       "\n",
-      {t:"    f.write(\"Mint tea\\n\")", flag:false, why:"Writing a line is fine; the data loss comes from the `\"w\"` on the line above."}
+      {t:"    f.write(\"Mint tea\\n\")", flag:false, why:"Writing this line is fine. The data gets lost because of the `\"w\"` on the line above."}
      ]
     }
    ],
@@ -978,11 +978,11 @@ ICA.addUnit({
       {
        t:"It splits at the comma inside the quotes",
        ok:true,
-       why:"Right. `split` knows nothing about CSV quoting, so it gives five pieces instead of four and shifts every later column. `csv.reader` reads it correctly."
+       why:"`split` doesn’t know that quotes matter in a CSV. It gives five pieces, not four, and every later column moves over by one. `csv.reader` reads the line correctly."
       },
-      {t:"`split` only works on lines without numbers", why:"`split` works on any string. The problem is the comma inside the quotes."},
-      {t:"The date has hyphens, which confuse `split`", why:"`split(\",\")` only looks for commas; hyphens are left alone."},
-      {t:"`split` removes the last column", why:"It doesn’t drop anything; it makes one piece too many because of the quoted comma."}
+      {t:"`split` only works on lines without numbers", why:"`split` works on any string, with or without numbers. The problem is the comma inside the quotes."},
+      {t:"The date has hyphens, which confuse `split`", why:"`split(\",\")` only looks for commas and leaves hyphens alone."},
+      {t:"`split` removes the last column", why:"`split` doesn’t remove anything. Because of the comma inside the quotes, it makes one piece too many."}
      ]
     },
     {
@@ -991,11 +991,11 @@ ICA.addUnit({
      after:4,
      q:"`row` is the first data row of `sales.csv`, read with `DictReader`. Match each expression with what it gives.",
      pairs:[
-      ["`row[\"qty\"]`", "`'3'`, a string", "Every cell arrives as text."],
-      ["`int(row[\"qty\"])`", "`3`, a whole number", "`int()` converts text that holds a whole number."],
-      ["`row[\"qty\"] * 2`", "`'33'`", "Multiplying a string by a whole number repeats it."],
-      ["`float(row[\"price\"])`", "`4.5`", "`float()` converts text with a decimal point."],
-      ["`row[\"Price\"]`", "`KeyError`", "Keys must match the header exactly, and the header says `price`."]
+      ["`row[\"qty\"]`", "`'3'`, a string", "Every cell in a CSV arrives as text, so you get the string `'3'`."],
+      ["`int(row[\"qty\"])`", "`3`, a whole number", "`int()` turns text that holds a whole number into a number you can calculate with."],
+      ["`row[\"qty\"] * 2`", "`'33'`", "`row[\"qty\"]` is a string, and when you multiply a string by a whole number, Python repeats it."],
+      ["`float(row[\"price\"])`", "`4.5`", "`float()` turns text with a decimal point into a number."],
+      ["`row[\"Price\"]`", "`KeyError`", "The key has to match the header letter for letter, and the header says `price` with a small p."]
      ]
     },
     {
@@ -1006,14 +1006,14 @@ ICA.addUnit({
      answer:16.5,
      tol:0.001,
      unit:"",
-     why:"2 × 3.00 = 6.00, 1 × 4.50 = 4.50, 3 × 2.00 = 6.00. 6 + 4.5 + 6 = **16.5**.",
+     why:"Work out each row first: 2 × 3.00 = 6.00, 1 × 4.50 = 4.50 and 3 × 2.00 = 6.00. Then add them: 6 + 4.5 + 6 = **16.5**.",
      wrongs:[
-      {v:6, tol:0.001, why:"That’s just the quantities added up (2 + 1 + 3). The script multiplies each quantity by its price first."},
-      {v:9.5, tol:0.001, why:"That adds the prices (3 + 4.5 + 2) without multiplying by the quantities."},
+      {v:6, tol:0.001, why:"You added only the quantities (2 + 1 + 3). The script multiplies each quantity by its price first."},
+      {v:9.5, tol:0.001, why:"You added the prices (3 + 4.5 + 2) but didn’t multiply them by the quantities."},
       {
        v:57,
        tol:0.001,
-       why:"That multiplies the total quantity (6) by the total of the prices (9.5). Each row’s quantity belongs with its own price: multiply row by row, then add."
+       why:"You multiplied the total quantity (6) by the total of the prices (9.5). Each quantity belongs with its own price, so multiply row by row and then add."
       }
      ]
     },
@@ -1200,11 +1200,11 @@ ICA.addUnit({
      answer:7,
      tol:0,
      unit:"",
-     why:"Row 1: no key yet, so 0 + 5 = 5. Row 3: 5 + 2 = **7**. Kenji’s and Mei’s rows go into their own keys.",
+     why:"In row 1 there’s no key for Ana yet, so 0 + 5 = 5. In row 3, 5 + 2 = **7**. The rows for Kenji and Mei go into their own keys.",
      wrongs:[
-      {v:2, tol:0, why:"That is only Ana’s last row. `.get()` returns the 5 from row 1, and 2 is added to it."},
-      {v:14, tol:0, why:"That adds every row. Each name has its own key, so only Ana’s rows go into `totals[\"Ana\"]`."},
-      {v:5, tol:0, why:"That is after row 1 only. Row 3 adds another 2."}
+      {v:2, tol:0, why:"You counted only Ana’s last row. `.get()` returns the 5 from row 1, and then 2 is added to it."},
+      {v:14, tol:0, why:"You added up every row. Each name has its own key, so only Ana’s rows go into `totals[\"Ana\"]`."},
+      {v:5, tol:0, why:"You stopped after row 1. Ana has another 2 in row 3."}
      ]
     },
     {
@@ -1213,10 +1213,10 @@ ICA.addUnit({
      after:3,
      q:"Put the steps for writing a list of dictionaries to `members.csv` with `DictWriter` in order.",
      items:[
-      {t:"`with open(\"members.csv\", \"w\", newline=\"\", encoding=\"utf-8\") as f:`", why:"First open a new file for writing, with `newline=\"\"` for the csv module."},
-      {t:"`writer = csv.DictWriter(f, fieldnames=[\"name\", \"code\"])`", why:"The writer needs the open file and the column order."},
-      {t:"`writer.writeheader()`", why:"The header row goes first, before any data."},
-      {t:"`writer.writerows(members)`", why:"Then one row per dictionary."}
+      {t:"`with open(\"members.csv\", \"w\", newline=\"\", encoding=\"utf-8\") as f:`", why:"First open a new file for writing. The csv module needs `newline=\"\"` here."},
+      {t:"`writer = csv.DictWriter(f, fieldnames=[\"name\", \"code\"])`", why:"The writer needs the open file and the order of the columns, so it comes after `open()`."},
+      {t:"`writer.writeheader()`", why:"The header row is the first line of the file, so write it before any data."},
+      {t:"`writer.writerows(members)`", why:"The data comes last, with one row for each dictionary."}
      ]
     },
     {
@@ -1228,11 +1228,11 @@ ICA.addUnit({
       {
        t:"`b,r,e,a,d`",
        ok:true,
-       why:"`writerow()` expects a list of cells. A string is treated as a list of letters, so each letter becomes a cell. He meant `writer.writerow([\"bread\"])`."
+       why:"`writerow()` expects a list of cells. It treats the string as a list of letters, so each letter becomes its own cell. Kenji meant `writer.writerow([\"bread\"])`."
       },
-      {t:"`bread`", why:"That is what `writerow([\"bread\"])` writes, with the word inside a list."},
-      {t:"`\"bread\"`, in quotes", why:"Quotes are only added around values that contain a comma, a quote or a line break."},
-      {t:"Nothing: Python stops with a TypeError", why:"A string is accepted, which is why this bug is easy to miss."}
+      {t:"`bread`", why:"To get this line, Kenji would have to put the word inside a list: `writerow([\"bread\"])`."},
+      {t:"`\"bread\"`, in quotes", why:"The writer only adds quotes around values that contain a comma, a quote or a line break."},
+      {t:"Nothing: Python stops with a TypeError", why:"Python accepts the string without an error, so this bug is easy to miss."}
      ]
     },
     {
@@ -1247,24 +1247,24 @@ ICA.addUnit({
       {
        t:"with open(\"members.csv\", newline=\"\", encoding=\"utf-8\") as f:",
        flag:false,
-       why:"Fine: `newline=\"\"` and an explicit encoding, as the `csv` module expects."
+       why:"This line is fine. It has `newline=\"\"` and an encoding, as the `csv` module expects."
       },
       "\n",
-      {t:"    rows = list(csv.DictReader(f))", flag:false, why:"Fine: reads every row into a list of dictionaries."},
+      {t:"    rows = list(csv.DictReader(f))", flag:false, why:"This line is fine. It reads every row into a list of dictionaries."},
       "\n",
       {
        t:"with open(\"members.csv\", \"w\", newline=\"\", encoding=\"utf-8\") as f:",
        flag:true,
-       why:"This writes over the input file. If the filter has a bug, the original list is gone. Write to a new name such as `paid.csv`."
+       why:"This line writes over the input file, so if the filter has a bug, the original list is gone. Kenji should write to a new name such as `paid.csv`."
       },
       "\n    w = csv.writer(f)\n    for row in rows:\n",
       {
        t:"        if row[\"paid\"] == True:",
        flag:true,
-       why:"CSV values are strings, so `row[\"paid\"]` is something like `\"yes\"` or `\"TRUE\"`, never the boolean `True`. This is always false and nobody gets written. Compare with the text actually in the file."
+       why:"CSV values are strings, so `row[\"paid\"]` is something like `\"yes\"` or `\"TRUE\"`, never the boolean `True`. The condition is always false, and nobody gets written. Compare with the text that’s in the file."
       },
       "\n",
-      {t:"            w.writerow([row[\"name\"], row[\"email\"]])", flag:false, why:"Fine: one list per row, which is what `csv.writer` expects."}
+      {t:"            w.writerow([row[\"name\"], row[\"email\"]])", flag:false, why:"This line is fine. `csv.writer` expects one list per row, and it gets one here."}
      ]
     }
    ],
@@ -1432,11 +1432,11 @@ ICA.addUnit({
       {
        t:"Open the file with `encoding=\"utf-8-sig\"`",
        ok:true,
-       why:"Right. `\\ufeff` is the byte order mark Excel puts at the start of “CSV UTF-8” files. The `utf-8-sig` encoding removes it, and it also reads files without one."
+       why:"`\\ufeff` is the byte order mark that Excel puts at the start of “CSV UTF-8” files. The `utf-8-sig` encoding removes it, and it can also read files that don’t have one."
       },
-      {t:"Rename the column in Excel and save again", why:"Saving from Excel again adds the same marker. The fix belongs in how Python reads the file."},
-      {t:"Use `row[\"Name\"]` with a capital N", why:"The key isn’t capitalized differently; it has an invisible character in front. A capital N makes another KeyError."},
-      {t:"Switch to `csv.reader` and use `split(\",\")`", why:"That swaps a clean reader for a fragile one and still leaves the marker stuck to the first value."}
+      {t:"Rename the column in Excel and save again", why:"If the file is saved from Excel again, it gets the same marker again. Amara should change how Python reads the file."},
+      {t:"Use `row[\"Name\"]` with a capital N", why:"The key has an invisible character in front of it, so the capital letter isn’t the problem. A capital N just gives another KeyError."},
+      {t:"Switch to `csv.reader` and use `split(\",\")`", why:"`split(\",\")` breaks more easily than a real CSV reader, and the marker would still be stuck to the first value."}
      ]
     },
     {
@@ -1445,10 +1445,10 @@ ICA.addUnit({
      after:3,
      q:"What does `print(json.dumps({\"paid\": True, \"note\": None}))` show?",
      options:[
-      {t:"`{\"paid\": true, \"note\": null}`", ok:true, why:"JSON writes `true` and `null` in lower case, and always uses double quotes."},
-      {t:"`{'paid': True, 'note': None}`", why:"That is how Python prints a dictionary. `json.dumps` writes JSON text instead."},
-      {t:"`{\"paid\": \"True\", \"note\": \"None\"}`", why:"JSON keeps them as real values, not as text in quotes."},
-      {t:"An error, because JSON can’t store None", why:"JSON has `null` for exactly this."}
+      {t:"`{\"paid\": true, \"note\": null}`", ok:true, why:"JSON writes `true` and `null` in lowercase, and it always uses double quotes."},
+      {t:"`{'paid': True, 'note': None}`", why:"Python prints a dictionary like this, but `json.dumps` writes JSON text."},
+      {t:"`{\"paid\": \"True\", \"note\": \"None\"}`", why:"JSON keeps these as real values, not as text in quotes."},
+      {t:"An error, because JSON can’t store None", why:"JSON can store `None`. It uses the value `null` for it."}
      ]
     },
     {
@@ -1461,21 +1461,21 @@ ICA.addUnit({
       {
        t:"A list of 300 sales, each with a date, item, quantity and price",
        b:0,
-       why:"Same columns for every record: a flat table, ideal for CSV, and it opens in any spreadsheet."
+       why:"Every sale has the same columns, so this is a flat table. A CSV fits well, and you can open it in any spreadsheet."
       },
-      {t:"An app’s settings: a city, a units choice, and a list of favorite stops", b:1, why:"A list inside a dictionary is nested data, which JSON handles naturally."},
-      {t:"A class register: one row per student with name and three test scores", b:0, why:"Fixed columns for every student: a table."},
+      {t:"An app’s settings: a city, a units choice, and a list of favorite stops", b:1, why:"The settings have a list inside a dictionary. JSON can store nested data like this easily."},
+      {t:"A class register: one row per student with name and three test scores", b:0, why:"Every student has the same columns, so the register is a simple table."},
       {
        t:"A recipe with a title, a list of ingredients (each with amount and unit) and a list of steps",
        b:1,
-       why:"Lists of dictionaries inside a dictionary are nested. Flattening it into one table would be awkward."
+       why:"The recipe has lists of dictionaries inside a dictionary, so it’s nested. It would be awkward to squeeze it into one flat table."
       },
       {
        t:"Data a weather service sends back to a program, with nested readings for each hour",
        b:1,
-       why:"Web services usually send JSON, because it carries nesting and real numbers."
+       why:"Web services usually send JSON, because it can hold nested data and real numbers."
       },
-      {t:"A bank statement export to open in a spreadsheet", b:0, why:"Spreadsheets open CSVs directly, and a statement is a simple table."}
+      {t:"A bank statement export to open in a spreadsheet", b:0, why:"A bank statement is a simple table, and spreadsheets can open a CSV directly."}
      ]
     },
     {
@@ -1484,11 +1484,11 @@ ICA.addUnit({
      type:"match",
      q:"Match each job with the tool that fits it best.",
      pairs:[
-      ["Read a CSV and refer to columns by their header names", "`csv.DictReader`", "It turns each row into a dictionary keyed by the header row."],
-      ["Write rows given as lists, such as `[\"2026-11-01\", \"3\"]`", "`csv.writer`", "`writerow` takes one list per row and handles the quoting."],
-      ["Write rows that are dictionaries, with a header", "`csv.DictWriter`", "Give it `fieldnames`, call `writeheader()`, then `writerows()`."],
-      ["Save settings with a list inside a dictionary", "`json.dump`", "Nested data fits JSON, not a flat CSV table."],
-      ["Read a CSV saved by Excel as “CSV UTF-8”", "`encoding=\"utf-8-sig\"`", "It removes the hidden byte order mark, so the first column name is correct."]
+      ["Read a CSV and refer to columns by their header names", "`csv.DictReader`", "`DictReader` turns each row into a dictionary, and the names in the header row become the keys."],
+      ["Write rows given as lists, such as `[\"2026-11-01\", \"3\"]`", "`csv.writer`", "`writerow` takes one list for each row and adds quotes where they’re needed."],
+      ["Write rows that are dictionaries, with a header", "`csv.DictWriter`", "Give `DictWriter` the `fieldnames`, then call `writeheader()` and `writerows()`."],
+      ["Save settings with a list inside a dictionary", "`json.dump`", "Settings with a list inside are nested data, so they fit JSON better than a flat CSV table."],
+      ["Read a CSV saved by Excel as “CSV UTF-8”", "`encoding=\"utf-8-sig\"`", "This encoding removes the hidden byte order mark, so the first column name is correct."]
      ]
     }
    ],
@@ -1681,12 +1681,12 @@ ICA.addUnit({
      q:"Which names does `folder.glob(\"IMG_*\")` match?",
      buckets:["Matches", "Doesn’t match"],
      items:[
-      {t:"`IMG_0412.jpg`", b:0, why:"It starts with `IMG_`, and `*` covers the rest."},
-      {t:"`IMG_0413.JPG`", b:0, why:"The pattern only checks the start of the name; the extension can be anything."},
-      {t:"`IMG_notes.txt`", b:0, why:"It starts with `IMG_` too, so it matches, even though it isn’t a photo. Patterns match names, not contents."},
-      {t:"`beach-001.jpg`", b:1, why:"It doesn’t start with `IMG_`."},
-      {t:"`Screenshot_IMG_1.png`", b:1, why:"`IMG_` is in the middle. The pattern has no `*` before `IMG_`, so the name must start with it."},
-      {t:"`notes.txt`", b:1, why:"It doesn’t start with `IMG_`."}
+      {t:"`IMG_0412.jpg`", b:0, why:"This name starts with `IMG_`, and the `*` stands for everything after it."},
+      {t:"`IMG_0413.JPG`", b:0, why:"The pattern only checks how the name starts, so the extension can be anything."},
+      {t:"`IMG_notes.txt`", b:0, why:"This name starts with `IMG_` too, so it matches, even though it isn’t a photo. A pattern looks only at the name, not at what’s in the file."},
+      {t:"`beach-001.jpg`", b:1, why:"This name starts with `beach`, not with `IMG_`."},
+      {t:"`Screenshot_IMG_1.png`", b:1, why:"Here `IMG_` is in the middle. The pattern has no `*` before `IMG_`, so the name would have to start with it."},
+      {t:"`notes.txt`", b:1, why:"This name starts with `notes`, not with `IMG_`."}
      ]
     },
     {
@@ -1697,14 +1697,14 @@ ICA.addUnit({
      answer:2,
      tol:0,
      unit:"lines",
-     why:"`glob(\"IMG_*\")` matches the three IMG files. The first would become `beach-001.jpg`, which already exists, so it prints “Skip, already exists”. The other two print “Would rename”: **2**.",
+     why:"`glob(\"IMG_*\")` matches the three IMG files. The first would become `beach-001.jpg`, but that name already exists, so the script prints “Skip, already exists”. For the other **2** it prints “Would rename”.",
      wrongs:[
-      {v:3, tol:0, why:"Three files match `IMG_*`, but the first one’s new name, `beach-001.jpg`, is already taken, so the script prints “Skip” for it instead."},
-      {v:6, tol:0, why:"The pattern only matches names starting with `IMG_`. `notes.txt`, `beach-001.jpg` and `Screenshot.png` are left alone."},
+      {v:3, tol:0, why:"Three files do match `IMG_*`, but the new name for the first one, `beach-001.jpg`, is already taken. For that file the script prints “Skip”."},
+      {v:6, tol:0, why:"You counted every file in the folder. The pattern only matches names that start with `IMG_`, so `notes.txt`, `beach-001.jpg` and `Screenshot.png` are left alone."},
       {
        v:0,
        tol:0,
-       why:"`DRY_RUN = True` still prints the plan; it just doesn’t rename. And `IMG_0002.JPG` matches too: the pattern checks the start of the name, not the extension."
+       why:"With `DRY_RUN = True`, the script still prints its plan but doesn’t rename anything. `IMG_0002.JPG` matches too, because the pattern checks the start of the name and not the extension."
       }
      ]
     },
@@ -1720,22 +1720,22 @@ ICA.addUnit({
       {
        t:"pics = Path(\"C:/Users/Dmitri/Pictures\")",
        flag:false,
-       why:"Fine: forward slashes avoid the backslash trap, and an absolute path doesn’t depend on the working directory."
+       why:"This line is fine. Forward slashes avoid the problem with backslashes, and an absolute path doesn’t depend on the working directory."
       },
       "\n",
       {
        t:"for p in pics.glob(\"*\"):",
        flag:true,
-       why:"`*` matches everything, not just screenshots: photos, documents and subfolders too. The rule should select only what needs moving, such as `Screenshot*`."
+       why:"`*` matches everything in the folder, so Dmitri would also move photos, documents and subfolders. The rule should pick only what needs moving, such as `Screenshot*`."
       },
       "\n",
       {
        t:"    p.rename(pics / \"old\" / p.name)",
        flag:true,
-       why:"It acts straight away with no dry run, no `exists()` check for clashes, and the `old` folder must already exist. Print the plan first."
+       why:"This line moves files right away. There’s no dry run and no `exists()` check for names that are already taken, and the `old` folder must already exist. Print the plan first."
       },
       "\n",
-      {t:"    print(\"moved\", p.name)", flag:false, why:"Printing what happened is good practice; the trouble is that nothing was checked before it happened."}
+      {t:"    print(\"moved\", p.name)", flag:false, why:"It’s good to print what happened. The trouble is that the script didn’t check anything before it moved the files."}
      ]
     },
     {
@@ -1922,12 +1922,12 @@ ICA.addUnit({
       {
        t:"The second rename silently replaces the first receipt, which is lost",
        ok:true,
-       why:"Right. On Linux and macOS, `rename` replaces an existing file without a word. A dry run would have shown two identical new names, and an `exists()` check would have skipped the second one."
+       why:"On Linux and macOS, `rename` replaces an existing file without any warning. In a dry run, Oluwaseun would have seen two identical new names, and an `exists()` check would have skipped the second one."
       },
-      {t:"Python stops with FileExistsError before anything is lost", why:"That’s what happens on Windows. On Linux and macOS the existing file is replaced."},
+      {t:"Python stops with FileExistsError before anything is lost", why:"Python does that on Windows. On Linux and macOS, the existing file is replaced."},
       {
        t:"Linux adds “(1)” to the second file’s name",
-       why:"File managers may do that when you drag files, but `rename` in a script doesn’t: it does exactly what it’s told."
+       why:"A file manager may do that when you drag files, but `rename` in a script doesn’t. It uses the name you give it."
       },
       {
        t:"Both files end up with the same name in the same folder",
@@ -1944,11 +1944,11 @@ ICA.addUnit({
       {
        t:"It stops with `FileExistsError`, and the first backup is untouched",
        ok:true,
-       why:"`copytree()` refuses to copy into a folder that already exists, so an older backup can’t be overwritten."
+       why:"`copytree()` refuses to copy into a folder that already exists, so Fatima can’t overwrite an older backup by accident."
       },
-      {t:"It replaces the first backup with a new copy", why:"`copytree()` never overwrites an existing folder."},
-      {t:"It makes `scans-backup-2026-03-14 (1)`", why:"Python doesn’t invent new names. It stops with an error."},
-      {t:"It deletes the `scans` folder", why:"Copying never changes the original."}
+      {t:"It replaces the first backup with a new copy", why:"`copytree()` never overwrites a folder that already exists."},
+      {t:"It makes `scans-backup-2026-03-14 (1)`", why:"Python doesn’t make up new names. It stops with an error."},
+      {t:"It deletes the `scans` folder", why:"Copying a folder never changes the original."}
      ]
     },
     {
@@ -1961,21 +1961,21 @@ ICA.addUnit({
       {
        t:"Renames files starting with `IMG_` to `beach-001.jpg`, `beach-002.jpg`…",
        b:0,
-       why:"After the first run nothing starts with `IMG_`, so a second run finds nothing to rename."
+       why:"After the first run, no file name starts with `IMG_` anymore, so a second run finds nothing to rename."
       },
       {
        t:"Shrinks every photo in the folder to half its width, saving over the original",
        b:1,
-       why:"The second run shrinks the already smaller photos again, to a quarter of the width. Each run loses more detail, and the originals are gone."
+       why:"The second run shrinks the small photos again, to a quarter of the original width. Each run loses more detail, and the originals are gone."
       },
       {
        t:"Moves each file into a subfolder by extension, skipping files already there",
        b:0,
-       why:"Moved files are no longer in the top folder, and the skip check protects anything already in place."
+       why:"The files that were moved aren’t in the top folder anymore, and the script skips anything that’s already in place."
       },
-      {t:"Appends today’s total to `log.txt`", b:1, why:"Each run adds another line, so running it twice records the same day twice."},
-      {t:"Adds “OLD-” to the start of every file name", b:1, why:"Run it twice and you get `OLD-OLD-…`. It would need to skip names that already start with “OLD-”."},
-      {t:"Makes a folder with `mkdir(exist_ok=True)`", b:0, why:"If the folder exists already, it’s left as it is. That’s exactly what `exist_ok=True` is for."}
+      {t:"Appends today’s total to `log.txt`", b:1, why:"Each run adds another line, so if you run the script twice, the same day is in the log twice."},
+      {t:"Adds “OLD-” to the start of every file name", b:1, why:"If you run this twice, you get `OLD-OLD-…`. The script would have to skip names that already start with “OLD-”."},
+      {t:"Makes a folder with `mkdir(exist_ok=True)`", b:0, why:"If the folder already exists, `exist_ok=True` tells Python to leave it as it is."}
      ]
     },
     {
@@ -1986,15 +1986,15 @@ ICA.addUnit({
      items:[
       {
        t:"Write the rule in plain words, including the awkward cases",
-       why:"You can’t check a script against a rule you haven’t stated. Odd files, upper-case extensions and name clashes belong in the plan."
+       why:"Write the rule down first, because you need something to check the script against. Think of odd files, uppercase extensions and names that clash."
       },
-      {t:"Back up the folder", why:"Before anything can change, make a copy you could restore."},
-      {t:"Run it as a dry run and read every planned action", why:"The dry run shows exactly which files would change, and how, while nothing is touched."},
-      {t:"Fix the rule until the dry run is right", why:"Mistakes found here cost nothing. Rerun the dry run after each fix."},
-      {t:"Do the real run", why:"Only now let the script act: `DRY_RUN = False` or `--go`."},
+      {t:"Back up the folder", why:"Make a copy that you could restore, before anything can change."},
+      {t:"Run it as a dry run and read every planned action", why:"The dry run shows you which files would change and how, but it doesn’t touch them yet."},
+      {t:"Fix the rule until the dry run is right", why:"A mistake that you find now does no harm. Do the dry run again after each fix."},
+      {t:"Do the real run", why:"Once the dry run looks right, let the script make the changes, with `DRY_RUN = False` or `--go`."},
       {
        t:"Check the result and run it once more to confirm nothing changes",
-       why:"A second run that does nothing shows the script is idempotent, and that the job is complete."
+       why:"If a second run changes nothing, you know that the script is idempotent and that the job is finished."
       }
      ]
     }
@@ -2177,11 +2177,11 @@ ICA.addUnit({
      q:"`practice-downloads` holds `map.JPG`, `notes.txt`, `invoice.pdf`, `backup.zip` and an empty subfolder called `Documents`. What does a dry run of `tidy.py` do with each item?",
      buckets:["Prints “Would move”", "Skipped without a message"],
      items:[
-      {t:"`map.JPG`", b:0, why:"`.suffix.lower()` gives `.jpg`, which is in `kinds`, so it would move to Pictures."},
-      {t:"`notes.txt`", b:1, why:"`.txt` isn’t in `kinds`, so `.get()` gives `None` and the second `continue` skips it."},
-      {t:"`invoice.pdf`", b:0, why:"`.pdf` maps to Documents, and `Documents/invoice.pdf` doesn’t exist yet."},
-      {t:"`backup.zip`", b:0, why:"`.zip` maps to Archives."},
-      {t:"The subfolder `Documents`", b:1, why:"`is_file()` is `False` for a folder, so the first `continue` skips it."}
+      {t:"`map.JPG`", b:0, why:"`.suffix.lower()` turns `.JPG` into `.jpg`, which is in `kinds`. So the file would move to Pictures."},
+      {t:"`notes.txt`", b:1, why:"`.txt` isn’t in `kinds`, so `.get()` gives `None` and the second `continue` skips the file."},
+      {t:"`invoice.pdf`", b:0, why:"In `kinds`, `.pdf` belongs to Documents, and `Documents/invoice.pdf` doesn’t exist yet. So the file would move there."},
+      {t:"`backup.zip`", b:0, why:"In `kinds`, `.zip` belongs to Archives, so the file would move there."},
+      {t:"The subfolder `Documents`", b:1, why:"For a folder, `is_file()` is `False`, so the first `continue` skips it."}
      ]
     },
     {
@@ -2190,10 +2190,10 @@ ICA.addUnit({
      after:1,
      q:"Match each way of starting the script with what `sys.argv` holds and what the script does.",
      pairs:[
-      ["`python3 tidy.py`", "`['tidy.py']`, so a dry run", "Nothing was typed after the name, so `--go` isn’t in the list."],
-      ["`python3 tidy.py --go`", "`['tidy.py', '--go']`, so a real run", "`--go` is in the list, so `DRY_RUN` is `False`."],
-      ["`python3 tidy.py go`", "`['tidy.py', 'go']`, so a dry run", "The script looks for exactly `--go`, with the two hyphens."],
-      ["Pressing ▶ Run in the Python Lab", "`['']`, so a dry run", "Nothing is typed after the program’s name in the Lab."]
+      ["`python3 tidy.py`", "`['tidy.py']`, so a dry run", "You typed nothing after the script’s name, so `--go` isn’t in the list."],
+      ["`python3 tidy.py --go`", "`['tidy.py', '--go']`, so a real run", "`--go` is in the list, so `DRY_RUN` is `False` and the files really move."],
+      ["`python3 tidy.py go`", "`['tidy.py', 'go']`, so a dry run", "The script looks for `--go` with the two hyphens, so plain `go` doesn’t count."],
+      ["Pressing ▶ Run in the Python Lab", "`['']`, so a dry run", "In the Lab, you can’t type anything after the program’s name, so there’s no `--go`."]
      ]
     },
     {
@@ -2205,14 +2205,14 @@ ICA.addUnit({
       {
        t:"The working directory is her home folder, so `Path(\"practice-downloads\")` points there, not into `scripts`",
        ok:true,
-       why:"The script was found by its full path, but relative paths inside it start from the working directory. `cd Documents/scripts` first, or build the path from `Path(__file__).parent`."
+       why:"Python found the script by its full path, but relative paths inside it start from the working directory. Amara can type `cd Documents/scripts` first, or build the path from `Path(__file__).parent`."
       },
       {
        t:"Scripts can only be run from their own folder",
-       why:"She did run it: Python found the file by its path. The problem is where the script then looks for its folder."
+       why:"Amara did run the script from another folder, and Python found it by its path. The problem is where the script then looks for `practice-downloads`."
       },
-      {t:"She forgot `--go`", why:"Without `--go` the script would still print a dry-run plan. It found no files, so the path is the problem."},
-      {t:"`python3` can’t open files in Documents", why:"Python can open files anywhere you have access to. It looked in the wrong folder."}
+      {t:"She forgot `--go`", why:"Without `--go`, the script would still print its plan as a dry run. It found no files at all, so the path must be the problem."},
+      {t:"`python3` can’t open files in Documents", why:"Python can open files anywhere you have access to. This time it looked in the wrong folder."}
      ]
     },
     {
@@ -2224,17 +2224,17 @@ ICA.addUnit({
       {
        t:"Python can’t find tidy.py: the terminal looks for it in her home folder",
        ok:true,
-       why:"Right. `python3 tidy.py` looks for the file in the current folder. She should `cd Documents/scripts` first, which also makes `practice-downloads` resolve correctly."
+       why:"`python3 tidy.py` looks for the file in the current folder. Hana should type `cd Documents/scripts` first, and then Python will find `practice-downloads` too."
       },
       {
        t:"It works, because Python searches the whole computer for tidy.py",
-       why:"Python only looks where you tell it: here, the current folder. It reports “can’t open file … No such file or directory”."
+       why:"Python only looks where you tell it to, and here that’s the current folder. It says “can’t open file … No such file or directory”."
       },
       {
        t:"It runs and moves files in her home folder instead",
-       why:"It never gets that far: the script file itself isn’t found. (If she ran it by its full path, the relative `practice-downloads` would then be looked up from her home folder.)"
+       why:"The script never starts, because Python can’t find the file `tidy.py`. (If Hana ran it by its full path, it would then look for the relative `practice-downloads` in her home folder.)"
       },
-      {t:"It runs, but only as a dry run", why:"Dry run or not depends on `--go`, but here the script can’t even start, because the terminal is in the wrong folder."}
+      {t:"It runs, but only as a dry run", why:"`--go` decides whether it’s a dry run. But here the script can’t even start, because the terminal is in the wrong folder."}
      ]
     }
    ],
@@ -2439,12 +2439,12 @@ ICA.addUnit({
      q:"What kind of bug is each one?",
      buckets:["Syntax error", "Runtime error", "Logic error"],
      items:[
-      {t:"`if total > 10` with the colon missing at the end", b:0, why:"A missing colon breaks Python’s grammar, so the script can’t start at all."},
-      {t:"The script stops with `FileNotFoundError` on line 12", b:1, why:"The code was valid and started running; it stopped when line 12 tried to open a missing file."},
-      {t:"A shopping total prints 1.5 when it should be 7.25", b:2, why:"No error appears, but the answer is wrong. Only knowing the right answer reveals it."},
-      {t:"`int(\"\")` stops the script with a ValueError when it reaches a blank line", b:1, why:"The code is valid; it fails while running, on one particular input."},
-      {t:"A loop prints every guest except the first one", b:2, why:"It runs without complaint but does the wrong thing: an off-by-one logic error."},
-      {t:"A string opened with `\"` but never closed", b:0, why:"An unterminated string is a grammar problem. Python reports it before running anything."}
+      {t:"`if total > 10` with the colon missing at the end", b:0, why:"Without the colon, the line breaks Python’s grammar, so the script can’t start at all."},
+      {t:"The script stops with `FileNotFoundError` on line 12", b:1, why:"The code was valid and started running. It stopped when line 12 tried to open a file that doesn’t exist."},
+      {t:"A shopping total prints 1.5 when it should be 7.25", b:2, why:"You get no error message, but the answer is wrong. You only notice it if you know the right answer."},
+      {t:"`int(\"\")` stops the script with a ValueError when it reaches a blank line", b:1, why:"The code is valid. It fails while it’s running, when it gets to one particular input."},
+      {t:"A loop prints every guest except the first one", b:2, why:"The loop runs without an error but leaves out the first guest. This kind of logic error is called off-by-one."},
+      {t:"A string opened with `\"` but never closed", b:0, why:"A string that’s never closed breaks Python’s grammar, so Python reports it before it runs anything."}
      ]
     },
     {
@@ -2456,14 +2456,14 @@ ICA.addUnit({
       {
        t:"Up the traceback, at line 8’s call with an empty list",
        ok:true,
-       why:"Right. Line 2 is correct for any non-empty list. The empty list came from line 8, through `report` on line 5. The crash site and the cause are often in different places."
+       why:"Line 2 works for any list that isn’t empty. The empty list came from line 8, through `report` on line 5. A program often crashes in a different place from where the problem started."
       },
       {
        t:"Only line 2, because that’s where the error happened",
-       why:"Line 2 is where it broke, but it did what it was told. The question is why it was given an empty list."
+       why:"The program broke on line 2, but that line did what it was told. Ask why it was given an empty list."
       },
-      {t:"The first line of the traceback, “Traceback (most recent call last):”", why:"That line is just a heading. It tells you the newest call is at the bottom."},
-      {t:"Python’s own files, because division is a built-in", why:"No frame here is in Python’s own files, and division works fine. The input was the problem."}
+      {t:"The first line of the traceback, “Traceback (most recent call last):”", why:"This line is just a heading. It tells you that the newest call is at the bottom."},
+      {t:"Python’s own files, because division is a built-in", why:"None of these frames is in Python’s own files, and division works fine. The input was the problem."}
      ]
     },
     {
@@ -2475,23 +2475,23 @@ ICA.addUnit({
       [
        "`IndexError: list index out of range`",
        "A loop or index went one past the end of a list",
-       "Positions run from 0 to `len - 1`. Asking for `len` itself is one too far."
+       "The positions in a list run from 0 to `len - 1`. If you ask for position `len`, you’ve gone one too far."
       ],
       [
        "`ValueError: invalid literal for int() with base 10: ''`",
        "An empty string, such as a blank line from a file, was turned into a number",
-       "Check for blank lines or empty cells before converting."
+       "`int()` can’t read an empty string. Check for blank lines or empty cells before you convert."
       ],
       [
        "`KeyError: 'qty'`",
        "A dictionary (or CSV row) has no key with exactly that name",
-       "Print the row to see the real keys: check spelling, capitals and stray characters such as a BOM."
+       "Print the row to see its real keys. Then check the spelling, the capitals and stray characters such as a BOM."
       ],
-      ["`NameError: name 'totl' is not defined`", "A variable’s name was misspelled, or it was used before being created", "Compare the name with where you created it."],
+      ["`NameError: name 'totl' is not defined`", "A variable’s name was misspelled, or it was used before being created", "Compare the name in the message with the name you used when you created the variable."],
       [
        "`TypeError: can't multiply sequence by non-int of type 'str'`",
        "Two strings were multiplied, often numbers from a file that weren’t converted",
-       "Convert with `int()` or `float()` first."
+       "Python can’t multiply text by text. Convert the values with `int()` or `float()` first."
       ]
      ]
     },
@@ -2501,10 +2501,10 @@ ICA.addUnit({
      after:4,
      q:"`city = \"Lagos \"` (with a space at the end). Which line makes the space visible?",
      options:[
-      {t:"`print(repr(city))`", ok:true, why:"It prints `'Lagos '`: the quotes show exactly where the text ends, space included."},
-      {t:"`print(city)`", why:"It prints `Lagos`, and a space at the end can’t be seen."},
-      {t:"`print(city.strip())`", why:"That removes the space before printing, so you never see it. Use it for the fix, not to find the bug."},
-      {t:"`print(type(city))`", why:"That shows `<class 'str'>`, the kind of value, not what is inside it."}
+      {t:"`print(repr(city))`", ok:true, why:"`repr` prints `'Lagos '` with its quotes, so you can see where the text ends and that there’s a space before the quote."},
+      {t:"`print(city)`", why:"This line prints `Lagos`, and you can’t see a space at the end."},
+      {t:"`print(city.strip())`", why:"`strip()` removes the space before printing, so you never see it. It’s useful for fixing the bug, but not for finding it."},
+      {t:"`print(type(city))`", why:"This line shows `<class 'str'>`. You learn what kind of value it is, but not what’s inside it."}
      ]
     }
    ],
@@ -2688,12 +2688,12 @@ ICA.addUnit({
      answer:6,
      tol:0,
      unit:"checks",
-     why:"Each check halves the suspects: 64 → 32 → 16 → 8 → 4 → 2 → 1. That’s **6** checks (2 × 2 × 2 × 2 × 2 × 2 = 64).",
+     why:"Each check cuts the suspects in half: 64 → 32 → 16 → 8 → 4 → 2 → 1. That makes **6** checks (2 × 2 × 2 × 2 × 2 × 2 = 64).",
      wrongs:[
-      {v:32, tol:0, why:"32 is how many suspects remain after the first check, not the number of checks."},
-      {v:64, tol:0, why:"That’s checking every step in turn. Halving each time is far quicker."},
-      {v:63, tol:0, why:"Checking after each step until the bad one could take up to 63 checks. Halving needs only 6."},
-      {v:8, tol:0, why:"8 checks would be enough for 256 steps. For 64, six halvings are enough."}
+      {v:32, tol:0, why:"After the first check, 32 suspects are left. You still have to count how many checks it takes to get down to one."},
+      {v:64, tol:0, why:"With 64 checks, Ana would test every step one after the other. It’s much quicker to cut the suspects in half each time."},
+      {v:63, tol:0, why:"If Ana checked after each step, she might need up to 63 checks. When she halves the suspects each time, she needs only 6."},
+      {v:8, tol:0, why:"With 8 checks, Ana could search 256 steps. For 64 steps, cutting them in half six times is enough."}
      ]
     },
     {
@@ -2719,13 +2719,13 @@ ICA.addUnit({
       {
        t:"Nothing while the price is 0 or more; stops with `AssertionError: negative price` if it’s negative",
        ok:true,
-       why:"Right. An assert checks an assumption and stops the program loudly, with your message, the moment it’s broken."
+       why:"An `assert` checks something that you assume is true. If it isn’t, the program stops right there and shows your message."
       },
-      {t:"Changes negative prices to 0", why:"`assert` never changes values. It only checks, and stops if the check fails."},
-      {t:"Asks the user to type a new price", why:"It doesn’t interact with anyone; it raises an error."},
+      {t:"Changes negative prices to 0", why:"`assert` never changes a value. It only checks, and it stops the program if the check fails."},
+      {t:"Asks the user to type a new price", why:"`assert` doesn’t ask the user anything. It raises an error."},
       {
        t:"Guarantees prices are never negative, even when Python runs with -O",
-       why:"With `python3 -O`, assertions are skipped entirely. Use `if` and a clear message to check input you don’t control."
+       why:"With `python3 -O`, Python skips all assertions. If you don’t control the input, check it with `if` and a clear message."
       }
      ]
     },
@@ -2737,27 +2737,27 @@ ICA.addUnit({
      ask:"a bug",
      mono:true,
      parts:[
-      {t:"names = [\"Ana\", \"Sione\", \"Mei\"]", flag:false, why:"Fine: a list of three names."},
+      {t:"names = [\"Ana\", \"Sione\", \"Mei\"]", flag:false, why:"This line is fine. It’s a list of three names."},
       "\n",
       {
        t:"for i in range(1, len(names)):",
        flag:true,
-       why:"Starting at 1 skips `names[0]`, Ana. Use `range(len(names))`, or `for i, name in enumerate(names, start=1):` to number from 1."
+       why:"The range starts at 1, so the loop skips `names[0]`, Ana. Use `range(len(names))`, or `for i, name in enumerate(names, start=1):` to number from 1."
       },
       "\n",
-      {t:"    print(i, names[i])", flag:false, why:"This line is fine; the problem is which values of `i` the loop gives it."},
+      {t:"    print(i, names[i])", flag:false, why:"This line is fine. The problem is the values of `i` that the loop gives it."},
       "\n",
       "fees = []\n",
       {
        t:"for row in rows: fees.append(int(row[\"fee\"]))",
        flag:true,
-       why:"Some fee cells are blank, and a blank cell is the empty string: `int(\"\")` is a ValueError. Skip or handle empty values before converting."
+       why:"Some fee cells are blank, and a blank cell is the empty string, so `int(\"\")` stops with a ValueError. Skip empty values or handle them before you convert."
       },
       "\n",
       {
        t:"print(sum(fees) / len(fees))",
        flag:true,
-       why:"If `fees` is ever empty (no members), this divides by zero. Check `if fees:` first, or use an `assert` that states the assumption."
+       why:"If `fees` is ever empty because there are no members, this line divides by zero. Check `if fees:` first, or use an `assert` that states your assumption."
       }
      ]
     }
@@ -2946,11 +2946,11 @@ ICA.addUnit({
      after:0,
      q:"Match each pdb command with what it does.",
      pairs:[
-      ["`p total`", "Shows the value of `total` now", "`p` prints any variable or expression."],
-      ["`n`", "Runs the next line, then pauses again", "Step over: one line at a time."],
-      ["`s`", "Goes inside the function the line calls", "Step into."],
-      ["`c`", "Runs on until the next pause or the end", "Continue."],
-      ["`q`", "Stops the debugger and the program", "Quit (Python 3.14 asks you to confirm)."]
+      ["`p total`", "Shows the value of `total` now", "`p` prints the value of any variable or expression."],
+      ["`n`", "Runs the next line, then pauses again", "`n` means “step over”. The debugger runs one line at a time and then waits."],
+      ["`s`", "Goes inside the function the line calls", "`s` means “step into”. The debugger follows the call into the function."],
+      ["`c`", "Runs on until the next pause or the end", "`c` stands for “continue”."],
+      ["`q`", "Stops the debugger and the program", "`q` stands for “quit” (Python 3.14 asks you to confirm)."]
      ]
     },
     {
@@ -2959,10 +2959,10 @@ ICA.addUnit({
      after:3,
      q:"The debugger shows `-> total = price` and you type `p total`. What do you see?",
      options:[
-      {t:"The value of `total` before this line runs", ok:true, why:"The arrow marks the next line to run. It has not run yet, so `total` still has its old value."},
-      {t:"The value of `price`, because the line sets `total` to it", why:"That would be true after you step over the line with `n`."},
-      {t:"An error, because you can’t print while paused", why:"Printing values while paused is what a debugger is for."},
-      {t:"The final total of the whole program", why:"You see the value at this moment, not at the end."}
+      {t:"The value of `total` before this line runs", ok:true, why:"The arrow points to the line that will run next. It hasn’t run yet, so `total` still has its old value."},
+      {t:"The value of `price`, because the line sets `total` to it", why:"The line hasn’t run yet. You’d see this value after you step over the line with `n`."},
+      {t:"An error, because you can’t print while paused", why:"A debugger lets you print values while the program is paused, so you won’t get an error."},
+      {t:"The final total of the whole program", why:"You see the value at this moment, not the one at the end of the program."}
      ]
     },
     {
@@ -2973,11 +2973,11 @@ ICA.addUnit({
      answer:5,
      tol:0,
      unit:"times",
-     why:"The debugger pauses once in each of the 5 rounds. Each `c` runs on from one pause to the next, and the fifth runs on to the end: **5**.",
+     why:"The debugger pauses once in each of the 5 rounds. Each `c` runs on to the next pause, and the fifth one runs on to the end, so you type it **5** times.",
      wrongs:[
-      {v:4, tol:0, why:"Four `c` get you to the fifth pause. One more is needed to run on from there to the end."},
-      {v:1, tol:0, why:"`c` only runs to the **next** pause, and the breakpoint is inside the loop, so it pauses again in every round."},
-      {v:6, tol:0, why:"There are only 5 pauses, so the fifth `c` finishes the program. No sixth `(Pdb)` prompt appears."}
+      {v:4, tol:0, why:"After four `c`, you’re at the fifth pause. You need one more to run on from there to the end."},
+      {v:1, tol:0, why:"`c` only runs to the **next** pause. The breakpoint is inside the loop, so the program pauses again in every round."},
+      {v:6, tol:0, why:"There are only 5 pauses, so the program finishes after the fifth `c`. You never see a sixth `(Pdb)` prompt."}
      ]
     },
     {
@@ -2988,12 +2988,12 @@ ICA.addUnit({
      items:[
       {
        t:"Make the bug happen again on purpose with the smallest input that fails",
-       why:"Reproducing comes first: without it you can’t tell whether a change fixed anything, and it gives you a fresh traceback to read."
+       why:"Kenji has to make the bug happen again first. Otherwise he can’t tell whether a change fixed anything. It also gives him a fresh traceback to read."
       },
-      {t:"Read the whole traceback from that small run, bottom line first", why:"The error type, message and line numbers tell you where to look."},
-      {t:"Print the suspicious values (or pause with a debugger) to test a guess", why:"Check what the values really are instead of assuming."},
-      {t:"Change one thing to fix it", why:"One change at a time, so you know which change worked."},
-      {t:"Rerun the failing case, then the normal cases and edge cases", why:"Confirm the fix, and that it didn’t break something else."}
+      {t:"Read the whole traceback from that small run, bottom line first", why:"The error type, the message and the line numbers tell Kenji where to look."},
+      {t:"Print the suspicious values (or pause with a debugger) to test a guess", why:"Now Kenji checks what the values really are, so he doesn’t have to guess."},
+      {t:"Change one thing to fix it", why:"If Kenji changes only one thing at a time, he knows which change worked."},
+      {t:"Rerun the failing case, then the normal cases and edge cases", why:"At the end, Kenji makes sure that the fix works and that it didn’t break anything else."}
      ]
     }
    ],
@@ -3261,12 +3261,12 @@ ICA.addUnit({
      q:"Lucía’s script failed with `KeyError: 'Membership_Fee_2026'` in her file `C:\\Users\\Lucia\\Desktop\\club\\fees.py`. Which parts belong in her search?",
      buckets:["Keep in the search", "Leave out"],
      items:[
-      {t:"`python`", b:0, why:"Says which language. Without it you may get results about other tools that also use the word KeyError."},
-      {t:"`KeyError`", b:0, why:"The error type is shared by everyone who meets this problem."},
-      {t:"`csv DictReader`", b:0, why:"The module she’s using narrows it to the right situation."},
-      {t:"`'Membership_Fee_2026'`", b:1, why:"That column name is hers alone; nobody else’s answer will contain it."},
-      {t:"`C:\\Users\\Lucia\\Desktop\\club`", b:1, why:"Her folder path is personal and unhelpful in a search, and better not shared publicly."},
-      {t:"`fees.py`", b:1, why:"Her own file name; nobody else’s question will mention it."}
+      {t:"`python`", b:0, why:"`python` tells the search engine which language Lucía uses. Without it, she may get results about other tools that also use the word KeyError."},
+      {t:"`KeyError`", b:0, why:"Everyone who has this problem sees the same error type, so it helps her find their questions."},
+      {t:"`csv DictReader`", b:0, why:"Lucía is using this module, so the search will find people in the same situation."},
+      {t:"`'Membership_Fee_2026'`", b:1, why:"Only Lucía’s file has this column name, so nobody else’s answer will contain it."},
+      {t:"`C:\\Users\\Lucia\\Desktop\\club`", b:1, why:"This folder path is personal and doesn’t help in a search. It’s also better not to share it publicly."},
+      {t:"`fees.py`", b:1, why:"`fees.py` is Lucía’s own file name, so nobody else’s question will mention it."}
      ]
     },
     {
@@ -3278,11 +3278,11 @@ ICA.addUnit({
       {
        t:"The answer was written for Python 2",
        ok:true,
-       why:"Right. He should look for a newer answer or adapt it to Python 3. `print` without parentheses is Python 2 syntax. In Python 3 it’s a function: `print(\"Total:\", total)`. Check the date and version of answers you find."
+       why:"In Python 2, you could write `print` without parentheses. In Python 3 it’s a function: `print(\"Total:\", total)`. Kenji should look for a newer answer or adapt this one, and check the date and version of the answers he finds."
       },
-      {t:"His Python is broken and needs reinstalling", why:"Python 3 is working correctly: it’s rejecting Python 2 syntax."},
-      {t:"He needs to add a semicolon at the end", why:"Python doesn’t need semicolons. The missing parentheses are the problem."},
-      {t:"The search engine gave him the wrong language", why:"It’s Python, but Python 2, an older version that ended in 2020."}
+      {t:"His Python is broken and needs reinstalling", why:"Kenji’s Python 3 is working correctly. It rejects this line because the line is written in Python 2."},
+      {t:"He needs to add a semicolon at the end", why:"Python doesn’t need semicolons. The problem is that the parentheses are missing."},
+      {t:"The search engine gave him the wrong language", why:"The answer is in Python, but in Python 2, an older version that ended in 2020."}
      ]
     },
     {
@@ -3298,23 +3298,23 @@ ICA.addUnit({
        why:"The title should say what’s wrong, for example “KeyError when reading a CSV exported from Excel with csv.DictReader”."
       },
       "\n",
-      {t:"I’m trying to total the amount column of a CSV.", flag:false, why:"Good: a clear one-sentence goal."},
+      {t:"I’m trying to total the amount column of a CSV.", flag:false, why:"Ana explains her goal in one clear sentence, so she should keep this part."},
       "\n",
-      {t:"[a phone photo of the screen showing the code]", flag:true, why:"Code should be pasted as text, so helpers can copy and run it and screen readers can read it."},
+      {t:"[a phone photo of the screen showing the code]", flag:true, why:"Ana should paste the code as text. Then helpers can copy and run it, and screen readers can read it."},
       "\n",
       {
        t:"API_KEY = \"sk-live-…\" (left in the code)",
        flag:true,
-       why:"A secret key must never be posted. Replace it with a fake value. If a real key has ever been shared anywhere, treat it as exposed: revoke it and make a new one."
+       why:"Never post a secret key. Ana should replace it with a fake value. If a real key has ever been shared anywhere, treat it as exposed: revoke it and make a new one."
       },
       "\n",
       {
        t:"Expected 52.50, got KeyError: 'amount' (full traceback pasted as text)",
        flag:false,
-       why:"Exactly right: what she expected, what she got, and the full error as text."
+       why:"Ana says what she expected and what she got, and she gives the full error as text. Helpers need all of this."
       },
       "\n",
-      {t:"Python 3.13 on macOS", flag:false, why:"Versions help people reproduce the problem."}
+      {t:"Python 3.13 on macOS", flag:false, why:"When people know Ana’s versions, it’s easier for them to reproduce the problem."}
      ]
     },
     {
@@ -3345,17 +3345,17 @@ ICA.addUnit({
       [
        "A quick reminder of what `str.strip` does, without leaving the terminal",
        "`help(str.strip)` at the `>>>` prompt",
-       "`help()` shows the built-in documentation right where you are working."
+       "`help()` shows you the built-in documentation without leaving the terminal."
       ],
       [
        "Whether others have hit the same strange error message",
        "A web search for the shared part of the message",
-       "Someone has probably met it before; their question and its answers may explain it."
+       "Somebody has probably had the same error before, and the answers to their question may explain it."
       ],
       [
        "A plain-words explanation of a traceback you’ve already tried to read",
        "An AI assistant, then check its explanation against the code and docs",
-       "Good for explanations, as long as you verify, and never paste secrets."
+       "An AI assistant can be good at explaining. Always check what it says, and never paste secrets."
       ]
      ]
     },
@@ -3368,17 +3368,17 @@ ICA.addUnit({
       {
        t:"Check on pypi.org that the package is real and trusted",
        ok:true,
-       why:"Right. Check that it exists, is the one he wants and is well maintained, or ask for a solution with the built-in csv module. AI tools sometimes invent package names, and attackers register those names with harmful code inside. The built-in `csv` module may be all he needs."
+       why:"Sione should check that the package exists, that it’s the one he wants and that it’s well maintained. AI tools sometimes invent package names, and attackers register those names with harmful code inside. The built-in `csv` module may be all he needs."
       },
       {
        t:"Install it straight away: the assistant wouldn’t suggest something harmful",
-       why:"Assistants can invent or misremember package names, and they can’t check what a package does today. Verify before installing anything."
+       why:"An assistant can invent a package name or remember it wrong, and it can’t check what a package does today. Verify a package before you install it."
       },
       {
        t:"Install it with administrator rights so it definitely works",
-       why:"That gives an unknown package more power over his computer. It makes any risk worse, not better."
+       why:"With administrator rights, an unknown package has even more power over Sione’s computer. That makes any risk worse."
       },
-      {t:"Paste his whole CSV of member details to the assistant so it can check", why:"Member data is personal information. Share a few made-up rows instead."}
+      {t:"Paste his whole CSV of member details to the assistant so it can check", why:"The members’ data is personal information. Sione can share a few made-up rows if the assistant needs an example."}
      ]
     },
     {
@@ -3387,13 +3387,13 @@ ICA.addUnit({
      type:"order",
      q:"Priya has been stuck for a while on a script that reads a 3,000-row CSV. Put her next steps in a sensible order.",
      items:[
-      {t:"Read the whole traceback again, bottom line first", why:"The quickest step, and it’s easy to skip details when tired."},
-      {t:"Search for the shared part of the error message with `python` and `csv`", why:"Someone may already have explained this exact error."},
-      {t:"Check the `csv` documentation for the function she’s using", why:"The docs say exactly what the function expects and returns."},
-      {t:"Shrink it to a minimal example: three rows and only the failing lines", why:"This often reveals the cause, and if not, it’s exactly what a helper needs."},
+      {t:"Read the whole traceback again, bottom line first", why:"Priya can do this in a moment, and it’s easy to miss details when you’re tired."},
+      {t:"Search for the shared part of the error message with `python` and `csv`", why:"Someone may already have explained this same error."},
+      {t:"Check the `csv` documentation for the function she’s using", why:"The docs say what the function expects and what it returns."},
+      {t:"Shrink it to a minimal example: three rows and only the failing lines", why:"A small example often shows Priya the cause. If it doesn’t, she can give it to a helper."},
       {
        t:"Ask a person or an AI assistant, with the example, the full error, and what she expected",
-       why:"By now she can ask a clear question, and has made any secrets and personal data safe to share."
+       why:"By now Priya can ask a clear question. She has also made sure that any secrets and personal data are safe to share."
       }
      ]
     }
@@ -3469,10 +3469,10 @@ ICA.addUnit({
     level:1,
     q:"Rosa’s script runs `open(\"scores.txt\", \"a\", encoding=\"utf-8\")` and writes one line. There is no `scores.txt` yet. What happens?",
     options:[
-     {t:"It stops with `FileNotFoundError`", why:"That’s what mode `\"r\"` does with a missing file. Mode `\"a\"` creates it."},
-     {t:"Python creates `scores.txt` and writes the line", ok:true, why:"Mode `\"a\"` adds to the end of a file that exists, and creates the file if it doesn’t."},
-     {t:"It stops with `FileExistsError`", why:"That comes from mode `\"x\"`, and only when the file already exists."},
-     {t:"Nothing is written until she makes the file by hand", why:"There’s no need: `\"a\"`, like `\"w\"`, creates a missing file."}
+     {t:"It stops with `FileNotFoundError`", why:"Mode `\"r\"` would stop like this when the file is missing. Rosa used mode `\"a\"`, which creates it."},
+     {t:"Python creates `scores.txt` and writes the line", ok:true, why:"Mode `\"a\"` adds to the end of a file. If the file doesn’t exist yet, Python creates it."},
+     {t:"It stops with `FileExistsError`", why:"You only get this error with mode `\"x\"`, and only when the file already exists."},
+     {t:"Nothing is written until she makes the file by hand", why:"Rosa doesn’t have to make the file herself. Like `\"w\"`, mode `\"a\"` creates a missing file."}
     ]
    },
    {
@@ -3481,10 +3481,10 @@ ICA.addUnit({
     level:2,
     q:"Kai runs:\n\n`with open(\"list.txt\", \"w\", encoding=\"utf-8\") as f:`\n`    f.write(\"rice\")`\n`    f.write(\"tea\")`\n\nWhat does `list.txt` contain?",
     options:[
-     {t:"`ricetea`, on one line", ok:true, why:"`write()` writes exactly the string it’s given and adds no line break. For two lines, end each string with `\\n`."},
-     {t:"`rice` and `tea` on two lines", why:"Unlike `print()`, `write()` doesn’t start a new line. The words run together."},
-     {t:"Only `tea`, because the second write replaced the first", why:"Mode `\"w\"` empties the file once, when it’s opened. Both writes then add to it."},
-     {t:"Nothing, because the file was never closed", why:"The `with` block closes the file when it ends, so both writes are saved."}
+     {t:"`ricetea`, on one line", ok:true, why:"`write()` writes only the string you give it and doesn’t add a line break. If Kai wants two lines, each string has to end with `\\n`."},
+     {t:"`rice` and `tea` on two lines", why:"`print()` starts a new line each time, but `write()` doesn’t. The two words run together."},
+     {t:"Only `tea`, because the second write replaced the first", why:"Mode `\"w\"` empties the file only once, when it’s opened. After that, both writes add to it."},
+     {t:"Nothing, because the file was never closed", why:"The `with` block closes the file when it ends, so both words are saved."}
     ]
    },
    {
@@ -3493,10 +3493,10 @@ ICA.addUnit({
     level:1,
     q:"Lin saves `{\"paid\": False, \"note\": None}` with `json.dump`. How do those two values appear in the JSON file?",
     options:[
-     {t:"`False` and `None`", why:"Those are Python’s spellings. JSON text writes them as `false` and `null`."},
-     {t:"`\"False\"` and `\"None\"`, as strings", why:"JSON keeps them as real values, not text: `false` and `null`."},
-     {t:"`0` and an empty string", why:"JSON has proper values for these: `false` and `null`."},
-     {t:"`false` and `null`", ok:true, why:"JSON has its own rules: `true`, `false` and `null` in lower case, where Python has `True`, `False` and `None`."}
+     {t:"`False` and `None`", why:"Python spells these values that way. In JSON they’re written as `false` and `null`."},
+     {t:"`\"False\"` and `\"None\"`, as strings", why:"JSON doesn’t turn these values into text. It keeps them as `false` and `null`."},
+     {t:"`0` and an empty string", why:"JSON has its own values for these two: `false` and `null`."},
+     {t:"`false` and `null`", ok:true, why:"JSON writes `true`, `false` and `null` in lowercase, while Python has `True`, `False` and `None`."}
     ]
    },
    {
@@ -3505,14 +3505,14 @@ ICA.addUnit({
     level:2,
     q:"A CSV’s `price` column holds values like `4.50`. Omar’s script does `int(row[\"price\"])`. What happens?",
     options:[
-     {t:"It gives 4, dropping the decimals", why:"`int()` drops the decimals of a float such as 4.5, but it can’t read the text `'4.50'` at all."},
+     {t:"It gives 4, dropping the decimals", why:"`int()` drops the decimals of a float such as 4.5. But here it gets the text `'4.50'`, and it can’t read that at all."},
      {
       t:"A ValueError, because `int()` can’t read `'4.50'`",
       ok:true,
-      why:"`int()` can’t read text with a decimal point in it: `ValueError: invalid literal for int() with base 10: '4.50'`. Use `float(row[\"price\"])` for prices."
+      why:"`int()` can’t read text with a decimal point, so Python says `ValueError: invalid literal for int() with base 10: '4.50'`. For prices, Omar should use `float(row[\"price\"])`."
      },
-     {t:"It gives 4.5", why:"`int()` never gives a decimal, and it can’t read this text anyway."},
-     {t:"A TypeError, because every CSV cell is a string", why:"A string is exactly what `int()` expects. The problem is the value: a decimal point it can’t read."}
+     {t:"It gives 4.5", why:"`int()` never gives you a decimal number, and it can’t read this text anyway."},
+     {t:"A TypeError, because every CSV cell is a string", why:"`int()` can read a string, so the type is fine. The problem is the decimal point in the value."}
     ]
    },
    {
@@ -3524,17 +3524,17 @@ ICA.addUnit({
      {
       t:"Use `delimiter=\";\"` and swap `,` for `.` before `float()`",
       ok:true,
-      why:"The reader splits on commas unless told otherwise. With `;` as the delimiter the cells come out right, and `float()` needs a dot as the decimal mark."
+      why:"The reader splits at commas unless you tell it something else. With `;` as the delimiter, the cells come out right. `float()` also needs a dot as the decimal mark."
      },
      {
       t:"Split each line with `split(\",\")` instead",
-      why:"Splitting on commas breaks `3,50` in two. Don’t take CSVs apart by hand; tell the `csv` module the delimiter."
+      why:"If Ana splits at commas, `3,50` breaks in two. It’s better to tell the `csv` module which delimiter to use than to take a CSV apart by hand."
      },
      {
       t:"Open the file in a spreadsheet app and save it again as CSV",
-      why:"Spreadsheet apps guess what cells mean and may change the data. Python reads it safely once it knows the delimiter."
+      why:"Spreadsheet apps guess what the cells mean and may change the data. Python can read the file safely once it knows the delimiter."
      },
-     {t:"Open it with `encoding=\"utf-8-sig\"`", why:"`utf-8-sig` removes Excel’s hidden first character. It doesn’t change which character separates the cells."}
+     {t:"Open it with `encoding=\"utf-8-sig\"`", why:"`utf-8-sig` removes Excel’s hidden first character, but it doesn’t change which character separates the cells."}
     ]
    },
    {
@@ -3543,13 +3543,13 @@ ICA.addUnit({
     level:2,
     q:"`old = Path(\"photos/IMG_0001.JPG\")`. What does `new = old.with_name(\"beach-001.jpg\")` do?",
     options:[
-     {t:"Renames the photo on the disk", why:"It doesn’t touch the disk. Renaming needs `old.rename(new)`."},
-     {t:"Makes a copy of the photo, called `beach-001.jpg`, beside it", why:"No file is created. It only gives back a path."},
-     {t:"Gives `beach-001.jpg` in the working directory", why:"`with_name` keeps the same folder, `photos`, and changes only the last part."},
+     {t:"Renames the photo on the disk", why:"`with_name` doesn’t touch the disk. To rename the photo, you’d need `old.rename(new)`."},
+     {t:"Makes a copy of the photo, called `beach-001.jpg`, beside it", why:"`with_name` doesn’t create a file. It only gives you a path."},
+     {t:"Gives `beach-001.jpg` in the working directory", why:"`with_name` keeps the same folder, `photos`, and changes only the last part of the path."},
      {
       t:"Gives the path `photos/beach-001.jpg`, and nothing more",
       ok:true,
-      why:"`with_name` builds a path in the same folder with a different name. Only `old.rename(new)` would change the file."
+      why:"`with_name` builds a new path in the same folder with a different name. The file itself changes only when you call `old.rename(new)`."
      }
     ]
    },
@@ -3559,14 +3559,14 @@ ICA.addUnit({
     level:3,
     q:"Mei’s tidy script looks up each file’s folder with `kinds.get(item.suffix.lower())` and skips any file whose lookup gives `None`. `kinds` has `\".pdf\": \"Documents\"` but no `\".mp3\"` entry. What happens to `Report.PDF` and `song.mp3`?",
     options:[
-     {t:"Both are left alone, because `.PDF` is in capitals", why:"`.lower()` turns `.PDF` into `.pdf` before the lookup, so the capitals don’t matter."},
+     {t:"Both are left alone, because `.PDF` is in capitals", why:"`.lower()` turns `.PDF` into `.pdf` before the script looks it up, so the capitals don’t matter."},
      {
       t:"`Report.PDF` moves to Documents; `song.mp3` stays",
       ok:true,
-      why:"`.suffix.lower()` turns `.PDF` into `.pdf`, which is in the dictionary. `.get()` gives `None` for `.mp3`, so that file is skipped."
+      why:"`.suffix.lower()` turns `.PDF` into `.pdf`, which is in the dictionary. For `.mp3`, `.get()` gives `None`, so the script skips that file."
      },
-     {t:"The script stops with a KeyError at `song.mp3`", why:"`.get()` gives `None` for a missing key instead of raising a KeyError."},
-     {t:"`song.mp3` goes to Documents, the first folder listed", why:"`.get()` finds only an exact key. With no `.mp3` key it gives `None`, and the file is skipped."}
+     {t:"The script stops with a KeyError at `song.mp3`", why:"When a key is missing, `.get()` gives `None` and doesn’t raise a KeyError."},
+     {t:"`song.mp3` goes to Documents, the first folder listed", why:"`.get()` only finds a key that matches completely. There’s no `.mp3` key, so it gives `None` and the script skips the file."}
     ]
    },
    {
@@ -3576,11 +3576,11 @@ ICA.addUnit({
     q:"A CSV row reads `Kemi,Lagos ,2026`, with a space after Lagos. `row[\"city\"] == \"Lagos\"` is `False`, yet `print(row[\"city\"])` shows `Lagos`. How can Kemi see the problem and fix it?",
     options:[
      {t:"Convert the cell with `int(row[\"city\"])` before comparing", why:"A city name isn’t a number, so `int()` would stop with a ValueError."},
-     {t:"Use `=` instead of `==` in the comparison", why:"`=` assigns a value. Comparing needs `==`; the value itself has an extra space."},
+     {t:"Use `=` instead of `==` in the comparison", why:"A single `=` assigns a value, so Kemi needs `==` to compare. The problem is an extra space in the cell."},
      {
       t:"Print `repr(row[\"city\"])`, then compare after `.strip()`",
       ok:true,
-      why:"`repr()` shows hidden characters, here `'Lagos '` with its trailing space. Compare `row[\"city\"].strip()`, which removes spaces from both ends."
+      why:"`repr()` makes hidden characters visible, so Kemi sees `'Lagos '` with the space at the end. `row[\"city\"].strip()` removes spaces from both ends, and then the comparison works."
      },
      {t:"Open the CSV with mode `\"a\"`", why:"Mode `\"a\"` adds to the end of a file. It doesn’t change what’s in the cells."}
     ]
@@ -3594,13 +3594,13 @@ ICA.addUnit({
      {
       t:"At the lowest frame in `report.py`",
       ok:true,
-      why:"When a traceback passes through code you didn’t write, the lowest frame in your own file is usually where the problem starts."
+      why:"When a traceback passes through code that you didn’t write, look at the lowest frame in your own file. The problem usually starts there."
      },
-     {t:"At the very top frame, because it ran first", why:"The top frame is the oldest call, usually far from the problem. Start near the bottom, in your own code."},
-     {t:"Inside the `site-packages` files, to correct them", why:"That’s other people’s installed code. The bug is most likely in what his code passed to it."},
+     {t:"At the very top frame, because it ran first", why:"The top frame is the oldest call, and it’s usually far from the problem. Sione should start near the bottom, in his own code."},
+     {t:"Inside the `site-packages` files, to correct them", why:"Other people wrote this installed code. The bug is most likely in what Sione’s code passed to it."},
      {
       t:"Nowhere, because errors in `site-packages` aren’t his to fix",
-      why:"The crash may happen there, but the cause is often a value from his own code. Check his lowest frame."
+      why:"The program may crash there, but the cause is often a value from Sione’s own code. He should check the lowest frame in his file."
      }
     ]
    },
@@ -3610,14 +3610,14 @@ ICA.addUnit({
     level:3,
     q:"Ravi adds `assert qty > 0, \"quantity must be positive\"` to check what users type into his order script. Why is that a poor choice?",
     options:[
-     {t:"`assert` only works inside test files, not in scripts", why:"`assert` works anywhere. It’s a poor fit here because it can be switched off."},
-     {t:"The message has to be an f-string", why:"Any string works as the message. The problem is using `assert` for user input."},
+     {t:"`assert` only works inside test files, not in scripts", why:"`assert` works in any Python file. It’s a poor choice here because it can be switched off."},
+     {t:"The message has to be an f-string", why:"The message can be any string. The problem is that Ravi uses `assert` for what users type."},
      {
       t:"`python3 -O` turns asserts off; input needs an `if`",
       ok:true,
-      why:"`assert` is for catching your own mistakes and for tests. Bad input needs a check that always runs."
+      why:"Use `assert` in tests and to catch your own mistakes. What users type needs a check that always runs."
      },
-     {t:"`assert` fixes the value without warning instead of stopping", why:"A false assertion stops the program with an `AssertionError`. It never changes values."}
+     {t:"`assert` fixes the value without warning instead of stopping", why:"When an assertion is false, the program stops with an `AssertionError`. It never changes a value."}
     ]
    },
    {
@@ -3628,13 +3628,13 @@ ICA.addUnit({
     options:[
      {
       t:"You must always pass it when you call `split()`",
-      why:"A parameter with `=` in the signature has a default, so it can be left out. `\"a b\".split()` works fine."
+      why:"A parameter with `=` in the signature has a default, so you can leave it out. For example, `\"a b\".split()` works fine."
      },
-     {t:"It can only ever be -1", why:"-1 is only the default. Like `mode='r'` in `open()`, you can pass a different value when you need one."},
-     {t:"It has a default, so you can leave it out", ok:true, why:"In a signature, `name=value` means the parameter has a default. Leave it out and `split()` uses -1."},
+     {t:"It can only ever be -1", why:"-1 is only the default. You can pass a different value when you need one, just like with `mode='r'` in `open()`."},
+     {t:"It has a default, so you can leave it out", ok:true, why:"In a signature, `name=value` means that the parameter has a default. If you leave `maxsplit` out, `split()` uses -1."},
      {
       t:"`split()` ignores it unless `sep` is also given",
-      why:"The signature says nothing like that. Each parameter with `=` has its own default and can be passed on its own."
+      why:"The signature doesn’t say that. Each parameter with `=` has its own default, and you can pass each one without the other."
      }
     ]
    },
@@ -3644,14 +3644,14 @@ ICA.addUnit({
     level:1,
     q:"In the REPL, Ines can’t remember the exact name of the string method that removes spaces from both ends. What’s a quick way to find it?",
     options:[
-     {t:"`print(\"text\")`", why:"That just shows the text. It doesn’t list any methods."},
+     {t:"`print(\"text\")`", why:"This line just shows the text. It doesn’t list any methods."},
      {
       t:"`dir(\"text\")`, which lists a string’s methods",
       ok:true,
-      why:"`dir()` lists a value’s methods, such as `upper`, `split` and `strip`. Then `help(…)` explains the one she picks."
+      why:"`dir()` lists the methods of a value, such as `upper`, `split` and `strip`. Then Ines can use `help(…)` to read about the one she picks."
      },
-     {t:"`import strip`, which loads the method by name", why:"`strip` is a string method, not a module, so there’s nothing to import."},
-     {t:"`type(\"text\")`, which shows what kind of value it is", why:"`type()` says what kind of value it is (`str`), not what it can do."}
+     {t:"`import strip`, which loads the method by name", why:"`strip` is a string method and not a module, so you can’t import it."},
+     {t:"`type(\"text\")`, which shows what kind of value it is", why:"`type()` tells Ines what kind of value it is (`str`), but not what it can do."}
     ]
    }
   ],
@@ -4202,10 +4202,10 @@ ICA.addUnit({
     level:1,
     q:"`scores.txt` already holds 20 lines. Amara’s program opens it with mode `\"w\"` and writes one line. How many lines does the file hold afterward?",
     options:[
-     {t:"1", ok:true, why:"Write mode empties the file the moment it opens it, so only the new line is left."},
-     {t:"21", why:"That would be adding to the end, which is mode `\"a\"` (Lesson 3)."},
-     {t:"20", why:"The file does change: `\"w\"` empties it, then the new line is written."},
-     {t:"0", why:"The file is emptied when it opens, but then the new line is written into it."}
+     {t:"1", ok:true, why:"Write mode empties the file as soon as it opens it, so only the new line is left."},
+     {t:"21", why:"You’d get 21 lines if the program added to the end. That’s mode `\"a\"` (Lesson 3)."},
+     {t:"20", why:"The file does change. `\"w\"` empties it, and then the new line is written."},
+     {t:"0", why:"The file is emptied when it’s opened, but then the program writes the new line into it."}
     ]
    },
    {
@@ -4217,11 +4217,11 @@ ICA.addUnit({
      {
       t:"`C:\\Users\\Ana\\data\\members.txt`",
       ok:true,
-      why:"A relative path starts from the working directory, which in the terminal is `C:\\Users\\Ana`. Building the path from the script’s own folder (Lesson 9) or running from `club` fixes it."
+      why:"A relative path starts from the working directory, and in the terminal that’s `C:\\Users\\Ana`. Ana can run the script from `club`, or build the path from the script’s own folder (Lesson 9)."
      },
-     {t:"`C:\\Users\\Ana\\club\\data\\members.txt`", why:"That is where the editor run looks. In the terminal the working directory is different."},
+     {t:"`C:\\Users\\Ana\\club\\data\\members.txt`", why:"Python looks there when Ana runs the script in her editor. In the terminal the working directory is different."},
      {t:"Always next to the script file, wherever it is run from", why:"Relative paths start from the working directory, not from the script’s folder."},
-     {t:"Everywhere on the drive, until it finds the file", why:"Python looks in exactly one place. It never searches the drive."}
+     {t:"Everywhere on the drive, until it finds the file", why:"Python looks in only one place and never searches the drive."}
     ]
    },
    {
@@ -4230,10 +4230,10 @@ ICA.addUnit({
     level:2,
     q:"`p = Path(\"photos\") / \"2026\" / \"cat.JPG\"`. What is `p.suffix.lower()`?",
     options:[
-     {t:"`.jpg`", ok:true, why:"`.suffix` is `.JPG`, with its dot, and `.lower()` makes it lower case."},
-     {t:"`jpg`", why:"`.suffix` includes the dot."},
-     {t:"`cat`", why:"That’s `.stem`."},
-     {t:"`photos/2026`", why:"That’s `.parent`."}
+     {t:"`.jpg`", ok:true, why:"`.suffix` gives `.JPG` with its dot, and `.lower()` turns it into lowercase."},
+     {t:"`jpg`", why:"The dot is part of `.suffix`, so it has to be in the answer."},
+     {t:"`cat`", why:"You’d get `cat` from `.stem`."},
+     {t:"`photos/2026`", why:"You’d get `photos/2026` from `.parent`."}
     ]
    },
    {
@@ -4245,11 +4245,11 @@ ICA.addUnit({
      {
       t:"`\\n` and `\\t` inside an ordinary string mean a new line and a tab",
       ok:true,
-      why:"Backslashes start escape sequences. Use forward slashes, a raw string `r\"…\"`, or `Path`."
+      why:"In an ordinary string, a backslash starts an escape sequence. Use forward slashes, a raw string `r\"…\"`, or `Path`."
      },
-     {t:"Windows paths can’t be printed", why:"They can, as long as the backslashes aren’t read as escapes."},
-     {t:"The file doesn’t exist", why:"`print` only shows the string; it doesn’t look for any file."},
-     {t:"Python only understands Mac paths", why:"Python works on Windows; the issue is how backslashes behave inside string quotes."}
+     {t:"Windows paths can’t be printed", why:"You can print Windows paths, as long as Python doesn’t read the backslashes as escapes."},
+     {t:"The file doesn’t exist", why:"`print` only shows the string. It doesn’t look for any file."},
+     {t:"Python only understands Mac paths", why:"Python works fine on Windows. The problem is what a backslash means inside a string."}
     ]
    },
    {
@@ -4261,14 +4261,14 @@ ICA.addUnit({
      {
       t:"The file was already garbled before he read it",
       ok:true,
-      why:"Earlier, someone opened the UTF-8 text with a different encoding and saved it again, so the garbled letters are in the file itself. `Ã¨` is what the two UTF-8 bytes for `è` look like when decoded as an older encoding such as cp1252. Kenji read with UTF-8, so that mix-up must have happened before. Reading and writing with the same encoding, UTF-8, avoids it."
+      why:"Someone probably opened the UTF-8 text with a different encoding and saved it again, so the garbled letters are in the file itself. `Ã¨` is what you see when the two UTF-8 bytes for `è` are read in an older encoding such as cp1252. Kenji read with UTF-8, so the mix-up must have happened before. If everyone writes and reads with UTF-8, it doesn’t happen."
      },
      {
       t:"Python can’t store accented letters like è in a string",
-      why:"Python strings hold every character. The problem is a mismatch between how the bytes were written and read."
+      why:"A Python string can hold any character. The problem is that the bytes were written with one encoding and read with another."
      },
-     {t:"He should have used mode `\"a\"`", why:"The mode decides what happens to existing content, not how characters are decoded."},
-     {t:"The file is too long", why:"Length has nothing to do with garbled characters."}
+     {t:"He should have used mode `\"a\"`", why:"The mode decides what happens to the content that’s already there. It doesn’t change how characters are decoded."},
+     {t:"The file is too long", why:"The length of a file doesn’t cause garbled characters."}
     ]
    },
    {
@@ -4280,11 +4280,11 @@ ICA.addUnit({
      {
       t:"The file gets closed, even if an error happens",
       ok:true,
-      why:"When the block ends, the file is closed, even if an error happens inside it. That’s the job of a with statement: reliable clean-up."
+      why:"When the block ends, `with` closes the file for you, even if there was an error inside the block."
      },
-     {t:"The file will never be overwritten, whatever the mode", why:"Overwriting depends on the mode; `\"w\"` still empties the file."},
-     {t:"The file is saved in UTF-8", why:"Only `encoding=\"utf-8\"` does that."},
-     {t:"The file exists before opening", why:"Opening a missing file for reading still raises FileNotFoundError inside a with."}
+     {t:"The file will never be overwritten, whatever the mode", why:"Whether a file is overwritten depends on the mode. `\"w\"` still empties it, even inside a `with`."},
+     {t:"The file is saved in UTF-8", why:"`with` doesn’t choose the encoding. For UTF-8 you have to write `encoding=\"utf-8\"`."},
+     {t:"The file exists before opening", why:"If you open a missing file for reading, you still get a FileNotFoundError, even inside a `with`."}
     ]
    },
    {
@@ -4296,11 +4296,11 @@ ICA.addUnit({
      {
       t:"The line still ends with its line break",
       ok:true,
-      why:"The line is `\"rice\\n\"`: lines read from a file keep their `\\n`. `repr(line)` shows it; `line.strip()` removes it."
+      why:"Lines that you read from a file keep their `\\n`, so the first line is really `\"rice\\n\"`. You can see it with `repr(line)` and remove it with `line.strip()`."
      },
-     {t:"Python reads the lines in reverse order", why:"Lines come in order from the top."},
-     {t:"Comparisons don’t work on text from files", why:"They work fine once the hidden newline is removed."},
-     {t:"The first line is always the header", why:"Text files have no special header line; that’s a CSV idea, and even then the line is still read."}
+     {t:"Python reads the lines in reverse order", why:"Python reads the lines in order from the top."},
+     {t:"Comparisons don’t work on text from files", why:"You can compare text from files. It works fine once the hidden newline is gone."},
+     {t:"The first line is always the header", why:"Text files don’t have a special header line. A CSV often does, but even then the line is still read."}
     ]
    },
    {
@@ -4312,11 +4312,11 @@ ICA.addUnit({
      {
       t:"`\"x\"`",
       ok:true,
-      why:"Create-only mode raises FileExistsError if the file is already there. That turns an accidental overwrite into a loud error instead of silent data loss."
+      why:"Mode `\"x\"` only creates new files. If the report already exists, Priya gets a FileExistsError, and she doesn’t lose any data without noticing."
      },
-     {t:"`\"w\"`", why:"`\"w\"` replaces existing files silently: exactly what she wants to avoid."},
-     {t:"`\"a\"`", why:"Append would add this month’s report onto the end of last month’s, mixing them."},
-     {t:"`\"r\"`", why:"Read mode can’t write at all."}
+     {t:"`\"w\"`", why:"`\"w\"` replaces an existing file without a warning, and Priya wants to avoid that."},
+     {t:"`\"a\"`", why:"With append, this month’s report would go at the end of an existing one, and the two would be mixed together."},
+     {t:"`\"r\"`", why:"You can’t write in read mode at all."}
     ]
    },
    {
@@ -4325,10 +4325,10 @@ ICA.addUnit({
     level:1,
     q:"What type is `row[\"qty\"]` when a CSV is read with `csv.DictReader`, if the cell contains 12?",
     options:[
-     {t:"A string, `\"12\"`", ok:true, why:"The csv module gives every cell as text. Convert with `int()` before doing arithmetic."},
-     {t:"An integer, `12`", why:"The module never guesses types; you convert yourself."},
-     {t:"A float, `12.0`", why:"No conversion happens automatically."},
-     {t:"A list, `[\"12\"]`", why:"A whole row is a dictionary; each value is a single string."}
+     {t:"A string, `\"12\"`", ok:true, why:"The csv module gives you every cell as text. Convert it with `int()` before you do any math."},
+     {t:"An integer, `12`", why:"The csv module never guesses types. You have to convert the value yourself."},
+     {t:"A float, `12.0`", why:"The csv module doesn’t convert anything automatically."},
+     {t:"A list, `[\"12\"]`", why:"The whole row is a dictionary, and each value in it is a single string."}
     ]
    },
    {
@@ -4340,11 +4340,11 @@ ICA.addUnit({
      {
       t:"Convert first: `total += float(row[\"amount\"])`",
       ok:true,
-      why:"`total` is a number and `row[\"amount\"]` is text; Python won’t add them. `float()` turns \"4.50\" into 4.5."
+      why:"`total` is a number and `row[\"amount\"]` is text, and Python won’t add them together. `float()` turns \"4.50\" into 4.5."
      },
-     {t:"Start with `total = \"0\"`", why:"Then `+=` would join text, giving something like \"04.501.25\", not a sum."},
-     {t:"Use `csv.reader` instead of `DictReader`", why:"Both give strings; the conversion is still needed."},
-     {t:"Open the file with `\"a\"` mode", why:"Mode doesn’t change cell types, and `\"a\"` is for writing."}
+     {t:"Start with `total = \"0\"`", why:"Then `+=` would join the pieces of text. Mei would get something like \"04.501.25\" and not a sum."},
+     {t:"Use `csv.reader` instead of `DictReader`", why:"Both of them give you strings, so Mei still has to convert them."},
+     {t:"Open the file with `\"a\"` mode", why:"The mode doesn’t change the type of the cells, and `\"a\"` is for writing."}
     ]
    },
    {
@@ -4356,11 +4356,11 @@ ICA.addUnit({
      {
       t:"So the csv module can handle line endings itself",
       ok:true,
-      why:"Otherwise quoted line breaks can be misread and Windows output gets blank rows. Python’s csv documentation recommends it for every file used with the module."
+      why:"Without it, line breaks inside quotes can be misread, and files written on Windows get blank rows. Python’s csv documentation recommends `newline=\"\"` for every file you use with the module."
      },
-     {t:"It adds a blank line between rows in the output file", why:"It prevents extra blank rows; it doesn’t add them."},
-     {t:"It removes the header row", why:"Headers are handled by `DictReader`, not by `newline`."},
-     {t:"It sets the encoding to UTF-8", why:"Encoding is a separate argument."}
+     {t:"It adds a blank line between rows in the output file", why:"`newline=\"\"` does the opposite. It prevents extra blank rows."},
+     {t:"It removes the header row", why:"`DictReader` takes care of the header. `newline` has nothing to do with it."},
+     {t:"It sets the encoding to UTF-8", why:"To set the encoding, you use a separate argument."}
     ]
    },
    {
@@ -4372,11 +4372,11 @@ ICA.addUnit({
      {
       t:"`counts[name] = counts.get(name, 0) + int(row[\"qty\"])` inside the loop",
       ok:true,
-      why:"`.get(name, 0)` starts each new item at 0, then adds this row’s quantity."
+      why:"`.get(name, 0)` gives 0 when an item is new. Then the quantity from this row is added."
      },
-     {t:"`counts[name] = int(row[\"qty\"])` inside the loop", why:"That replaces the value each time, so you get only the last row’s quantity per item."},
-     {t:"`counts = counts + row[\"qty\"]`", why:"You can’t add a string to a dictionary, and this doesn’t group by item."},
-     {t:"`counts[name] += row[\"qty\"]`", why:"It fails on the first row of each item (no key yet) and adds text instead of numbers."}
+     {t:"`counts[name] = int(row[\"qty\"])` inside the loop", why:"This line replaces the value each time, so you’d only get the quantity from the last row for each item."},
+     {t:"`counts = counts + row[\"qty\"]`", why:"You can’t add a string to a dictionary, and this line doesn’t count each item separately."},
+     {t:"`counts[name] += row[\"qty\"]`", why:"This line fails on the first row of each item, because the key doesn’t exist yet. It would also add text and not numbers."}
     ]
    },
    {
@@ -4388,11 +4388,11 @@ ICA.addUnit({
      {
       t:"Never re-saving the original from the spreadsheet",
       ok:true,
-      why:"Read and change the file with Python (or import it with the code column set to Text). Spreadsheet apps guess types when they open a CSV and drop leading zeros. Python’s csv module keeps `\"00731\"` exactly."
+      why:"Spreadsheet apps guess types when they open a CSV and drop leading zeros. Python’s csv module keeps `\"00731\"` as it is. So Tomás should read and change the file with Python (or import it with the code column set to Text)."
      },
-     {t:"Saving it as CSV twice", why:"Each save keeps whatever the app already changed; the zeros don’t come back."},
+     {t:"Saving it as CSV twice", why:"Each time you save, the file keeps the changes that the app already made. The zeros don’t come back."},
      {t:"Renaming the file to .txt after saving it in Excel", why:"The zeros were already lost when the app treated the codes as numbers."},
-     {t:"Using `int()` on the codes in Python", why:"`int(\"00731\")` is 731, which drops the zeros too. Codes should stay as text."}
+     {t:"Using `int()` on the codes in Python", why:"`int(\"00731\")` is 731, so it drops the zeros too. Codes should stay as text."}
     ]
    },
    {
@@ -4401,10 +4401,10 @@ ICA.addUnit({
     level:2,
     q:"A CSV from Excel gives `KeyError: 'name'`, and printing a row shows `'\\ufeffname'`. What should the script change?",
     options:[
-     {t:"Open with `encoding=\"utf-8-sig\"`", ok:true, why:"That encoding strips the byte order mark at the start of the file, so the first key becomes `'name'`."},
-     {t:"Use `row[\"Name\"]`", why:"The key has an invisible character in front, not a capital letter."},
-     {t:"Add `delimiter=\";\"`", why:"The separator is fine; only the first header is affected."},
-     {t:"Use `split(\",\")` instead of the csv module", why:"That loses proper quoting and still leaves the marker attached."}
+     {t:"Open with `encoding=\"utf-8-sig\"`", ok:true, why:"This encoding removes the byte order mark at the start of the file, so the first key becomes `'name'`."},
+     {t:"Use `row[\"Name\"]`", why:"The key has an invisible character in front of it. A capital letter doesn’t change that."},
+     {t:"Add `delimiter=\";\"`", why:"The separator is fine, because only the first header is wrong."},
+     {t:"Use `split(\",\")` instead of the csv module", why:"`split(\",\")` can’t handle values in quotes, and the marker would still be attached to the first name."}
     ]
    },
    {
@@ -4416,11 +4416,11 @@ ICA.addUnit({
      {
       t:"An event with a title, seats and a list of teams",
       ok:true,
-      why:"A title, a seat count and a list inside one record is nested data, which JSON represents directly."
+      why:"One event has a title, a seat count and a list inside it. JSON can store nested data like this directly."
      },
-     {t:"A list of 500 sales that all have the same four columns", why:"A flat table like that is exactly what CSV is for."},
-     {t:"A bank statement to open in a spreadsheet", why:"Spreadsheets open CSV directly."},
-     {t:"A register of students with one row each", why:"Fixed columns per record: a table, so CSV."}
+     {t:"A list of 500 sales that all have the same four columns", why:"All the sales have the same four columns, so they make a flat table. A CSV is a good choice for that."},
+     {t:"A bank statement to open in a spreadsheet", why:"A spreadsheet can open a CSV directly, so a CSV fits better here."},
+     {t:"A register of students with one row each", why:"Every student has the same columns, so the register is a table and fits in a CSV."}
     ]
    },
    {
@@ -4429,10 +4429,10 @@ ICA.addUnit({
     level:3,
     q:"Amara’s script reads `orders.csv`, filters it, and writes the result with `open(\"orders.csv\", \"w\", newline=\"\", encoding=\"utf-8\")`. Why is that risky?",
     options:[
-     {t:"It overwrites the input file", ok:true, why:"If the filter has a bug, the original data is lost. Write to a new file name, check it, and keep the original."},
-     {t:"CSV files can’t be written by Python", why:"`csv.writer` writes them fine."},
-     {t:"`newline=\"\"` will delete the header", why:"It only controls line endings."},
-     {t:"The file will be saved as JSON", why:"The format depends on what you write, here CSV."}
+     {t:"It overwrites the input file", ok:true, why:"If the filter has a bug, Amara loses the original data. She should write to a new file, check it, and keep the original."},
+     {t:"CSV files can’t be written by Python", why:"Python can write CSV files. `csv.writer` does it well."},
+     {t:"`newline=\"\"` will delete the header", why:"`newline=\"\"` only controls the line endings."},
+     {t:"The file will be saved as JSON", why:"The format depends on what you write into the file, and Amara writes a CSV."}
     ]
    },
    {
@@ -4441,13 +4441,13 @@ ICA.addUnit({
     level:1,
     q:"What is a dry run?",
     options:[
-     {t:"Running a script so it only prints what it would do", ok:true, why:"Nothing is changed. You read the plan and fix the rule before letting the script act."},
+     {t:"Running a script so it only prints what it would do", ok:true, why:"In a dry run, nothing changes. You read the plan and correct the rule before you let the script make any changes."},
      {
       t:"Running a script on an empty folder to test it first",
-      why:"That might test it, but a dry run means printing the planned actions on the real files without acting."
+      why:"That can be a useful test too. But in a dry run, the script looks at the real files and prints what it would do to them."
      },
-     {t:"Running a script once and deleting it", why:"That’s unrelated to checking the plan."},
-     {t:"A script that only works without internet", why:"Network access has nothing to do with it."}
+     {t:"Running a script once and deleting it", why:"If you delete the script after one run, you haven’t checked its plan."},
+     {t:"A script that only works without internet", why:"A dry run has nothing to do with the internet."}
     ]
    },
    {
@@ -4459,10 +4459,10 @@ ICA.addUnit({
      {
       t:"Python stops with `FileExistsError`",
       ok:true,
-      why:"On Windows, `rename()` refuses to replace an existing file. The first scan is safe, but the script stops halfway. An `exists()` check or a dry run would have shown the clash first."
+      why:"On Windows, `rename()` refuses to replace an existing file. The first scan is safe, but the script stops halfway through. With an `exists()` check or a dry run, Fatima would have seen the clash first."
      },
-     {t:"The second rename silently replaces the first scan", why:"That is what happens on macOS and Linux, not Windows."},
-     {t:"Windows renames the second file to `2026-05-02 (1).pdf`", why:"File Explorer may do that when you copy files, but Python’s `rename()` never invents names."},
+     {t:"The second rename silently replaces the first scan", why:"`rename()` replaces the file like this on macOS and Linux, but not on Windows."},
+     {t:"Windows renames the second file to `2026-05-02 (1).pdf`", why:"File Explorer may do that when you copy files, but Python’s `rename()` never makes up a name."},
      {t:"Both files end up with the same name", why:"A folder can’t contain two files with the same name."}
     ]
    },
@@ -4472,10 +4472,10 @@ ICA.addUnit({
     level:1,
     q:"What does “idempotent” mean for a script?",
     options:[
-     {t:"Running it twice gives the same result as once", ok:true, why:"A second run does no harm, which protects you from accidental reruns."},
-     {t:"It runs twice as fast the second time you run it", why:"Speed isn’t the point; the result is."},
-     {t:"It can only be run once", why:"The opposite: it can be run many times safely."},
-     {t:"It has no bugs", why:"Idempotence is one specific property, not freedom from all bugs."}
+     {t:"Running it twice gives the same result as once", ok:true, why:"A second run does no harm, so it isn’t a problem if you start the script again by accident."},
+     {t:"It runs twice as fast the second time you run it", why:"“Idempotent” is about the result, not about the speed."},
+     {t:"It can only be run once", why:"You can run an idempotent script as many times as you like, and it’s still safe."},
+     {t:"It has no bugs", why:"An idempotent script can still have bugs. The word describes only one property."}
     ]
    },
    {
@@ -4487,10 +4487,10 @@ ICA.addUnit({
      {
       t:"`True`, so the script stays in dry-run mode",
       ok:true,
-      why:"`sys.argv` is just `[\"tidy.py\"]`, which doesn’t contain \"--go\". Forgetting the option is therefore safe."
+      why:"`sys.argv` is just `[\"tidy.py\"]`, and \"--go\" isn’t in it. So if you forget the option, nothing bad happens."
      },
-     {t:"`False`, so the script moves files", why:"That would need `--go` on the command line."},
-     {t:"An error, because no option was given", why:"An empty option list is fine; the check simply finds no `--go`."},
+     {t:"`False`, so the script moves files", why:"For `False`, you’d have to type `--go` on the command line."},
+     {t:"An error, because no option was given", why:"You don’t have to give an option. The check just doesn’t find `--go` in the list."},
      {t:"`None`", why:"`not in` always gives `True` or `False`."}
     ]
    },
@@ -4503,11 +4503,11 @@ ICA.addUnit({
      {
       t:"Skip files whose names already start with “2026-”",
       ok:true,
-      why:"Selecting only files that still need the change makes the script idempotent: the second run finds nothing to do."
+      why:"If the script picks only files that still need the change, it’s idempotent. The second run finds nothing to do."
      },
-     {t:"Run it with `--go`", why:"That only switches off the dry run; it doesn’t stop the double prefix."},
-     {t:"Use `rename` instead of `replace`", why:"Both rename; neither stops `2026-2026-` names."},
-     {t:"Sort the files first", why:"Order doesn’t matter here; every file still gets a second prefix."}
+     {t:"Run it with `--go`", why:"`--go` only switches off the dry run. The files would still get the prefix twice."},
+     {t:"Use `rename` instead of `replace`", why:"Both of them rename files, and neither one prevents names like `2026-2026-`."},
+     {t:"Sort the files first", why:"The order doesn’t matter here, because every file still gets a second prefix."}
     ]
    },
    {
@@ -4519,11 +4519,11 @@ ICA.addUnit({
      {
       t:"Folder listings have no guaranteed order",
       ok:true,
-      why:"Sorting makes the numbering follow the names every time. Without it, `IMG_0413` might become `beach-001` on one computer and `beach-002` on another."
+      why:"With sorting, the numbers follow the names in the same way every time. Without it, `IMG_0413` might become `beach-001` on one computer and `beach-002` on another."
      },
-     {t:"`glob` only works when it’s inside `sorted`", why:"`glob` works alone; sorting is about predictable order."},
-     {t:"Sorting removes non-photo files", why:"Sorting changes order only; the `IMG_*` pattern does the selecting."},
-     {t:"It makes the script run faster", why:"Sorting adds a little work; it’s there for correctness."}
+     {t:"`glob` only works when it’s inside `sorted`", why:"`glob` works without `sorted` too, but then you can’t predict the order."},
+     {t:"Sorting removes non-photo files", why:"Sorting only changes the order. The pattern `IMG_*` picks the files."},
+     {t:"It makes the script run faster", why:"Sorting even adds a little extra work. It’s there to get the numbering right."}
     ]
    },
    {
@@ -4535,11 +4535,11 @@ ICA.addUnit({
      {
       t:"`python tidy.py` or `py tidy.py`",
       ok:true,
-      why:"Depending on how Python was installed, `python` or the `py` launcher starts it. On macOS and Linux it’s `python3 tidy.py`."
+      why:"It depends on how Python was installed: you start the script with `python` or with the `py` launcher. On macOS and Linux it’s `python3 tidy.py`."
      },
-     {t:"`run tidy.py`", why:"There’s no `run` command for Python scripts."},
-     {t:"`tidy.py --python`", why:"Options go after the script name, and they’re read by your script, not by Windows."},
-     {t:"Typing `tidy.py` at the `>>>` prompt", why:"`>>>` is Python’s interactive prompt; commands to run scripts go in the terminal."}
+     {t:"`run tidy.py`", why:"Windows has no `run` command for Python scripts."},
+     {t:"`tidy.py --python`", why:"Options do go after the script’s name, but your script reads them, not Windows."},
+     {t:"Typing `tidy.py` at the `>>>` prompt", why:"`>>>` is Python’s interactive prompt. You run scripts from the terminal."}
     ]
    },
    {
@@ -4551,11 +4551,11 @@ ICA.addUnit({
      {
       t:"Move the duplicates to a to-delete folder first",
       ok:true,
-      why:"Then check the folder and delete them yourself. `unlink` skips the Recycle Bin or Trash, so mistakes can’t be undone. Moving first keeps everything recoverable."
+      why:"Hana can then look through that folder and delete the photos herself. `unlink` skips the Recycle Bin or Trash, so you can’t undo a mistake. If she moves the files first, she can still get everything back."
      },
-     {t:"Run `unlink` twice to be sure", why:"Deleting twice doesn’t make it safer; the files are already gone after the first time."},
-     {t:"Use `\"w\"` mode on each duplicate", why:"That would empty the files rather than remove them, and is no safer."},
-     {t:"Run it with administrator rights so nothing is missed", why:"Extra rights only increase the damage a bug can do."}
+     {t:"Run `unlink` twice to be sure", why:"A second `unlink` doesn’t make anything safer, because the files are already gone after the first one."},
+     {t:"Use `\"w\"` mode on each duplicate", why:"`\"w\"` would empty the files without removing them, and it isn’t any safer."},
+     {t:"Run it with administrator rights so nothing is missed", why:"With extra rights, a bug can only do more damage."}
     ]
    },
    {
@@ -4567,11 +4567,11 @@ ICA.addUnit({
      {
       t:"From the bottom up",
       ok:true,
-      why:"The error line, then the frame that failed, then the calls that led there. “Most recent call last” means the newest step is at the bottom."
+      why:"Start with the error line, then look at the frame that failed, and then at the calls that led there. “Most recent call last” means that the newest step is at the bottom."
      },
-     {t:"Top to bottom, stopping at the first file name", why:"The top frame is the oldest call, often far from where it failed."},
-     {t:"Only the middle frame", why:"Every part has a job; the bottom line is the most important."},
-     {t:"Skip it and read the code instead", why:"The traceback tells you exactly where to look; skipping it wastes time."}
+     {t:"Top to bottom, stopping at the first file name", why:"The top frame is the oldest call, and it’s often far from the place where the program failed."},
+     {t:"Only the middle frame", why:"Every part of a traceback is useful, and the bottom line is the most important one."},
+     {t:"Skip it and read the code instead", why:"The traceback tells you where to look, so you’d waste time without it."}
     ]
    },
    {
@@ -4583,11 +4583,11 @@ ICA.addUnit({
      {
       t:"Where the empty case should be handled",
       ok:true,
-      why:"Check for no scores before calling `average`, or have `average` handle empty input clearly. The crash site is innocent: dividing by the length is fine for real data."
+      why:"Check whether there are any scores before you call `average`, or let `average` handle empty input clearly. The line that crashed isn’t to blame, because dividing by the length is fine for real data."
      },
-     {t:"Delete the division", why:"Then `average` stops computing an average at all."},
-     {t:"Wrap the whole script so errors are ignored", why:"Hiding errors leaves wrong or missing results nobody notices."},
-     {t:"Reinstall Python", why:"Python is working correctly; the input was empty."}
+     {t:"Delete the division", why:"Without the division, `average` wouldn’t calculate an average anymore."},
+     {t:"Wrap the whole script so errors are ignored", why:"If you hide the errors, some results will be wrong or missing, and nobody will notice."},
+     {t:"Reinstall Python", why:"Python is working correctly. The input was empty."}
     ]
    },
    {
@@ -4596,10 +4596,10 @@ ICA.addUnit({
     level:2,
     q:"What does `print(f\"{total=}\")` print when `total` is 7.25?",
     options:[
-     {t:"`total=7.25`", ok:true, why:"The `=` inside the braces prints the expression’s text and its value, handy for print debugging."},
-     {t:"`7.25`", why:"That’s `{total}` without the `=`."},
-     {t:"`{total=}`", why:"With the `f` prefix the braces are filled in."},
-     {t:"`True`", why:"It isn’t a comparison; `=` here is a debugging shortcut."}
+     {t:"`total=7.25`", ok:true, why:"With the `=` inside the braces, Python prints the expression and its value. It’s handy when you debug with `print`."},
+     {t:"`7.25`", why:"To get only the value, you’d write `{total}` without the `=`."},
+     {t:"`{total=}`", why:"The string has an `f` in front, so Python fills in the braces."},
+     {t:"`True`", why:"This `=` doesn’t compare anything. It’s a shortcut for debugging."}
     ]
    },
    {
@@ -4608,10 +4608,10 @@ ICA.addUnit({
     level:2,
     q:"`guests = [\"Amara\", \"Kenji\", \"Lucía\"]`. Which loop prints all three names?",
     options:[
-     {t:"`for i in range(len(guests)): print(guests[i])`", ok:true, why:"`range(3)` gives 0, 1 and 2: every valid position. (`for name in guests:` is simpler still.)"},
-     {t:"`for i in range(1, len(guests)): print(guests[i])`", why:"Starting at 1 skips Amara at position 0."},
-     {t:"`for i in range(len(guests) + 1): print(guests[i])`", why:"The last round asks for `guests[3]`: IndexError."},
-     {t:"`for i in range(1, len(guests) + 1): print(guests[i])`", why:"Skips Amara and then goes one past the end."}
+     {t:"`for i in range(len(guests)): print(guests[i])`", ok:true, why:"`range(3)` gives 0, 1 and 2, and those are all the positions in the list. (`for name in guests:` is even simpler.)"},
+     {t:"`for i in range(1, len(guests)): print(guests[i])`", why:"This loop starts at 1, so it skips Amara at position 0."},
+     {t:"`for i in range(len(guests) + 1): print(guests[i])`", why:"In the last round, this loop asks for `guests[3]`, which doesn’t exist. You get an IndexError."},
+     {t:"`for i in range(1, len(guests) + 1): print(guests[i])`", why:"This loop skips Amara, and then it goes one past the end of the list."}
     ]
    },
    {
@@ -4623,11 +4623,11 @@ ICA.addUnit({
      {
       t:"The bug is in steps 4 to 6",
       ok:true,
-      why:"Correct data after step 3 clears steps 1 to 3. Check halfway through steps 4 to 6 next: each check halves the suspects."
+      why:"The data is correct after step 3, so steps 1 to 3 are fine. Next, Sione should check halfway through steps 4 to 6, because each check cuts the suspects in half."
      },
-     {t:"The bug is in steps 1 to 3", why:"Those produced correct data, so they’re cleared."},
-     {t:"There is no bug", why:"The final total is wrong, so something after step 3 is wrong."},
-     {t:"He must check every line from the top", why:"Halving is quicker: check after step 5 or so next."}
+     {t:"The bug is in steps 1 to 3", why:"These steps gave correct data, so the bug isn’t there."},
+     {t:"There is no bug", why:"The final total is wrong, so something goes wrong after step 3."},
+     {t:"He must check every line from the top", why:"Sione can find the bug faster by halving the suspects. Next, he could check after step 5 or so."}
     ]
    },
    {
@@ -4636,10 +4636,10 @@ ICA.addUnit({
     level:1,
     q:"What happens when an `assert` condition is false?",
     options:[
-     {t:"It stops with an AssertionError", ok:true, why:"It shows the message you gave. An assert states an assumption and stops loudly when it’s broken."},
-     {t:"Python fixes the value", why:"`assert` only checks; it never changes anything."},
-     {t:"Nothing; asserts only print warnings", why:"A failed assert raises an error that stops the program (unless caught)."},
-     {t:"The line is skipped and the program continues", why:"That happens only when Python runs with `-O`, which switches asserts off entirely."}
+     {t:"It stops with an AssertionError", ok:true, why:"The program stops and shows the message that you gave. You use `assert` for something that you assume is always true."},
+     {t:"Python fixes the value", why:"`assert` only checks a condition and never changes anything."},
+     {t:"Nothing; asserts only print warnings", why:"A failed `assert` raises an error, and the error stops the program (unless it’s caught)."},
+     {t:"The line is skipped and the program continues", why:"Python only skips asserts when you run it with `-O`, which switches them off completely."}
     ]
    },
    {
@@ -4648,10 +4648,10 @@ ICA.addUnit({
     level:3,
     q:"Oluwaseun puts `breakpoint()` inside a loop and runs the script in a terminal. A `(Pdb)` prompt appears. He wants to see the value of `total`, then run one more line. What does he type?",
     options:[
-     {t:"`p total`, then `n`", ok:true, why:"`p` prints an expression; `n` runs the next line and pauses again."},
+     {t:"`p total`, then `n`", ok:true, why:"`p` prints the value of an expression. `n` runs the next line and then pauses again."},
      {t:"`print total`, then `next line`", why:"Pdb uses short commands: `p` and `n`."},
-     {t:"`q`, then `c`", why:"`q` quits the program, so there’d be nothing to continue."},
-     {t:"`help(total)`", why:"That shows documentation about the value’s type, not its value."}
+     {t:"`q`, then `c`", why:"`q` quits the program, so after that there’s nothing left to continue."},
+     {t:"`help(total)`", why:"`help(total)` shows documentation about the type of the value, not the value itself."}
     ]
    },
    {
@@ -4663,11 +4663,11 @@ ICA.addUnit({
      {
       t:"A file with only the header row, so there are no numbers",
       ok:true,
-      why:"Empty input leads to division by zero. Edges such as empty, one item and blank lines are where bugs hide."
+      why:"Without any numbers, the function would divide by zero. Bugs often hide in edge cases such as an empty file, a single item or blank lines."
      },
-     {t:"A file with ten ordinary numbers", why:"That’s a normal case; test it too, but it isn’t an edge."},
-     {t:"Running it on a faster computer", why:"Speed doesn’t change the logic."},
-     {t:"Renaming the script", why:"The script’s name doesn’t affect how it handles data."}
+     {t:"A file with ten ordinary numbers", why:"Ten ordinary numbers are a normal case. Test it too, but it isn’t an edge case."},
+     {t:"Running it on a faster computer", why:"A faster computer doesn’t change the logic of the function."},
+     {t:"Renaming the script", why:"The name of the script doesn’t affect how it handles data."}
     ]
    },
    {
@@ -4679,11 +4679,11 @@ ICA.addUnit({
      {
       t:"The smallest runnable code that shows the bug",
       ok:true,
-      why:"It must be complete, so anyone can run it. It lets helpers see the bug quickly, and building it often reveals the cause."
+      why:"The example has to be complete, so that anyone can run it. Then helpers can see the bug quickly, and you often find the cause yourself while you’re making it."
      },
-     {t:"Your whole project, zipped", why:"Too big: helpers would have to search for the problem."},
-     {t:"A screenshot of the error", why:"Nobody can run a picture, and it may leave out the code."},
-     {t:"A one-line description of the bug and when it happens", why:"Without runnable code, helpers can only guess."}
+     {t:"Your whole project, zipped", why:"A whole project is too big. Helpers would have to search for the problem themselves."},
+     {t:"A screenshot of the error", why:"Nobody can run a picture, and the code may not even be in it."},
+     {t:"A one-line description of the bug and when it happens", why:"Helpers need code that they can run. Without it, they can only guess."}
     ]
    },
    {
@@ -4695,11 +4695,11 @@ ICA.addUnit({
      {
       t:"`python IndexError list index out of range for loop`",
       ok:true,
-      why:"It keeps the parts other people share (the language, the error type and message, the situation) and leaves out Mei’s own names and paths."
+      why:"This search has the parts that other people share: the language, the error type, the message and the situation. It leaves out Mei’s own names and paths."
      },
-     {t:"`C:\\Users\\Mei\\shop\\report.py line 14`", why:"Nobody else has her path or her line 14, so this matches nothing useful."},
-     {t:"`orders IndexError`", why:"`orders` is her own variable name. Others with the same error called their lists something else."},
-     {t:"`python error`", why:"Far too broad: it matches millions of pages about other errors."}
+     {t:"`C:\\Users\\Mei\\shop\\report.py line 14`", why:"Nobody else has Mei’s path or her line 14, so she won’t find anything useful."},
+     {t:"`orders IndexError`", why:"`orders` is Mei’s own variable name. Other people with the same error gave their lists different names."},
+     {t:"`python error`", why:"This search is far too broad. It matches millions of pages about other errors."}
     ]
    },
    {
@@ -4711,14 +4711,14 @@ ICA.addUnit({
      {
       t:"The answer is for Python 2",
       ok:true,
-      why:"In Python 3 the function is `input()`. `raw_input` and `print` without parentheses are signs of Python 2 code. Check the date and version of answers."
+      why:"In Python 3 the function is called `input()`. When you see `raw_input` or `print` without parentheses, the code is for Python 2. Check the date and version of the answers you find."
      },
      {
       t:"She needs to install a raw_input package",
-      why:"There’s no need: Python 3’s built-in `input()` does the job. Installing unknown packages to match an old answer is risky."
+      why:"Lucía can use `input()`, which is built into Python 3. It’s risky to install an unknown package just to make an old answer work."
      },
-     {t:"Her Python installation is broken", why:"It’s working correctly; that name doesn’t exist in Python 3."},
-     {t:"She must import raw_input from csv", why:"The csv module has nothing to do with reading typed input."}
+     {t:"Her Python installation is broken", why:"Lucía’s Python is working correctly. The name `raw_input` doesn’t exist in Python 3."},
+     {t:"She must import raw_input from csv", why:"The csv module has nothing to do with what a user types."}
     ]
    },
    {
@@ -4730,11 +4730,11 @@ ICA.addUnit({
      {
       t:"The Python docs at docs.python.org",
       ok:true,
-      why:"It’s the official Python Standard Library documentation. Set the version menu to your Python and search for the csv module."
+      why:"You’ll find it in the official documentation of the Python Standard Library. Set the version menu to your Python and search for the csv module."
      },
-     {t:"The first search result, whatever it is", why:"Search results vary in quality and age; the official docs are the reference."},
-     {t:"An AI assistant’s answer", why:"Useful for explanations, but it can be wrong; check against the docs."},
-     {t:"The file’s properties in your file manager", why:"That shows file details, not documentation."}
+     {t:"The first search result, whatever it is", why:"Some search results are old or not very good. The official docs are the place to check."},
+     {t:"An AI assistant’s answer", why:"An AI assistant can help with explanations, but it can be wrong. Check its answer against the docs."},
+     {t:"The file’s properties in your file manager", why:"There you’ll find details about the file, but no documentation."}
     ]
    },
    {
@@ -4746,14 +4746,14 @@ ICA.addUnit({
      {
       t:"Share a minimal example with a fake password and data",
       ok:true,
-      why:"Replace the password with a placeholder and the customer data with a few made-up rows. Secrets and other people’s personal data shouldn’t go into AI tools or forums. A minimal example with fake data gets the same help."
+      why:"Kenji should replace the password with a placeholder and the customers with a few made-up rows. Secrets and other people’s personal data shouldn’t go into AI tools or forums, and he’ll get the same help with fake data."
      },
      {
       t:"Paste everything, because the assistant needs full context",
-      why:"It doesn’t need the real secrets or people’s data to explain a bug, and what you paste may be stored."
+      why:"The assistant can explain a bug without the real secrets or people’s data. What Kenji pastes may also be stored."
      },
-     {t:"Paste the password but not the CSV", why:"The password is the most dangerous part to share."},
-     {t:"Post the whole script publicly instead", why:"Public posting is even riskier for secrets and personal data."}
+     {t:"Paste the password but not the CSV", why:"Of everything in this script, the password is the most dangerous part to share."},
+     {t:"Post the whole script publicly instead", why:"If Kenji posts it publicly, the risk for his password and the customers’ data is even bigger."}
     ]
    },
    {
@@ -4765,11 +4765,11 @@ ICA.addUnit({
      {
       t:"Check AI suggestions against the documentation",
       ok:true,
-      why:"Assistants can invent parameters: `open()` has no `autoencoding` parameter. The docs list the real ones, such as `encoding`. Test suggestions too."
+      why:"Assistants sometimes invent parameters, and `open()` has no `autoencoding`. The docs list the real ones, such as `encoding`. Test the suggestions too."
      },
-     {t:"His Python is too old for this feature", why:"No Python version has this parameter; it was made up."},
-     {t:"He should install a package that adds autoencoding", why:"That chases an invented feature, possibly into an unsafe package."},
-     {t:"`open()` can’t read CSV files", why:"It opens any file; the csv module then parses it."}
+     {t:"His Python is too old for this feature", why:"No version of Python has this parameter. The AI made it up."},
+     {t:"He should install a package that adds autoencoding", why:"This feature doesn’t exist, and while looking for it he might install an unsafe package."},
+     {t:"`open()` can’t read CSV files", why:"`open()` can open any file, and then the csv module reads the rows."}
     ]
    },
    {
@@ -4781,11 +4781,11 @@ ICA.addUnit({
      {
       t:"The full error, and what you expected",
       ok:true,
-      why:"Say what you expected to happen and what actually happened: that shows helpers the gap, and the full traceback shows where."
+      why:"If you say what you expected and what happened, helpers see the difference. The full traceback shows them where it went wrong."
      },
-     {t:"How long you’ve been stuck on it, in hours", why:"Understandable to mention, but it doesn’t help anyone find the bug."},
-     {t:"A photo of your screen showing the problem", why:"Text can be copied and run; photos can’t."},
-     {t:"Your full name and address", why:"Personal details are unnecessary and unsafe to share."}
+     {t:"How long you’ve been stuck on it, in hours", why:"It’s fine to mention this, but it doesn’t help anyone find the bug."},
+     {t:"A photo of your screen showing the problem", why:"Helpers can copy and run text, but they can’t do that with a photo."},
+     {t:"Your full name and address", why:"Nobody needs your personal details to find a bug, and it isn’t safe to share them."}
     ]
    },
    {
@@ -4797,11 +4797,11 @@ ICA.addUnit({
      {
       t:"Undo recent changes back to the last version that worked, then make one change at a time",
       ok:true,
-      why:"Retreating gets you back to solid ground; a Git commit or a saved copy makes this easy."
+      why:"When Priya goes back to a version that worked, she knows where she stands. A Git commit or a saved copy makes this easy."
      },
-     {t:"Keep changing things until it works", why:"Random changes add new bugs, which is what happened."},
-     {t:"Delete the whole project and start again from nothing", why:"There’s no need to lose the working version; retreat to it."},
-     {t:"Ask an AI to rewrite it without reading the answer", why:"That hands over the thinking and may add new problems she can’t judge."}
+     {t:"Keep changing things until it works", why:"Random changes add new bugs, and that has already happened to Priya."},
+     {t:"Delete the whole project and start again from nothing", why:"Priya doesn’t have to lose everything. She can go back to the version that worked."},
+     {t:"Ask an AI to rewrite it without reading the answer", why:"Then the AI does the thinking, and it may add new problems that Priya can’t judge."}
     ]
    },
    {
@@ -4810,10 +4810,10 @@ ICA.addUnit({
     level:1,
     q:"What does `f.read()` give back?",
     options:[
-     {t:"The whole file as one string, line breaks included", ok:true, why:"`read()` returns everything at once, so `\\n` characters are inside the string."},
-     {t:"A list with one item per line", why:"That would need something else, such as a loop over the file (Lesson 3). `read()` gives a single string."},
-     {t:"Only the first line", why:"`read()` with no number reads to the end of the file."},
-     {t:"The number of characters in the file", why:"It returns the text itself. `len()` of that text would be the number of characters."}
+     {t:"The whole file as one string, line breaks included", ok:true, why:"`read()` gives you the whole file at once, so the `\\n` characters are inside the string too."},
+     {t:"A list with one item per line", why:"For a list, you’d need something else, such as a loop over the file (Lesson 3). `read()` gives you a single string."},
+     {t:"Only the first line", why:"`read()` without a number reads to the end of the file."},
+     {t:"The number of characters in the file", why:"`read()` gives you the text itself. To get the number of characters, you’d use `len()` on that text."}
     ]
    },
    {
@@ -4825,11 +4825,11 @@ ICA.addUnit({
      {
       t:"Add `encoding=\"utf-8\"` when writing and when reading",
       ok:true,
-      why:"Then both computers use the same rule for turning letters into bytes, whatever their own default is."
+      why:"Then both computers turn letters into bytes in the same way, whatever their own default is."
      },
-     {t:"Remove the accents from every word", why:"That changes the data. The encoding is what needs fixing."},
-     {t:"Use mode `\"r\"` instead of `\"w\"`", why:"`\"r\"` only reads. The garbling comes from different default encodings."},
-     {t:"Save the file with the extension `.utf8` instead of `.txt`", why:"The name doesn’t change how the bytes were written. `encoding=` does."}
+     {t:"Remove the accents from every word", why:"Without the accents, the data has changed. Amara needs to fix the encoding."},
+     {t:"Use mode `\"r\"` instead of `\"w\"`", why:"With `\"r\"` you can only read. The letters are garbled because the two computers have different default encodings."},
+     {t:"Save the file with the extension `.utf8` instead of `.txt`", why:"A new file name doesn’t change how the bytes were written. You need `encoding=` for that."}
     ]
    },
    {
@@ -4841,13 +4841,13 @@ ICA.addUnit({
      {
       t:"`FileNotFoundError`, because the Lab’s folder starts empty",
       ok:true,
-      why:"The Lab empties its pretend folder before every run, so the program must write `scores.txt` itself before reading it."
+      why:"The Lab empties its pretend folder before every run, so Sione’s program has to write `scores.txt` itself before it can read it."
      },
-     {t:"It reads the copy of `scores.txt` on his phone", why:"The Lab can’t see the files on the phone. It only has its own folder inside the browser."},
-     {t:"It prints 0, because an empty file has no scores", why:"There is no file at all, empty or not, so `open()` stops with an error."},
+     {t:"It reads the copy of `scores.txt` on his phone", why:"The Lab can’t see the files on Sione’s phone. It only has its own folder inside the browser."},
+     {t:"It prints 0, because an empty file has no scores", why:"The file doesn’t exist at all, not even as an empty file, so `open()` stops with an error."},
      {
       t:"Python creates `scores.txt` automatically and asks for the scores",
-      why:"Reading never creates a file and never asks questions. Only modes such as `\"w\"` create files."
+      why:"Reading a file never creates one, and Python doesn’t ask for the scores. Files are only created by modes such as `\"w\"`."
      }
     ]
    },
@@ -4860,11 +4860,11 @@ ICA.addUnit({
      {
       t:"So the message appears once the file is closed and really saved",
       ok:true,
-      why:"The file is closed when the indented block ends. A line at the left edge runs after that."
+      why:"The file is closed when the indented block ends. A line at the left edge runs after that, so the message is true."
      },
-     {t:"Because `print()` can’t be used inside a with block", why:"You can print inside the block. The point is to report success after the file has been closed."},
-     {t:"Because the left edge saves the file", why:"Indentation only says which lines belong to the block. The end of the block closes the file."},
-     {t:"So that `print()` writes `Saved` into the file", why:"`print()` shows text on the screen. `f.write()` is what puts text in the file."}
+     {t:"Because `print()` can’t be used inside a with block", why:"You can use `print()` inside the block. But the program should only say “Saved” after the file has been closed."},
+     {t:"Because the left edge saves the file", why:"The indentation only shows which lines belong to the block. The file is closed when the block ends."},
+     {t:"So that `print()` writes `Saved` into the file", why:"`print()` shows text on the screen. To put text in the file, you use `f.write()`."}
     ]
    },
    {
@@ -4876,11 +4876,11 @@ ICA.addUnit({
      {
       t:"`/home/pyodide/lab/data/fees.csv`",
       ok:true,
-      why:"`.resolve()` puts the working directory in front of a relative path. In the Lab the working directory is `/home/pyodide/lab`."
+      why:"`.resolve()` puts the working directory in front of a relative path. In the Lab, the working directory is `/home/pyodide/lab`."
      },
-     {t:"`data/fees.csv`", why:"That is the path as written. `.resolve()` turns it into an absolute path."},
-     {t:"`FileNotFoundError`, because `fees.csv` doesn’t exist", why:"`.resolve()` only works out the address. The file doesn’t need to exist."},
-     {t:"`fees.csv`", why:"That is `.name`, the last part only."}
+     {t:"`data/fees.csv`", why:"This is the path as it’s written in the code. `.resolve()` turns it into an absolute path."},
+     {t:"`FileNotFoundError`, because `fees.csv` doesn’t exist", why:"`.resolve()` only works out the full path, so the file doesn’t have to exist."},
+     {t:"`fees.csv`", why:"You’d get only the last part of the path from `.name`."}
     ]
    },
    {
@@ -4889,10 +4889,10 @@ ICA.addUnit({
     level:1,
     q:"Which of these is an absolute path?",
     options:[
-     {t:"`D:\\club\\minutes.txt`", ok:true, why:"It starts with a drive letter, so it names the full chain of folders from the top of the D: drive."},
-     {t:"`club\\minutes.txt`", why:"No drive letter or leading slash: Python starts from the working directory."},
-     {t:"`minutes.txt`", why:"A bare name means “in the working directory”, so it is relative."},
-     {t:"`..\\club\\minutes.txt`", why:"`..` means the folder above the working directory, so it still depends on where you start."}
+     {t:"`D:\\club\\minutes.txt`", ok:true, why:"This path starts with a drive letter, so it names all the folders from the top of the D: drive."},
+     {t:"`club\\minutes.txt`", why:"There’s no drive letter and no slash at the start, so Python starts from the working directory."},
+     {t:"`minutes.txt`", why:"A file name alone means “in the working directory”, so this path is relative."},
+     {t:"`..\\club\\minutes.txt`", why:"`..` means the folder above the working directory, so the path still depends on where you start."}
     ]
    },
    {
@@ -4901,10 +4901,10 @@ ICA.addUnit({
     level:2,
     q:"`p = Path(\"recipes\") / \"soup.md\"`. Which expression gives `recipes`?",
     options:[
-     {t:"`p.parent`", ok:true, why:"`.parent` is the folder that holds the file."},
-     {t:"`p.stem`", why:"`.stem` is the file name without its extension: `soup`."},
-     {t:"`p.name`", why:"`.name` is the last part: `soup.md`."},
-     {t:"`p.suffix`", why:"`.suffix` is the extension with its dot: `.md`."}
+     {t:"`p.parent`", ok:true, why:"`.parent` gives you the folder that holds the file."},
+     {t:"`p.stem`", why:"`.stem` gives you the file name without its extension, which is `soup`."},
+     {t:"`p.name`", why:"`.name` gives you the last part of the path, which is `soup.md`."},
+     {t:"`p.suffix`", why:"`.suffix` gives you the extension with its dot, which is `.md`."}
     ]
    },
    {
@@ -4913,10 +4913,10 @@ ICA.addUnit({
     level:2,
     q:"`p = Path(\"budget.csv\")`. What does `p.exists()` give if there is no such file in the working directory?",
     options:[
-     {t:"`False`", ok:true, why:"`.exists()` answers yes or no. It never stops the program, so you can use it in an `if`."},
-     {t:"`FileNotFoundError`", why:"That comes from `open()` on a missing file. `.exists()` only checks."},
+     {t:"`False`", ok:true, why:"`.exists()` only answers yes or no. It never stops the program, so you can use it in an `if`."},
+     {t:"`FileNotFoundError`", why:"You’d get this error from `open()` when a file is missing. `.exists()` only checks."},
      {t:"An empty string", why:"`.exists()` gives `True` or `False`, not text."},
-     {t:"It creates an empty `budget.csv`", why:"Checking never creates anything."}
+     {t:"It creates an empty `budget.csv`", why:"`.exists()` only checks. It never creates a file."}
     ]
    },
    {
@@ -4928,11 +4928,11 @@ ICA.addUnit({
      {
       t:"`try:` around the `open()` and reading, then `except FileNotFoundError:` with the message",
       ok:true,
-      why:"That catches exactly the error she expects and lets every other error show as normal."
+      why:"This code catches only the error that Hana expects. Every other error still shows up as normal."
      },
-     {t:"Open it with `\"w\"` so it always exists", why:"That would empty the settings file every time the program runs."},
-     {t:"`except:` with no error name, around the whole program", why:"That hides every error, including real bugs. Catch only `FileNotFoundError`."},
-     {t:"Add `encoding=\"utf-8\"`", why:"The encoding can’t create a missing file."}
+     {t:"Open it with `\"w\"` so it always exists", why:"With `\"w\"`, the program would empty the settings file every time it runs."},
+     {t:"`except:` with no error name, around the whole program", why:"This would hide every error, even real bugs. Hana should catch only `FileNotFoundError`."},
+     {t:"Add `encoding=\"utf-8\"`", why:"An encoding can’t create a missing file."}
     ]
    },
    {
@@ -4946,9 +4946,9 @@ ICA.addUnit({
       ok:true,
       why:"`\"w\"` creates a missing file, but not a missing folder. Run `Path(\"reports\").mkdir(exist_ok=True)` first."
      },
-     {t:"Creates the folder and the file", why:"`open()` never creates folders."},
-     {t:"Creates `may.txt` in the working directory instead", why:"Python writes exactly where the path says, or stops."},
-     {t:"Stops with `FileExistsError`", why:"That comes from mode `\"x\"` when the file already exists."}
+     {t:"Creates the folder and the file", why:"`open()` never creates a folder."},
+     {t:"Creates `may.txt` in the working directory instead", why:"Python writes the file where the path says, or it stops. It doesn’t choose another folder."},
+     {t:"Stops with `FileExistsError`", why:"You’d get this error with mode `\"x\"` when the file already exists."}
     ]
    },
    {
@@ -4957,10 +4957,10 @@ ICA.addUnit({
     level:1,
     q:"A CSV’s first line is `name,city,fee`. What does `csv.DictReader` do with it?",
     options:[
-     {t:"Uses it as the keys of every row’s dictionary", ok:true, why:"So each row can be read as `row[\"name\"]`, `row[\"city\"]` and `row[\"fee\"]`."},
-     {t:"Gives it back as the first row, like the others", why:"That is what `csv.reader` does. `DictReader` uses the header for the keys."},
-     {t:"Deletes it from the file", why:"Reading never changes the file."},
-     {t:"Converts the fee column to numbers", why:"The csv module never converts. You call `int()` or `float()` yourself."}
+     {t:"Uses it as the keys of every row’s dictionary", ok:true, why:"With these keys, you can read each row as `row[\"name\"]`, `row[\"city\"]` and `row[\"fee\"]`."},
+     {t:"Gives it back as the first row, like the others", why:"`csv.reader` does that. `DictReader` uses the header for the keys."},
+     {t:"Deletes it from the file", why:"Reading a file never changes it."},
+     {t:"Converts the fee column to numbers", why:"The csv module never converts anything. You call `int()` or `float()` yourself."}
     ]
    },
    {
@@ -4969,10 +4969,10 @@ ICA.addUnit({
     level:2,
     q:"A CSV has a header row and 30 rows of data. What does `len(list(csv.DictReader(f)))` give?",
     options:[
-     {t:"30", ok:true, why:"`DictReader` uses the header for the keys, so the list holds only the 30 data rows."},
-     {t:"31", why:"That would count the header too, as `csv.reader` would."},
-     {t:"The number of columns", why:"Each item in the list is a whole row, so `len()` counts rows."},
-     {t:"The number of characters in the file", why:"That would be `len(f.read())`, not the length of a list of rows."}
+     {t:"30", ok:true, why:"`DictReader` uses the header for the keys, so only the 30 data rows are in the list."},
+     {t:"31", why:"With `csv.reader` you’d get 31, because it counts the header as a row too."},
+     {t:"The number of columns", why:"Each item in the list is a whole row, so `len()` counts the rows."},
+     {t:"The number of characters in the file", why:"For that you’d write `len(f.read())`. Here `len()` counts the items in a list of rows."}
     ]
    },
    {
@@ -4981,10 +4981,10 @@ ICA.addUnit({
     level:3,
     q:"Tomás totals only the rows where `row[\"paid\"] == \"yes\"`. His file has `Yes` in some rows and `yes` in others, and his total is too small. What should he change?",
     options:[
-     {t:"Compare `row[\"paid\"].strip().lower() == \"yes\"`", ok:true, why:"Comparisons are exact. Cleaning the text first makes `Yes`, `yes` and ` yes` all match."},
+     {t:"Compare `row[\"paid\"].strip().lower() == \"yes\"`", ok:true, why:"`==` only accepts text that’s the same in every character. If Tomás cleans the text first, `Yes`, `yes` and ` yes` all match."},
      {t:"Convert the column with `int()`", why:"`yes` isn’t a number, so `int()` would stop with a ValueError."},
-     {t:"Use `csv.reader` instead of `DictReader`", why:"Both give the same text. The comparison is the problem."},
-     {t:"Open the file without `newline=\"\"`", why:"That affects line endings, not capital letters."}
+     {t:"Use `csv.reader` instead of `DictReader`", why:"`csv.reader` gives Tomás the same text. The comparison is the problem."},
+     {t:"Open the file without `newline=\"\"`", why:"`newline=\"\"` affects the line endings, not capital letters."}
     ]
    },
    {
@@ -4996,11 +4996,11 @@ ICA.addUnit({
      {
       t:"Otherwise, on Windows, an extra blank line can appear between rows",
       ok:true,
-      why:"The csv module writes its own line endings. Without `newline=\"\"`, Windows adds another, which many apps show as a blank row."
+      why:"The csv module writes its own line endings. Without `newline=\"\"`, Windows adds another one, and many apps show it as a blank row."
      },
-     {t:"Otherwise the header row is skipped", why:"The header is written by `writerow` or `writeheader`, whatever `newline` says."},
-     {t:"It makes the file UTF-8", why:"That is the job of `encoding=\"utf-8\"`."},
-     {t:"It removes commas from the values", why:"The writer keeps commas and puts quotes around values that contain them."}
+     {t:"Otherwise the header row is skipped", why:"You write the header with `writerow` or `writeheader`. `newline` doesn’t change that."},
+     {t:"It makes the file UTF-8", why:"For UTF-8 you need `encoding=\"utf-8\"`."},
+     {t:"It removes commas from the values", why:"The writer keeps the commas and puts quotes around values that contain them."}
     ]
    },
    {
@@ -5009,10 +5009,10 @@ ICA.addUnit({
     level:2,
     q:"`writer.writerow([\"Amara\", \"Lagos, Nigeria\"])` writes which line?",
     options:[
-     {t:"`Amara,\"Lagos, Nigeria\"`", ok:true, why:"The second value contains a comma, so the writer puts it in quotes. That is the CSV rule."},
-     {t:"`Amara,Lagos, Nigeria`", why:"Without quotes, a reader would see three cells instead of two."},
-     {t:"`[\"Amara\", \"Lagos, Nigeria\"]`", why:"The writer writes the values, not the Python list."},
-     {t:"`Amara;Lagos, Nigeria`", why:"The writer uses commas between cells unless you choose another delimiter."}
+     {t:"`Amara,\"Lagos, Nigeria\"`", ok:true, why:"There’s a comma inside the second value, so the writer puts that value in quotes. CSV files follow this rule."},
+     {t:"`Amara,Lagos, Nigeria`", why:"Without the quotes, a program would read three cells here and not two."},
+     {t:"`[\"Amara\", \"Lagos, Nigeria\"]`", why:"The writer writes only the values, without the brackets of the Python list."},
+     {t:"`Amara;Lagos, Nigeria`", why:"The writer puts commas between the cells unless you choose another delimiter."}
     ]
    },
    {
@@ -5021,10 +5021,10 @@ ICA.addUnit({
     level:3,
     q:"Mei counts sales per item with `counts[name] = counts.get(name, 0) + 1`. Her file has 5 rows for tea and 2 for cake. Halfway through, after 3 tea rows and 1 cake row, what is `counts`?",
     options:[
-     {t:"`{'tea': 3, 'cake': 1}`", ok:true, why:"Each row adds 1 to its own key. After four rows, tea has been counted 3 times and cake once."},
-     {t:"`{'tea': 5, 'cake': 2}`", why:"That is the count at the end, after all seven rows."},
-     {t:"`{'tea': 1, 'cake': 1}`", why:"That would happen with `counts[name] = 1`, which replaces instead of adding."},
-     {t:"`4`", why:"`counts` is a dictionary with one count per item, not one number."}
+     {t:"`{'tea': 3, 'cake': 1}`", ok:true, why:"Each row adds 1 to its own key. After these four rows, tea has been counted 3 times and cake once."},
+     {t:"`{'tea': 5, 'cake': 2}`", why:"You’d get this count at the end, after all seven rows."},
+     {t:"`{'tea': 1, 'cake': 1}`", why:"You’d get this with `counts[name] = 1`, which replaces the old number and doesn’t add to it."},
+     {t:"`4`", why:"`counts` is a dictionary with one count for each item, not a single number."}
     ]
    },
    {
@@ -5033,10 +5033,10 @@ ICA.addUnit({
     level:1,
     q:"What does `writer.writeheader()` do for a `DictWriter`?",
     options:[
-     {t:"Writes the column names from `fieldnames` as the first row", ok:true, why:"That gives the new CSV its header row, before the data."},
-     {t:"Reads the header of an existing file", why:"Reading is `DictReader`’s job. `writeheader()` writes."},
-     {t:"Writes every row of data", why:"That is `writerows()`."},
-     {t:"Checks that the file has a header", why:"It doesn’t check anything; it writes the header row."}
+     {t:"Writes the column names from `fieldnames` as the first row", ok:true, why:"The new CSV gets its header row this way, before any data is written."},
+     {t:"Reads the header of an existing file", why:"To read a file, you’d use `DictReader`. `writeheader()` only writes."},
+     {t:"Writes every row of data", why:"To write all the data, you call `writerows()`."},
+     {t:"Checks that the file has a header", why:"`writeheader()` doesn’t check the file. It just writes the header row."}
     ]
    },
    {
@@ -5048,11 +5048,11 @@ ICA.addUnit({
      {
       t:"`csv.DictReader(f, delimiter=\";\")`",
       ok:true,
-      why:"The cells are separated by semicolons. Then `float(row[\"amount\"].replace(\",\", \".\"))` turns `3,50` into 3.5."
+      why:"Semicolons separate the cells in this file. After that, `float(row[\"amount\"].replace(\",\", \".\"))` turns `3,50` into 3.5."
      },
-     {t:"`csv.DictReader(f)`", why:"Without a delimiter the reader splits on commas, which cuts `3,50` in two and keeps `name;amount` as one column."},
-     {t:"`line.split(\";\")`", why:"Splitting by hand breaks on quoted values. Tell the csv module the delimiter instead."},
-     {t:"`open(…, encoding=\"utf-8-sig\")`", why:"That removes the byte order mark. It doesn’t change which character separates the cells."}
+     {t:"`csv.DictReader(f)`", why:"Without a delimiter, the reader splits at commas. It cuts `3,50` in two and keeps `name;amount` as one column."},
+     {t:"`line.split(\";\")`", why:"If you split by hand, values in quotes can go wrong. Tell the csv module the delimiter."},
+     {t:"`open(…, encoding=\"utf-8-sig\")`", why:"This encoding removes the byte order mark. It doesn’t change which character separates the cells."}
     ]
    },
    {
@@ -5061,10 +5061,10 @@ ICA.addUnit({
     level:2,
     q:"`json.loads('{\"seats\": 40}')[\"seats\"] + 1` gives what?",
     options:[
-     {t:"`41`", ok:true, why:"JSON keeps numbers as numbers, so `40` comes back as the int 40."},
-     {t:"`\"401\"`", why:"That would happen if 40 came back as text. Unlike CSV, JSON stores real numbers."},
-     {t:"A TypeError", why:"There is nothing to convert: the value is already a number."},
-     {t:"`{\"seats\": 41}`", why:"Indexing with `[\"seats\"]` gives the value only, and adding 1 gives a number."}
+     {t:"`41`", ok:true, why:"JSON keeps numbers as numbers, so `40` comes back as the int 40, and you can add 1."},
+     {t:"`\"401\"`", why:"You’d get this if 40 came back as text, as it does from a CSV. JSON stores real numbers."},
+     {t:"A TypeError", why:"The value is already a number, so Python can add 1 without converting anything."},
+     {t:"`{\"seats\": 41}`", why:"`[\"seats\"]` takes only the value out of the dictionary. When you add 1 to it, you get a number."}
     ]
    },
    {
@@ -5073,10 +5073,10 @@ ICA.addUnit({
     level:3,
     q:"Kenji’s program saves settings with `json.dump(settings, f)` and the next day loads them with `json.loads(f)`. It fails. Why?",
     options:[
-     {t:"`loads` reads from a string; a file needs `json.load(f)`", ok:true, why:"The `s` stands for string. With a file object, use `load` and `dump` without the `s`."},
-     {t:"JSON files can only be read on the day they were saved", why:"JSON is plain text and can be read at any time."},
+     {t:"`loads` reads from a string; a file needs `json.load(f)`", ok:true, why:"The `s` stands for string. When Kenji works with a file, he needs `load` and `dump` without the `s`."},
+     {t:"JSON files can only be read on the day they were saved", why:"JSON is plain text, and you can read it at any time."},
      {t:"He needs `csv.DictReader` to read JSON", why:"The csv module reads tables, not JSON."},
-     {t:"`dump` saves in binary, so it can’t be read back", why:"`json.dump` writes readable text."}
+     {t:"`dump` saves in binary, so it can’t be read back", why:"`json.dump` writes readable text, not binary data."}
     ]
    },
    {
@@ -5085,10 +5085,10 @@ ICA.addUnit({
     level:1,
     q:"What does `f\"photo-{7:03}.jpg\"` give?",
     options:[
-     {t:"`photo-007.jpg`", ok:true, why:"`:03` pads a whole number with zeros to three digits."},
-     {t:"`photo-7.jpg`", why:"That is `{7}` without the padding."},
-     {t:"`photo-700.jpg`", why:"The zeros go in front, not behind."},
-     {t:"`photo-3.jpg`", why:"The 3 is the width, not the value."}
+     {t:"`photo-007.jpg`", ok:true, why:"`:03` adds zeros in front of a whole number until it has three digits."},
+     {t:"`photo-7.jpg`", why:"You’d get this with `{7}`, without the `:03`."},
+     {t:"`photo-700.jpg`", why:"The zeros go in front of the number, not behind it."},
+     {t:"`photo-3.jpg`", why:"The 3 says how many digits you want. The number itself is 7."}
     ]
    },
    {
@@ -5098,9 +5098,9 @@ ICA.addUnit({
     q:"`old = Path(\"scans/scan1.PDF\")`. What is `old.with_name(\"receipt-01\" + old.suffix.lower())`?",
     options:[
      {t:"`scans/receipt-01.pdf`", ok:true, why:"`with_name` keeps the folder, and `.suffix.lower()` turns `.PDF` into `.pdf`."},
-     {t:"`receipt-01.pdf`, in the working directory", why:"`with_name` keeps the same folder, `scans`."},
-     {t:"`scans/receipt-01.PDF`, keeping the capital letters", why:"`.lower()` makes the extension lower case, so it ends in `.pdf`."},
-     {t:"It renames the file on the disk", why:"`with_name` only builds a path. `rename()` changes the disk."}
+     {t:"`receipt-01.pdf`, in the working directory", why:"`with_name` keeps the same folder, which is `scans`."},
+     {t:"`scans/receipt-01.PDF`, keeping the capital letters", why:"`.lower()` turns the extension into lowercase, so the name ends in `.pdf`."},
+     {t:"It renames the file on the disk", why:"`with_name` only builds a path. To change the file on the disk, you need `rename()`."}
     ]
    },
    {
@@ -5112,11 +5112,11 @@ ICA.addUnit({
      {
       t:"`*` matches everything, so the spreadsheet and subfolder get renamed",
       ok:true,
-      why:"The pattern should be as narrow as the rule, such as `IMG_*` or `*.jpg`. A dry run would show the extra names."
+      why:"The pattern should only fit the files you want, such as `IMG_*` or `*.jpg`. In a dry run, Ana would have seen the extra names."
      },
-     {t:"`*` matches nothing, so nothing is renamed", why:"`*` means any characters, so it matches every name."},
-     {t:"`glob` can’t list subfolders", why:"It lists folders as well as files, which is part of the problem here."},
-     {t:"There is no problem, because `sorted()` skips files that aren’t photos", why:"`sorted()` only changes the order."}
+     {t:"`*` matches nothing, so nothing is renamed", why:"`*` stands for any characters, so it matches every name."},
+     {t:"`glob` can’t list subfolders", why:"`glob` finds folders as well as files, and that’s part of the problem here."},
+     {t:"There is no problem, because `sorted()` skips files that aren’t photos", why:"`sorted()` only changes the order and doesn’t skip anything."}
     ]
    },
    {
@@ -5128,11 +5128,11 @@ ICA.addUnit({
      {
       t:"So a run with nothing to do still says something, such as `0 files matched`",
       ok:true,
-      why:"A silent program leaves you wondering whether it ran and whether the pattern was right."
+      why:"If a program prints nothing, you don’t know whether it ran or whether the pattern was right."
      },
-     {t:"Because `rename()` needs to know how many files there are", why:"`rename()` works on one file at a time and needs no count."},
-     {t:"To rename the files a second time", why:"Printing never changes files."},
-     {t:"Because Python requires every script to end with a `print()`", why:"No such rule exists. It is a habit that makes scripts easier to trust."}
+     {t:"Because `rename()` needs to know how many files there are", why:"`rename()` works on one file at a time, so it doesn’t need a count."},
+     {t:"To rename the files a second time", why:"`print()` never changes a file."},
+     {t:"Because Python requires every script to end with a `print()`", why:"Python has no such rule. It’s a good habit, because you can see what the script did."}
     ]
    },
    {
@@ -5144,11 +5144,11 @@ ICA.addUnit({
      {
       t:"It is gone at once, without going to the Recycle Bin or Trash",
       ok:true,
-      why:"Python’s delete has no undo, which is why first versions of a script should move files instead."
+      why:"You can’t undo a delete in Python. For this reason, the first version of a script should move files and not delete them."
      },
-     {t:"It goes to the Recycle Bin or Trash", why:"That needs an extra package such as Send2Trash. `unlink()` deletes for good."},
-     {t:"It is emptied but kept", why:"That is what opening with `\"w\"` does. `unlink()` removes the file."},
-     {t:"Python asks for confirmation first", why:"Python never asks. It does exactly what the code says."}
+     {t:"It goes to the Recycle Bin or Trash", why:"To use the Recycle Bin or Trash, you need an extra package such as Send2Trash. `unlink()` deletes the file for good."},
+     {t:"It is emptied but kept", why:"A file is emptied when you open it with `\"w\"`. `unlink()` removes the file."},
+     {t:"Python asks for confirmation first", why:"Python never asks. It does what your code says."}
     ]
    },
    {
@@ -5160,11 +5160,11 @@ ICA.addUnit({
      {
       t:"It renumbers from 1, so new names land on old ones and replace them",
       ok:true,
-      why:"The rule selects finished files too. Selecting only `IMG_*` and checking `exists()` would make it safe to run again."
+      why:"The rule also selects files that are already finished. If Kenji selects only `IMG_*` and checks `exists()`, he can safely run it again."
      },
-     {t:"`glob` can’t find files from last month", why:"`glob` finds every matching file, old or new. That is the problem."},
-     {t:"Running a script a second time is never allowed", why:"Many scripts are safe to run again. This one isn’t, because of its rule."},
-     {t:"The new photos have upper-case names, which `rename()` can’t handle at all", why:"`rename()` handles any name. The danger is the clashes."}
+     {t:"`glob` can’t find files from last month", why:"`glob` finds every file that matches, old or new, and that’s the problem here."},
+     {t:"Running a script a second time is never allowed", why:"You can safely run many scripts again. With this one you can’t, because its rule is too wide."},
+     {t:"The new photos have upper-case names, which `rename()` can’t handle at all", why:"`rename()` can handle any name. The danger is that new names clash with old ones."}
     ]
    },
    {
@@ -5173,10 +5173,10 @@ ICA.addUnit({
     level:1,
     q:"Inside a loop, what does `continue` do?",
     options:[
-     {t:"Skips the rest of this round and goes on to the next item", ok:true, why:"That is how `tidy.py` skips folders and unknown files."},
-     {t:"Stops the loop completely", why:"That is `break`."},
-     {t:"Repeats the same item again", why:"The loop moves on to the next item."},
-     {t:"Continues the program after an error, as if nothing happened", why:"Handling errors needs `try` and `except`."}
+     {t:"Skips the rest of this round and goes on to the next item", ok:true, why:"`tidy.py` uses `continue` to skip folders and unknown files."},
+     {t:"Stops the loop completely", why:"To stop a loop completely, you’d use `break`."},
+     {t:"Repeats the same item again", why:"The loop doesn’t repeat anything. It moves on to the next item."},
+     {t:"Continues the program after an error, as if nothing happened", why:"To handle errors, you need `try` and `except`."}
     ]
    },
    {
@@ -5185,10 +5185,10 @@ ICA.addUnit({
     level:2,
     q:"`kinds = {\".pdf\": \"Documents\"}`. What does `kinds.get(\".mp3\")` give?",
     options:[
-     {t:"`None`", ok:true, why:"`.get()` gives `None` for a missing key instead of stopping, so `if folder is None:` can skip the file."},
-     {t:"`KeyError`", why:"`kinds[\".mp3\"]` would raise a KeyError. `.get()` doesn’t."},
-     {t:"`\"Documents\"`", why:"`.get()` only finds an exact key."},
-     {t:"An empty string", why:"With no default given, `.get()` gives `None`."}
+     {t:"`None`", ok:true, why:"When a key is missing, `.get()` gives `None` and the program doesn’t stop. Then `if folder is None:` can skip the file."},
+     {t:"`KeyError`", why:"You’d get a KeyError from `kinds[\".mp3\"]`, but `.get()` doesn’t raise one."},
+     {t:"`\"Documents\"`", why:"`.get()` only finds a key that matches completely, and `.mp3` isn’t in the dictionary."},
+     {t:"An empty string", why:"You didn’t give `.get()` a default, so it gives `None`."}
     ]
    },
    {
@@ -5197,10 +5197,10 @@ ICA.addUnit({
     level:2,
     q:"A script that is running in a terminal seems stuck, printing nothing. How do you stop it?",
     options:[
-     {t:"Press Ctrl + C in the terminal", ok:true, why:"Ctrl + C stops the running program and gives you the prompt back."},
-     {t:"Type `exit()`", why:"`exit()` leaves Python’s `>>>` prompt. A running script isn’t reading what you type."},
-     {t:"Press Ctrl + Z to undo it", why:"Ctrl + Z isn’t undo in a terminal. Use Ctrl + C."},
-     {t:"Restart the computer", why:"There is no need: Ctrl + C stops the script."}
+     {t:"Press Ctrl + C in the terminal", ok:true, why:"Ctrl + C stops the running program, and you get the prompt back."},
+     {t:"Type `exit()`", why:"`exit()` leaves Python’s `>>>` prompt. A script that’s running doesn’t read what you type."},
+     {t:"Press Ctrl + Z to undo it", why:"In a terminal, Ctrl + Z doesn’t undo anything. Use Ctrl + C."},
+     {t:"Restart the computer", why:"You don’t have to restart anything. Ctrl + C stops the script."}
     ]
    },
    {
@@ -5212,11 +5212,11 @@ ICA.addUnit({
      {
       t:"`Path(__file__).parent / \"data\" / \"fees.csv\"`",
       ok:true,
-      why:"`__file__` is the script’s own path, so the data folder is found next to the script, whatever the working directory."
+      why:"`__file__` is the script’s own path. So Python finds the data folder next to the script, whatever the working directory is."
      },
-     {t:"`Path.cwd() / \"data\" / \"fees.csv\"`", why:"That is the same as the relative path: it still depends on where the terminal is."},
+     {t:"`Path.cwd() / \"data\" / \"fees.csv\"`", why:"This is the same as the relative path. It still depends on the folder that the terminal is in."},
      {t:"`Path(\"data\\fees.csv\")`", why:"A backslash doesn’t change where Python starts looking, and `\\f` is even an escape sequence."},
-     {t:"Adding `--go` when he runs it", why:"`--go` switches off the dry run. It doesn’t change where files are looked for."}
+     {t:"Adding `--go` when he runs it", why:"`--go` switches off the dry run. It doesn’t change where Python looks for files."}
     ]
    },
    {
@@ -5228,11 +5228,11 @@ ICA.addUnit({
      {
       t:"Line 30 is in the main part of the program, outside any function",
       ok:true,
-      why:"Frames inside functions show the function’s name instead, such as `in average`."
+      why:"If the line were inside a function, you’d see the function’s name here, such as `in average`."
      },
-     {t:"The error happened inside a module that was imported", why:"An imported module would show its own file name. `<module>` means the top level of the file named."},
-     {t:"Line 30 is missing", why:"Python shows the line number because the line exists and ran."},
-     {t:"Python needs a module to be installed", why:"That would be a `ModuleNotFoundError` on the last line."}
+     {t:"The error happened inside a module that was imported", why:"For an imported module, you’d see the name of its own file. `<module>` means the top level of the file that’s named here."},
+     {t:"Line 30 is missing", why:"Python shows the number of a line that exists and ran, so it can’t be missing."},
+     {t:"Python needs a module to be installed", why:"If a module weren’t installed, you’d see a `ModuleNotFoundError` on the last line."}
     ]
    },
    {
@@ -5244,11 +5244,11 @@ ICA.addUnit({
      {
       t:"Make a small test file with the header and a row with an empty cell",
       ok:true,
-      why:"`int('')` comes from an empty cell. A tiny file that still fails is quick to run and leaves few places for the bug to hide."
+      why:"`int('')` comes from an empty cell. Ana can run a tiny file quickly, and if it still fails, there are only a few places where the bug can be."
      },
-     {t:"Run the whole 5,000-row file again and again until the error goes away", why:"Running the same input gives the same error. Shrinking it shows the cause."},
-     {t:"Delete the `int()` so no error appears", why:"That hides the error and breaks the totals. First understand which value fails."},
-     {t:"Add more rows to the file", why:"A bigger input makes the bug harder to find, not easier."}
+     {t:"Run the whole 5,000-row file again and again until the error goes away", why:"The same input always gives the same error. If Ana makes the file smaller, she can see the cause."},
+     {t:"Delete the `int()` so no error appears", why:"Then the error is gone, but the totals are wrong. Ana first has to find out which value fails."},
+     {t:"Add more rows to the file", why:"In a bigger file, the bug is even harder to find."}
     ]
    },
    {
@@ -5260,11 +5260,11 @@ ICA.addUnit({
      {
       t:"Explaining your code line by line out loud, even to an object",
       ok:true,
-      why:"Saying what each line does makes you notice what it really does, which often reveals the bug."
+      why:"When you say out loud what each line does, you notice what it really does. You’ll often find the bug that way."
      },
-     {t:"A debugging tool you install in your editor", why:"No tool is needed: it is a habit."},
-     {t:"Removing lines of code at random until the bug goes away by itself", why:"That adds new bugs. The duck method is about explaining, not deleting."},
-     {t:"Asking an AI to fix the code", why:"The point is that **you** explain the code, which makes you think it through."}
+     {t:"A debugging tool you install in your editor", why:"You don’t have to install anything. Rubber duck debugging is just a habit."},
+     {t:"Removing lines of code at random until the bug goes away by itself", why:"If you remove lines at random, you add new bugs. With the duck, you explain your code and don’t delete it."},
+     {t:"Asking an AI to fix the code", why:"With this method **you** explain the code yourself, and that makes you think it through."}
     ]
    },
    {
@@ -5276,11 +5276,11 @@ ICA.addUnit({
      {
       t:"`total([])` gave 0, but `total([5])` didn’t give 5",
       ok:true,
-      why:"Asserts run in order. The first passed, and the program stopped at the first one that failed."
+      why:"Python runs the asserts in order. The first one passed, and the program stopped at the first one that failed."
      },
-     {t:"All three tests failed", why:"The program stops at the first failing assert, so the third one never ran."},
-     {t:"The test is wrong, so delete it", why:"Maybe, but first check: is the function wrong, or the expected value? Decide which, then fix that one."},
-     {t:"`total([1, 2])` gave the wrong answer", why:"That test never ran: the program stopped one line earlier."}
+     {t:"All three tests failed", why:"The program stops at the first assert that fails, so the third one never ran."},
+     {t:"The test is wrong, so delete it", why:"The test may be wrong, but check first. Is the mistake in the function or in the expected value? Then fix the one that’s wrong."},
+     {t:"`total([1, 2])` gave the wrong answer", why:"This test never ran, because the program stopped one line earlier."}
     ]
    },
    {
@@ -5289,10 +5289,10 @@ ICA.addUnit({
     level:3,
     q:"A file of quantities ends with an empty line. `total += int(line)` stops with `ValueError: invalid literal for int() with base 10: '\\n'`. Which fix is best?",
     options:[
-     {t:"Skip lines that are empty after `.strip()`", ok:true, why:"`if not line.strip(): continue` ignores blank lines and keeps every real number."},
-     {t:"Change `int(line)` to `float(line)`", why:"`float(\"\\n\")` fails the same way: an empty line isn’t a number of any kind."},
-     {t:"Delete the last line of the file by hand", why:"That fixes this file only. The next file with a blank line breaks the program again."},
-     {t:"Wrap the whole program in `try` and `except` and ignore every error", why:"That would hide real problems too, such as a word in the quantity column."}
+     {t:"Skip lines that are empty after `.strip()`", ok:true, why:"`if not line.strip(): continue` skips blank lines and keeps every real number."},
+     {t:"Change `int(line)` to `float(line)`", why:"`float(\"\\n\")` fails in the same way, because an empty line isn’t a number of any kind."},
+     {t:"Delete the last line of the file by hand", why:"This only fixes one file. The next file with a blank line will stop the program again."},
+     {t:"Wrap the whole program in `try` and `except` and ignore every error", why:"This would hide real problems too, such as a word in the quantity column."}
     ]
    },
    {
@@ -5304,11 +5304,11 @@ ICA.addUnit({
      {
       t:"A marked line where the debugger pauses, before running that line",
       ok:true,
-      why:"You choose it by clicking next to a line number, or with `breakpoint()` in the code."
+      why:"You choose the line yourself. Click next to a line number, or write `breakpoint()` in the code."
      },
-     {t:"The line where the program crashed", why:"That is shown in the traceback. A breakpoint is a place you choose to pause."},
-     {t:"A line that the debugger skips over each time the program runs in it", why:"The line still runs, after the pause, when you step or continue."},
-     {t:"The last line of a program", why:"A breakpoint can be on any line you choose."}
+     {t:"The line where the program crashed", why:"The traceback shows you where the program crashed. A breakpoint is a place where you choose to pause."},
+     {t:"A line that the debugger skips over each time the program runs in it", why:"The line still runs. It runs after the pause, when you step or continue."},
+     {t:"The last line of a program", why:"You can put a breakpoint on any line you choose."}
     ]
    },
    {
@@ -5320,11 +5320,11 @@ ICA.addUnit({
      {
       t:"Nothing is wrong: on 3.13 and earlier, quitting pdb prints that",
       ok:true,
-      why:"`BdbQuit` only reports that the debugger was quit. Python 3.14 asks for confirmation instead."
+      why:"`BdbQuit` only tells Lin that the debugger was quit. Python 3.14 asks for confirmation and doesn’t show this."
      },
-     {t:"Her program has a bug on the last line", why:"The traceback comes from quitting, not from her code."},
-     {t:"pdb is broken and must be reinstalled", why:"pdb is part of Python and works fine. This is its normal way of stopping on older versions."},
-     {t:"She should have typed `exit()`", why:"`q` is the right command. The traceback is expected on 3.13 and earlier."}
+     {t:"Her program has a bug on the last line", why:"The traceback appears because Lin quit the debugger. It doesn’t come from her code."},
+     {t:"pdb is broken and must be reinstalled", why:"pdb is part of Python and works fine. On older versions, it normally stops like this."},
+     {t:"She should have typed `exit()`", why:"`q` is the right command. On Python 3.13 and earlier, you can expect this traceback."}
     ]
    },
    {
@@ -5333,10 +5333,10 @@ ICA.addUnit({
     level:2,
     q:"The debugger is paused at `-> result = add_tip(40, 15)`. Kenji wants to see what happens **inside** `add_tip`. Which command does he type?",
     options:[
-     {t:"`s`", ok:true, why:"Step into goes inside the function and pauses at its first line."},
-     {t:"`n`", why:"Step over runs the whole call in one go and pauses on the next line, so he wouldn’t see inside."},
-     {t:"`c`", why:"Continue runs on to the next breakpoint or the end."},
-     {t:"`p add_tip`", why:"That prints what `add_tip` is (a function), without running it."}
+     {t:"`s`", ok:true, why:"`s` means “step into”. The debugger goes inside the function and pauses at its first line."},
+     {t:"`n`", why:"`n` means “step over”. It runs the whole call in one go and pauses on the next line, so Kenji wouldn’t see inside."},
+     {t:"`c`", why:"`c` means “continue”. It runs on to the next breakpoint or to the end."},
+     {t:"`p add_tip`", why:"This command prints what `add_tip` is (a function), but it doesn’t run it."}
     ]
    },
    {
@@ -5348,11 +5348,11 @@ ICA.addUnit({
      {
       t:"It pauses again in the fourth round and waits at `(Pdb)`",
       ok:true,
-      why:"Each `c` runs on only to the next pause. The breakpoint is inside the loop, so there is a pause in every one of the ten rounds."
+      why:"Each `c` only runs on to the next pause. The breakpoint is inside the loop, so the program pauses in every one of the ten rounds."
      },
      {t:"The loop runs only three times", why:"`c` doesn’t change the loop. It only runs on to the next pause."},
-     {t:"The rest of the loop runs without pausing", why:"A `breakpoint()` line pauses every time it runs, so each round pauses again."},
-     {t:"The program finishes normally after the third `c`, with no more pauses", why:"It would finish only after the tenth `c`, when there are no more pauses."}
+     {t:"The rest of the loop runs without pausing", why:"The program pauses every time it gets to a `breakpoint()` line, so it pauses again in each round."},
+     {t:"The program finishes normally after the third `c`, with no more pauses", why:"The program would only finish after the tenth `c`, when there are no more pauses."}
     ]
    },
    {
@@ -5361,9 +5361,9 @@ ICA.addUnit({
     level:1,
     q:"In Thonny, how do you set a breakpoint?",
     options:[
-     {t:"Click the line number next to the line", ok:true, why:"A marker appears, and **Debug** pauses there before running that line."},
-     {t:"Type `(Pdb)` at the start of the line", why:"`(Pdb)` is the prompt pdb shows. It isn’t typed into code."},
-     {t:"Put `#` in front of the line", why:"That makes the line a comment, so it doesn’t run at all."},
+     {t:"Click the line number next to the line", ok:true, why:"A marker appears next to the line. When you click **Debug**, the program pauses there before it runs that line."},
+     {t:"Type `(Pdb)` at the start of the line", why:"`(Pdb)` is the prompt that pdb shows you. You don’t type it into your code."},
+     {t:"Put `#` in front of the line", why:"With `#` in front, the line becomes a comment, so it doesn’t run at all."},
      {t:"Press Ctrl + C on the line", why:"Ctrl + C copies text, or stops a running program in a terminal."}
     ]
    }

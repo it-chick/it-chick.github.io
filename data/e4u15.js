@@ -96,55 +96,55 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u15-l1-x1", type:"match", q:"Match each scholar to the idea.", pairs:[
-      ["Susan Strange","Structural power across security, production, finance and knowledge","*States and Markets* (1988)."],
-      ["Charles Kindleberger","The world economy needs a stabilizer; in the 1930s there was none","*The World in Depression, 1929–1939* (1973)."],
-      ["Robert Gilpin","IPE’s three ideologies: liberalism, nationalism and Marxism","*The Political Economy of International Relations* (1987)."],
-      ["John Ruggie","Embedded liberalism: open trade abroad, social protection at home","*International Organization* (1982)."],
-      ["Karl Polanyi","The double movement: societies push back against unregulated markets","*The Great Transformation* (1944)."],
-      ["Benjamin Cohen","A transatlantic divide between American and British schools of IPE","*International Political Economy: An Intellectual History* (2008)."]
+      ["Susan Strange","Structural power across security, production, finance and knowledge","Strange set out this idea in *States and Markets* (1988)."],
+      ["Charles Kindleberger","The world economy needs a stabilizer; in the 1930s there was none","Kindleberger made this argument in *The World in Depression, 1929–1939* (1973)."],
+      ["Robert Gilpin","IPE’s three ideologies: liberalism, nationalism and Marxism","Gilpin compared the three ideologies in *The Political Economy of International Relations* (1987)."],
+      ["John Ruggie","Embedded liberalism: open trade abroad, social protection at home","Ruggie introduced the term in the journal *International Organization* in 1982."],
+      ["Karl Polanyi","The double movement: societies push back against unregulated markets","Polanyi described the double movement in *The Great Transformation* (1944)."],
+      ["Benjamin Cohen","A transatlantic divide between American and British schools of IPE","Cohen wrote about this divide in *International Political Economy: An Intellectual History* (2008)."]
     ]},
     {id:"e4u15-l1-x2", type:"sort", q:"Is each example mainly **relational** or **structural** power?", buckets:["Relational power","Structural power"], items:[
-      {t:"A government threatens a 25% tariff unless a neighbor changes its policy", b:0, why:"A specific demand backed by a threat: A trying to get B to do something."},
-      {t:"Much of the trade between other countries is invoiced in one country’s currency", b:1, why:"It shapes the framework in which everyone else trades: power in the finance structure."},
-      {t:"A lender offers a loan if the borrower cuts its budget deficit", b:0, why:"A bargain between two actors over one decision."},
-      {t:"A handful of firms own the designs that most of the world’s advanced chips depend on", b:1, why:"Control of the knowledge structure, which limits everyone’s options."},
-      {t:"An alliance leader’s security guarantee shapes which economic partners its allies choose", b:1, why:"Power in the security structure spilling into production and trade."}
+      {t:"A government threatens a 25% tariff unless a neighbor changes its policy", b:0, why:"One government makes a specific demand and backs it with a threat. A is trying to get B to do something, so the power is relational."},
+      {t:"Much of the trade between other countries is invoiced in one country’s currency", b:1, why:"When other countries do much of their trade in one country’s currency, that country shapes the framework the others work in. Its power lies in the finance structure."},
+      {t:"A lender offers a loan if the borrower cuts its budget deficit", b:0, why:"Two actors are bargaining over one decision, the borrower’s budget, so the power is relational."},
+      {t:"A handful of firms own the designs that most of the world’s advanced chips depend on", b:1, why:"These firms control part of the knowledge structure, and that limits everyone else’s options."},
+      {t:"An alliance leader’s security guarantee shapes which economic partners its allies choose", b:1, why:"The alliance leader has power in the security structure, and here it also affects production and trade."}
     ]},
     {id:"e4u15-l1-x3", type:"sort", q:"Which of Strange’s four structures does each example mainly concern?", buckets:["Security","Production","Finance","Knowledge"], items:[
-      {t:"Who hosts foreign military bases and on what terms", b:0, why:"Protection and its price: the security structure."},
-      {t:"Where cars are assembled and where their batteries are made", b:1, why:"What is made, where and by whom: production."},
-      {t:"Which central banks can borrow dollars from the US Federal Reserve in a panic", b:2, why:"Access to credit and liquidity: finance."},
-      {t:"Who holds the patents for a new vaccine", b:3, why:"Ownership of knowledge and technology."},
-      {t:"Which banks are allowed to use an international payments network", b:2, why:"Control of the channels of credit and payment."}
+      {t:"Who hosts foreign military bases and on what terms", b:0, why:"Military bases are about who protects whom and at what price, so they belong to the security structure."},
+      {t:"Where cars are assembled and where their batteries are made", b:1, why:"The production structure is about what is made, where, and by whom."},
+      {t:"Which central banks can borrow dollars from the US Federal Reserve in a panic", b:2, why:"Borrowing dollars in a panic is about access to credit, so it belongs to finance."},
+      {t:"Who holds the patents for a new vaccine", b:3, why:"A patent decides who owns knowledge and technology, so it belongs to the knowledge structure."},
+      {t:"Which banks are allowed to use an international payments network", b:2, why:"A payments network controls how credit and payments move, so it belongs to finance."}
     ]},
     {id:"e4u15-l1-x4", type:"mcq", q:"Which criticism of hegemonic stability theory did Duncan Snidal make in 1985?", options:[
-      {t:"A small group of states can supply public goods together, and a hegemon may be coercive rather than benevolent", ok:true, why:"Right. “The Limits of Hegemonic Stability Theory” questioned both the need for one leader and the assumption that the leader is generous."},
-      {t:"The United States never declined, so the theory’s puzzle is false", why:"That was Strange’s argument in 1987, about structural power."},
-      {t:"Institutions persist after hegemony because they keep providing information", why:"That was Keohane’s argument in *After Hegemony* (1984)."},
-      {t:"The 1930s Depression was caused by too much openness", why:"No critic cited here argued this; Kindleberger blamed the absence of a stabilizer."}
+      {t:"A small group of states can supply public goods together, and a hegemon may be coercive rather than benevolent", ok:true, why:"In “The Limits of Hegemonic Stability Theory”, Snidal questioned whether one leader is really needed and whether that leader is generous."},
+      {t:"The United States never declined, so the theory’s puzzle is false", why:"Strange argued this in 1987, when she wrote about structural power."},
+      {t:"Institutions persist after hegemony because they keep providing information", why:"Keohane argued this in *After Hegemony* (1984)."},
+      {t:"The 1930s Depression was caused by too much openness", why:"None of the critics cited here argued this. Kindleberger blamed the Depression on the lack of a stabilizer."}
     ]},
     {id:"e4u15-l1-x5", type:"sort", q:"Which approach does each research question fit best?", buckets:["Open Economy Politics","“British school”"], items:[
-      {t:"Do import-competing industries lobby harder for tariffs in countries with single-member electoral districts?", b:0, why:"A testable hypothesis linking interests and institutions to a policy."},
-      {t:"How did the spread of dollar finance change who holds power in the world economy since the 1970s?", b:1, why:"A historical, structural question about power, in Strange’s style."},
-      {t:"Which sectors’ firms supported a free trade agreement, and why?", b:0, why:"Preferences derived from economic interests: step 1 of the OEP chain."},
-      {t:"Whose interests does the idea of “market discipline” serve?", b:1, why:"A critical, normative question in the spirit of Cox."}
+      {t:"Do import-competing industries lobby harder for tariffs in countries with single-member electoral districts?", b:0, why:"The question contains a hypothesis you can test, and it links interests and institutions to a policy. This is typical of Open Economy Politics."},
+      {t:"How did the spread of dollar finance change who holds power in the world economy since the 1970s?", b:1, why:"The question is historical and asks about structural power, as Strange’s work did."},
+      {t:"Which sectors’ firms supported a free trade agreement, and why?", b:0, why:"The question uses firms’ economic interests to work out what they want, which is step 1 of the OEP chain."},
+      {t:"Whose interests does the idea of “market discipline” serve?", b:1, why:"The question is critical and normative, in the spirit of Cox. It asks who benefits from an idea."}
     ]},
     {id:"e4u15-l1-x6", type:"spot", q:"A student summary of the field. Tap each sentence that **gets it wrong**.", ask:"gets it wrong", parts:[
-      {t:"In 1970 Strange complained that international economics and international relations neglected each other.", flag:false, why:"Correct."},
+      {t:"In 1970 Strange complained that international economics and international relations neglected each other.", flag:false, why:"Strange did make this complaint in 1970."},
       " ",
-      {t:"Kindleberger argued that the 1930s slump was deepened because no country acted as a stabilizer.", flag:false, why:"Correct: Britain could not, and the United States would not."},
+      {t:"Kindleberger argued that the 1930s slump was deepened because no country acted as a stabilizer.", flag:false, why:"Kindleberger argued that Britain could no longer act as a stabilizer and the United States would not."},
       " ",
-      {t:"Ruggie’s embedded liberalism means that states should open capital markets fully and leave employment to the market.", flag:true, why:"Wrong. Embedded liberalism combined open trade with domestic intervention. This included capital controls and welfare policies."},
+      {t:"Ruggie’s embedded liberalism means that states should open capital markets fully and leave employment to the market.", flag:true, why:"Embedded liberalism combined open trade with government intervention at home. This included capital controls and welfare policies."},
       " ",
-      {t:"Open Economy Politics starts from interests, then moves to domestic institutions, then to international bargaining.", flag:false, why:"Correct: Lake’s (2009) three steps."},
+      {t:"Open Economy Politics starts from interests, then moves to domestic institutions, then to international bargaining.", flag:false, why:"These are the three steps that Lake described in 2009."},
       " ",
-      {t:"Strange’s structural power is the power of one state to force another to sign a treaty.", flag:true, why:"Wrong. That is relational power. Structural power shapes the frameworks within which others choose."}
+      {t:"Strange’s structural power is the power of one state to force another to sign a treaty.", flag:true, why:"Forcing another state to sign a treaty is relational power. Structural power shapes the frameworks within which others choose."}
     ]},
     {id:"e4u15-l1-x7", type:"mcq", q:"Fatima studies Indonesia’s nickel ore export ban and asks: “Which domestic groups gained, which lost, and how did their lobbying shape the ban?” Which approach is she using?", options:[
-      {t:"Open Economy Politics", ok:true, why:"Yes. She derives groups’ interests and traces how institutions turned them into policy."},
-      {t:"Strange’s structural power", why:"That lens would ask who gains power over the framework of battery production, not which lobbies won."},
-      {t:"Hegemonic stability theory", why:"That theory is about a dominant state and the openness of the whole system."},
-      {t:"Polanyi’s double movement", why:"That would ask how society pushed back against market expansion."}
+      {t:"Open Economy Politics", ok:true, why:"Fatima uses each group’s interests to work out what it wants, then traces how institutions turned this into policy."},
+      {t:"Strange’s structural power", why:"Strange’s approach would ask who gains power over the framework of battery production. Fatima is asking which lobbies won."},
+      {t:"Hegemonic stability theory", why:"Hegemonic stability theory is about a dominant state and how open the whole world economy is. Fatima is asking about groups inside one country."},
+      {t:"Polanyi’s double movement", why:"Polanyi’s idea would lead Fatima to ask how society pushed back against the expansion of the market."}
     ]},
     {id:"e4u15-l1-x8", type:"explain", q:"A large economy threatens tariffs unless a neighbor changes a policy. Another country issues the currency that most governments hold as savings. Use Susan Strange’s ideas to explain which is relational power and which is structural power, and why the difference matters.", size:"3–5 sentences", hint:"One kind of power wins a single contest; the other shapes the board on which all contests are played.", model:"The tariff threat is relational power: A gets B to do something B would not otherwise do. The currency is structural power: the power to shape the frameworks within which other states, firms and people have to operate, so it decides which choices are even available. In Strange’s terms it belongs to the finance structure, one of her four structures with security, production and knowledge. The difference matters because a country can lose some contests yet still set the rules. Strange used this point in 1987 to reject predictions of US decline: Japan was rich, she argued, but the United States still shaped the structures.", points:["Identifies the tariff threat as relational power and defines it", "Identifies the currency as structural power and defines it", "Places the currency in Strange’s finance structure, or names her four structures", "Explains why structural power matters: it sets which choices are available", "Uses Strange’s argument about US decline, or a similar example"]}
    ],
@@ -253,63 +253,63 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u15-l2-x1", type:"number", q:"Practice figures: one worker-day makes 10 shirts or 5 phones in Country C, and 4 shirts or 1 phone in Country D. Country D will import phones only if they cost it less than making them at home. What is the **highest** price, in shirts per phone, that D would pay?", answer:4, tol:0, unit:"shirts per phone", why:"At home D gives up 4 shirts to make 1 phone (one day makes 4 shirts or 1 phone). It will pay up to 4 shirts per phone and no more. C’s cost of a phone is 10 ÷ 5 = 2 shirts, so any price between 2 and 4 leaves both better off.", wrongs:[
-      {v:2, tol:0, why:"2 shirts is C’s opportunity cost of a phone: the lowest price C would accept, not the highest D would pay."},
-      {v:0.25, tol:0.01, why:"That is phones per shirt in D (1 ÷ 4). The question asks for shirts per phone."},
-      {v:5, tol:0, why:"5 is how many phones C makes in a day, not a price."}
+      {v:2, tol:0, why:"For C, one phone costs 2 shirts. This is the lowest price C would accept, but the question asks for the highest price D would pay."},
+      {v:0.25, tol:0.01, why:"You worked out phones per shirt in D (1 ÷ 4). The question asks for shirts per phone."},
+      {v:5, tol:0, why:"C makes 5 phones in a day, but this number isn’t a price. Look at what a phone costs D in shirts."}
     ]},
     {id:"e4u15-l2-x2", type:"mcq", q:"A labor-abundant country opens to trade with capital-abundant partners. According to the Stolper–Samuelson theorem, what should happen to returns inside the labor-abundant country?", options:[
-      {t:"Wages rise relative to returns on capital", ok:true, why:"Right. Trade raises the return to the abundant factor (here labor) and lowers it for the scarce one."},
-      {t:"Returns on capital rise relative to wages", why:"That is what the theorem predicts for the capital-abundant partner, not this country."},
-      {t:"Everyone gains equally", why:"The theorem’s point is that gains are not shared equally: some groups lose."},
-      {t:"Nothing changes inside the country; only the trade balance moves", why:"The theorem is precisely about changes in factor returns inside countries."}
+      {t:"Wages rise relative to returns on capital", ok:true, why:"Trade raises the return to the abundant factor, which is labor here, and lowers the return to the scarce one."},
+      {t:"Returns on capital rise relative to wages", why:"The theorem predicts this for the capital-abundant partner. This country has plenty of labor instead."},
+      {t:"Everyone gains equally", why:"According to the theorem, the gains aren’t shared equally, and some groups lose."},
+      {t:"Nothing changes inside the country; only the trade balance moves", why:"The theorem is about what happens inside countries: how trade changes the returns to labor and capital."}
     ]},
     {id:"e4u15-l2-x3", type:"order", q:"Put these milestones of the trade regime in order.", items:[
-      {t:"GATT signed by 23 countries", why:"October 1947."},
-      {t:"Uruguay Round begins", why:"1986."},
-      {t:"WTO opens", why:"January 1, 1995."},
-      {t:"Doha Round launched", why:"November 2001."},
-      {t:"Appellate Body can no longer hear appeals", why:"December 2019."},
-      {t:"MC14 in Yaoundé ends without a declaration", why:"March 2026."}
+      {t:"GATT signed by 23 countries", why:"The GATT was signed in October 1947."},
+      {t:"Uruguay Round begins", why:"The Uruguay Round began in 1986."},
+      {t:"WTO opens", why:"The WTO opened on January 1, 1995."},
+      {t:"Doha Round launched", why:"The Doha Round was launched in November 2001."},
+      {t:"Appellate Body can no longer hear appeals", why:"The Appellate Body has been unable to hear appeals since December 2019."},
+      {t:"MC14 in Yaoundé ends without a declaration", why:"MC14 met in Yaoundé in March 2026."}
     ]},
     {id:"e4u15-l2-x4", type:"mcq", q:"A WTO panel rules against Country K, which is not part of the MPIA. K files an appeal. What happens?", options:[
-      {t:"It goes “into the void”, and the ruling never becomes binding", ok:true, why:"Right. No Appellate Body can hear it, so the panel ruling never becomes binding. This is the main effect of the Appellate Body’s paralysis since December 2019."},
-      {t:"The MPIA hears the appeal automatically", why:"The MPIA covers only members that have joined it, and both parties must be participants."},
-      {t:"The panel ruling becomes binding after 90 days anyway", why:"Under the WTO’s rules an appealed report cannot be adopted until the appeal is decided."},
-      {t:"The International Court of Justice takes over the case on appeal", why:"The ICJ has no role in WTO disputes."}
+      {t:"It goes “into the void”, and the ruling never becomes binding", ok:true, why:"There is no working Appellate Body to hear the appeal, so the panel ruling never becomes binding. This has been the main effect of the Appellate Body’s paralysis since December 2019."},
+      {t:"The MPIA hears the appeal automatically", why:"The MPIA only covers members that have joined it, and both sides in the dispute must be part of it."},
+      {t:"The panel ruling becomes binding after 90 days anyway", why:"Under the WTO’s rules, a report that has been appealed can’t be adopted until the appeal is decided."},
+      {t:"The International Court of Justice takes over the case on appeal", why:"The International Court of Justice has no role in WTO disputes."}
     ]},
     {id:"e4u15-l2-x5", type:"match", q:"Match each arrangement with its feature.", pairs:[
-      ["EU single market","Free movement of goods, services, capital and people, with a common court","In place since 1993."],
-      ["CPTPP","Pacific Rim agreement that the United Kingdom joined in 2024","Signed in 2018 after the US left the TPP."],
-      ["RCEP","The first free trade agreement linking China, Japan and Korea","In force since 2022 with 15 members."],
-      ["AfCFTA","Signed by 54 of the African Union’s 55 members","Trading began in 2021."],
-      ["MPIA","An arbitration stand-in for WTO appeals","Created in 2020 by a group of WTO members."]
+      ["EU single market","Free movement of goods, services, capital and people, with a common court","The EU single market has been in place since 1993."],
+      ["CPTPP","Pacific Rim agreement that the United Kingdom joined in 2024","The CPTPP was signed in 2018, after the US left the TPP."],
+      ["RCEP","The first free trade agreement linking China, Japan and Korea","RCEP has been in force since 2022 and has 15 members."],
+      ["AfCFTA","Signed by 54 of the African Union’s 55 members","Trading under the AfCFTA began in 2021."],
+      ["MPIA","An arbitration stand-in for WTO appeals","A group of WTO members created the MPIA in 2020."]
     ]},
     {id:"e4u15-l2-x6", type:"sort", q:"Which mega-regional agreement does each economy belong to, as of November 2026?", buckets:["CPTPP only","Both","RCEP only"], items:[
-      {t:"Japan", b:1, why:"A party to both."},
-      {t:"China", b:2, why:"An RCEP member; it applied to the CPTPP in 2021 but is not a party."},
-      {t:"Mexico", b:0, why:"A CPTPP party; RCEP is limited to ASEAN and five partners."},
-      {t:"Viet Nam", b:1, why:"A party to both."},
-      {t:"Indonesia", b:2, why:"An RCEP member; it was in preparatory discussions with the CPTPP in 2026."},
-      {t:"United Kingdom", b:0, why:"Joined the CPTPP in December 2024."},
-      {t:"Korea", b:2, why:"An RCEP member, not a CPTPP party."}
+      {t:"Japan", b:1, why:"Japan is a party to both agreements."},
+      {t:"China", b:2, why:"China is a member of RCEP. It applied to join the CPTPP in 2021 but isn’t a party."},
+      {t:"Mexico", b:0, why:"Mexico is a party to the CPTPP. RCEP only includes ASEAN and five partners."},
+      {t:"Viet Nam", b:1, why:"Viet Nam is a party to both agreements."},
+      {t:"Indonesia", b:2, why:"Indonesia is a member of RCEP. In 2026 it was still in preparatory discussions with the CPTPP."},
+      {t:"United Kingdom", b:0, why:"The United Kingdom joined the CPTPP in December 2024."},
+      {t:"Korea", b:2, why:"Korea is a member of RCEP but not a party to the CPTPP."}
     ]},
     {id:"e4u15-l2-x7", type:"spot", q:"A practice news explainer, set in November 2026. Tap each claim that **is wrong**.", ask:"is wrong", parts:[
-      {t:"In February 2026 the US Supreme Court upheld the tariffs imposed under the emergency powers law IEEPA.", flag:true, why:"Wrong. On February 20, 2026, it ruled 6–3 that IEEPA does not authorize tariffs."},
+      {t:"In February 2026 the US Supreme Court upheld the tariffs imposed under the emergency powers law IEEPA.", flag:true, why:"On February 20, 2026, the Court ruled 6–3 that IEEPA does not authorize tariffs."},
       " ",
-      {t:"The administration then used other laws, first Section 122 and later Section 301.", flag:false, why:"Correct."},
+      {t:"The administration then used other laws, first Section 122 and later Section 301.", flag:false, why:"After the ruling, the administration turned to Section 122 first and to Section 301 later."},
       " ",
-      {t:"Tariffs are paid by the foreign governments whose goods are taxed.", flag:true, why:"Wrong. Importers pay tariffs to their own customs service; who bears the cost in the end depends on the market."},
+      {t:"Tariffs are paid by the foreign governments whose goods are taxed.", flag:true, why:"Importers pay tariffs to their own country’s customs service. Who bears the cost in the end depends on the market."},
       " ",
-      {t:"Section 232 tariffs on goods such as steel and cars were not affected by the ruling.", flag:false, why:"Correct: they rest on a different law."},
+      {t:"Section 232 tariffs on goods such as steel and cars were not affected by the ruling.", flag:false, why:"Section 232 tariffs rest on a different law, so the ruling didn’t affect them."},
       " ",
-      {t:"The US and China extended their truce in November 2026.", flag:false, why:"Correct: to January 2027."}
+      {t:"The US and China extended their truce in November 2026.", flag:false, why:"The truce was extended to January 2027."}
     ]},
     {id:"e4u15-l2-x8", type:"sort", q:"Is each argument about the 2025–2026 tariffs more typical of **supporters** or **critics**?", buckets:["Supporters","Critics"], items:[
-      {t:"Tariffs give leverage to win concessions and investment pledges", b:0, why:"Supporters point to framework deals with partners."},
+      {t:"Tariffs give leverage to win concessions and investment pledges", b:0, why:"Supporters point to the framework deals that the US has made with partners."},
       {t:"Most of the cost of past tariffs was passed on to domestic buyers", b:1, why:"Critics cite studies of the 2018–19 tariffs."},
-      {t:"Domestic production of strategic goods is a matter of national security", b:0, why:"A security argument for protection."},
-      {t:"Overall trade deficits reflect saving and investment, not unfair rules", b:1, why:"A standard macroeconomic reply to deficit-based arguments."},
-      {t:"Breaking most-favored-nation commitments weakens the rules that protect smaller exporters", b:1, why:"A systemic critique, common among smaller trading nations."}
+      {t:"Domestic production of strategic goods is a matter of national security", b:0, why:"This argument uses national security as a reason to protect domestic industry."},
+      {t:"Overall trade deficits reflect saving and investment, not unfair rules", b:1, why:"Critics give this standard macroeconomic answer when somebody uses trade deficits to justify tariffs."},
+      {t:"Breaking most-favored-nation commitments weakens the rules that protect smaller exporters", b:1, why:"Critics worry about the whole system of trade rules here. The argument is common among smaller trading nations."}
     ]},
     {id:"e4u15-l2-x9", type:"explain", q:"Explain to a friend why two countries can both gain from trade even when one of them is better at making everything. Then explain why trade can still be politically hard inside each country.", size:"3–5 sentences", hint:"Compare what each country gives up to make one more unit. Then look inside one country.", model:"What matters is comparative advantage, not absolute advantage: each country specializes in the good it gives up least to make, its lowest opportunity cost. In the lesson’s example, a lamp costs Altavia half a sack of coffee but costs Bremo two, so Altavia makes lamps, Bremo makes coffee, and world output rises. At any price between those two costs both can gain, though bargaining power decides how much each gets. But national gains hide local losses: Bremo’s lamp workshops close, and the “China shock” research found lasting job losses in exposed US regions. Concentrated losers can make trade politically hard.", points:["Distinguishes comparative from absolute advantage", "Explains opportunity cost, with numbers or an example", "Says both can gain, but how much each gains depends on price or bargaining power", "Explains that some groups inside a country lose (Stolper–Samuelson or the China shock)", "Links concentrated losses to political difficulty"]}
    ],
@@ -405,54 +405,54 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u15-l3-x1", type:"number", q:"Practice figures: a government owes 3 billion dollars. Its currency falls from 20 to 30 per dollar. By what **percentage** does the debt rise when measured in its own currency?", answer:50, tol:0.5, unit:"%", why:"Before: 3 × 20 = 60 billion units. After: 3 × 30 = 90 billion units. Rise: 30 ÷ 60 = 0.5 = 50%. The dollar amount did not change; the currency did.", wrongs:[
-      {v:0, tol:0.5, why:"In dollars nothing changed, but the question asks about the debt in the government’s own currency, which is what its tax revenue is collected in."},
-      {v:33.3, tol:0.5, why:"That is 30 ÷ 90, measuring the rise against the new value instead of the old one."},
-      {v:30, tol:0.5, why:"30 billion units is the increase, not the percentage."}
+    {id:"e4u15-l3-x1", type:"number", q:"Practice figures: a government owes 3 billion dollars. Its currency falls from 20 to 30 per dollar. By what **percentage** does the debt rise when measured in its own currency?", answer:50, tol:0.5, unit:"%", why:"Before the fall, the debt was 3 × 20 = 60 billion units. Afterward it’s 3 × 30 = 90 billion units. The rise is 30 ÷ 60 = 0.5 = 50%. The dollar amount stayed the same, but each dollar now costs more.", wrongs:[
+      {v:0, tol:0.5, why:"In dollars, nothing changed. The question asks about the debt in the government’s own currency, which is the currency it collects taxes in."},
+      {v:33.3, tol:0.5, why:"You divided 30 by 90, which compares the rise with the new value. Compare it with the old value instead."},
+      {v:30, tol:0.5, why:"The debt rises by 30 billion units, but the question asks for the percentage."}
     ]},
     {id:"e4u15-l3-x2", type:"sort", q:"Which side of the impossible trinity does each case choose?", buckets:["A: fixed rate + free capital","B: fixed rate + own monetary policy","C: free capital + own monetary policy"], items:[
       {t:"Hong Kong’s peg to the US dollar", b:0, why:"Capital moves freely and the rate is fixed, so Hong Kong follows US interest rates."},
-      {t:"A euro area member such as Portugal", b:0, why:"It shares a currency with its partners and cannot set its own interest rates."},
-      {t:"Western Europe and Japan in the 1950s", b:1, why:"Rates were pegged under Bretton Woods, and capital controls allowed some policy independence."},
-      {t:"Malaysia after September 1998", b:1, why:"It fixed the ringgit and imposed capital controls."},
-      {t:"Japan today", b:2, why:"The yen floats; capital moves freely; the Bank of Japan sets its own policy."}
+      {t:"A euro area member such as Portugal", b:0, why:"Portugal shares a currency with its partners and can’t set its own interest rates."},
+      {t:"Western Europe and Japan in the 1950s", b:1, why:"Exchange rates were pegged under Bretton Woods, and capital controls gave countries some freedom to set their own policy."},
+      {t:"Malaysia after September 1998", b:1, why:"Malaysia fixed the ringgit’s exchange rate and imposed capital controls."},
+      {t:"Japan today", b:2, why:"The yen floats and capital moves freely, so the Bank of Japan can set its own policy."}
     ]},
     {id:"e4u15-l3-x3", type:"order", q:"Put these monetary events in order.", items:[
-      {t:"The Bretton Woods conference", why:"July 1944."},
-      {t:"Triffin publishes *Gold and the Dollar Crisis*", why:"1960."},
-      {t:"The Nixon shock ends dollar–gold convertibility", why:"August 15, 1971."},
-      {t:"Major currencies float", why:"By 1973."},
-      {t:"Mexico announces it cannot pay its debts", why:"August 1982."},
-      {t:"Thailand floats the baht", why:"July 2, 1997."}
+      {t:"The Bretton Woods conference", why:"The Bretton Woods conference took place in July 1944."},
+      {t:"Triffin publishes *Gold and the Dollar Crisis*", why:"Triffin’s book came out in 1960."},
+      {t:"The Nixon shock ends dollar–gold convertibility", why:"The Nixon shock came on August 15, 1971."},
+      {t:"Major currencies float", why:"The major currencies were floating by 1973."},
+      {t:"Mexico announces it cannot pay its debts", why:"Mexico made this announcement in August 1982."},
+      {t:"Thailand floats the baht", why:"Thailand floated the baht on July 2, 1997."}
     ]},
     {id:"e4u15-l3-x4", type:"mcq", q:"The dollar’s share of world reserves fell from about 71% in 1999 to under 57% in 2026. Which conclusion is best supported by the evidence in the lesson?", options:[
-      {t:"Reserves are diversifying gradually, mostly into a range of smaller currencies. The dollar remains dominant", ok:true, why:"Right. Research by Arslanalp, Eichengreen and Simpson-Bell found most of the shift went to non-traditional currencies, and the dollar still leads every role."},
-      {t:"The renminbi has replaced the dollar as the main reserve currency", why:"Its share was about 2.1% in 2026."},
-      {t:"The dollar’s role in foreign-exchange trading has collapsed", why:"It was on one side of 89% of trades in April 2025."},
-      {t:"Nothing has changed since 1999", why:"The reserve share did fall by about 14 percentage points; the question is how to read it."}
+      {t:"Reserves are diversifying gradually, mostly into a range of smaller currencies. The dollar remains dominant", ok:true, why:"Arslanalp, Eichengreen and Simpson-Bell found that most of the shift went to non-traditional currencies. The dollar still leads in every role."},
+      {t:"The renminbi has replaced the dollar as the main reserve currency", why:"The renminbi’s share of world reserves was only about 2.1% in 2026."},
+      {t:"The dollar’s role in foreign-exchange trading has collapsed", why:"The dollar was on one side of 89% of foreign-exchange trades in April 2025."},
+      {t:"Nothing has changed since 1999", why:"The dollar’s reserve share did fall by about 14 percentage points. The question is how to read that fall."}
     ]},
     {id:"e4u15-l3-x5", type:"match", q:"Match each crisis with a feature.", pairs:[
-      ["Latin American debt crisis","Began when Mexico said in 1982 that it could not pay; ended with the Brady Plan","A “lost decade” of slow growth followed."],
-      ["Asian financial crisis","Sudden stops and contagion after the baht floated in 1997","Led to reserve building and the Chiang Mai Initiative."],
-      ["Global financial crisis","Lehman Brothers collapsed in 2008; the Fed lent dollars through swap lines","The G20 began meeting at leaders’ level."],
-      ["Euro area crisis","Members could not devalue a currency they shared","Ended in part by the ECB’s “whatever it takes” pledge in 2012."]
+      ["Latin American debt crisis","Began when Mexico said in 1982 that it could not pay; ended with the Brady Plan","After the crisis, Latin America went through a “lost decade” of slow growth."],
+      ["Asian financial crisis","Sudden stops and contagion after the baht floated in 1997","After the crisis, countries in the region built up reserves and set up the Chiang Mai Initiative."],
+      ["Global financial crisis","Lehman Brothers collapsed in 2008; the Fed lent dollars through swap lines","During this crisis, the G20 began to meet at the level of national leaders."],
+      ["Euro area crisis","Members could not devalue a currency they shared","The ECB’s “whatever it takes” pledge in 2012 helped to end the crisis."]
     ]},
     {id:"e4u15-l3-x6", type:"spot", q:"An opinion column. Tap each claim that **is not supported** by the evidence in the lesson.", ask:"is not supported", parts:[
-      {t:"Central banks have been buying gold at historically high levels.", flag:false, why:"Supported: World Gold Council figures for 2024 and 2025."},
+      {t:"Central banks have been buying gold at historically high levels.", flag:false, why:"The World Gold Council’s figures for 2024 and 2025 support this claim."},
       " ",
-      {t:"The BRICS countries have launched a common currency that now rivals the dollar.", flag:true, why:"Not supported. There is no BRICS currency; members have discussed payment systems in local currencies."},
+      {t:"The BRICS countries have launched a common currency that now rivals the dollar.", flag:true, why:"There is no BRICS currency. Members have discussed payment systems that use their local currencies."},
       " ",
-      {t:"The dollar’s share of reserves has fallen since 1999.", flag:false, why:"Supported by IMF COFER data."},
+      {t:"The dollar’s share of reserves has fallen since 1999.", flag:false, why:"The IMF’s COFER data support this claim."},
       " ",
-      {t:"Most trades in the foreign-exchange market no longer involve the dollar.", flag:true, why:"Not supported. The dollar was on one side of 89% of trades in April 2025."},
+      {t:"Most trades in the foreign-exchange market no longer involve the dollar.", flag:true, why:"The dollar was on one side of 89% of trades in April 2025."},
       " ",
-      {t:"The freezing of Russia’s reserves in 2022 gave some governments a reason to diversify.", flag:false, why:"Supported as a motive that governments and scholars cite."}
+      {t:"The freezing of Russia’s reserves in 2022 gave some governments a reason to diversify.", flag:false, why:"Governments and scholars do cite the freeze as a motive for diversifying."}
     ]},
     {id:"e4u15-l3-x7", type:"mcq", q:"In a 2008-style panic, the US Federal Reserve decides which foreign central banks can borrow dollars through swap lines. In Strange’s terms, this is best described as:", options:[
-      {t:"Structural power in the finance structure", ok:true, why:"Right. It shapes who can survive a dollar shortage: the framework others must work in."},
-      {t:"Relational power in the security structure", why:"Swap lines concern credit, not protection, and they work by setting the framework, not by a specific demand."},
-      {t:"Moral hazard", why:"Moral hazard is about incentives created by rescues, not about who holds power."},
-      {t:"Original sin", why:"Original sin is the inability to borrow abroad in one’s own currency."}
+      {t:"Structural power in the finance structure", ok:true, why:"The Fed helps to decide who can survive a dollar shortage. It shapes the framework that others have to work in."},
+      {t:"Relational power in the security structure", why:"Swap lines are about credit, not protection. They also work by setting the framework, without a specific demand."},
+      {t:"Moral hazard", why:"Moral hazard is about the incentives that rescues create. The question is about who holds power."},
+      {t:"Original sin", why:"Original sin means that a country can’t borrow abroad in its own currency."}
     ]},
     {id:"e4u15-l3-x8", type:"explain", q:"Use the impossible trinity to explain why Hong Kong cannot set its own interest rates, while Japan can but must let its currency rise and fall.", size:"3–4 sentences", hint:"Name the three things, then say which two each economy chose.", model:"The impossible trinity says a country can have only two of three things at once: a fixed exchange rate, free movement of capital and an independent monetary policy. Hong Kong has pegged its dollar to the US dollar since 1983 and lets money move freely, so it gives up the third: its interest rates must follow US rates, or money would flow out and break the peg. Japan chose free capital and its own monetary policy, so it cannot also fix its exchange rate, and its currency floats. Neither choice is always best; it depends on a country’s debts, reserves and trade.", points:["Names the three goals of the impossible trinity", "Says a country can have only two at once", "Explains Hong Kong’s choice: a peg and free capital, so no independent interest rates", "Explains Japan’s choice: free capital and its own policy, so a floating currency"]}
    ],
@@ -547,53 +547,53 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u15-l4-x1", type:"number", q:"Practice figures: Country M exports a laptop for 500 dollars. It imported parts worth 410 dollars to make it. What **percentage** of the export’s value was added in M?", answer:18, tol:0.5, unit:"%", why:"Value added in M = 500 − 410 = 90 dollars. 90 ÷ 500 = 0.18 = 18%. Gross trade statistics would count all 500 dollars as M’s export.", wrongs:[
-      {v:82, tol:0.5, why:"That is the imported share (410 ÷ 500), not the share added in M."},
-      {v:90, tol:0.5, why:"90 dollars is the value added; the question asks for the percentage."},
-      {v:22, tol:0.5, why:"That is 90 ÷ 410, measuring value added against imported parts instead of the export’s value."}
+    {id:"e4u15-l4-x1", type:"number", q:"Practice figures: Country M exports a laptop for 500 dollars. It imported parts worth 410 dollars to make it. What **percentage** of the export’s value was added in M?", answer:18, tol:0.5, unit:"%", why:"The value added in M is 500 − 410 = 90 dollars, and 90 ÷ 500 = 0.18 = 18%. Gross trade statistics would count all 500 dollars as M’s export.", wrongs:[
+      {v:82, tol:0.5, why:"You worked out the share of imported parts (410 ÷ 500). The question asks for the share that was added in M."},
+      {v:90, tol:0.5, why:"M adds 90 dollars of value, but the question asks for a percentage of the export’s value."},
+      {v:22, tol:0.5, why:"You divided 90 by 410, which compares the value added with the imported parts. Compare it with the export’s value instead."}
     ]},
     {id:"e4u15-l4-x2", type:"match", q:"Match each GVC governance type to an example.", pairs:[
-      ["Market","A trader buys standard steel bars from whichever mill is cheapest","Simple products, price-based."],
-      ["Modular","A contract manufacturer builds phones to a brand’s detailed specification","Suppliers follow codified standards."],
-      ["Relational","A carmaker and a specialized supplier co-develop a new part over years","Trust and tacit know-how."],
-      ["Captive","A small garment workshop sells all its output to one global brand on that brand’s terms","Dependence on a powerful buyer."],
-      ["Hierarchy","A firm owns the mine, the smelter and the factory","Vertical integration inside one firm."]
+      ["Market","A trader buys standard steel bars from whichever mill is cheapest","Steel bars are a simple, standard product, so the trader can choose by price alone."],
+      ["Modular","A contract manufacturer builds phones to a brand’s detailed specification","In a modular chain, suppliers work from written standards and specifications."],
+      ["Relational","A carmaker and a specialized supplier co-develop a new part over years","Developing a new part together takes trust and know-how that is hard to write down."],
+      ["Captive","A small garment workshop sells all its output to one global brand on that brand’s terms","The workshop depends completely on one powerful buyer."],
+      ["Hierarchy","A firm owns the mine, the smelter and the factory","One firm owns all the stages, which is called vertical integration."]
     ]},
     {id:"e4u15-l4-x3", type:"mcq", q:"Using the smile curve, which move would most clearly count as **functional upgrading** for a firm that assembles bicycles for foreign brands?", options:[
-      {t:"Launching its own design team and brand", ok:true, why:"Right. Functional upgrading means taking on new, higher-value functions such as design and marketing."},
-      {t:"Assembling the same bicycles faster", why:"That is process upgrading: doing the same thing more efficiently."},
-      {t:"Moving its assembly line to a cheaper country", why:"That is relocation, not a move up the curve."},
-      {t:"Cutting wages to win more contracts", why:"That keeps the firm at the bottom of the curve."}
+      {t:"Launching its own design team and brand", ok:true, why:"Functional upgrading means taking on new functions that add more value, such as design and marketing."},
+      {t:"Assembling the same bicycles faster", why:"Doing the same thing more efficiently is process upgrading."},
+      {t:"Moving its assembly line to a cheaper country", why:"The firm would still do the same assembly work in a new place, so it wouldn’t move up the curve."},
+      {t:"Cutting wages to win more contracts", why:"With lower wages, the firm would still be doing assembly at the bottom of the curve."}
     ]},
     {id:"e4u15-l4-x4", type:"sort", q:"Which strategy does each move describe?", buckets:["Reshoring or nearshoring","Friend-shoring","De-risking"], items:[
-      {t:"A US firm moves a plant from Asia to Mexico", b:0, why:"Closer to home: nearshoring."},
-      {t:"A government subsidizes chip factories so chips are made at home", b:0, why:"Bringing production back: reshoring."},
-      {t:"A firm moves battery supply to countries in an allied trade agreement", b:1, why:"Choosing trusted partners: friend-shoring."},
-      {t:"An economy keeps trading with a rival but caps reliance on it for a few critical inputs", b:2, why:"Targeted reduction of risk without cutting ties: de-risking."},
-      {t:"A country screens foreign investment in a handful of sensitive technologies while welcoming it elsewhere", b:2, why:"Narrow, targeted measures: de-risking rather than decoupling."}
+      {t:"A US firm moves a plant from Asia to Mexico", b:0, why:"Mexico is much closer to the US than Asia is, so this move is nearshoring."},
+      {t:"A government subsidizes chip factories so chips are made at home", b:0, why:"The government wants to bring production back home, which is called reshoring."},
+      {t:"A firm moves battery supply to countries in an allied trade agreement", b:1, why:"The firm chooses countries that are trusted partners, which is called friend-shoring."},
+      {t:"An economy keeps trading with a rival but caps reliance on it for a few critical inputs", b:2, why:"The economy lowers its risk in a few critical areas without cutting ties. This is called de-risking."},
+      {t:"A country screens foreign investment in a handful of sensitive technologies while welcoming it elsewhere", b:2, why:"The measures only cover a few sensitive technologies, so the country is de-risking. Decoupling would go much further."}
     ]},
     {id:"e4u15-l4-x5", type:"mcq", q:"Farrell and Newman describe a state using its control of a financial messaging hub to monitor transactions. Which effect is this?", options:[
-      {t:"The panopticon effect", ok:true, why:"Right. Control of a hub lets a state see what flows through it."},
-      {t:"The chokepoint effect", why:"That is cutting others off from the hub, not watching them."},
-      {t:"The flying geese effect", why:"Akamatsu’s model is about industries moving across countries, not network power."},
-      {t:"The smile curve", why:"That describes where value is added in a chain."}
+      {t:"The panopticon effect", ok:true, why:"A state that controls a hub can see what flows through it."},
+      {t:"The chokepoint effect", why:"The chokepoint effect means cutting others off from the hub. Here the state is watching the transactions."},
+      {t:"The flying geese effect", why:"Akamatsu’s flying geese model is about industries moving from country to country. It doesn’t deal with power over networks."},
+      {t:"The smile curve", why:"The smile curve shows where value is added in a chain."}
     ]},
     {id:"e4u15-l4-x6", type:"spot", q:"A student’s paragraph on economic coercion. Tap each sentence that **is not neutral or not accurate**.", ask:"is not neutral or accurate", parts:[
-      {t:"In 2019 Japan tightened export controls on three chemicals to Korea.", flag:false, why:"Accurate and neutral."},
+      {t:"In 2019 Japan tightened export controls on three chemicals to Korea.", flag:false, why:"The sentence is accurate and neutral."},
       " ",
-      {t:"Japan’s government said the measures concerned export-control management. Korea’s government called them retaliation.", flag:false, why:"Attributes both positions: good practice."},
+      {t:"Japan’s government said the measures concerned export-control management. Korea’s government called them retaliation.", flag:false, why:"The sentence says who holds each position, which is good practice."},
       " ",
-      {t:"China’s measures against Australia were obviously pure punishment, and China’s stated reasons were lies.", flag:true, why:"Not neutral. Report China’s stated reasons and Australia’s view, and the evidence for each, without declaring motives as fact."},
+      {t:"China’s measures against Australia were obviously pure punishment, and China’s stated reasons were lies.", flag:true, why:"A neutral text would report China’s stated reasons, Australia’s view and the evidence for each. It wouldn’t present motives as fact."},
       " ",
-      {t:"China lifted its duties on Australian barley and wine in 2023–24.", flag:false, why:"Accurate."},
+      {t:"China lifted its duties on Australian barley and wine in 2023–24.", flag:false, why:"China did lift these duties in 2023–24."},
       " ",
-      {t:"Hirschman first described asymmetric trade dependence in 2019.", flag:true, why:"Inaccurate. Hirschman wrote in 1945; Farrell and Newman’s article was 2019."}
+      {t:"Hirschman first described asymmetric trade dependence in 2019.", flag:true, why:"Hirschman wrote about this in 1945. The article from 2019 is by Farrell and Newman."}
     ]},
     {id:"e4u15-l4-x7", type:"mcq", q:"Studies of trade after the 2018–19 US–China tariffs found US imports shifting to Viet Nam and Mexico, while those countries imported more Chinese inputs. What does this suggest?", options:[
-      {t:"Supply chains became longer and more indirect rather than less dependent on China", ok:true, why:"Right. Direct trade fell, but Chinese inputs often reached the US through third countries."},
-      {t:"The US fully decoupled from China", why:"The evidence shows indirect links persisted."},
-      {t:"Tariffs had no effect on trade patterns", why:"Direct US imports from China did shift."},
-      {t:"Viet Nam and Mexico stopped trading with China", why:"Their imports from China rose."}
+      {t:"Supply chains became longer and more indirect rather than less dependent on China", ok:true, why:"Direct trade between the US and China fell, but Chinese inputs often still reached the US through third countries."},
+      {t:"The US fully decoupled from China", why:"The studies show that indirect links between the two economies continued."},
+      {t:"Tariffs had no effect on trade patterns", why:"Direct US imports from China did shift after the tariffs."},
+      {t:"Viet Nam and Mexico stopped trading with China", why:"Viet Nam and Mexico imported more from China, not less."}
     ]},
     {id:"e4u15-l4-x8", type:"explain", q:"Explain Farrell and Newman’s idea of “weaponized interdependence” and how it builds on Hirschman. Then apply it to the refining of critical minerals, and say what targets of a chokepoint often do over time.", size:"3–5 sentences", hint:"Hirschman: who depends on whom? Farrell and Newman: who controls the hubs of a network?", model:"Hirschman showed in 1945 that asymmetric dependence is power: 1930s Germany’s small trade partners needed it far more than it needed them. Farrell and Newman (2019) updated this for networks. States that control hubs, such as dollar clearing, SWIFT or chip-design software, can watch what flows through them (a panopticon effect) and cut others off (a chokepoint effect). Refining critical minerals is a possible chokepoint: the IEA found China the leading refiner of 19 of 20 key energy minerals, and China restricted rare-earth exports in 2025. But using a chokepoint can reduce its value, because targets look for other suppliers.", points:["Explains Hirschman’s point that asymmetric dependence is power", "Explains that control of network hubs gives power (Farrell and Newman)", "Names the panopticon and chokepoint effects", "Applies the idea to critical minerals refining with a fact from the lesson", "Notes that targets diversify, so a chokepoint can lose value"]}
    ],
@@ -687,55 +687,55 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u15-l5-x1", type:"number", q:"Practice figures: a government collects 5,000 million in revenue a year and pays 1,500 million in debt service. After restructuring, debt service falls to 1,000 million. What is debt service as a **percentage of revenue** after the restructuring?", answer:20, tol:0.5, unit:"%", why:"1,000 ÷ 5,000 = 0.2 = 20%. Before, it was 1,500 ÷ 5,000 = 30%, so the share fell by 10 percentage points.", wrongs:[
-      {v:30, tol:0.5, why:"30% is the share before the restructuring."},
-      {v:10, tol:0.5, why:"10 is the fall in percentage points, not the new share."},
-      {v:33.3, tol:0.5, why:"That is the percentage cut in debt service (500 ÷ 1,500), not its share of revenue."}
+    {id:"e4u15-l5-x1", type:"number", q:"Practice figures: a government collects 5,000 million in revenue a year and pays 1,500 million in debt service. After restructuring, debt service falls to 1,000 million. What is debt service as a **percentage of revenue** after the restructuring?", answer:20, tol:0.5, unit:"%", why:"The new share is 1,000 ÷ 5,000 = 0.2 = 20%. Before, it was 1,500 ÷ 5,000 = 30%, so the share fell by 10 percentage points.", wrongs:[
+      {v:30, tol:0.5, why:"Debt service was 30% of revenue before the restructuring. The question asks about afterward."},
+      {v:10, tol:0.5, why:"The share fell by 10 percentage points, but the question asks for the new share."},
+      {v:33.3, tol:0.5, why:"You worked out how much debt service was cut (500 ÷ 1,500). The question asks for its share of revenue."}
     ]},
     {id:"e4u15-l5-x2", type:"order", q:"Put the main steps of a Common Framework case in order.", items:[
-      {t:"The debtor requests treatment", why:"The process starts with the debtor’s request."},
-      {t:"The IMF and World Bank analyze debt sustainability", why:"The analysis sizes the relief needed."},
-      {t:"An official creditor committee gives financing assurances", why:"Assurances let the IMF approve a program."},
-      {t:"The IMF approves a program", why:"Lending follows the assurances."},
-      {t:"Official creditors sign a memorandum of understanding", why:"It sets the terms of the treatment."},
-      {t:"Comparable treatment is sought from private creditors", why:"Bondholders and banks should give similar relief."}
+      {t:"The debtor requests treatment", why:"The process starts when the debtor asks for it."},
+      {t:"The IMF and World Bank analyze debt sustainability", why:"This analysis shows how much relief the country needs."},
+      {t:"An official creditor committee gives financing assurances", why:"The IMF needs these assurances before it can approve a program."},
+      {t:"The IMF approves a program", why:"The IMF can lend once the creditors have given their assurances."},
+      {t:"Official creditors sign a memorandum of understanding", why:"The memorandum sets the terms of the debt treatment."},
+      {t:"Comparable treatment is sought from private creditors", why:"Bondholders and banks are expected to give similar relief."}
     ]},
     {id:"e4u15-l5-x3", type:"match", q:"Match each creditor or tool with its feature.", pairs:[
-      ["IMF and World Bank","Repaid first by convention: preferred creditor status","They are usually outside restructurings."],
-      ["Paris Club","Group of mostly Western creditor governments, meeting since 1956","The traditional forum for official bilateral debt."],
-      ["Bondholders","Private investors bound by collective action clauses","A large majority can bind the rest."],
-      ["Holdout creditor","Refuses a restructuring deal and sues for full payment","The Argentina litigation ran until 2016."],
-      ["Climate-resilient debt clause","Pauses payments after a natural disaster","Promoted at Seville in 2025."]
+      ["IMF and World Bank","Repaid first by convention: preferred creditor status","The IMF and the World Bank usually stay outside debt restructurings."],
+      ["Paris Club","Group of mostly Western creditor governments, meeting since 1956","The Paris Club is the traditional forum for official debt between governments."],
+      ["Bondholders","Private investors bound by collective action clauses","Under these clauses, a large majority of bondholders can bind the rest."],
+      ["Holdout creditor","Refuses a restructuring deal and sues for full payment","In Argentina’s case, the lawsuits with holdout creditors ran until 2016."],
+      ["Climate-resilient debt clause","Pauses payments after a natural disaster","These clauses were promoted at the Seville conference in 2025."]
     ]},
     {id:"e4u15-l5-x4", type:"mcq", q:"Which statement best reflects Brautigam and Rithmire’s (2021) account of the Hambantota port?", options:[
-      {t:"Sri Lanka’s government proposed the port, and the lease raised needed money", ok:true, why:"Right. The 2017 lease raised money that helped it pay other debts. Their account challenges the claim that China designed the loan to seize the port."},
-      {t:"China seized the port after Sri Lanka defaulted on its debts to China in 2022", why:"The lease was in 2017, five years before Sri Lanka’s default, and it was a lease, not a seizure."},
-      {t:"The port was built with a World Bank loan", why:"It was financed by Chinese loans."},
-      {t:"China forgave all of Sri Lanka’s debt in exchange for the port", why:"No such cancellation took place."}
+      {t:"Sri Lanka’s government proposed the port, and the lease raised needed money", ok:true, why:"The 2017 lease raised money that helped Sri Lanka pay other debts. This account challenges the claim that China designed the loan to seize the port."},
+      {t:"China seized the port after Sri Lanka defaulted on its debts to China in 2022", why:"The port was leased in 2017, five years before Sri Lanka’s default, and a lease isn’t a seizure."},
+      {t:"The port was built with a World Bank loan", why:"Chinese loans paid for the port."},
+      {t:"China forgave all of Sri Lanka’s debt in exchange for the port", why:"China didn’t cancel Sri Lanka’s debt."}
     ]},
     {id:"e4u15-l5-x5", type:"sort", q:"Which area of development finance does each item mainly address?", buckets:["Debt","Tax and revenue","Development banks"], items:[
-      {t:"A forum where borrowing countries share expertise before negotiating with creditors", b:0, why:"The Sevilla borrowers’ forum is about debt."},
-      {t:"Clauses that pause repayments after a disaster", b:0, why:"Debt-pause clauses."},
-      {t:"UN negotiations on international tax cooperation", b:1, why:"About raising revenue and taxing across borders."},
-      {t:"A review of how much capital the banks hold against their loans", b:2, why:"The G20 capital adequacy review."},
-      {t:"A replenishment of the World Bank’s fund for the poorest countries", b:2, why:"IDA is the World Bank’s concessional arm."}
+      {t:"A forum where borrowing countries share expertise before negotiating with creditors", b:0, why:"The Sevilla borrowers’ forum helps countries that owe money, so it’s about debt."},
+      {t:"Clauses that pause repayments after a disaster", b:0, why:"These clauses pause debt payments after a disaster, so they’re about debt."},
+      {t:"UN negotiations on international tax cooperation", b:1, why:"These negotiations are about raising revenue and taxing across borders."},
+      {t:"A review of how much capital the banks hold against their loans", b:2, why:"The G20’s capital adequacy review looked at development banks."},
+      {t:"A replenishment of the World Bank’s fund for the poorest countries", b:2, why:"The fund is called IDA. It’s the part of the World Bank that lends on concessional terms."}
     ]},
     {id:"e4u15-l5-x6", type:"spot", q:"A blog post on Chinese lending. Tap each claim that **is not supported** by the evidence in the lesson.", ask:"is not supported", parts:[
-      {t:"AidData found that the United States received more Chinese official-sector credit than any other country in 2000–2023.", flag:false, why:"Supported by *Chasing China* (2025): more than 200 billion dollars, much of it to US companies and projects."},
+      {t:"AidData found that the United States received more Chinese official-sector credit than any other country in 2000–2023.", flag:false, why:"*Chasing China* (2025) supports this claim. It counted more than 200 billion dollars, much of it for US companies and projects."},
       " ",
-      {t:"Most of China’s current overseas lending goes to low-income African countries.", flag:true, why:"Not supported. AidData found more than three-quarters of current lending supports upper-middle- and high-income countries."},
+      {t:"Most of China’s current overseas lending goes to low-income African countries.", flag:true, why:"AidData found that more than three-quarters of current lending supports upper-middle- and high-income countries."},
       " ",
-      {t:"Some Chinese loan contracts contain confidentiality clauses.", flag:false, why:"Supported by *How China Lends* (2021)."},
+      {t:"Some Chinese loan contracts contain confidentiality clauses.", flag:false, why:"*How China Lends* (2021) supports this claim."},
       " ",
-      {t:"Research has proven that every Chinese loan is designed to seize strategic assets.", flag:true, why:"Not supported. Researchers such as Brautigam found little evidence of lending designed to seize assets."},
+      {t:"Research has proven that every Chinese loan is designed to seize strategic assets.", flag:true, why:"Researchers such as Brautigam found little evidence of lending designed to seize assets."},
       " ",
-      {t:"China has taken part in creditor committees under the G20 Common Framework.", flag:false, why:"Supported: it co-chaired committees for cases such as Zambia."}
+      {t:"China has taken part in creditor committees under the G20 Common Framework.", flag:false, why:"China co-chaired creditor committees for cases such as Zambia."}
     ]},
     {id:"e4u15-l5-x7", type:"mcq", q:"Sri Lanka defaulted in 2022 but did not restructure under the G20 Common Framework. Why?", options:[
-      {t:"Only poorer countries eligible for the DSSI can use it", ok:true, why:"Right. The Framework is open only to countries that were eligible for the earlier debt service suspension (DSSI), mostly low-income; middle-income Sri Lanka was outside it. This gap is one of the main criticisms of the Framework."},
-      {t:"China refused to let it join", why:"Eligibility is set by the Framework’s rules, not by one creditor."},
-      {t:"Sri Lanka owed no money to official creditors, only to bondholders", why:"It owed large sums to China, Japan, India and others."},
-      {t:"The Framework closed in 2021", why:"The suspension initiative ended in 2021; the Framework continued."}
+      {t:"Only poorer countries eligible for the DSSI can use it", ok:true, why:"The Framework is only open to countries that were eligible for the earlier debt service suspension (DSSI), and most of them are low-income. Sri Lanka is a middle-income country, so it was left out. This gap is one of the main criticisms of the Framework."},
+      {t:"China refused to let it join", why:"The Framework’s rules decide who is eligible. One creditor can’t decide it alone."},
+      {t:"Sri Lanka owed no money to official creditors, only to bondholders", why:"Sri Lanka owed large sums to China, Japan, India and other governments."},
+      {t:"The Framework closed in 2021", why:"The debt service suspension ended in 2021, but the Common Framework continued."}
     ]},
     {id:"e4u15-l5-x8", type:"explain", q:"Suppose a news article says: “China lends to poor countries in order to seize their ports.” Explain how a careful seminar answer would handle this claim, using the Hambantota case and attributing each view.", size:"3–5 sentences", hint:"Split the claim into two questions: what was the lending like, and what was it designed to do?", model:"A careful answer separates two questions. Was China’s lending sometimes opaque and costly? Much evidence says yes: researchers found confidentiality clauses and collateral accounts in its contracts. Was it designed to seize strategic assets? Here the evidence is weak. Brahma Chellaney coined “debt-trap diplomacy” in 2017, and Hambantota port, leased to a Chinese firm for 99 years that year, is the usual example. But Brautigam and Rithmire found that Sri Lanka’s government had proposed the port, and that the lease raised money to pay other debts. China’s government rejects the label.", points:["Separates “opaque or costly lending” from “designed to seize assets”", "Gives evidence on opacity, such as confidentiality clauses or collateral", "Attributes the “debt-trap diplomacy” claim to Chellaney and gives Hambantota as its example", "Gives the critics’ reading of Hambantota (Brautigam and Rithmire)", "Concludes that evidence for deliberate asset seizure is weak, or notes China’s rejection of the label"]}
    ],
@@ -771,65 +771,65 @@ ICA.addUnit({
   checkpoint:["e4u15-q02","e4u15-q06","e4u15-q08","e4u15-q12","e4u15-q15","e4u15-q19","e4u15-q23","e4u15-q27","e4u15-q31","e4u15-q35","e4u15-q39","e4u15-q43"],
   cpBank:[
    {id:"e4u15-cp01", lesson:"e4u15-l1", level:1, q:"Nadia asks how a trade shock that closed export factories changed unpaid care work at home, and whether women or men absorbed the extra work. Which approach is she using?", options:[
-     {t:"Open Economy Politics", why:"OEP derives interests from economic theory and traces them through institutions and bargaining. Unpaid care work is not its focus."},
-     {t:"Ecological political economy", why:"That approach asks what growth does to the planet, not how care work is shared."},
-     {t:"Feminist IPE", ok:true, why:"Yes. Feminist IPE asks how the world economy depends on unpaid care work and why shocks fall differently on women and men."},
-     {t:"Constructivist IPE", why:"Constructivist IPE studies how economic ideas spread through institutions, not the division of care work."}]},
+     {t:"Open Economy Politics", why:"OEP starts from interests based on economic theory and follows them through institutions and bargaining. Unpaid care work isn’t its focus."},
+     {t:"Ecological political economy", why:"Ecological political economy asks what growth does to the planet. Nadia is asking how care work is shared."},
+     {t:"Feminist IPE", ok:true, why:"Feminist IPE asks how the world economy depends on unpaid care work and why shocks affect women and men differently."},
+     {t:"Constructivist IPE", why:"Constructivist IPE studies how economic ideas spread through institutions. Nadia is asking who does the care work."}]},
    {id:"e4u15-cp02", lesson:"e4u15-l1", level:2, q:"A dominant economy declines in relative terms. No other state takes over its role, yet members keep following a trade body’s rules because it gives them information and lowers costs. Which critique of hegemonic stability theory does this support?", options:[
      {t:"Krasner’s: a dominant, productive state builds an open system", why:"Krasner’s argument is a version of hegemonic stability theory, not a critique of it."},
-     {t:"Keohane’s *After Hegemony*: institutions can sustain cooperation after decline", ok:true, why:"Right. The institution itself sustains cooperation, without a new hegemon. This is the neoliberal institutionalist reply."},
-     {t:"Snidal’s: a small group of states can jointly provide the public goods a hegemon did", why:"Snidal’s point needs a group of states taking on the stabilizer’s role. Here no state or group takes over."},
-     {t:"Kindleberger’s: the world economy needs a single stabilizer", why:"Kindleberger argued the opposite: without a stabilizer the system breaks down, as in the 1930s."}]},
+     {t:"Keohane’s *After Hegemony*: institutions can sustain cooperation after decline", ok:true, why:"The trade body itself keeps cooperation going, without a new hegemon. This is the neoliberal institutionalists’ answer to the theory."},
+     {t:"Snidal’s: a small group of states can jointly provide the public goods a hegemon did", why:"Snidal’s argument needs a group of states that takes on the stabilizer’s role. Here no state or group takes over."},
+     {t:"Kindleberger’s: the world economy needs a single stabilizer", why:"Kindleberger argued the opposite. He thought that the system breaks down without a stabilizer, as it did in the 1930s."}]},
    {id:"e4u15-cp03", lesson:"e4u15-l2", level:1, q:"Inside the WTO, seventy members agree new rules on digital trade that bind only themselves. The other members stay out. What kind of agreement is this?", options:[
      {t:"A single undertaking", why:"A single undertaking means all members accept almost all agreements as one package, as in the Uruguay Round. Here most members stay out."},
-     {t:"A regional trade agreement", why:"Regional agreements are separate free trade deals among particular partners, such as RCEP. This deal is a set of rules agreed by willing members within the WTO itself."},
-     {t:"A most-favored-nation commitment", why:"MFN means treating all members alike, which is the opposite of a deal that binds only some."},
-     {t:"A plurilateral agreement", ok:true, why:"Yes. Plurilateral agreements bind only willing members, like the Information Technology Agreement and newer texts on e-commerce."}]},
+     {t:"A regional trade agreement", why:"A regional agreement is a separate free trade deal among particular partners, such as RCEP. Here, willing members agreed on the rules within the WTO itself."},
+     {t:"A most-favored-nation commitment", why:"MFN means treating all members alike. A deal that binds only some of them is the opposite."},
+     {t:"A plurilateral agreement", ok:true, why:"Plurilateral agreements bind only the members that want to join. Other examples are the Information Technology Agreement and newer texts on e-commerce."}]},
    {id:"e4u15-cp04", lesson:"e4u15-l2", level:3, q:"Country Z bans imports of a rival’s telecom equipment, citing “essential security interests”. The rival takes the case to the WTO. Drawing on Lessons 2 and 4, what is the central legal dispute?", options:[
-     {t:"Whether a panel may review the claim, or each member alone judges its own security", ok:true, why:"Right. In *Russia – Traffic in Transit* a panel said it could review good faith; the United States argues the exception is self-judging. Economic security laws make this more pressing."},
-     {t:"Whether the ban breaks the rules of origin in a regional trade agreement both have signed", why:"Rules of origin decide whether goods qualify for a regional deal’s tariffs. The dispute here is about a security exception."},
-     {t:"Whether the rival has a comparative advantage in telecom equipment", why:"Comparative advantage explains gains from trade; it does not decide whether a security measure is lawful."},
-     {t:"Whether the MPIA covers security disputes automatically", why:"The MPIA is an appeal arrangement for members that join it. It does not settle whether security claims can be reviewed."}]},
+     {t:"Whether a panel may review the claim, or each member alone judges its own security", ok:true, why:"In *Russia – Traffic in Transit*, a panel said it could review whether a claim was made in good faith. The United States argues that each member judges this for itself. New economic security laws make the question more pressing."},
+     {t:"Whether the ban breaks the rules of origin in a regional trade agreement both have signed", why:"Rules of origin decide whether goods qualify for the tariffs of a regional deal. The dispute here is about a security exception."},
+     {t:"Whether the rival has a comparative advantage in telecom equipment", why:"Comparative advantage explains why countries gain from trade. It doesn’t tell you whether a security measure is lawful."},
+     {t:"Whether the MPIA covers security disputes automatically", why:"The MPIA handles appeals between members that have joined it. It doesn’t settle whether a panel can review security claims."}]},
    {id:"e4u15-cp05", lesson:"e4u15-l3", level:2, q:"Country S floats its currency and allows free capital flows, so in theory it controls its own interest rates. Yet when US rates rise, money flows out and local credit tightens anyway. Whose argument explains this best?", options:[
-     {t:"Triffin’s dilemma", why:"Triffin explained why the dollar–gold link under Bretton Woods could not last. He was not describing floating countries today."},
-     {t:"Rey’s “Dilemma not Trilemma”", ok:true, why:"Yes. Rey argued that a global financial cycle driven by US monetary policy limits even floating countries unless they also manage capital flows."},
-     {t:"Eichengreen and Hausmann’s “original sin”", why:"Original sin is about borrowing abroad in foreign currency. Nothing in the scenario mentions the currency of S’s debts."},
-     {t:"Polanyi’s double movement", why:"Polanyi described society pushing back against markets. It does not explain capital flowing out when US rates rise."}]},
+     {t:"Triffin’s dilemma", why:"Triffin explained why the link between the dollar and gold under Bretton Woods couldn’t last. He wasn’t describing countries with floating currencies today."},
+     {t:"Rey’s “Dilemma not Trilemma”", ok:true, why:"Rey argued that US monetary policy drives a global financial cycle. It limits even countries with floating currencies, unless they also manage capital flows."},
+     {t:"Eichengreen and Hausmann’s “original sin”", why:"Original sin is about borrowing abroad in a foreign currency. The question doesn’t say which currency S’s debts are in."},
+     {t:"Polanyi’s double movement", why:"Polanyi described how society pushes back against markets. His idea doesn’t explain why capital flows out when US rates rise."}]},
    {id:"e4u15-cp06", lesson:"e4u15-l3", level:2, q:"Governments A and B owe the same amount abroad. A borrowed in its own currency; B borrowed in dollars. Both currencies fall sharply against the dollar. Whose debt burden rises in local-currency terms, and why?", options:[
-     {t:"A’s, because any currency fall raises all debts", why:"A owes in its own currency, so the amount it must repay in local terms does not change when the currency falls."},
-     {t:"Neither, because exchange rates do not affect the size of any debt", why:"They do. When debt is in dollars, a weaker local currency means more local currency is needed to repay it."},
-     {t:"Both equally, because they owe the same amount", why:"The currency of the debt matters. Only the dollar debt grows in local terms."},
-     {t:"B’s, because its debt is in dollars (“original sin”)", ok:true, why:"Right. Countries that cannot borrow abroad in their own currency see a currency fall swell their debt, while tax revenue stays in local currency."}]},
+     {t:"A’s, because any currency fall raises all debts", why:"A borrowed in its own currency, so the amount it has to repay in local terms doesn’t change when the currency falls."},
+     {t:"Neither, because exchange rates do not affect the size of any debt", why:"Exchange rates do matter here. When a debt is in dollars and the local currency gets weaker, it takes more local currency to repay it."},
+     {t:"Both equally, because they owe the same amount", why:"It matters which currency the debt is in. Only the dollar debt grows in local terms."},
+     {t:"B’s, because its debt is in dollars (“original sin”)", ok:true, why:"B has to buy dollars with a weaker currency, so its debt grows while its tax revenue stays in local currency. This is the risk for countries that can’t borrow abroad in their own currency."}]},
    {id:"e4u15-cp07", lesson:"e4u15-l3", level:3, q:"Under Bretton Woods, governments kept fixed exchange rates and also ran their own full-employment policies. Drawing on Lessons 1 and 3, what made that combination possible?", options:[
-     {t:"Free capital flows, which let money move to wherever it was needed", why:"Free capital plus a fixed rate would have removed their own monetary policy. That is side A of the trinity, not Bretton Woods."},
-     {t:"Floating exchange rates, which absorbed shocks", why:"Rates were fixed to the dollar until the early 1970s. Floating came after the system broke down."},
-     {t:"Capital controls, part of the embedded liberalism of the post-1945 order", ok:true, why:"Yes. With capital controls they chose side B of the impossible trinity. Ruggie called this domestic room inside an open order embedded liberalism."},
-     {t:"A single world currency issued by the IMF", why:"The SDR came later and plays a modest role. Currencies were pegged to the dollar, which was linked to gold."}]},
+     {t:"Free capital flows, which let money move to wherever it was needed", why:"Free capital flows and a fixed rate together would have cost governments their own monetary policy. That would be side A of the trinity, but Bretton Woods worked differently."},
+     {t:"Floating exchange rates, which absorbed shocks", why:"Exchange rates were fixed to the dollar until the early 1970s. Major currencies floated only after the system broke down."},
+     {t:"Capital controls, part of the embedded liberalism of the post-1945 order", ok:true, why:"With capital controls, governments chose side B of the impossible trinity. Ruggie called this freedom at home within an open world economy embedded liberalism."},
+     {t:"A single world currency issued by the IMF", why:"The IMF’s SDR came later and plays a modest role. Under Bretton Woods, currencies were pegged to the dollar, which was linked to gold."}]},
    {id:"e4u15-cp08", lesson:"e4u15-l4", level:1, q:"A small country sends 60% of its exports to a large neighbor. For the neighbor, that trade is about 1% of its total. What would Hirschman say about this relationship?", options:[
-     {t:"Asymmetric dependence gives the large neighbor power over the small one", ok:true, why:"Right. Hirschman showed how 1930s Germany used such lopsided trade with small partners: asymmetric dependence is power."},
-     {t:"Trade is mutually beneficial, so neither side gains power", why:"Trade can benefit both and still create power. Hirschman’s point is that the side that depends less gains leverage."},
-     {t:"The small country has the power, because the large neighbor needs its goods", why:"The small country depends far more on the neighbor than the reverse, so it is the more vulnerable side."},
-     {t:"Power depends only on military strength, not trade", why:"That is the “high politics” view that IPE rejects. Economic ties can be a source of power."}]},
+     {t:"Asymmetric dependence gives the large neighbor power over the small one", ok:true, why:"Hirschman showed how Germany used lopsided trade with small partners in the 1930s. When one side depends much more on the other, the less dependent side gains power."},
+     {t:"Trade is mutually beneficial, so neither side gains power", why:"Trade can benefit both sides and still create power. Hirschman pointed out that the side that depends less gains leverage."},
+     {t:"The small country has the power, because the large neighbor needs its goods", why:"The small country depends far more on the neighbor than the neighbor depends on it, so the small country is more vulnerable."},
+     {t:"Power depends only on military strength, not trade", why:"This is the “high politics” view, which IPE rejects. Economic ties can also be a source of power."}]},
    {id:"e4u15-cp09", lesson:"e4u15-l4", level:2, q:"A government plans to subsidize a domestic refinery for a critical mineral, at three times the cost of importing it. Which argument belongs to the **efficiency and openness** side of the debate?", options:[
-     {t:"Markets underprice the risk that a supplier will cut us off", why:"This is part of the security case for subsidizing domestic supply."},
-     {t:"Dependence on one supplier is a vulnerability that can be used against us", why:"This is the core security argument, drawing on Hirschman and Farrell–Newman."},
-     {t:"Duplicating supply chains raises prices and slows the energy transition", ok:true, why:"Yes. The efficiency case also warns that governments may overstate risks and protect favored firms under a security label."},
-     {t:"Welcome investment from all sides and bargain for processing at home", why:"This is the third, hedging position many developing countries take, not the efficiency case."}]},
+     {t:"Markets underprice the risk that a supplier will cut us off", why:"People who want to subsidize domestic supply use this argument. It belongs to the security side."},
+     {t:"Dependence on one supplier is a vulnerability that can be used against us", why:"This is the main security argument. It draws on Hirschman and on Farrell and Newman."},
+     {t:"Duplicating supply chains raises prices and slows the energy transition", ok:true, why:"The efficiency side also warns that governments may overstate the risks and protect favored firms in the name of security."},
+     {t:"Welcome investment from all sides and bargain for processing at home", why:"Many developing countries take this third position, which is called hedging. It isn’t the efficiency argument."}]},
    {id:"e4u15-cp10", lesson:"e4u15-l4", level:3, q:"A politician says: “Our big trade deficit with Country A in assembled laptops proves A trades unfairly.” Drawing on Lessons 2 and 4, which reply is strongest?", options:[
-     {t:"The politician is right: a bilateral deficit is direct proof of unfair practices", why:"Critics of this view argue overall deficits reflect saving and investment, and gross figures can misplace where value was created."},
-     {t:"Deficits only matter for trade in services, so a deficit in laptops tells us nothing", why:"Nothing in the unit supports this. The issue is how goods trade is measured and what drives deficits."},
-     {t:"Laptops come from buyer-driven chains, so they are left out of official trade statistics", why:"Gereffi’s chain types describe who runs a chain. All goods count in trade statistics."},
-     {t:"Value-added data may place most value elsewhere, and critics link deficits to saving", ok:true, why:"Right. The iPhone example shows gross figures can overstate one country’s share, and Lesson 2 attributes the saving-and-investment view to critics of tariffs."}]},
+     {t:"The politician is right: a bilateral deficit is direct proof of unfair practices", why:"Critics of this view argue that overall deficits reflect saving and investment. Gross figures can also be misleading about where the value was created."},
+     {t:"Deficits only matter for trade in services, so a deficit in laptops tells us nothing", why:"The unit doesn’t support this. The real questions are how trade in goods is measured and what causes deficits."},
+     {t:"Laptops come from buyer-driven chains, so they are left out of official trade statistics", why:"Gereffi’s chain types describe who runs a chain. Trade statistics count all goods, whatever chain they come from."},
+     {t:"Value-added data may place most value elsewhere, and critics link deficits to saving", ok:true, why:"The iPhone example shows that gross figures can overstate one country’s share. In Lesson 2, critics of tariffs argue that deficits come from saving and investment."}]},
    {id:"e4u15-cp11", lesson:"e4u15-l5", level:2, q:"An analyst says a government in debt trouble should keep paying its bondholders, because honoring contracts keeps future borrowing cheap and default is costly. Which tradition from Lesson 1 is this?", options:[
-     {t:"Economic nationalism", why:"Nationalists stress sovereignty and the leverage creditors gain over policy. They do not stress honoring contracts to keep markets open."},
-     {t:"Liberalism", ok:true, why:"Yes. Liberals stress contracts, market discipline and the cost of default to future borrowing."},
-     {t:"The critical tradition", why:"Critical scholars see debt as structural power in the finance structure and ask who pays for adjustment."},
-     {t:"Open Economy Politics", why:"OEP is a method for explaining policy through interests and institutions, not one of Gilpin’s three traditions."}]},
+     {t:"Economic nationalism", why:"Nationalists care about sovereignty and worry about the power that creditors gain over policy. They don’t stress keeping contracts so that markets stay open."},
+     {t:"Liberalism", ok:true, why:"Liberals stress contracts, market discipline and the way a default makes future borrowing more expensive."},
+     {t:"The critical tradition", why:"Critical scholars see debt as structural power in the finance structure, and they ask who pays for the adjustment."},
+     {t:"Open Economy Politics", why:"OEP is a method that explains policy through interests and institutions. It isn’t one of Gilpin’s three traditions."}]},
    {id:"e4u15-cp12", lesson:"e4u15-l5", level:3, q:"Suppose a study of a state lender finds confidential contracts and collateral accounts, but no evidence that loans were planned to seize borrowers’ assets. Which conclusion follows the lesson’s method?", options:[
-     {t:"The lender practices debt-trap diplomacy, because confidential contracts prove a plan to seize assets", why:"This merges two questions. Opaque contracts are evidence of opacity, not of a design to seize assets."},
-     {t:"The lending is opaque and may give leverage, but the evidence does not show a design to seize assets", ok:true, why:"Right. The careful position separates the questions: was lending opaque? was it designed to seize assets? Each needs its own evidence."},
-     {t:"Nothing can be concluded, because all lending data are unreliable", why:"Researchers such as AidData and Gelpern’s team draw conclusions from project records and contracts. The study gives evidence on one question."},
-     {t:"The lender is blameless, because no asset seizure was planned", why:"This ignores the finding about confidential contracts and collateral, which raises real concerns about leverage."}]}
+     {t:"The lender practices debt-trap diplomacy, because confidential contracts prove a plan to seize assets", why:"This answer mixes up two questions. Confidential contracts show that the lending is opaque, but they don’t show a plan to seize assets."},
+     {t:"The lending is opaque and may give leverage, but the evidence does not show a design to seize assets", ok:true, why:"It helps to ask two separate questions: was the lending opaque, and was it designed to seize assets? Each one needs its own evidence."},
+     {t:"Nothing can be concluded, because all lending data are unreliable", why:"Researchers such as AidData and Gelpern’s team do draw conclusions from project records and contracts. This study also gives evidence on one of the questions."},
+     {t:"The lender is blameless, because no asset seizure was planned", why:"This answer ignores the confidential contracts and the collateral, which raise real concerns about leverage."}]}
   ],
   codex:[
    {id:"ipe-schools", title:"IPE as a field: traditions and schools", aka:["international political economy","global political economy","Open Economy Politics","British school of IPE","three traditions of IPE"], tags:["international political economy","theory"],
@@ -1374,233 +1374,233 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"e4u15-q01", lesson:"e4u15-l1", level:1, q:"Which book defined structural power in four structures: security, production, finance and knowledge?", options:[
-     {t:"Susan Strange, *States and Markets* (1988)", ok:true, why:"Right. Strange’s four structures are IPE’s best-known account of power."},
-     {t:"Robert Gilpin, *The Political Economy of International Relations* (1987)", why:"Gilpin set out three ideologies of political economy, not the four structures."},
+     {t:"Susan Strange, *States and Markets* (1988)", ok:true, why:"Strange’s four structures are the best-known account of power in IPE."},
+     {t:"Robert Gilpin, *The Political Economy of International Relations* (1987)", why:"Gilpin described three ideologies of political economy. The four structures aren’t his."},
      {t:"Charles Kindleberger, *The World in Depression* (1973)", why:"Kindleberger argued that the world economy needs a stabilizer."},
      {t:"Robert Keohane, *After Hegemony* (1984)", why:"Keohane argued that institutions can sustain cooperation after hegemony."}]},
    {id:"e4u15-q02", lesson:"e4u15-l1", level:2, q:"A state controls the payments messaging network that most banks use. Without making any demand, its rules decide which foreign banks can take part in international finance. Which concept fits best?", options:[
-     {t:"Structural power", ok:true, why:"Yes: structural power in the finance structure. It shapes the framework others must operate in, rather than bargaining over one decision."},
-     {t:"Relational power", why:"Relational power is A getting B to do something specific; here no demand is made."},
-     {t:"The double movement", why:"Polanyi’s concept concerns society’s reaction against market expansion."},
-     {t:"Embedded liberalism", why:"That describes the postwar compromise between open trade and domestic welfare."}]},
+     {t:"Structural power", ok:true, why:"The state’s power lies in the finance structure. It shapes the framework that others have to work in and doesn’t bargain over a single decision."},
+     {t:"Relational power", why:"With relational power, A gets B to do something specific. Here the state makes no demand."},
+     {t:"The double movement", why:"Polanyi’s double movement is about how society reacts against the expansion of the market."},
+     {t:"Embedded liberalism", why:"Embedded liberalism was the postwar compromise between open trade and welfare at home."}]},
    {id:"e4u15-q03", lesson:"e4u15-l1", level:1, q:"What did John Ruggie (1982) mean by “embedded liberalism”?", options:[
-     {t:"Open trade abroad, with welfare and full employment at home", ok:true, why:"Right: open trade combined with welfare states, capital controls and full-employment policies at home. Liberalism was “embedded” in domestic social protection."},
-     {t:"Full liberalization of trade and capital with no domestic intervention", why:"That is closer to what critics later called neoliberal globalization. It is the opposite of Ruggie’s compromise."},
-     {t:"A world economy run by one hegemon", why:"That is hegemonic stability theory."},
-     {t:"Free trade only within regional blocs", why:"Ruggie described the multilateral postwar order, not regional blocs."}]},
+     {t:"Open trade abroad, with welfare and full employment at home", ok:true, why:"Ruggie described open trade combined with welfare states, capital controls and full-employment policies at home. Liberalism was “embedded” in social protection."},
+     {t:"Full liberalization of trade and capital with no domestic intervention", why:"This is closer to what critics later called neoliberal globalization, which is the opposite of Ruggie’s compromise."},
+     {t:"A world economy run by one hegemon", why:"Hegemonic stability theory is about a world economy with one hegemon. Ruggie meant something else."},
+     {t:"Free trade only within regional blocs", why:"Ruggie described the multilateral order after the war. He wasn’t writing about regional blocs."}]},
    {id:"e4u15-q04", lesson:"e4u15-l1", level:1, q:"In David Lake’s account of Open Economy Politics, what comes first in the analysis?", options:[
-     {t:"Actors’ interests", ok:true, why:"Correct: interests derived from economic theory. OEP then turns to domestic institutions, and finally to international bargaining."},
-     {t:"International bargaining between states", why:"That is the final step of the OEP chain."},
-     {t:"The history of world capitalism", why:"That is closer to the British school’s historical approach."},
-     {t:"Norms and identities", why:"OEP is rationalist; norms are a constructivist focus."}]},
+     {t:"Actors’ interests", ok:true, why:"OEP takes actors’ interests from economic theory. It then turns to domestic institutions, and finally to international bargaining."},
+     {t:"International bargaining between states", why:"International bargaining is the last step in the OEP chain."},
+     {t:"The history of world capitalism", why:"The history of capitalism is closer to the British school’s approach."},
+     {t:"Norms and identities", why:"OEP is a rationalist approach. Norms are what constructivists focus on."}]},
    {id:"e4u15-q05", lesson:"e4u15-l1", level:3, q:"Tomás argues in a seminar: “US tariffs and sanctions since 2025 prove the hegemon has abandoned the system.” Which reply draws most directly on Duncan Snidal’s critique of hegemonic stability theory?", options:[
-     {t:"A hegemon can be coercive, so the policies may show power used, not abandoned", ok:true, why:"Yes. Snidal distinguished benevolent from coercive hegemony: a coercive hegemon uses its power to make others pay, which allows a rival reading of the evidence."},
-     {t:"Institutions always collapse when a hegemon declines, so the system is already over", why:"That is what hegemonic stability theory predicted; Snidal and Keohane questioned it."},
-     {t:"The United States has never been a hegemon", why:"Snidal did not argue this."},
-     {t:"Tariffs have no effect on the world economy", why:"That is an empirical claim unrelated to Snidal and not supported by evidence."}]},
+     {t:"A hegemon can be coercive, so the policies may show power used, not abandoned", ok:true, why:"Snidal distinguished between benevolent and coercive hegemons. A coercive hegemon uses its power to make others pay, so the same evidence can be read in a different way."},
+     {t:"Institutions always collapse when a hegemon declines, so the system is already over", why:"Hegemonic stability theory expected cooperation to collapse. Snidal and Keohane both questioned that."},
+     {t:"The United States has never been a hegemon", why:"Snidal didn’t argue this. His critique was about what a hegemon does and whether one is needed."},
+     {t:"Tariffs have no effect on the world economy", why:"This is a claim about the effects of tariffs. It has no link to Snidal, and the evidence doesn’t support it."}]},
    {id:"e4u15-q06", lesson:"e4u15-l1", level:2, q:"According to Kindleberger, which task belongs to a world economy’s stabilizer?", options:[
-     {t:"Acting as lender of last resort in a financial panic", ok:true, why:"Right. With keeping markets open and lending counter-cyclically, this was a core stabilizer function."},
-     {t:"Raising tariffs during a slump to protect its own industry", why:"That is the opposite: a stabilizer keeps its market open in bad times."},
+     {t:"Acting as lender of last resort in a financial panic", ok:true, why:"Kindleberger’s stabilizer lends in a panic. It also keeps its markets open and lends counter-cyclically."},
+     {t:"Raising tariffs during a slump to protect its own industry", why:"A stabilizer does the opposite and keeps its market open in bad times."},
      {t:"Cutting lending abroad when others do", why:"A stabilizer keeps lending when others stop."},
-     {t:"Setting up a world government", why:"Kindleberger’s stabilizer is a leading state, not a world government."}]},
+     {t:"Setting up a world government", why:"Kindleberger’s stabilizer is a leading state. He wasn’t describing a world government."}]},
    {id:"e4u15-q07", lesson:"e4u15-l1", level:1, q:"Gilpin (1987) organized IPE around three ideologies. Which set is right?", options:[
-     {t:"Liberalism, economic nationalism and Marxism", ok:true, why:"Correct: the standard three traditions."},
-     {t:"Realism, constructivism and feminism", why:"These are IR theories, though they have IPE cousins."},
+     {t:"Liberalism, economic nationalism and Marxism", ok:true, why:"Liberalism, economic nationalism and Marxism are the three standard traditions of IPE."},
+     {t:"Realism, constructivism and feminism", why:"These are theories of international relations, although they have relatives in IPE."},
      {t:"Monetarism, Keynesianism and socialism", why:"These are schools of economics, not Gilpin’s three ideologies."},
-     {t:"Open Economy Politics, the British school and Global IPE", why:"These are later styles of research, not Gilpin’s ideologies."}]},
+     {t:"Open Economy Politics, the British school and Global IPE", why:"These styles of research came later. They aren’t Gilpin’s ideologies."}]},
    {id:"e4u15-q08", lesson:"e4u15-l1", level:3, q:"Mei is choosing a research question on the dollar’s role. Which question best fits the “British school”?", options:[
-     {t:"How has the dollar’s central place in world finance shaped who holds power since the 1970s, and who benefits?", ok:true, why:"Yes: historical, structural and concerned with power and justice, in Strange’s style."},
-     {t:"Do exporters in countries with proportional representation lobby more for a weak currency?", why:"A testable hypothesis about interests and institutions: Open Economy Politics."},
-     {t:"What is the correlation between reserve shares and interest rates in 2010–2020?", why:"A statistical question typical of OEP or economics."},
-     {t:"Which firms supported a currency peg, and why?", why:"Deriving preferences from interests: OEP step 1."}]},
+     {t:"How has the dollar’s central place in world finance shaped who holds power since the 1970s, and who benefits?", ok:true, why:"Mei’s question is historical and structural, and it’s concerned with power and justice. Strange worked in this style."},
+     {t:"Do exporters in countries with proportional representation lobby more for a weak currency?", why:"This is a hypothesis about interests and institutions that Mei could test, so it fits Open Economy Politics."},
+     {t:"What is the correlation between reserve shares and interest rates in 2010–2020?", why:"This is a statistical question, which is typical of OEP or economics."},
+     {t:"Which firms supported a currency peg, and why?", why:"This question uses firms’ interests to work out what they want, which is step 1 of OEP."}]},
    {id:"e4u15-q09", lesson:"e4u15-l1", level:2, q:"After a city privatizes its water supply and prices soar, residents organize to bring it back under public control. Which concept describes this best?", options:[
-     {t:"Polanyi’s double movement", ok:true, why:"Right. Society pushes back to protect itself against the spread of the market."},
-     {t:"Hegemonic stability", why:"That is about a dominant state stabilizing the world economy."},
-     {t:"Comparative advantage", why:"That explains gains from specialization, not social protection."},
-     {t:"Relational power", why:"The story is about a social counter-movement, not one actor making a specific demand of another."}]},
+     {t:"Polanyi’s double movement", ok:true, why:"The market spread into the water supply, and the residents pushed back to protect themselves."},
+     {t:"Hegemonic stability", why:"Hegemonic stability is about a dominant state that keeps the world economy stable."},
+     {t:"Comparative advantage", why:"Comparative advantage explains why countries gain from specializing. It isn’t about protecting society."},
+     {t:"Relational power", why:"With relational power, one actor makes a specific demand of another. Here a whole community is pushing back."}]},
    /* ---- Lesson 2 ---- */
    {id:"e4u15-q10", lesson:"e4u15-l2", level:1, q:"Since when has the WTO Appellate Body been unable to hear appeals?", options:[
-     {t:"December 2019", ok:true, why:"Correct. Blocked appointments left it without a quorum."},
-     {t:"January 1995", why:"That is when the WTO, and its Appellate Body, began work."},
-     {t:"November 2001", why:"That is when the Doha Round was launched."},
-     {t:"March 2026", why:"That is when MC14 met in Yaoundé; the Body had been paralyzed for years by then."}]},
+     {t:"December 2019", ok:true, why:"New appointments were blocked, so the Appellate Body no longer had enough members to hear appeals."},
+     {t:"January 1995", why:"The WTO and its Appellate Body began work in January 1995."},
+     {t:"November 2001", why:"The Doha Round was launched in November 2001."},
+     {t:"March 2026", why:"MC14 met in Yaoundé in March 2026. By then, the Appellate Body had been paralyzed for years."}]},
    {id:"e4u15-q11", lesson:"e4u15-l2", level:2, q:"Practice figures: one worker-day makes 8 baskets or 4 bicycles in Country X, and 2 baskets or 2 bicycles in Country Y. Who has the comparative advantage in bicycles?", options:[
-     {t:"Country Y, because a bicycle costs it only 1 basket, against 2 baskets in X", ok:true, why:"Right. Comparative advantage depends on opportunity cost, not on who makes more."},
-     {t:"Country X, because it makes more bicycles per day", why:"That is absolute advantage. X gives up 2 baskets per bicycle; Y gives up only 1."},
-     {t:"Neither, because X is better at both goods", why:"Ricardo’s point is that trade can benefit both even when one country is better at everything."},
-     {t:"Both equally", why:"Their opportunity costs differ (2 baskets versus 1), so one has the comparative advantage."}]},
+     {t:"Country Y, because a bicycle costs it only 1 basket, against 2 baskets in X", ok:true, why:"Comparative advantage depends on opportunity cost. It doesn’t matter who makes more."},
+     {t:"Country X, because it makes more bicycles per day", why:"Making more per day is absolute advantage. X gives up 2 baskets for each bicycle, while Y gives up only 1."},
+     {t:"Neither, because X is better at both goods", why:"Ricardo showed that trade can benefit both countries even when one is better at everything."},
+     {t:"Both equally", why:"A bicycle costs 2 baskets in one country and 1 in the other, so one of them has the comparative advantage."}]},
    {id:"e4u15-q12", lesson:"e4u15-l2", level:3, q:"Research shows that a country gained overall from more trade with a large partner, while some manufacturing regions lost jobs for years. A minister says: “The national gain proves nobody lost.” What is the best reply?", options:[
-     {t:"National gains can coexist with concentrated local losses", ok:true, why:"Yes, as the China shock research shows; whether winners compensate losers is a political choice. This is the Stolper–Samuelson logic and Autor, Dorn and Hanson’s evidence."},
-     {t:"Trade never produces national gains", why:"Comparative advantage shows national gains are possible; the issue is distribution."},
-     {t:"The job losses must have had nothing to do with trade at all", why:"Research linked them to import exposure; dismissing it is not evidence-based."},
-     {t:"Only tariffs can ever help the losing regions", why:"Retraining, regional support and social insurance are among the options debated."}]},
+     {t:"National gains can coexist with concentrated local losses", ok:true, why:"The China shock research by Autor, Dorn and Hanson shows this, and it fits the Stolper–Samuelson logic. Whether the winners compensate the losers is a political choice."},
+     {t:"Trade never produces national gains", why:"Comparative advantage shows that national gains are possible. The problem is how they’re shared."},
+     {t:"The job losses must have had nothing to do with trade at all", why:"Research linked the job losses to competition from imports, so this answer ignores the evidence."},
+     {t:"Only tariffs can ever help the losing regions", why:"People also debate other options, such as retraining, regional support and social insurance."}]},
    {id:"e4u15-q13", lesson:"e4u15-l2", level:1, q:"Which agreement was the first free trade agreement linking China, Japan and Korea?", options:[
-     {t:"RCEP", ok:true, why:"Right. Signed in 2020 and in force from 2022, it brings ASEAN together with China, Japan, Korea, Australia and New Zealand."},
-     {t:"CPTPP", why:"China and Korea are not CPTPP parties."},
-     {t:"AfCFTA", why:"That is the African Continental Free Trade Area."},
-     {t:"The EU single market", why:"It covers EU members only."}]},
+     {t:"RCEP", ok:true, why:"RCEP was signed in 2020 and has been in force since 2022. It brings ASEAN together with China, Japan, Korea, Australia and New Zealand."},
+     {t:"CPTPP", why:"China and Korea aren’t parties to the CPTPP."},
+     {t:"AfCFTA", why:"AfCFTA is the African Continental Free Trade Area."},
+     {t:"The EU single market", why:"The single market is an arrangement among EU members."}]},
    {id:"e4u15-q14", lesson:"e4u15-l2", level:2, q:"Which statement about the MPIA is accurate as of November 2026?", options:[
-     {t:"It lets members that join hear appeals among themselves", ok:true, why:"Correct: participating WTO members hear appeals among themselves through arbitration. The United States is not part of it; it had grown to 61 members by MC14."},
-     {t:"It replaced the WTO in 2020", why:"It is a stand-in arrangement within WTO rules, not a replacement for the organization."},
-     {t:"It binds all WTO members", why:"Only participants are covered."},
-     {t:"It restored the Appellate Body’s full set of seven members", why:"The Appellate Body remains without members."}]},
+     {t:"It lets members that join hear appeals among themselves", ok:true, why:"Members of the MPIA use arbitration to hear appeals among themselves. It had grown to 61 members by MC14. The United States isn’t part of it."},
+     {t:"It replaced the WTO in 2020", why:"The MPIA is a stand-in within the WTO’s rules. It didn’t replace the organization."},
+     {t:"It binds all WTO members", why:"The MPIA only covers the members that take part in it."},
+     {t:"It restored the Appellate Body’s full set of seven members", why:"The Appellate Body still has no members."}]},
    {id:"e4u15-q15", lesson:"e4u15-l2", level:3, q:"Suppose a blog post from November 2026 says: “The Supreme Court allowed the emergency tariffs, so the April 2025 tariffs are still in force unchanged.” What is the most accurate correction?", options:[
-     {t:"The Court ruled in 2026 that IEEPA does not authorize tariffs; other laws now carry many of them", ok:true, why:"Yes. The Court ruled 6–3 in February 2026; the administration then used Section 122 and, from July 2026, Section 301, while Section 232 tariffs remained. The legal basis and rates changed, though many tariffs continued under other laws."},
-     {t:"The Court abolished all US tariffs in 2026, including those on steel and aluminum under Section 232", why:"Section 232 tariffs rest on another law and were not affected."},
-     {t:"The Court has not yet ruled", why:"It ruled on February 20, 2026."},
-     {t:"The WTO Appellate Body struck the tariffs down in 2026, so the United States removed them", why:"The Appellate Body cannot hear appeals, and the ruling came from the US Supreme Court."}]},
+     {t:"The Court ruled in 2026 that IEEPA does not authorize tariffs; other laws now carry many of them", ok:true, why:"The Court ruled 6–3 in February 2026. The administration then used Section 122 and, from July 2026, Section 301, while the Section 232 tariffs remained. The legal basis and the rates changed, but many tariffs continued under other laws."},
+     {t:"The Court abolished all US tariffs in 2026, including those on steel and aluminum under Section 232", why:"The Section 232 tariffs rest on another law, so the ruling didn’t affect them."},
+     {t:"The Court has not yet ruled", why:"The Court ruled on February 20, 2026."},
+     {t:"The WTO Appellate Body struck the tariffs down in 2026, so the United States removed them", why:"The Appellate Body can’t hear appeals. The ruling came from the US Supreme Court."}]},
    {id:"e4u15-q16", lesson:"e4u15-l2", level:1, q:"Which country joined the CPTPP in December 2024, becoming its first new party?", options:[
-     {t:"The United Kingdom", ok:true, why:"Right. Its accession entered into force on December 15, 2024."},
+     {t:"The United Kingdom", ok:true, why:"The United Kingdom’s accession took effect on December 15, 2024."},
      {t:"China", why:"China applied in 2021 but is not a party."},
-     {t:"Costa Rica", why:"Its accession talks were substantially concluded in May 2026; it was not yet a party."},
+     {t:"Costa Rica", why:"Costa Rica’s accession talks were substantially concluded in May 2026, but it wasn’t a party yet."},
      {t:"The United States", why:"The US withdrew from the original TPP in 2017."}]},
    {id:"e4u15-q17", lesson:"e4u15-l2", level:2, q:"Bicycles assembled in Country A, a member of a free trade agreement, use frames and gears imported from outside the agreement. Whether they enter Country B tariff-free depends mainly on:", options:[
-     {t:"The agreement’s rules of origin", ok:true, why:"Correct. They decide whether enough value or processing happened in A for the bicycles to count as A’s."},
-     {t:"The most-favored-nation rule alone", why:"MFN sets the default tariff; the agreement’s preference depends on origin."},
-     {t:"The impossible trinity", why:"That concerns exchange rates and monetary policy."},
+     {t:"The agreement’s rules of origin", ok:true, why:"Rules of origin decide whether enough of the value or processing happened in A for the bicycles to count as A’s."},
+     {t:"The most-favored-nation rule alone", why:"MFN sets the default tariff. To get the agreement’s lower tariff, the bicycles have to meet its own conditions."},
+     {t:"The impossible trinity", why:"The impossible trinity is about exchange rates and monetary policy."},
      {t:"The MPIA", why:"The MPIA concerns appeals in WTO disputes."}]},
    {id:"e4u15-q18", lesson:"e4u15-l2", level:2, q:"Why did the Doha Round stall?", options:[
-     {t:"Mainly over farming and emerging economies’ status", ok:true, why:"Right: over farm subsidies and market access, and over how much special treatment fast-growing emerging economies such as China and India should keep."},
-     {t:"Because the WTO had no members from Asia", why:"China, India, Japan and many other Asian economies are members."},
-     {t:"Because the Appellate Body ruled that the round was illegal", why:"The Appellate Body hears disputes, not negotiations."},
-     {t:"Because it was completed in 2005", why:"It was never completed."}]},
+     {t:"Mainly over farming and emerging economies’ status", ok:true, why:"Members disagreed about farm subsidies and market access. They also disagreed about how much special treatment fast-growing economies such as China and India should keep."},
+     {t:"Because the WTO had no members from Asia", why:"China, India, Japan and many other Asian economies are members of the WTO."},
+     {t:"Because the Appellate Body ruled that the round was illegal", why:"The Appellate Body deals with disputes. It doesn’t rule on negotiations."},
+     {t:"Because it was completed in 2005", why:"The Doha Round was never completed."}]},
    /* ---- Lesson 3 ---- */
    {id:"e4u15-q19", lesson:"e4u15-l3", level:3, q:"Country Q pegs its currency firmly to the dollar and lets capital move freely. A recession hits, and its government wants the central bank to cut interest rates well below US rates. What does the impossible trinity predict?", options:[
-     {t:"It cannot do so for long, unless it drops the peg or controls capital", ok:true, why:"Yes. With a fixed rate and free capital, it has given up independent monetary policy."},
-     {t:"It can cut rates as far as it likes, with no effect on the peg or capital", why:"Capital would flow out and pressure the peg."},
-     {t:"Cutting rates will strengthen the peg", why:"Lower rates make the currency less attractive, adding pressure on it."},
+     {t:"It cannot do so for long, unless it drops the peg or controls capital", ok:true, why:"With a fixed rate and free capital flows, Country Q has given up its own monetary policy."},
+     {t:"It can cut rates as far as it likes, with no effect on the peg or capital", why:"If rates fell well below US rates, capital would flow out and put pressure on the peg."},
+     {t:"Cutting rates will strengthen the peg", why:"Lower rates make the currency less attractive, which puts more pressure on the peg."},
      {t:"The IMF will set its interest rates", why:"The IMF does not set members’ interest rates."}]},
    {id:"e4u15-q20", lesson:"e4u15-l3", level:1, q:"What happened on August 15, 1971?", options:[
-     {t:"The United States suspended the dollar’s convertibility into gold", ok:true, why:"Correct: the Nixon shock."},
-     {t:"The Bretton Woods conference opened", why:"That was July 1944."},
+     {t:"The United States suspended the dollar’s convertibility into gold", ok:true, why:"This event is known as the Nixon shock."},
+     {t:"The Bretton Woods conference opened", why:"The Bretton Woods conference opened in July 1944."},
      {t:"The euro was launched", why:"The euro was launched in 1999."},
-     {t:"Thailand floated the baht", why:"That was July 2, 1997."}]},
+     {t:"Thailand floated the baht", why:"Thailand floated the baht on July 2, 1997."}]},
    {id:"e4u15-q21", lesson:"e4u15-l3", level:1, q:"What is the Triffin dilemma?", options:[
-     {t:"A reserve currency must be supplied through deficits that eventually undermine confidence in it", ok:true, why:"Right. Triffin (1960) saw this flaw in the dollar–gold system."},
-     {t:"A country cannot have a fixed rate, free capital and its own monetary policy at once", why:"That is the impossible trinity."},
-     {t:"Governments cannot borrow abroad in their own currency", why:"That is original sin."},
-     {t:"Rescues encourage reckless lending", why:"That is moral hazard."}]},
+     {t:"A reserve currency must be supplied through deficits that eventually undermine confidence in it", ok:true, why:"Triffin pointed out this flaw in the dollar–gold system in 1960."},
+     {t:"A country cannot have a fixed rate, free capital and its own monetary policy at once", why:"This is the impossible trinity."},
+     {t:"Governments cannot borrow abroad in their own currency", why:"This problem is called original sin."},
+     {t:"Rescues encourage reckless lending", why:"This problem is called moral hazard."}]},
    {id:"e4u15-q22", lesson:"e4u15-l3", level:2, q:"According to IMF COFER data, roughly what share of identified foreign-exchange reserves was held in US dollars in the second quarter of 2026?", options:[
-     {t:"About 57%", ok:true, why:"Correct: 56.7%, down from about 71% in 1999."},
-     {t:"About 89%", why:"That is the share of foreign-exchange trades with the dollar on one side (BIS, April 2025)."},
-     {t:"About 21%", why:"That is close to the euro’s share."},
-     {t:"About 2%", why:"That is close to the renminbi’s share."}]},
+     {t:"About 57%", ok:true, why:"The dollar’s share was 56.7%, down from about 71% in 1999."},
+     {t:"About 89%", why:"The dollar was on one side of about 89% of foreign-exchange trades (BIS, April 2025). The question asks about reserves."},
+     {t:"About 21%", why:"The euro’s share of reserves is close to 21%."},
+     {t:"About 2%", why:"The renminbi’s share of reserves is close to 2%."}]},
    {id:"e4u15-q23", lesson:"e4u15-l3", level:3, q:"An analyst writes: “The dollar’s reserve share fell from 71% to 57%, so the renminbi will replace the dollar soon.” What is the strongest evidence-based critique?", options:[
-     {t:"Most of the shift went to smaller currencies; the renminbi has about 2%", ok:true, why:"Yes. Most of the shift went to a range of non-traditional currencies. The renminbi’s share is about 2%, and the dollar still dominates trading. This is gradual diversification, not replacement by one rival."},
-     {t:"The dollar’s reserve share has not fallen at all", why:"It has fallen; the issue is how to interpret it."},
-     {t:"Reserve shares never change", why:"They have changed over decades."},
-     {t:"The renminbi already holds a larger share of world reserves than the dollar", why:"Its share was about 2.1% in 2026."}]},
+     {t:"Most of the shift went to smaller currencies; the renminbi has about 2%", ok:true, why:"Most of the shift went to a range of non-traditional currencies. The renminbi’s share is about 2%, and the dollar still dominates trading. Reserves are diversifying gradually, but no single rival is replacing the dollar."},
+     {t:"The dollar’s reserve share has not fallen at all", why:"The dollar’s share has fallen. The question is how to interpret the fall."},
+     {t:"Reserve shares never change", why:"Reserve shares have changed over the decades."},
+     {t:"The renminbi already holds a larger share of world reserves than the dollar", why:"The renminbi’s share was only about 2.1% in 2026."}]},
    {id:"e4u15-q24", lesson:"e4u15-l3", level:2, q:"A government owes 5 billion dollars. Its currency falls from 10 to 20 per dollar. What happens to the debt measured in its own currency?", options:[
-     {t:"It doubles, from 50 to 100 billion units", ok:true, why:"Right: 5 × 10 = 50 before and 5 × 20 = 100 after. This is the danger of original sin."},
-     {t:"It halves", why:"A weaker currency makes foreign-currency debt more expensive, not less."},
-     {t:"It stays the same because the dollar amount is unchanged", why:"The dollar amount is unchanged, but the government’s revenue is in its own currency."},
-     {t:"It rises by 10 billion units", why:"The rise is 50 billion units (from 50 to 100)."}]},
+     {t:"It doubles, from 50 to 100 billion units", ok:true, why:"The debt was 5 × 10 = 50 billion units before and is 5 × 20 = 100 billion after. This is the danger of original sin."},
+     {t:"It halves", why:"When a currency gets weaker, foreign-currency debt becomes more expensive to repay."},
+     {t:"It stays the same because the dollar amount is unchanged", why:"The dollar amount stays the same, but the government collects its revenue in its own currency, and each dollar now costs more."},
+     {t:"It rises by 10 billion units", why:"You may have looked at the exchange rate, which rose by 10. The debt itself rises by 50 billion units, from 50 to 100."}]},
    {id:"e4u15-q25", lesson:"e4u15-l3", level:1, q:"Which regional arrangement did East Asian governments build after the 1997–98 crisis?", options:[
-     {t:"The Chiang Mai Initiative", ok:true, why:"Correct: a network of currency swaps, launched in 2000 and made multilateral in 2010."},
-     {t:"The European Stability Mechanism", why:"That is the euro area’s crisis fund (2012)."},
-     {t:"The Paris Club", why:"That is a group of creditor governments, founded in 1956."},
-     {t:"The MPIA", why:"That concerns WTO appeals."}]},
+     {t:"The Chiang Mai Initiative", ok:true, why:"The Chiang Mai Initiative is a network of currency swaps. It was launched in 2000 and became multilateral in 2010."},
+     {t:"The European Stability Mechanism", why:"The European Stability Mechanism is the euro area’s crisis fund, set up in 2012."},
+     {t:"The Paris Club", why:"The Paris Club is a group of creditor governments, founded in 1956."},
+     {t:"The MPIA", why:"The MPIA deals with appeals in WTO disputes."}]},
    {id:"e4u15-q26", lesson:"e4u15-l3", level:2, q:"A critic says: “If lenders know the IMF will rescue a country, they will lend carelessly next time.” Which concept is this?", options:[
-     {t:"Moral hazard", ok:true, why:"Right. Rescues may encourage risk-taking; defenders reply that letting panics run costs far more."},
-     {t:"Contagion", why:"Contagion is the spread of a crisis between countries."},
-     {t:"A sudden stop", why:"That is an abrupt halt in capital inflows."},
-     {t:"The double movement", why:"That is Polanyi’s concept of society’s reaction against markets."}]},
+     {t:"Moral hazard", ok:true, why:"If lenders expect a rescue, they may take more risks. Defenders of rescues reply that it costs far more to let a panic run."},
+     {t:"Contagion", why:"Contagion means that a crisis spreads from one country to another."},
+     {t:"A sudden stop", why:"A sudden stop is when money abruptly stops flowing into a country."},
+     {t:"The double movement", why:"Polanyi’s double movement is about how society reacts against markets."}]},
    {id:"e4u15-q27", lesson:"e4u15-l3", level:3, q:"In a debate on IMF conditionality, which argument would the IMF itself most likely make?", options:[
-     {t:"Countries arrive in crisis, and Fund loans make adjustment gentler", ok:true, why:"Yes. Fund loans make adjustment gentler than it would otherwise be, and programs now include social spending floors. This is the Fund’s standard defense."},
-     {t:"Structural conditions returned after 2008 despite promises of restraint", why:"That is Kentikelenis, Stubbs and King’s critique."},
-     {t:"Conditions impose austerity that deepens downturns", why:"That is the critics’ case, associated with Stiglitz and others."},
+     {t:"Countries arrive in crisis, and Fund loans make adjustment gentler", ok:true, why:"The IMF’s standard defense is that adjustment would be harsher without its loans. It also points out that its programs now include minimum levels of social spending."},
+     {t:"Structural conditions returned after 2008 despite promises of restraint", why:"Kentikelenis, Stubbs and King made this criticism of the IMF."},
+     {t:"Conditions impose austerity that deepens downturns", why:"This is what critics such as Stiglitz argue."},
      {t:"Countries should never borrow from the IMF", why:"Neither side argues this as a general rule."}]},
    /* ---- Lesson 4 ---- */
    {id:"e4u15-q28", lesson:"e4u15-l4", level:1, q:"In Gereffi’s 1994 distinction, which is a buyer-driven chain?", options:[
-     {t:"A clothing brand that owns no factories and sources from many suppliers", ok:true, why:"Right. Retailers and brands drive these chains through their buying power."},
-     {t:"A carmaker that designs and coordinates production of its own vehicles", why:"That is a producer-driven chain."},
-     {t:"A government-owned oil company", why:"That is not Gereffi’s category of buyer-driven chains."},
-     {t:"A central bank swap line", why:"That is a financial arrangement, not a value chain."}]},
+     {t:"A clothing brand that owns no factories and sources from many suppliers", ok:true, why:"Retailers and brands drive these chains because they have so much buying power."},
+     {t:"A carmaker that designs and coordinates production of its own vehicles", why:"A carmaker that runs its own production is an example of a producer-driven chain."},
+     {t:"A government-owned oil company", why:"A government-owned oil company doesn’t fit Gereffi’s idea of a buyer-driven chain."},
+     {t:"A central bank swap line", why:"A swap line is a financial arrangement between central banks. It isn’t a value chain."}]},
    {id:"e4u15-q29", lesson:"e4u15-l4", level:2, q:"Amara’s small workshop sews shirts only for one global brand, which sets the designs, prices and deadlines. Which GVC governance type is this?", options:[
-     {t:"Captive", ok:true, why:"Yes. A small supplier dependent on a powerful buyer."},
-     {t:"Market", why:"Market governance involves simple goods bought on price from many sellers."},
-     {t:"Relational", why:"Relational chains rest on mutual dependence and complex know-how."},
-     {t:"Hierarchy", why:"Hierarchy means one firm owns the stages."}]},
+     {t:"Captive", ok:true, why:"Amara’s workshop is a small supplier that depends on one powerful buyer."},
+     {t:"Market", why:"In market governance, buyers choose simple goods by price from many sellers. Amara has only one buyer, and it sets the terms."},
+     {t:"Relational", why:"In a relational chain, both sides depend on each other and share complex know-how."},
+     {t:"Hierarchy", why:"In a hierarchy, one firm owns all the stages."}]},
    {id:"e4u15-q30", lesson:"e4u15-l4", level:1, q:"On the smile curve, which stage usually captures the least value?", options:[
-     {t:"Assembly", ok:true, why:"Correct. The bottom of the “smile”."},
-     {t:"Research and design", why:"Design is high on the left of the curve."},
-     {t:"Branding and marketing", why:"Brands are high on the right of the curve."},
-     {t:"After-sales services", why:"Services are on the right, higher-value side."}]},
+     {t:"Assembly", ok:true, why:"Assembly is at the bottom of the “smile”."},
+     {t:"Research and design", why:"Design is high up on the left side of the curve."},
+     {t:"Branding and marketing", why:"Branding is high up on the right side of the curve."},
+     {t:"After-sales services", why:"Services are on the right side of the curve, where more value is added."}]},
    {id:"e4u15-q31", lesson:"e4u15-l4", level:3, q:"Gross trade statistics recorded each iPhone 3G’s full production cost of about 179 dollars as a Chinese export to the United States in 2009. What does value-added accounting show?", options:[
-     {t:"Only about 6.50 dollars was added by assembly in China", ok:true, why:"Yes. Most of the value came from parts made elsewhere and from US design. Bilateral balances in gross terms can mislead about who earns what."},
-     {t:"China added almost all of the value", why:"Xing and Detert found assembly in China added under 4%."},
-     {t:"The United States added nothing", why:"US firms supplied design, brand and some parts."},
-     {t:"Value-added data and gross data always give the same balance", why:"The example shows they can differ greatly."}]},
+     {t:"Only about 6.50 dollars was added by assembly in China", ok:true, why:"Most of the value came from parts made elsewhere and from US design. Gross trade balances between two countries can be misleading about who earns what."},
+     {t:"China added almost all of the value", why:"Xing and Detert found that assembly in China added less than 4%."},
+     {t:"The United States added nothing", why:"US firms supplied the design, the brand and some of the parts."},
+     {t:"Value-added data and gross data always give the same balance", why:"The iPhone example shows that the two can be very different."}]},
    {id:"e4u15-q32", lesson:"e4u15-l4", level:1, q:"Who popularized the term “friend-shoring” in April 2022?", options:[
-     {t:"US Treasury Secretary Janet Yellen", ok:true, why:"Right. She used it for moving supply chains to trusted partners."},
-     {t:"European Commission President Ursula von der Leyen", why:"She popularized “de-risking” in March 2023."},
-     {t:"Albert Hirschman", why:"Hirschman wrote about trade dependence in 1945."},
-     {t:"Stan Shih", why:"He drew the smile curve."}]},
+     {t:"US Treasury Secretary Janet Yellen", ok:true, why:"Yellen used the word for moving supply chains to trusted partners."},
+     {t:"European Commission President Ursula von der Leyen", why:"Von der Leyen popularized a different term, “de-risking”, in March 2023."},
+     {t:"Albert Hirschman", why:"Hirschman wrote about dependence in trade much earlier, in 1945."},
+     {t:"Stan Shih", why:"Stan Shih is known for the smile curve."}]},
    {id:"e4u15-q33", lesson:"e4u15-l4", level:2, q:"A state controls software that nearly all advanced chip designers need, and bars a rival’s firms from using it. In Farrell and Newman’s terms, this is:", options:[
-     {t:"A chokepoint effect", ok:true, why:"Correct. Control of a hub is used to cut others off."},
-     {t:"A panopticon effect", why:"That is using a hub to monitor others."},
-     {t:"Original sin", why:"That concerns borrowing in foreign currency."},
-     {t:"Embedded liberalism", why:"That describes the postwar economic compromise."}]},
+     {t:"A chokepoint effect", ok:true, why:"The state controls a hub and uses it to cut others off."},
+     {t:"A panopticon effect", why:"The panopticon effect means using a hub to watch others. Here the state is doing something else to the rival’s firms."},
+     {t:"Original sin", why:"Original sin is about borrowing in a foreign currency."},
+     {t:"Embedded liberalism", why:"Embedded liberalism is the economic compromise of the postwar years."}]},
    {id:"e4u15-q34", lesson:"e4u15-l4", level:1, q:"What did Albert Hirschman argue in *National Power and the Structure of Foreign Trade* (1945)?", options:[
-     {t:"A large state can gain power over small partners that depend on it far more than it depends on them", ok:true, why:"Right. Asymmetric dependence is power, as in 1930s Germany’s trade with Southeast Europe."},
-     {t:"Trade always makes war impossible", why:"Hirschman showed how trade could be used for power, not that it ends war."},
-     {t:"The world economy needs one stabilizer", why:"That is Kindleberger’s argument."},
-     {t:"Value chains have five governance types", why:"That is Gereffi, Humphrey and Sturgeon (2005)."}]},
+     {t:"A large state can gain power over small partners that depend on it far more than it depends on them", ok:true, why:"Hirschman’s example was Germany’s trade with Southeast Europe in the 1930s. The small partners depended on Germany far more than Germany depended on them."},
+     {t:"Trade always makes war impossible", why:"Hirschman showed how a state can use trade to gain power. He didn’t claim that trade ends war."},
+     {t:"The world economy needs one stabilizer", why:"Kindleberger argued this."},
+     {t:"Value chains have five governance types", why:"The five governance types come from Gereffi, Humphrey and Sturgeon (2005)."}]},
    {id:"e4u15-q35", lesson:"e4u15-l4", level:3, q:"Hana is writing about Japan’s 2019 export controls on chemicals to Korea. Which sentence meets the standard of neutral analysis?", options:[
-     {t:"Japan’s government cited export-control management; Korea’s government called the measures retaliation", ok:true, why:"Yes. Korea’s government called the measures retaliation for court rulings on wartime labor. The sentence attributes each position and states no motive as fact."},
-     {t:"Japan obviously punished Korea for the court rulings on wartime labor and lied about its reasons", why:"This states a motive as fact and is not neutral."},
-     {t:"Korea’s complaints were obviously exaggerated", why:"This takes a side without evidence."},
-     {t:"Nothing important happened between the two countries in 2019", why:"Inaccurate: the measures were significant and widely debated."}]},
+     {t:"Japan’s government cited export-control management; Korea’s government called the measures retaliation", ok:true, why:"The sentence says who holds each position and states no motive as fact. Korea’s government saw the measures as retaliation for court rulings on wartime labor."},
+     {t:"Japan obviously punished Korea for the court rulings on wartime labor and lied about its reasons", why:"This sentence presents a motive as fact, so it isn’t neutral."},
+     {t:"Korea’s complaints were obviously exaggerated", why:"This sentence takes a side and gives no evidence."},
+     {t:"Nothing important happened between the two countries in 2019", why:"The measures were significant and widely debated, so this sentence is inaccurate."}]},
    {id:"e4u15-q36", lesson:"e4u15-l4", level:2, q:"What did the IEA’s *Global Critical Minerals Outlook 2025* find about refining?", options:[
-     {t:"China led refining of 19 of 20 key energy minerals", ok:true, why:"Correct, with an average share of about 70%. The top three refiners held 86% of supply on average in 2024."},
-     {t:"Refining is evenly spread across dozens of countries", why:"The report found high and rising concentration."},
-     {t:"The United States refines most rare earths", why:"The report identifies China as the dominant refiner."},
+     {t:"China led refining of 19 of 20 key energy minerals", ok:true, why:"China’s average share was about 70%. In 2024, the top three refiners held 86% of supply on average."},
+     {t:"Refining is evenly spread across dozens of countries", why:"The report found that refining is highly concentrated and becoming more so."},
+     {t:"The United States refines most rare earths", why:"The report says that China is the dominant refiner."},
      {t:"Export controls on minerals have disappeared", why:"The report notes that more than half of a broader group of energy-related minerals face some form of export control."}]},
    /* ---- Lesson 5 ---- */
    {id:"e4u15-q37", lesson:"e4u15-l5", level:1, q:"When and by whom was the Common Framework for debt treatments created?", options:[
-     {t:"By the G20, in November 2020", ok:true, why:"Right. It brought Paris Club and other official creditors, including China, together."},
-     {t:"By the UN General Assembly, in 2015", why:"2015 saw the Addis Ababa Action Agenda and the SDGs, not the Common Framework."},
-     {t:"By the Paris Club alone, in 1956", why:"The Paris Club dates from 1956; the Common Framework is a G20 initiative."},
-     {t:"By the IMF and World Bank, in 1996", why:"That was the HIPC initiative."}]},
+     {t:"By the G20, in November 2020", ok:true, why:"The Common Framework brought together the Paris Club and other official creditors, including China."},
+     {t:"By the UN General Assembly, in 2015", why:"The Addis Ababa Action Agenda and the SDGs date from 2015. The Common Framework doesn’t."},
+     {t:"By the Paris Club alone, in 1956", why:"The Paris Club dates from 1956, but it didn’t create the Common Framework."},
+     {t:"By the IMF and World Bank, in 1996", why:"The IMF and the World Bank launched the HIPC initiative in 1996."}]},
    {id:"e4u15-q38", lesson:"e4u15-l5", level:2, q:"In a bond restructuring, 85% of bondholders accept new terms, but one fund refuses and sues for full payment. Which contract tool is designed to deal with this?", options:[
-     {t:"A collective action clause", ok:true, why:"Correct. It lets a qualified majority bind all holders, which limits holdout creditors."},
-     {t:"A central bank swap line", why:"Swap lines are central-bank currency arrangements."},
-     {t:"A rules-of-origin clause", why:"That concerns trade agreements."},
-     {t:"A national security exception", why:"That is GATT Article XXI."}]},
+     {t:"A collective action clause", ok:true, why:"The clause lets a qualified majority make a decision that binds all bondholders. This limits what holdout creditors can do."},
+     {t:"A central bank swap line", why:"Central banks use swap lines to lend each other currency."},
+     {t:"A rules-of-origin clause", why:"Rules of origin are part of trade agreements."},
+     {t:"A national security exception", why:"The national security exception is in Article XXI of the GATT, which is about trade."}]},
    {id:"e4u15-q39", lesson:"e4u15-l5", level:3, q:"A student writes: “Hambantota proves that China designs loans to seize ports.” Which evidence would a critic of the debt-trap argument cite?", options:[
-     {t:"Sri Lanka’s government proposed the port, and the lease raised needed money", ok:true, why:"Yes. The port was Sri Lanka’s proposal, and the 2017 lease raised money that helped it pay other debts. This is Brautigam and Rithmire’s (2021) account; it challenges the claim of design."},
-     {t:"Sri Lanka defaulted in 2022, so China took the port then", why:"The lease came in 2017, before the default, and was a lease, not a seizure."},
+     {t:"Sri Lanka’s government proposed the port, and the lease raised needed money", ok:true, why:"In Brautigam and Rithmire’s (2021) account, the port was Sri Lanka’s own idea, and the 2017 lease raised money that helped it pay other debts. This challenges the claim that China planned to seize it."},
+     {t:"Sri Lanka defaulted in 2022, so China took the port then", why:"The lease came in 2017, before the default, and a lease isn’t a seizure."},
      {t:"China has never lent to Sri Lanka", why:"China lent heavily to Sri Lanka."},
-     {t:"AidData found that China lends nothing to high-income countries, only to poor ones", why:"AidData found the opposite: most current lending goes to upper-middle- and high-income countries."}]},
+     {t:"AidData found that China lends nothing to high-income countries, only to poor ones", why:"AidData found the opposite. Most of the current lending goes to upper-middle- and high-income countries."}]},
    {id:"e4u15-q40", lesson:"e4u15-l5", level:1, q:"What is the outcome document of the fourth Financing for Development conference (Seville, 2025) called?", options:[
-     {t:"The Compromiso de Sevilla (Sevilla Commitment)", ok:true, why:"Correct. It was adopted by consensus on June 30, 2025."},
-     {t:"The Addis Ababa Action Agenda", why:"That came from the third conference, in 2015."},
-     {t:"The Monterrey Consensus", why:"That came from the first conference, in 2002."},
-     {t:"The Pact for the Future", why:"That was adopted at the UN Summit of the Future in 2024."}]},
+     {t:"The Compromiso de Sevilla (Sevilla Commitment)", ok:true, why:"The document was adopted by consensus on June 30, 2025."},
+     {t:"The Addis Ababa Action Agenda", why:"The Addis Ababa Action Agenda came from the third conference, in 2015."},
+     {t:"The Monterrey Consensus", why:"The Monterrey Consensus came from the first conference, in 2002."},
+     {t:"The Pact for the Future", why:"The Pact for the Future was adopted at the UN Summit of the Future in 2024."}]},
    {id:"e4u15-q41", lesson:"e4u15-l5", level:2, q:"What did AidData’s *Chasing China* (2025) find about where China’s current overseas lending goes?", options:[
-     {t:"More than three-quarters supports upper-middle- and high-income countries", ok:true, why:"Right. Over 2000–2023 the United States accepted more official-sector credit from China than any other country, much of it lending to US companies and projects."},
-     {t:"Almost all goes to low-income African countries", why:"The report found a shift toward richer countries."},
-     {t:"China stopped lending abroad in 2013", why:"It lent about 140 billion dollars in 2023 alone."},
-     {t:"All Chinese lending is in the form of grants", why:"Most is lending, not grants; ODA commitments fell in 2023."}]},
+     {t:"More than three-quarters supports upper-middle- and high-income countries", ok:true, why:"From 2000 to 2023, the United States received more official-sector credit from China than any other country. Much of it went to US companies and projects."},
+     {t:"Almost all goes to low-income African countries", why:"The report found that lending has shifted toward richer countries."},
+     {t:"China stopped lending abroad in 2013", why:"China lent about 140 billion dollars in 2023 alone."},
+     {t:"All Chinese lending is in the form of grants", why:"Most of the money is loans, and China’s ODA commitments fell in 2023."}]},
    {id:"e4u15-q42", lesson:"e4u15-l5", level:2, q:"What did the G20’s 2022 review of MDB capital adequacy frameworks argue?", options:[
-     {t:"The banks could lend more from their existing capital", ok:true, why:"Correct, without endangering their financial strength. It recommended changes such as giving more weight to callable capital."},
-     {t:"The banks should stop lending to middle-income countries", why:"That was not its recommendation."},
-     {t:"The banks should be merged into the IMF", why:"No such proposal was made."},
-     {t:"Capital rules should be tightened to lend less", why:"The review argued the opposite: rules were too cautious."}]},
+     {t:"The banks could lend more from their existing capital", ok:true, why:"The review argued that the banks could do this without putting their financial strength at risk. For example, it recommended giving more weight to callable capital."},
+     {t:"The banks should stop lending to middle-income countries", why:"The review didn’t recommend this."},
+     {t:"The banks should be merged into the IMF", why:"The review made no such proposal."},
+     {t:"Capital rules should be tightened to lend less", why:"The review argued the opposite. It found the rules too cautious."}]},
    {id:"e4u15-q43", lesson:"e4u15-l5", level:3, q:"In a seminar, Kenji says: “The Common Framework has completely failed.” Which response is best grounded in the evidence of the lesson?", options:[
-     {t:"Slow, but Zambia and Ghana reached deals, so “learning but slow” fits better", ok:true, why:"Yes. It has been slow and limited to the poorer countries, but Zambia and Ghana reached agreements and later cases moved faster. The answer weighs criticisms against outcomes with dated evidence."},
-     {t:"It has solved the debt problem completely, since all of its cases closed in 2021", why:"Cases were still under way in 2026."},
-     {t:"It never had any cases", why:"Chad, Zambia, Ghana and Ethiopia applied."},
-     {t:"Only the IMF can judge whether it works, so seminars should not discuss it at all", why:"Scholars, debtors and creditors all assess it."}]},
+     {t:"Slow, but Zambia and Ghana reached deals, so “learning but slow” fits better", ok:true, why:"The Framework has been slow, and only poorer countries can use it. But Zambia and Ghana reached agreements, and later cases moved faster. This answer weighs the criticisms against dated evidence of results."},
+     {t:"It has solved the debt problem completely, since all of its cases closed in 2021", why:"Some cases were still under way in 2026."},
+     {t:"It never had any cases", why:"Chad, Zambia, Ghana and Ethiopia all applied."},
+     {t:"Only the IMF can judge whether it works, so seminars should not discuss it at all", why:"Scholars, debtors and creditors all assess how well the Framework works."}]},
    {id:"e4u15-q44", lesson:"e4u15-l5", level:1, q:"When was the Heavily Indebted Poor Countries (HIPC) initiative launched?", options:[
-     {t:"1996", ok:true, why:"Correct. It was enhanced in 1999 and followed by the MDRI in 2005."},
-     {t:"1971", why:"That was the year of the Nixon shock."},
-     {t:"2005", why:"That was the Multilateral Debt Relief Initiative."},
-     {t:"2020", why:"That was the Common Framework."}]},
+     {t:"1996", ok:true, why:"HIPC was enhanced in 1999, and the MDRI followed in 2005."},
+     {t:"1971", why:"The Nixon shock happened in 1971."},
+     {t:"2005", why:"The Multilateral Debt Relief Initiative was launched in 2005."},
+     {t:"2020", why:"The Common Framework was created in 2020."}]},
    {id:"e4u15-q45", lesson:"e4u15-l5", level:2, q:"Why are the IMF and World Bank usually not asked to cut their claims in a sovereign debt restructuring?", options:[
-     {t:"By convention they have preferred creditor status", ok:true, why:"Right, and they keep lending to the country during and after the crisis. Their preferred status is a long-standing convention, though some borrowers and campaigners question it."},
-     {t:"They never lend to governments", why:"Lending to governments is their core business."},
-     {t:"International law forbids any restructuring of debts owed to them", why:"It rests mainly on convention and practice, not an explicit treaty ban."},
-     {t:"They are private bondholders", why:"They are multilateral institutions owned by governments."}]}
+     {t:"By convention they have preferred creditor status", ok:true, why:"The IMF and the World Bank keep lending to a country during and after a crisis. Their preferred status is a long-standing convention, though some borrowers and campaigners question it."},
+     {t:"They never lend to governments", why:"Lending to governments is the main business of the IMF and the World Bank."},
+     {t:"International law forbids any restructuring of debts owed to them", why:"Their special position rests mainly on convention and practice. No explicit treaty forbids a restructuring."},
+     {t:"They are private bondholders", why:"The IMF and the World Bank are multilateral institutions owned by governments."}]}
   ]
 });

@@ -457,7 +457,7 @@ ICA.addUnit({
       ],
       "done": "G, A, B, C."
      },
-     "why": "G–A and A–B have a black key between them, so they’re whole steps. B–C is a narrow place: a half step."
+     "why": "G–A and A–B are whole steps, because there’s a black key between them. B–C is a narrow place, so it’s a half step."
     },
     {
      "id": "m1u4-l1-x2",
@@ -472,22 +472,22 @@ ICA.addUnit({
       {
        "t": "E and F",
        "b": 0,
-       "why": "There’s no key between them."
+       "why": "E and F are next to each other, with no key between them."
       },
       {
        "t": "C and D",
        "b": 1,
-       "why": "C♯ is between them."
+       "why": "C♯ is between C and D, so you move two half steps."
       },
       {
        "t": "B and C",
        "b": 0,
-       "why": "There’s no key between them."
+       "why": "B and C are next to each other, with no key between them."
       },
       {
        "t": "A and B",
        "b": 1,
-       "why": "B♭ is between them."
+       "why": "B♭ is between A and B, so you move two half steps."
       },
       {
        "t": "G and G♯",
@@ -497,7 +497,7 @@ ICA.addUnit({
       {
        "t": "F and G",
        "b": 1,
-       "why": "F♯ is between them."
+       "why": "F♯ is between F and G, so you move two half steps."
       }
      ]
     },
@@ -547,19 +547,19 @@ ICA.addUnit({
      "answer": 5,
      "tol": 0,
      "unit": "half steps",
-     "why": "Count the moves: C–C♯, C♯–D, D–D♯, D♯–E, E–F. That’s 5.",
+     "why": "Count the moves: C–C♯, C♯–D, D–D♯, D♯–E, E–F. There are 5.",
      "wrongs": [
       {
        "v": 3,
-       "why": "Three is the number of white-key moves. Count the black keys as well."
+       "why": "You counted 3 moves on the white keys. Count the black keys as well."
       },
       {
        "v": 4,
-       "why": "Four is the number of white keys from C to F, with both ends. Half steps count every move, black keys too."
+       "why": "You counted the 4 white keys from C to F. For half steps, count every move from one key to the next, black keys too."
       },
       {
        "v": 6,
-       "why": "Six is the number of keys with C itself. Count the moves between them."
+       "why": "You counted 6 keys, including C itself. Count the moves between them."
       }
      ],
      "hint2": "Put a finger on C. Say “one” when you move to the next key."
@@ -618,16 +618,16 @@ ICA.addUnit({
      "options": [
       {
        "t": "Sound A",
-       "why": "That was G and A, with a black key between them: a whole step."
+       "why": "You heard G and A. There’s a black key between them, so that’s a whole step."
       },
       {
        "t": "Sound B",
        "ok": true,
-       "why": "That was B and C: the smaller distance."
+       "why": "You heard B and C, which are closer together than the notes in the other sound."
       },
       {
        "t": "Both",
-       "why": "One is clearly narrower. Play them one right after the other."
+       "why": "One distance is clearly smaller. Play the two sounds one right after the other."
       }
      ]
     },
@@ -641,16 +641,16 @@ ICA.addUnit({
      "options": [
       {
        "t": "The first and second",
-       "why": "These are G and A, with a black key between them."
+       "why": "The first two notes are G and A, and there’s a black key between them."
       },
       {
        "t": "The second and third",
-       "why": "These are A and B, with a black key between them."
+       "why": "The second and third notes are A and B, and there’s a black key between them."
       },
       {
        "t": "The third and fourth",
        "ok": true,
-       "why": "These are B and C, one of the two narrow places."
+       "why": "The third and fourth notes are B and C, one of the two narrow places on the keyboard."
       },
       {
        "t": "None of them",
@@ -667,22 +667,22 @@ ICA.addUnit({
       [
        "A whole step up from E",
        "F♯",
-       "F is only a half step away."
+       "F is only a half step above E, so a whole step takes you to F♯."
       ],
       [
        "A half step up from E",
        "F",
-       "No black key stands between them."
+       "There’s no black key between E and F, so F is the very next key."
       ],
       [
        "A whole step up from A",
        "B",
-       "B♭ is the key that you leave out."
+       "On the way from A to B, you leave out one key, B♭."
       ],
       [
        "A half step down from A",
        "A♭",
-       "It’s the black key just left of A."
+       "A♭ is the black key just to the left of A."
       ]
      ]
     }
@@ -1262,19 +1262,19 @@ ICA.addUnit({
      "items": [
       {
        "t": "Home note, then whole, whole",
-       "why": "Notes 1, 2 and 3 are a whole step apart."
+       "why": "The scale begins with two whole steps, from note 1 to 2 and from 2 to 3."
       },
       {
        "t": "The first half step",
-       "why": "It’s between notes 3 and 4."
+       "why": "The first half step is between notes 3 and 4."
       },
       {
        "t": "Three whole steps in a row",
-       "why": "They take you from note 4 to note 7."
+       "why": "The three whole steps take you from note 4 to note 7."
       },
       {
        "t": "The last half step, up to home",
-       "why": "It’s between notes 7 and 8."
+       "why": "The last half step, between notes 7 and 8, brings you home."
       }
      ]
     },
@@ -1322,7 +1322,7 @@ ICA.addUnit({
       ],
       "done": "D, E, F♯, G."
      },
-     "why": "Whole, whole, half. The whole step from E leads to F♯, because F is only a half step away."
+     "why": "The steps are whole, whole, half. From E, a whole step takes you to F♯, because F is only a half step away."
     },
     {
      "id": "m1u4-l2-x3",
@@ -1410,12 +1410,12 @@ ICA.addUnit({
      "options": [
       {
        "t": "Sound A",
-       "why": "Its third note is only a half step above the second. A major scale has a whole step there."
+       "why": "The third note in Sound A is only a half step above the second. In a major scale, that’s a whole step."
       },
       {
        "t": "Sound B",
        "ok": true,
-       "why": "Whole, whole, half at the start, and whole, whole, whole, half after it. That’s the do-re-mi sound."
+       "why": "Sound B starts with whole, whole, half and goes on with whole, whole, whole, half. You know it as do-re-mi."
       },
       {
        "t": "Both",
@@ -1433,31 +1433,31 @@ ICA.addUnit({
       {
        "t": "It starts on F.",
        "flag": false,
-       "why": "A scale gets its name from its first note."
+       "why": "The F major scale starts on F, because a scale gets its name from its first note."
       },
       " ",
       {
        "t": "It has one flat, B♭.",
        "flag": false,
-       "why": "Note 4 is a half step above A, and that’s B♭."
+       "why": "Note 4 has to be a half step above A, so it’s B♭."
       },
       " ",
       {
        "t": "B♭ and A♯ are different keys on the piano.",
        "flag": true,
-       "why": "They’re the same key. The name changes with the scale."
+       "why": "B♭ and A♯ are the same key on the piano. Which name you use depends on the scale."
       },
       " ",
       {
        "t": "The last step, E to F, is a whole step.",
        "flag": true,
-       "why": "E to F is a half step, as the pattern needs at the end."
+       "why": "E to F is a half step, and the pattern needs a half step at the end."
       },
       " ",
       {
        "t": "Each letter appears once before F comes back.",
        "flag": false,
-       "why": "F, G, A, B♭, C, D, E: seven letters, once each."
+       "why": "The notes are F, G, A, B♭, C, D and E. That’s seven letters, once each."
       }
      ]
     },
@@ -1537,7 +1537,7 @@ ICA.addUnit({
       ],
       "done": "D major, complete."
      },
-     "why": "D major is D, E, F♯, G, A, B, C♯, D. The pattern puts F♯ at note 3 and C♯ at note 7."
+     "why": "The notes are D, E, F♯, G, A, B, C♯, D. The pattern needs an F♯ at note 3 and a C♯ at note 7."
     },
     {
      "id": "m1u4-l2-x6",
@@ -1547,20 +1547,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "C major",
-       "why": "C major has a plain F, and its home is C."
+       "why": "C major has a plain F, not F♯, and a tune in C major comes to rest on C."
       },
       {
        "t": "G major",
        "ok": true,
-       "why": "The notes fit G major, and G is home."
+       "why": "These are the notes of G major, and the tune comes to rest on G."
       },
       {
        "t": "F major",
-       "why": "F major has B♭, and no F♯."
+       "why": "F major has a B♭, and it doesn’t have an F♯."
       },
       {
        "t": "D major",
-       "why": "D major also has C♯, and its home is D."
+       "why": "D major also has a C♯, and a tune in D major comes to rest on D."
       }
      ]
     },
@@ -2317,16 +2317,16 @@ ICA.addUnit({
      "options": [
       {
        "t": "Sound A",
-       "why": "Its third note is two whole steps above home, so it’s major."
+       "why": "The third note in Sound A is two whole steps above home, so the scale is major."
       },
       {
        "t": "Sound B",
        "ok": true,
-       "why": "Its third note is lower: a whole step and a half step above home."
+       "why": "The third note in Sound B is lower. It’s only a whole step and a half step above home."
       },
       {
        "t": "Neither",
-       "why": "Listen to notes 1, 2 and 3 again. In one scale, the third note is lower."
+       "why": "Listen to notes 1, 2 and 3 again. In one of the scales, the third note is lower."
       }
      ]
     },
@@ -2397,22 +2397,22 @@ ICA.addUnit({
       {
        "t": "Between notes 3 and 4",
        "b": 0,
-       "why": "In C major, that’s E–F."
+       "why": "In C major, for example, notes 3 and 4 are E and F."
       },
       {
        "t": "Between notes 2 and 3",
        "b": 1,
-       "why": "In A minor, that’s B–C."
+       "why": "In A minor, for example, notes 2 and 3 are B and C."
       },
       {
        "t": "Between notes 7 and 8",
        "b": 0,
-       "why": "In C major, that’s B–C."
+       "why": "In C major, for example, notes 7 and 8 are B and C."
       },
       {
        "t": "Between notes 5 and 6",
        "b": 1,
-       "why": "In A minor, that’s E–F."
+       "why": "In A minor, for example, notes 5 and 6 are E and F."
       }
      ]
     },
@@ -2425,15 +2425,15 @@ ICA.addUnit({
       {
        "t": "Listen for the note where it comes to rest",
        "ok": true,
-       "why": "If C feels like home, it’s C major. If A does, it’s A minor."
+       "why": "If the tune feels at home on C, it’s in C major. If it feels at home on A, it’s in A minor."
       },
       {
        "t": "Check if the tune is slow",
-       "why": "Both scales can be slow or fast."
+       "why": "A tune can be slow or fast in either scale."
       },
       {
        "t": "Count the black keys",
-       "why": "Neither scale has any, so that doesn’t help."
+       "why": "Neither of these scales uses any black keys, so you can’t tell them apart this way."
       },
       {
        "t": "See if the tune starts high",
@@ -2501,7 +2501,7 @@ ICA.addUnit({
       ],
       "done": "That’s how it begins. Try it faster!"
      },
-     "why": "All six notes belong to A minor, and the sixth one is home."
+     "why": "All six notes belong to A minor, and the last one, A, is the home note."
     },
     {
      "id": "m1u4-l3-x6",
@@ -2513,31 +2513,31 @@ ICA.addUnit({
       {
        "t": "Many Western listeners connect minor with sadness.",
        "flag": false,
-       "why": "That’s a well-known habit, and “many” is careful enough."
+       "why": "This is a well-known habit, and the word “many” is careful enough."
       },
       " ",
       {
        "t": "So everyone in the world hears minor as sad.",
        "flag": true,
-       "why": "Studies outside Western musical culture don’t support this."
+       "why": "Studies outside Western musical culture don’t support this claim."
       },
       " ",
       {
        "t": "Speed and loudness change the mood, too.",
        "flag": false,
-       "why": "You heard it yourself with the same notes, slow and fast."
+       "why": "You heard this yourself when the same notes were played slow and fast."
       },
       " ",
       {
        "t": "A joyful song can’t be in minor.",
        "flag": true,
-       "why": "“God Rest You Merry, Gentlemen” is one of many examples."
+       "why": "There are many joyful songs in minor. “God Rest You Merry, Gentlemen” is one of them."
       },
       " ",
       {
        "t": "If a tune is in minor, the composer must have been unhappy.",
        "flag": true,
-       "why": "A scale tells us which notes are used. It doesn’t tell us about a person’s life."
+       "why": "A scale tells us which notes the composer used, but nothing about the composer’s life."
       }
      ]
     },
@@ -2963,7 +2963,7 @@ ICA.addUnit({
       ],
       "done": "D, E, F♯, G."
      },
-     "why": "The sharp in the signature is on the F line, so the third note is F♯."
+     "why": "The sharp in the key signature is on the F line, so you play F♯ for the third note."
     },
     {
      "id": "m1u4-l4-x2",
@@ -2975,20 +2975,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "G major",
-       "why": "G major has one sharp."
+       "why": "G major has only one sharp, and there are two here."
       },
       {
        "t": "D major",
        "ok": true,
-       "why": "The last sharp is C♯. A half step up from it is D."
+       "why": "The last sharp is C♯, and a half step above it is D."
       },
       {
        "t": "A major",
-       "why": "A major has three sharps."
+       "why": "A major has three sharps, and there are only two here."
       },
       {
        "t": "B♭ major",
-       "why": "B♭ major has two flats, not two sharps."
+       "why": "B♭ major has two flats, and here you see two sharps."
       }
      ]
     },
@@ -3002,20 +3002,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "F major",
-       "why": "F major has one flat."
+       "why": "F major has only one flat, and there are three here."
       },
       {
        "t": "B♭ major",
-       "why": "B♭ major has two flats."
+       "why": "B♭ major has two flats, and there are three here."
       },
       {
        "t": "E♭ major",
        "ok": true,
-       "why": "The second-to-last flat is E♭, and that’s home."
+       "why": "The second-to-last flat is E♭, and that’s the name of the key."
       },
       {
        "t": "A major",
-       "why": "A major has three sharps, not three flats."
+       "why": "A major has three sharps, and here you see three flats."
       }
      ]
     },
@@ -3028,27 +3028,27 @@ ICA.addUnit({
       [
        "C major",
        "No sharps or flats",
-       "The white keys fit the pattern."
+       "If you start on C, the white keys fit the major pattern without any changes."
       ],
       [
        "G major",
        "F♯",
-       "The step from E to F♯ has to be a whole step."
+       "The step from E has to be a whole step, so it goes to F♯."
       ],
       [
        "F major",
        "B♭",
-       "Note 4 is a half step above A."
+       "Note 4 has to be a half step above A, so it’s B♭."
       ],
       [
        "A major",
        "F♯, C♯, G♯",
-       "The last sharp, G♯, is a half step below A."
+       "The last sharp is G♯, and a half step above it is A."
       ],
       [
        "B♭ major",
        "B♭, E♭",
-       "The second-to-last flat is B♭."
+       "The second-to-last flat is B♭, and that’s the name of the key."
       ]
      ]
     },
@@ -3060,20 +3060,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "F major",
-       "why": "The signature fits, but then we’d expect it to rest on F."
+       "why": "F major does have one flat, but then the tune would probably come to rest on F."
       },
       {
        "t": "D minor",
        "ok": true,
-       "why": "D is three half steps below F, so D minor shares the signature."
+       "why": "D is three half steps below F, so D minor has the same signature as F major."
       },
       {
        "t": "D major",
-       "why": "D major has two sharps."
+       "why": "D major has two sharps, not one flat."
       },
       {
        "t": "B♭ major",
-       "why": "B♭ major has two flats."
+       "why": "B♭ major has two flats, and this tune has only one."
       }
      ]
     },
@@ -3085,19 +3085,19 @@ ICA.addUnit({
      "answer": 3,
      "tol": 0,
      "unit": "notes",
-     "why": "A major has F♯, C♯ and G♯. Each of these letters comes once in the line, so three notes are sharps.",
+     "why": "A major has F♯, C♯ and G♯. Each of these letters comes once in the line, so you play three sharps.",
      "wrongs": [
       {
        "v": 0,
-       "why": "The signs aren’t beside the notes, but the signature still works."
+       "why": "There are no signs beside the notes, but you still have to follow the key signature."
       },
       {
        "v": 2,
-       "why": "Two sharps would be D major. A major also has G♯."
+       "why": "With two sharps, you’d be in D major. A major also has G♯."
       },
       {
        "v": 8,
-       "why": "Only F, C and G change. A, B, D and E stay plain."
+       "why": "Only F, C and G become sharps. You play A, B, D and E as they are."
       }
      ],
      "hint2": "Work it out from A with the pattern: whole, whole, half, whole, whole, whole, half."
@@ -3110,19 +3110,19 @@ ICA.addUnit({
      "items": [
       {
        "t": "Look at the key signature",
-       "why": "It tells you which notes change."
+       "why": "The key signature tells you which notes change."
       },
       {
        "t": "Work out the major key and its relative minor",
-       "why": "The signature leaves two choices."
+       "why": "Each signature fits two keys, one major and one minor."
       },
       {
        "t": "Look at the last note to choose between them",
-       "why": "Tunes often end at home."
+       "why": "Tunes often end on the home note, so the last note helps you to choose."
       },
       {
        "t": "Touch the black keys that you’ll need, then start",
-       "why": "Your fingers are ready when the first one comes."
+       "why": "If you’ve touched the black keys first, your fingers will know where to go."
       }
      ]
     }
@@ -3647,7 +3647,7 @@ ICA.addUnit({
       ],
       "done": "All three."
      },
-     "why": "Count the letters, and include the first one: F is 3, A is 5 and the next D is 8."
+     "why": "Count the letters, including the first one. From D, F is number 3, A is number 5 and the next D is number 8."
     },
     {
      "id": "m1u4-l5-x2",
@@ -3659,20 +3659,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "A third",
-       "why": "From the first space, a third would only reach the second space."
+       "why": "The first note is in the first space. A third would only reach the second space."
       },
       {
        "t": "A fourth",
-       "why": "Count both ends: F, G, A, B, C."
+       "why": "Count the notes at both ends too: F, G, A, B, C."
       },
       {
        "t": "A fifth",
        "ok": true,
-       "why": "F, G, A, B, C: five letters."
+       "why": "From F to C, you count five letters: F, G, A, B, C."
       },
       {
        "t": "A sixth",
-       "why": "That would be F to D, one place higher."
+       "why": "A sixth would go from F to D, one place higher."
       }
      ]
     },
@@ -3729,15 +3729,15 @@ ICA.addUnit({
       {
        "t": "Sound A",
        "ok": true,
-       "why": "It’s the wide one: F up to C."
+       "why": "Sound A goes from F up to C, so its notes are further apart."
       },
       {
        "t": "Sound B",
-       "why": "These two notes are neighbors, F and G, and they rub when they sound together."
+       "why": "F and G are neighbors, and they rub when they sound together."
       },
       {
        "t": "They’re the same size",
-       "why": "Listen to how far the second note jumps. One of them jumps much further."
+       "why": "Listen to how far the second note jumps. In one sound, it jumps much further."
       }
      ]
     },
@@ -3754,32 +3754,32 @@ ICA.addUnit({
       {
        "t": "C to E",
        "b": 0,
-       "why": "It’s 4 half steps, two whole steps."
+       "why": "From C to E, you go up 4 half steps, or two whole steps."
       },
       {
        "t": "D to F",
        "b": 1,
-       "why": "It’s 3 half steps, because it crosses a narrow place."
+       "why": "From D to F, there are only 3 half steps, because E–F is a narrow place."
       },
       {
        "t": "F to A",
        "b": 0,
-       "why": "It’s 4 half steps, two whole steps."
+       "why": "From F to A, you go up 4 half steps, or two whole steps."
       },
       {
        "t": "A to C",
        "b": 1,
-       "why": "It’s 3 half steps, because it crosses a narrow place."
+       "why": "From A to C, there are only 3 half steps, because B–C is a narrow place."
       },
       {
        "t": "G to B",
        "b": 0,
-       "why": "It’s 4 half steps, two whole steps."
+       "why": "From G to B, you go up 4 half steps, or two whole steps."
       },
       {
        "t": "E to G",
        "b": 1,
-       "why": "It’s 3 half steps, because it crosses a narrow place."
+       "why": "From E to G, there are only 3 half steps, because E–F is a narrow place."
       }
      ]
     },
@@ -3791,19 +3791,19 @@ ICA.addUnit({
      "answer": 7,
      "tol": 0,
      "unit": "half steps",
-     "why": "C–C♯, D, D♯, E, F, F♯, G: seven moves.",
+     "why": "Start on C and count the moves to C♯, D, D♯, E, F, F♯ and G. There are seven.",
      "wrongs": [
       {
        "v": 5,
-       "why": "Five is the number of letters, and it’s also the number of half steps in a perfect fourth."
+       "why": "A fifth has 5 letters, but you need to count the half steps. A perfect fourth has 5 half steps."
       },
       {
        "v": 4,
-       "why": "Four is the number of white-key moves. Count the black keys as well."
+       "why": "You counted 4 moves on the white keys. Count the black keys as well."
       },
       {
        "v": 8,
-       "why": "You may have counted C itself. Count the moves."
+       "why": "You may have counted C itself. Count only the moves."
       }
      ],
      "hint2": "Walk up from C on the piano, one key at a time, and count each move."
@@ -3817,27 +3817,27 @@ ICA.addUnit({
       [
        "C to D",
        "Major second",
-       "2 letters, 2 half steps."
+       "You count 2 letters, C and D, and the notes are 2 half steps apart."
       ],
       [
        "B to C",
        "Minor second",
-       "2 letters, 1 half step."
+       "You count 2 letters, B and C, and the notes are only 1 half step apart."
       ],
       [
        "C to F",
        "Perfect fourth",
-       "4 letters, 5 half steps."
+       "You count 4 letters, from C to F, and the notes are 5 half steps apart."
       ],
       [
        "C to A",
        "Major sixth",
-       "6 letters, 9 half steps."
+       "You count 6 letters, from C to A, and the notes are 9 half steps apart."
       ],
       [
        "A to the next A",
        "Perfect octave",
-       "8 letters, 12 half steps."
+       "You count 8 letters, from A to the next A, and the notes are 12 half steps apart."
       ]
      ]
     },
@@ -3851,31 +3851,31 @@ ICA.addUnit({
       {
        "t": "From G to B is a third.",
        "flag": false,
-       "why": "G, A, B: three letters."
+       "why": "You count three letters from G to B: G, A, B."
       },
       " ",
       {
        "t": "From E to F is a first, because you move once.",
        "flag": true,
-       "why": "Count both ends: E, F. It’s a second."
+       "why": "You have to count the notes at both ends, E and F, so it’s a second."
       },
       " ",
       {
        "t": "A minor third is smaller than a major third.",
        "flag": false,
-       "why": "3 half steps are fewer than 4."
+       "why": "A minor third has 3 half steps, and a major third has 4."
       },
       " ",
       {
        "t": "A perfect fifth is a fifth without any mistakes.",
        "flag": true,
-       "why": "“Perfect” is only a name for its usual size."
+       "why": "“Perfect” is only a name for the usual size of a fifth. It has nothing to do with mistakes."
       },
       " ",
       {
        "t": "Every third on the white keys has the same size.",
        "flag": true,
-       "why": "C–E has 4 half steps, and D–F has 3."
+       "why": "C–E has 4 half steps, but D–F has only 3."
       }
      ]
     }
@@ -4557,12 +4557,12 @@ ICA.addUnit({
      "options": [
       {
        "t": "It goes up",
-       "why": "Hum both notes. Your voice has to go the other way."
+       "why": "Hum both notes. Your voice has to move in the other direction."
       },
       {
        "t": "It goes down",
        "ok": true,
-       "why": "It went from B down to G."
+       "why": "The first note was B, and the second was G, which is lower."
       },
       {
        "t": "It stays the same",
@@ -4624,16 +4624,16 @@ ICA.addUnit({
      "options": [
       {
        "t": "Sound A",
-       "why": "It leaves notes out: C, E, G, C."
+       "why": "Sound A leaves some notes out. It goes C, E, G, C."
       },
       {
        "t": "Sound B",
        "ok": true,
-       "why": "G, A, B, C: each note is the next one in the scale."
+       "why": "Sound B goes G, A, B, C, and each note is the next one in the scale."
       },
       {
        "t": "Both",
-       "why": "One of them covers a much larger distance in four notes."
+       "why": "In one of the sounds, the four notes cover a much larger distance."
       }
      ]
     },
@@ -4709,7 +4709,7 @@ ICA.addUnit({
       ],
       "done": "G, F, E, C."
      },
-     "why": "Two steps down, and then a skip down to C. The shape matters more than the names."
+     "why": "The tune goes down two steps and then skips down to C. The shape matters more than the names of the notes."
     },
     {
      "id": "m1u4-l6-x4",
@@ -4783,7 +4783,7 @@ ICA.addUnit({
       ],
       "done": "C, G, A, G."
      },
-     "why": "A fifth up, a step up, and a step back down. Tunes like “Twinkle, Twinkle, Little Star” use this shape."
+     "why": "The tune jumps up a fifth, goes up a step and comes back down a step. “Twinkle, Twinkle, Little Star” has this shape, for example."
     },
     {
      "id": "m1u4-l6-x5",
@@ -4793,11 +4793,11 @@ ICA.addUnit({
      "items": [
       {
        "t": "Listen to the note without singing",
-       "why": "First the ear, and then the voice."
+       "why": "Listen first, so that you know which note to look for with your voice."
       },
       {
        "t": "Hum softly while it still sounds",
-       "why": "Now you can compare the two."
+       "why": "While you hum, you can compare your note with the one that you hear."
       },
       {
        "t": "Slide up or down until the two sounds melt together",
@@ -4805,7 +4805,7 @@ ICA.addUnit({
       },
       {
        "t": "Stop, play the note again and check",
-       "why": "The check is what teaches your ear."
+       "why": "You train your ear when you check whether you were right."
       }
      ]
     },
@@ -4817,12 +4817,12 @@ ICA.addUnit({
      "options": [
       {
        "t": "A third",
-       "why": "You counted the moves. Count the notes, with both ends."
+       "why": "You counted the moves. Count the notes, including both ends."
       },
       {
        "t": "A fourth",
        "ok": true,
-       "why": "D, E, F, G: four notes."
+       "why": "You walked through four notes: D, E, F, G."
       },
       {
        "t": "A fifth",
@@ -4848,17 +4848,17 @@ ICA.addUnit({
       [
        "E to G, like Brahms’s lullaby",
        "A skip (a third)",
-       "E, F, G: three letters."
+       "From E to G, you count three letters: E, F, G."
       ],
       [
        "D to G, like “Amazing Grace”",
        "A fourth",
-       "D, E, F, G: four letters."
+       "From D to G, you count four letters: D, E, F, G."
       ],
       [
        "C to G, like “Twinkle, Twinkle, Little Star”",
        "A fifth",
-       "C, D, E, F, G: five letters."
+       "From C to G, you count five letters: C, D, E, F, G."
       ]
      ]
     }
@@ -5470,15 +5470,15 @@ ICA.addUnit({
       },
       {
        "t": "G, A, B, A, G",
-       "why": "That’s 1, 2, 3, 2, 1."
+       "why": "These are the numbers 1, 2, 3, 2, 1 in G major."
       },
       {
        "t": "C, E, G, E, C",
-       "why": "That’s the same tune in C major."
+       "why": "This is the same tune, but in C major."
       },
       {
        "t": "G, C, E, C, G",
-       "why": "That’s 1, 4, 6, 4, 1. Count from G: A is 2, B is 3."
+       "why": "You have 1, 4, 6, 4, 1 here. Count from G: A is 2, and B is 3."
       }
      ]
     },
@@ -5526,7 +5526,7 @@ ICA.addUnit({
       ],
       "done": "A, G, F♯, E."
      },
-     "why": "D major is D, E, F♯, G, A, B, C♯, D. So 5, 4, 3, 2 is A, G, F♯, E."
+     "why": "The D major scale is D, E, F♯, G, A, B, C♯, D. So the numbers 5, 4, 3, 2 are A, G, F♯, E."
     },
     {
      "id": "m1u4-l7-x3",
@@ -5653,15 +5653,15 @@ ICA.addUnit({
       {
        "t": "Version A",
        "ok": true,
-       "why": "It starts higher, on B, but every distance is the same as in the tune. It’s in G major."
+       "why": "Version A starts higher, on B, but every distance is the same as in the tune. It’s in G major."
       },
       {
        "t": "Version B",
-       "why": "The tune starts with a half step up, and this version has a whole step there. It’s in D minor."
+       "why": "The tune starts with a half step up, but Version B has a whole step there. It’s in D minor."
       },
       {
        "t": "Neither of them",
-       "why": "One keeps every distance. Listen to the step up from the second note to the third."
+       "why": "One version keeps every distance. Listen to the step up from the second note to the third."
       }
      ]
     },
@@ -5673,15 +5673,15 @@ ICA.addUnit({
      "answer": 5,
      "tol": 0,
      "unit": "half steps",
-     "why": "From C up to F is a perfect fourth: 5 half steps.",
+     "why": "From C up to F is a perfect fourth, and that’s 5 half steps.",
      "wrongs": [
       {
        "v": 4,
-       "why": "Four is the number of letters from C to F. Count the moves in half steps."
+       "why": "You counted the 4 letters from C to F. Count the moves in half steps."
       },
       {
        "v": 3,
-       "why": "Three is the number of white-key moves. Black keys count, too."
+       "why": "You counted 3 moves on the white keys. Count the black keys, too."
       },
       {
        "v": 7,
@@ -5734,7 +5734,7 @@ ICA.addUnit({
       ],
       "done": "B♭, B♭, A, A."
      },
-     "why": "F major has one flat, B♭, and it’s note 4 of the scale."
+     "why": "F major has one flat, B♭. You need it here, because it’s note 4 of the scale."
     },
     {
      "id": "m1u4-l7-x6",
@@ -5746,25 +5746,25 @@ ICA.addUnit({
       {
        "t": "B",
        "flag": false,
-       "why": "E is note 3 in C, and B is note 3 in G."
+       "why": "E is note 3 in C major, and B is note 3 in G major, so this one is right."
       },
       " · ",
       {
        "t": "C♯",
        "flag": true,
-       "why": "F is note 4 in C. Note 4 in G is a plain C."
+       "why": "F is note 4 in C major, and note 4 in G major is a plain C."
       },
       " · ",
       {
        "t": "D",
        "flag": false,
-       "why": "G is note 5 in C, and D is note 5 in G."
+       "why": "G is note 5 in C major, and D is note 5 in G major, so this one is right."
       },
       " · ",
       {
        "t": "F♯",
        "flag": true,
-       "why": "C is note 1, so the new note is G. F♯ would be note 7."
+       "why": "C is note 1 in C major, so the new note should be G. F♯ is note 7 in G major."
       }
      ]
     },
@@ -5776,23 +5776,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Find the home note and the scale of the original",
-       "why": "You need them to give each note a number."
+       "why": "You need the home note and the scale to give each note a number."
       },
       {
        "t": "Write the number under each note",
-       "why": "The numbers are the same in every major key."
+       "why": "The numbers stay the same when you move the tune to another major key."
       },
       {
        "t": "Write the new scale and its key signature",
-       "why": "This shows you which notes are sharp or flat."
+       "why": "The new scale shows you which notes are sharp or flat."
       },
       {
        "t": "Turn the numbers into the new notes",
-       "why": "Now each number gets a new letter."
+       "why": "In the new scale, each number stands for a new letter."
       },
       {
        "t": "Play both versions and compare",
-       "why": "Your ear hears if one distance is wrong."
+       "why": "If one distance is wrong, you’ll hear it when you compare the two versions."
       }
      ]
     }
@@ -5857,20 +5857,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The move from one white key to the next white key, always",
-     "why": "Most white neighbors are a whole step apart."
+     "why": "Most white keys that are neighbors are a whole step apart."
     },
     {
      "t": "Pressing a key only halfway down",
-     "why": "That changes how loud it is, not the distance."
+     "why": "If you press a key only halfway, it may sound softer, but the distance doesn’t change."
     },
     {
      "t": "The move from one key to the very next key",
      "ok": true,
-     "why": "Black or white, the next key is a half step away."
+     "why": "It doesn’t matter if the next key is black or white. It’s always a half step away."
     },
     {
      "t": "The move from any black key to the next black key",
-     "why": "Black keys are a whole step apart, or more."
+     "why": "Two black keys are always at least a whole step apart."
     }
    ]
   },
@@ -5883,19 +5883,19 @@ ICA.addUnit({
     {
      "t": "B and C",
      "ok": true,
-     "why": "They’re a half step apart, like E and F."
+     "why": "B and C are next to each other and only a half step apart. E and F are, too."
     },
     {
      "t": "C and D",
-     "why": "C♯ is between them."
+     "why": "C♯ is the black key between C and D."
     },
     {
      "t": "F and G",
-     "why": "F♯ is between them."
+     "why": "F♯ is the black key between F and G."
     },
     {
      "t": "A and B",
-     "why": "B♭ is between them."
+     "why": "B♭ is the black key between A and B."
     }
    ]
   },
@@ -5907,20 +5907,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "F",
-     "why": "That’s only a half step."
+     "why": "F is only a half step above E."
     },
     {
      "t": "G",
-     "why": "That’s three half steps."
+     "why": "G is three half steps above E."
     },
     {
      "t": "D",
-     "why": "That’s a whole step down, not up."
+     "why": "D is a whole step below E, not above it."
     },
     {
      "t": "F♯",
      "ok": true,
-     "why": "F is only a half step away, so you leave it out."
+     "why": "F is only a half step away, so you leave it out and go on to F♯."
     }
    ]
   },
@@ -5961,15 +5961,15 @@ ICA.addUnit({
     {
      "t": "A half step",
      "ok": true,
-     "why": "It was E and F, two neighbors with no key between them."
+     "why": "You heard E and F, two neighbors with no key between them."
     },
     {
      "t": "A fifth",
-     "why": "A fifth is a wide, open jump."
+     "why": "A fifth is a wide, open jump, and these notes are close together."
     },
     {
      "t": "No distance: it’s one note",
-     "why": "Listen for the small change between them."
+     "why": "There are two notes. Listen for the small change between them."
     }
    ]
   },
@@ -5986,7 +5986,7 @@ ICA.addUnit({
     {
      "t": "B",
      "ok": true,
-     "why": "B to C is a half step, so a whole step ends on C♯."
+     "why": "B to C is only a half step, so a whole step takes you to C♯."
     },
     {
      "t": "G",
@@ -6006,20 +6006,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Four whole steps",
-     "why": "That would be eight frets."
+     "why": "For four whole steps, you’d have to move up eight frets."
     },
     {
      "t": "One whole step",
-     "why": "That would be two frets."
+     "why": "For one whole step, you’d move up only two frets."
     },
     {
      "t": "One octave",
-     "why": "An octave is twelve frets."
+     "why": "For an octave, you’d have to move up twelve frets."
     },
     {
      "t": "Two whole steps",
      "ok": true,
-     "why": "Two half steps make a whole step, so four make two."
+     "why": "Two half steps make a whole step, so four half steps make two whole steps."
     }
    ]
   },
@@ -6032,19 +6032,19 @@ ICA.addUnit({
     {
      "t": "Its order of whole and half steps",
      "ok": true,
-     "why": "Whole, whole, half, whole, whole, whole, half. It works from any key."
+     "why": "The order is whole, whole, half, whole, whole, whole, half. You can start it from any key."
     },
     {
      "t": "It uses only the white keys of the piano",
-     "why": "That’s true only when you start on C."
+     "why": "The major scale uses only white keys when it starts on C, but it can start on other notes."
     },
     {
      "t": "It has to be loud and fast",
-     "why": "Loudness and speed don’t change the scale."
+     "why": "You can play any scale loudly or softly, fast or slowly."
     },
     {
      "t": "It always starts on the note C",
-     "why": "It can start on any note."
+     "why": "A major scale can start on any note."
     }
    ]
   },
@@ -6056,11 +6056,11 @@ ICA.addUnit({
    "options": [
     {
      "t": "Between 1 and 2, and 4 and 5",
-     "why": "Those are whole steps in a major scale."
+     "why": "In a major scale, 1 to 2 and 4 to 5 are whole steps."
     },
     {
      "t": "Between 2 and 3, and 5 and 6",
-     "why": "That’s the natural minor scale."
+     "why": "The natural minor scale has its half steps in these places."
     },
     {
      "t": "Between 3 and 4, and 7 and 8",
@@ -6069,7 +6069,7 @@ ICA.addUnit({
     },
     {
      "t": "Between 5 and 6, and 6 and 7",
-     "why": "Those are whole steps in a major scale."
+     "why": "In a major scale, 5 to 6 and 6 to 7 are whole steps."
     }
    ]
   },
@@ -6081,20 +6081,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "C♯",
-     "why": "C is note 4 of G major, and it stays plain."
+     "why": "C is note 4 of G major, and it stays a plain C."
     },
     {
      "t": "B♭",
-     "why": "That one belongs to F major."
+     "why": "B♭ is the flat that F major needs."
     },
     {
      "t": "F♯",
      "ok": true,
-     "why": "The step up from E has to be a whole step."
+     "why": "The step up from E has to be a whole step, so it goes to F♯."
     },
     {
      "t": "G♯",
-     "why": "G is home here, and it stays plain."
+     "why": "G is the home note here, so it stays a plain G."
     }
    ]
   },
@@ -6107,19 +6107,19 @@ ICA.addUnit({
     {
      "t": "A major scale uses each letter once",
      "ok": true,
-     "why": "A is already note 3, so the next letter is B."
+     "why": "Note 3 is already called A, so note 4 needs the next letter, B."
     },
     {
      "t": "B♭ is a lower sound than A♯ on the piano",
-     "why": "On a piano, they’re the same key."
+     "why": "B♭ and A♯ are the same key on the piano, so they sound the same."
     },
     {
      "t": "Sharps are allowed only in minor scales",
-     "why": "G major has a sharp, so that can’t be the reason."
+     "why": "G major has a sharp, so sharps aren’t only for minor scales."
     },
     {
      "t": "Black keys to the left are always flats",
-     "why": "The same black key can have a sharp or a flat name."
+     "why": "The same black key can have a sharp name or a flat name."
     }
    ]
   },
@@ -6131,20 +6131,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The scale should start on C",
-     "why": "D major starts on D, so that part is right."
+     "why": "D major has to start on D, so that part is right."
     },
     {
      "t": "B needs a flat",
-     "why": "B is a whole step above A, as the pattern asks."
+     "why": "B is a whole step above A, and the pattern needs a whole step there."
     },
     {
      "t": "There are too many notes",
-     "why": "Eight notes, from home to home, is right."
+     "why": "There are eight notes from D to the next D, and that’s the right number."
     },
     {
      "t": "F and C need sharps",
      "ok": true,
-     "why": "The pattern asks for F♯ at note 3 and C♯ at note 7."
+     "why": "The pattern needs F♯ at note 3 and C♯ at note 7."
     }
    ]
   },
@@ -6156,20 +6156,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A, B, C, D, E, F, G, A",
-     "why": "This is A natural minor."
+     "why": "These are the notes of A natural minor."
     },
     {
      "t": "A, B, C♯, D, E, F♯, G♯, A",
      "ok": true,
-     "why": "From A: whole, whole, half, whole, whole, whole, half."
+     "why": "From A, the steps are whole, whole, half, whole, whole, whole, half."
     },
     {
      "t": "A, B, C♯, D, E, F, G, A",
-     "why": "F and G are too low here. Major needs F♯ and G♯."
+     "why": "F and G are too low here. A major needs F♯ and G♯."
     },
     {
      "t": "A, B, C♯, D♯, E, F♯, G♯, A",
-     "why": "D♯ is too high. The step from note 3 to note 4 is a half step."
+     "why": "D♯ is too high. There should be only a half step from note 3 to note 4."
     }
    ]
   },
@@ -6181,20 +6181,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "C",
-     "why": "From C, the white keys give a major scale."
+     "why": "If you start on C and use only white keys, you get a major scale."
     },
     {
      "t": "A",
      "ok": true,
-     "why": "A, B, C, D, E, F, G, A fits the minor pattern."
+     "why": "The notes A, B, C, D, E, F, G, A fit the minor pattern."
     },
     {
      "t": "E",
-     "why": "E minor needs F♯."
+     "why": "E minor needs F♯, and that’s a black key."
     },
     {
      "t": "G",
-     "why": "G minor needs B♭ and E♭."
+     "why": "G minor needs B♭ and E♭, and both are black keys."
     }
    ]
   },
@@ -6206,20 +6206,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It sounds sad to every human being on Earth",
-     "why": "Studies outside Western musical culture don’t support this."
+     "why": "Studies outside Western musical culture don’t support this claim."
     },
     {
      "t": "It’s used only for slow songs and for funerals",
-     "why": "Many fast dances are in minor."
+     "why": "Many fast dances are in minor, too."
     },
     {
      "t": "It’s a mistake in the major scale that people got used to",
-     "why": "It’s a pattern of its own, with its own order of steps."
+     "why": "Minor isn’t a mistake. It has its own order of whole and half steps."
     },
     {
      "t": "Many people link it with sadness, but not everyone does",
      "ok": true,
-     "why": "It’s a habit of some musical cultures."
+     "why": "In some musical cultures, people have the habit of linking minor with sadness."
     }
    ]
   },
@@ -6232,19 +6232,19 @@ ICA.addUnit({
     {
      "t": "E, A and B become flat",
      "ok": true,
-     "why": "Notes 3, 6 and 7 go down a half step."
+     "why": "Notes 3, 6 and 7 go down a half step, and in C those are E, A and B."
     },
     {
      "t": "C, F and G become sharp",
-     "why": "These notes stay the same in both scales."
+     "why": "C, F and G stay the same in both scales."
     },
     {
      "t": "Only E becomes flat",
-     "why": "E does change, but A and B do too."
+     "why": "E does become flat, but A and B do, too."
     },
     {
      "t": "All seven notes become flat",
-     "why": "Four of the seven stay the same."
+     "why": "Four of the seven notes stay the same."
     }
    ]
   },
@@ -6256,20 +6256,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "One of them must be faster",
-     "why": "Speed has nothing to do with the key."
+     "why": "The speed of a tune has nothing to do with its key."
     },
     {
      "t": "Nothing: they’re in the same key",
-     "why": "Where a tune rests is a big part of its key."
+     "why": "They use the same keys on the piano, but the note where a tune rests is a big part of its key."
     },
     {
      "t": "Their home note, so their key",
      "ok": true,
-     "why": "C major and A minor share their notes, but not their home."
+     "why": "C major and A minor have the same notes, but a different home note."
     },
     {
      "t": "One uses more black keys",
-     "why": "Neither of them uses any."
+     "why": "Both tunes use only white keys."
     }
    ]
   },
@@ -6321,20 +6321,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Major",
-     "why": "In major, the third note is a half step higher."
+     "why": "In a major scale, the third note would be a half step higher."
     },
     {
      "t": "Only half steps, one key at a time",
-     "why": "That scale would have more notes, and all of them very close."
+     "why": "A scale of only half steps would have more notes, and they’d all be very close together."
     },
     {
      "t": "Natural minor",
      "ok": true,
-     "why": "The third, sixth and seventh notes are lower than in major."
+     "why": "The third, sixth and seventh notes are lower than in a major scale."
     },
     {
      "t": "It isn’t a scale",
-     "why": "It goes up in order, from home to home."
+     "why": "The notes go up in order, from home to home, so it is a scale."
     }
    ]
   },
@@ -6347,19 +6347,19 @@ ICA.addUnit({
     {
      "t": "Mood depends on more than the scale",
      "ok": true,
-     "why": "Speed and loudness changed, and the notes didn’t."
+     "why": "Your friend changed the speed and the loudness, but not the notes."
     },
     {
      "t": "The tune changed from minor to major",
-     "why": "The notes are the same, so the scale is, too."
+     "why": "The notes are the same, so the scale is the same, too."
     },
     {
      "t": "Fast music can’t be in a minor key",
-     "why": "People dance to “Korobeiniki” at full speed, and it’s in minor."
+     "why": "“Korobeiniki” is in minor, and people dance to it at full speed."
     },
     {
      "t": "Soft notes are lower than loud ones",
-     "why": "Loudness and pitch are two different things."
+     "why": "How loud a note is and how high it is are two different things."
     }
    ]
   },
@@ -6371,20 +6371,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "At the very end of the last line of the piece",
-     "why": "You need it before you play."
+     "why": "You need the key signature before you start to play."
     },
     {
      "t": "Under every note that has to change",
-     "why": "That’s what the signature saves you from."
+     "why": "The key signature is there so that nobody has to write a sign beside every note."
     },
     {
      "t": "Above the title, in large letters",
-     "why": "A title may name the key, but the signature is on the staff."
+     "why": "A title may name the key, but the key signature is on the staff."
     },
     {
      "t": "After the clef, at the start of each line",
      "ok": true,
-     "why": "Then comes the time signature, on the first line."
+     "why": "On the first line, the time signature comes right after it."
     }
    ]
   },
@@ -6396,20 +6396,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Only the F on that line",
-     "why": "It covers Fs in every octave."
+     "why": "The sharp is written on one line, but it changes the Fs in every octave."
     },
     {
      "t": "Every F, high or low",
      "ok": true,
-     "why": "The promise covers all octaves."
+     "why": "The sharp counts for every F, in all octaves."
     },
     {
      "t": "Only the first F of the piece",
-     "why": "It works until the end, or until the signature changes."
+     "why": "The sharp counts until the end of the piece, or until the signature changes."
     },
     {
      "t": "All the notes",
-     "why": "Only the letter F changes."
+     "why": "The sharp is on the F line, so it changes only the notes called F."
     }
    ]
   },
@@ -6423,7 +6423,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "D major",
-     "why": "D major has two sharps."
+     "why": "D major has two sharps, and there are three here."
     },
     {
      "t": "A major",
@@ -6432,11 +6432,11 @@ ICA.addUnit({
     },
     {
      "t": "G major",
-     "why": "G major has one sharp."
+     "why": "G major has only one sharp, and there are three here."
     },
     {
      "t": "E♭ major",
-     "why": "E♭ major has three flats."
+     "why": "E♭ major has three flats, and here you see three sharps."
     }
    ]
   },
@@ -6456,12 +6456,12 @@ ICA.addUnit({
     },
     {
      "t": "D major",
-     "why": "D major has two sharps, not flats."
+     "why": "D major does have two signs, but they’re sharps, not flats."
     },
     {
      "t": "B♭ major",
      "ok": true,
-     "why": "The second-to-last flat names the home note."
+     "why": "The second-to-last flat is B♭, and that’s the name of the key."
     }
    ]
   },
@@ -6474,11 +6474,11 @@ ICA.addUnit({
     {
      "t": "E minor",
      "ok": true,
-     "why": "E is three half steps below G, so it shares the signature of G major."
+     "why": "E is three half steps below G, so E minor has the same signature as G major."
     },
     {
      "t": "G major",
-     "why": "The signature fits, but then we’d expect G as home."
+     "why": "G major does have one sharp, but then the tune would feel at home on G."
     },
     {
      "t": "E major",
@@ -6486,7 +6486,7 @@ ICA.addUnit({
     },
     {
      "t": "A minor",
-     "why": "A minor has no sharps in its signature."
+     "why": "A minor has no sharps in its signature, and this tune has one."
     }
    ]
   },
@@ -6498,20 +6498,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A plain F, because the sign still works",
-     "why": "It stopped working at the bar line."
+     "why": "The natural sign stopped working at the bar line."
     },
     {
      "t": "F♭, one step lower again",
-     "why": "Nothing asks for a flat here."
+     "why": "There’s no flat sign here, so you don’t play F♭."
     },
     {
      "t": "F♯, because the signature is back",
      "ok": true,
-     "why": "A natural sign works only until the end of its bar."
+     "why": "A natural sign works only until the end of its bar, so F is sharp again."
     },
     {
      "t": "Nothing: the note is canceled",
-     "why": "A natural changes the pitch. It doesn’t remove a note."
+     "why": "A natural sign changes the pitch of a note. It doesn’t remove the note."
     }
    ]
   },
@@ -6523,20 +6523,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Count only the black keys between the notes",
-     "why": "Black keys help you with the size, not the number."
+     "why": "The black keys help you to find the size of an interval, not its number."
     },
     {
      "t": "Count how many times you hear the note",
-     "why": "That’s about repeating, not about distance."
+     "why": "If you count this, you learn how often a note repeats, not how far apart two notes are."
     },
     {
      "t": "Count the letters, with both ends",
      "ok": true,
-     "why": "C to E is C, D, E: a third."
+     "why": "From C to E, for example, you count C, D, E, so it’s a third."
     },
     {
      "t": "Count the half steps, and add one",
-     "why": "Half steps tell you the size: major, minor or perfect."
+     "why": "The half steps tell you the size: major, minor or perfect."
     }
    ]
   },
@@ -6549,19 +6549,19 @@ ICA.addUnit({
     {
      "t": "A fifth",
      "ok": true,
-     "why": "C, D, E, F, G: five letters."
+     "why": "From C to G, you count five letters: C, D, E, F, G."
     },
     {
      "t": "A fourth",
-     "why": "That would be C to F."
+     "why": "A fourth from C would go up to F."
     },
     {
      "t": "A third",
-     "why": "That would be C to E."
+     "why": "A third from C would go up to E."
     },
     {
      "t": "An octave",
-     "why": "That would be C to the next C."
+     "why": "An octave from C would go up to the next C."
     }
    ]
   },
@@ -6573,20 +6573,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The major third is always played louder",
-     "why": "Loudness doesn’t matter for an interval."
+     "why": "It doesn’t matter for an interval how loud the notes are."
     },
     {
      "t": "The minor third has only two letters",
-     "why": "Both cover three letters."
+     "why": "Both thirds cover three letters."
     },
     {
      "t": "The major third is only for happy songs",
-     "why": "The word means “larger” here. It isn’t a mood."
+     "why": "“Major” means “larger” here. It doesn’t describe a mood."
     },
     {
      "t": "The minor third is a half step smaller",
      "ok": true,
-     "why": "3 half steps instead of 4."
+     "why": "A minor third has 3 half steps, and a major third has 4."
     }
    ]
   },
@@ -6605,15 +6605,15 @@ ICA.addUnit({
     {
      "t": "A third",
      "ok": true,
-     "why": "From the first line to the second line, G is two letters above E: E, F, G."
+     "why": "The notes are on the first and second lines, E and G. You count three letters: E, F, G."
     },
     {
      "t": "A fourth",
-     "why": "A fourth from E would be A, in a space."
+     "why": "A fourth above E would be A, which is in a space."
     },
     {
      "t": "A fifth",
-     "why": "A fifth from E would be B, on the middle line."
+     "why": "A fifth above E would be B, which is on the middle line."
     }
    ]
   },
@@ -6630,11 +6630,11 @@ ICA.addUnit({
     {
      "t": "A minor third",
      "ok": true,
-     "why": "Three letters, and the smaller of the two sizes."
+     "why": "It covers three letters, and 3 half steps is the smaller of the two sizes."
     },
     {
      "t": "A perfect third",
-     "why": "Only fourths, fifths and octaves are called perfect."
+     "why": "Only fourths, fifths and octaves are called perfect, not thirds."
     },
     {
      "t": "A minor second",
@@ -6650,20 +6650,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A up to D",
-     "why": "4 letters and 5 half steps: a perfect fourth."
+     "why": "A up to D has 4 letters and 5 half steps, so it’s a perfect fourth."
     },
     {
      "t": "A up to F",
-     "why": "6 letters: a sixth."
+     "why": "A up to F has 6 letters, so it’s a sixth."
     },
     {
      "t": "A up to C",
-     "why": "3 letters: a third."
+     "why": "A up to C has only 3 letters, so it’s a third."
     },
     {
      "t": "A up to E",
      "ok": true,
-     "why": "5 letters and 7 half steps."
+     "why": "A up to E has 5 letters and 7 half steps."
     }
    ]
   },
@@ -6676,15 +6676,15 @@ ICA.addUnit({
     {
      "t": "If it goes up, down or stays",
      "ok": true,
-     "why": "Direction comes before size, and size before names."
+     "why": "First you hear the direction, and then the size of each move. The names of the notes can wait."
     },
     {
      "t": "Which letters the notes have",
-     "why": "Names can wait. The shape comes first."
+     "why": "You can find the names later. Listen to the shape of the tune first."
     },
     {
      "t": "Who wrote it, and in which year",
-     "why": "That’s interesting, but it won’t help you to copy it."
+     "why": "It’s interesting to know this, but it won’t help you to copy the tune."
     },
     {
      "t": "Which key signature it has",
@@ -6716,7 +6716,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "It goes down",
-     "why": "Hum both notes: your voice has to climb."
+     "why": "Hum both notes. Your voice has to climb."
     },
     {
      "t": "It stays the same",
@@ -6725,11 +6725,11 @@ ICA.addUnit({
     {
      "t": "It goes up",
      "ok": true,
-     "why": "It went from D up to A."
+     "why": "The first note was D, and the second was A, which is higher."
     },
     {
      "t": "It gets louder, and the pitch stays",
-     "why": "The loudness is the same, and the pitch changes."
+     "why": "Both notes are equally loud, but the pitch changes."
     }
    ]
   },
@@ -6741,11 +6741,11 @@ ICA.addUnit({
    "options": [
     {
      "t": "Only by leaps",
-     "why": "A leap leaves several notes out."
+     "why": "In a leap, you leave several notes out, and this melody doesn’t."
     },
     {
      "t": "Up all the way",
-     "why": "It turns around at E."
+     "why": "The melody turns around at E and comes back down."
     },
     {
      "t": "Only by steps",
@@ -6754,7 +6754,7 @@ ICA.addUnit({
     },
     {
      "t": "It repeats one note",
-     "why": "Its notes change every time."
+     "why": "The melody goes to a different note every time."
     }
    ]
   },
@@ -6767,19 +6767,19 @@ ICA.addUnit({
     {
      "t": "Sing it an octave lower",
      "ok": true,
-     "why": "The distances stay the same."
+     "why": "If you sing everything an octave lower, the distances between the notes stay the same."
     },
     {
      "t": "Stop, because you have no ear for music",
-     "why": "A voice range says nothing about your ear."
+     "why": "Some notes are too high for your voice, but that has nothing to do with your ear."
     },
     {
      "t": "Sing only the first note, and guess the others",
-     "why": "You’d lose the distances, and those are what you’re training."
+     "why": "You’re training your ear for the distances, and you’d lose those if you guessed."
     },
     {
      "t": "Turn the volume of the piano up",
-     "why": "Loudness doesn’t change the height of the notes."
+     "why": "Louder notes aren’t lower or higher, so they’d still be too high for you."
     }
    ]
   },
@@ -6791,20 +6791,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A fifth",
-     "why": "That would be five notes."
+     "why": "For a fifth, you’d count five notes."
     },
     {
      "t": "A seventh",
-     "why": "That would be seven notes."
+     "why": "For a seventh, you’d count seven notes."
     },
     {
      "t": "An octave",
-     "why": "That would be eight notes."
+     "why": "For an octave, you’d count eight notes."
     },
     {
      "t": "A sixth",
      "ok": true,
-     "why": "The count with both ends is the number of the interval."
+     "why": "If you count the notes at both ends, you get the number of the interval."
     }
    ]
   },
@@ -6816,20 +6816,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A major third",
-     "why": "That would be C to E."
+     "why": "A major third from C would go up to E."
     },
     {
      "t": "A perfect fifth",
      "ok": true,
-     "why": "C to G is five letters and seven half steps."
+     "why": "From C to G, you count five letters and seven half steps."
     },
     {
      "t": "A perfect fourth",
-     "why": "That would be C to F."
+     "why": "A perfect fourth from C would go up to F."
     },
     {
      "t": "An octave",
-     "why": "That would be C to the next C."
+     "why": "An octave from C would go up to the next C."
     }
    ]
   },
@@ -6841,20 +6841,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "To play it backward, from the last note to the first",
-     "why": "That gives you a different tune."
+     "why": "If you play it backward, you get a different tune."
     },
     {
      "t": "To move it to another key, with the same distances",
      "ok": true,
-     "why": "It starts somewhere else, and still sounds like the same tune."
+     "why": "The melody starts on another note, but it still sounds like the same tune."
     },
     {
      "t": "To play it faster, but in the same place on the piano",
-     "why": "That changes the tempo, not the key."
+     "why": "If you play faster, you change the tempo, not the key."
     },
     {
      "t": "To write new words for a melody that already exists",
-     "why": "That changes the text, not the notes."
+     "why": "New words change the text, but not the notes."
     }
    ]
   },
@@ -6866,20 +6866,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "1",
-     "why": "That’s C, the home note."
+     "why": "Number 1 is C, the home note."
     },
     {
      "t": "4",
-     "why": "That’s the number of F."
+     "why": "Number 4 in C major is F."
     },
     {
      "t": "5",
-     "why": "That’s the number of G."
+     "why": "Number 5 in C major is G."
     },
     {
      "t": "3",
      "ok": true,
-     "why": "C is 1, D is 2 and E is 3."
+     "why": "Count from the home note: C is 1, D is 2 and E is 3."
     }
    ]
   },
@@ -6896,15 +6896,15 @@ ICA.addUnit({
     },
     {
      "t": "F, G, A",
-     "why": "D major has F♯. With a plain F, you’d be in D minor."
+     "why": "D major has an F♯. With a plain F, you’d be in D minor."
     },
     {
      "t": "E, F, G",
-     "why": "That’s 3, 4, 5 in C major."
+     "why": "These are the notes 3, 4, 5 in C major."
     },
     {
      "t": "D, E, F♯",
-     "why": "That’s 1, 2, 3 in D major."
+     "why": "These are the notes 1, 2, 3 in D major."
     }
    ]
   },
@@ -6916,20 +6916,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "One half step",
-     "why": "That would take you from C to C♯."
+     "why": "One half step up from C is only C♯."
     },
     {
      "t": "It’s different for each note",
-     "why": "Then the distances inside the tune would change."
+     "why": "If each note moved by a different distance, the tune itself would change."
     },
     {
      "t": "Two half steps",
      "ok": true,
-     "why": "C to D is a whole step, and all notes move by the same distance."
+     "why": "C to D is a whole step, and every note moves by the same distance."
     },
     {
      "t": "Four half steps",
-     "why": "That would take you from C to E."
+     "why": "Four half steps up from C is E."
     }
    ]
   },
@@ -6941,20 +6941,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The piano is out of tune",
-     "why": "The keys are fine. The steps between them are what changed."
+     "why": "The piano is fine. The steps between the notes are different now."
     },
     {
      "t": "A tune always changes its color when it moves up",
-     "why": "A correct D major version is higher too, and it still sounds like the same tune."
+     "why": "A correct version in D major is higher too, but it still sounds like the same tune."
     },
     {
      "t": "Some distances have changed",
      "ok": true,
-     "why": "The white keys don’t have the same steps from D as from C."
+     "why": "The white keys from D don’t have the same order of steps as the white keys from C."
     },
     {
      "t": "You played it more slowly than before",
-     "why": "The notes themselves changed."
+     "why": "The speed isn’t the reason. The notes themselves changed."
     }
    ]
   },
@@ -6975,11 +6975,11 @@ ICA.addUnit({
     },
     {
      "t": "G, F, C",
-     "why": "These are numbers 2, 1 and 5: another order."
+     "why": "These are the numbers 2, 1 and 5, so the order is different."
     },
     {
      "t": "D, G, A",
-     "why": "That’s 5, 1, 2 in G major."
+     "why": "These are the notes 5, 1, 2 in G major."
     }
    ]
   }
@@ -7007,16 +7007,16 @@ ICA.addUnit({
    "options": [
     {
      "t": "One",
-     "why": "One half step is the move to the very next key."
+     "why": "With one half step, you only get to the very next key."
     },
     {
      "t": "Two",
      "ok": true,
-     "why": "There’s exactly one key between the two notes."
+     "why": "In a whole step, you leave out one key between the two notes."
     },
     {
      "t": "Three",
-     "why": "Three half steps are a minor third."
+     "why": "Three half steps make a minor third."
     },
     {
      "t": "Eight",
@@ -7032,7 +7032,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "B",
-     "why": "That’s a half step down."
+     "why": "B is only a half step below C."
     },
     {
      "t": "B♭",
@@ -7041,11 +7041,11 @@ ICA.addUnit({
     },
     {
      "t": "A",
-     "why": "That’s three half steps down."
+     "why": "A is three half steps below C."
     },
     {
      "t": "D",
-     "why": "That’s a whole step up."
+     "why": "D is a whole step above C, not below it."
     }
    ]
   },
@@ -7057,15 +7057,15 @@ ICA.addUnit({
    "options": [
     {
      "t": "W H W W H W W",
-     "why": "That’s natural minor."
+     "why": "This is the pattern of a natural minor scale."
     },
     {
      "t": "H W W H W W W",
-     "why": "This starts with a half step. A major scale starts with two whole steps."
+     "why": "This pattern starts with a half step, but a major scale starts with two whole steps."
     },
     {
      "t": "W W W H W W H",
-     "why": "The first half step comes one note too late."
+     "why": "The first half step comes one note too late here."
     },
     {
      "t": "W W H W W W H",
@@ -7083,7 +7083,7 @@ ICA.addUnit({
     {
      "t": "B♭",
      "ok": true,
-     "why": "It’s a half step above A, and the letter B isn’t used yet."
+     "why": "B♭ is a half step above A, and no other note in this scale uses the letter B."
     },
     {
      "t": "B",
@@ -7091,11 +7091,11 @@ ICA.addUnit({
     },
     {
      "t": "A♯",
-     "why": "It’s the right key on the piano, but the letter A is already used."
+     "why": "A♯ is the right key on the piano, but this scale already has a note called A."
     },
     {
      "t": "G♯",
-     "why": "That’s below A, and the scale is going up."
+     "why": "G♯ is below A, and the scale is going up."
     }
    ]
   },
@@ -7107,20 +7107,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It’s a half step higher",
-     "why": "It goes the other way."
+     "why": "The third note moves in the other direction."
     },
     {
      "t": "It’s the same note",
-     "why": "Notes 1, 2, 4 and 5 are the same. The third isn’t."
+     "why": "Notes 1, 2, 4 and 5 are the same in both scales, but the third isn’t."
     },
     {
      "t": "It’s a half step lower",
      "ok": true,
-     "why": "That’s the change that many people notice first."
+     "why": "Many people notice this change first."
     },
     {
      "t": "It’s an octave lower",
-     "why": "The change is much smaller than that."
+     "why": "The change is much smaller than an octave."
     }
    ]
   },
@@ -7132,20 +7132,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It’s true, because sad songs are never written in major",
-     "why": "Handel’s “Dead March”, for funerals, is in major."
+     "why": "Handel wrote the “Dead March” for funerals, and it’s in major."
     },
     {
      "t": "It’s true for the piano, but not for any other instrument",
-     "why": "The scale is the same on every instrument."
+     "why": "A minor scale is the same on every instrument."
     },
     {
      "t": "Studies in different places disagree with “all”",
      "ok": true,
-     "why": "In Papua New Guinea, people with little contact with Western-style music showed no strong link."
+     "why": "In Papua New Guinea, people with little contact with Western-style music showed no strong link between minor and sadness."
     },
     {
      "t": "It’s wrong, because nobody connects minor with sadness",
-     "why": "Many people do, above all where Western music is common."
+     "why": "Many people do connect the two, especially where Western music is common."
     }
    ]
   },
@@ -7160,15 +7160,15 @@ ICA.addUnit({
     {
      "t": "F major",
      "ok": true,
-     "why": "One flat, B♭, is F major."
+     "why": "There’s one flat, B♭, and that’s the signature of F major."
     },
     {
      "t": "G major",
-     "why": "G major has one sharp."
+     "why": "G major has one sharp, not one flat."
     },
     {
      "t": "B♭ major",
-     "why": "B♭ major has two flats."
+     "why": "B♭ major has two flats, and there’s only one here."
     },
     {
      "t": "C major",
@@ -7184,7 +7184,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "D major",
-     "why": "The signature fits, but home would be D."
+     "why": "D major does have two sharps, but then the tune would rest on D."
     },
     {
      "t": "B major",
@@ -7197,7 +7197,7 @@ ICA.addUnit({
     {
      "t": "B minor",
      "ok": true,
-     "why": "B is three half steps below D, so it shares the two sharps."
+     "why": "B is three half steps below D, so B minor has the same two sharps as D major."
     }
    ]
   },
@@ -7209,20 +7209,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A third",
-     "why": "That would be E to G."
+     "why": "A third from E would go up to G."
     },
     {
      "t": "A fourth",
      "ok": true,
-     "why": "E, F, G, A: four letters."
+     "why": "From E to A, you count four letters: E, F, G, A."
     },
     {
      "t": "A fifth",
-     "why": "That would be E to B."
+     "why": "A fifth from E would go up to B."
     },
     {
      "t": "A second",
-     "why": "That would be E to F."
+     "why": "A second from E would go up to F."
     }
    ]
   },
@@ -7234,7 +7234,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "No: C–E is smaller",
-     "why": "C–E has 4 half steps, one more than B–D."
+     "why": "C–E has 4 half steps, which is one more than B–D."
     },
     {
      "t": "No: B–D is smaller",
@@ -7243,11 +7243,11 @@ ICA.addUnit({
     },
     {
      "t": "Yes: both have 3 half steps",
-     "why": "B–D has 3, but C–E has 4."
+     "why": "B–D has 3 half steps, but C–E has 4."
     },
     {
      "t": "Yes: all thirds are equal",
-     "why": "Thirds come in two sizes, major and minor."
+     "why": "There are two sizes of thirds, major and minor."
     }
    ]
   },
@@ -7283,20 +7283,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Steps up, then a jump down",
-     "why": "It’s the other way around."
+     "why": "The pattern goes the other way around. Listen to the first move again."
     },
     {
      "t": "Only steps",
-     "why": "The first move is wide."
+     "why": "The first move is wide, so it isn’t a step."
     },
     {
      "t": "Only jumps",
-     "why": "The last moves are small."
+     "why": "The last moves are small, so they aren’t jumps."
     },
     {
      "t": "A jump up, then steps down",
      "ok": true,
-     "why": "C up to G, and then F, E."
+     "why": "The pattern jumps from C up to G and then steps down to F and E."
     }
    ]
   },
@@ -7313,15 +7313,15 @@ ICA.addUnit({
     },
     {
      "t": "E, E, F, G",
-     "why": "That’s the C major version."
+     "why": "These are the notes for C major."
     },
     {
      "t": "A, A, B, C",
-     "why": "That would be 2 2 3 4 in G major."
+     "why": "In G major, these notes would be 2 2 3 4."
     },
     {
      "t": "B, B, C♯, D",
-     "why": "Note 4 of G major is a plain C."
+     "why": "Note 4 of G major is a plain C, not C♯."
     }
    ]
   }

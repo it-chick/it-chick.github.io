@@ -112,45 +112,45 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u3-l1-x1", type:"match", q:"Here’s a rule from a bakery’s stylesheet: `.menu-price { color: teal; }`. Match each piece to its name.", after:1, pairs:[
-      [".menu-price","Selector","It comes before the braces and picks which elements the rule applies to: here, everything with the class `menu-price`."],
+      [".menu-price","Selector","The selector comes before the braces and picks which elements the rule applies to. This one picks everything with the class `menu-price`."],
       ["color","Property","The property names what you’re changing. It comes before the colon."],
       ["teal","Value","The value is what you set the property to. It comes after the colon."],
       ["color: teal;","Declaration","A property, a colon, a value and a semicolon together make one declaration."]
     ]},
     {id:"t2u3-l1-x9", type:"mcq", q:"Hana wants every paragraph on her page to be navy. Which rule is written correctly?", after:1, options:[
-      {t:"`p { color: navy; }`", ok:true, why:"Right. The selector `p`, then braces holding one declaration: the property, a colon, the value and a semicolon."},
+      {t:"`p { color: navy; }`", ok:true, why:"The rule starts with the selector `p`. Then come braces with one declaration inside: the property, a colon, the value and a semicolon."},
       {t:"`<p> { color: navy; }`", why:"Angle brackets belong to HTML tags. In CSS, a type selector is just the element’s name: `p`."},
-      {t:"`p { color = navy; }`", why:"CSS joins a property and its value with a colon, not an equals sign. The browser skips this declaration."},
-      {t:"`p ( color: navy; )`", why:"The declaration block uses curly braces `{ }`, not parentheses `( )`. The browser can’t read this rule."}
+      {t:"`p { color = navy; }`", why:"CSS joins a property and its value with a colon, not an equals sign, so the browser skips this declaration."},
+      {t:"`p ( color: navy; )`", why:"The declaration block needs curly braces `{ }`, not parentheses `( )`, so the browser can’t read this rule."}
     ]},
     {id:"t2u3-l1-x10", type:"spot", q:"Tap every **property** in Kenji’s rule. Leave the selector and the values alone.", ask:"a property", mono:true, after:3, parts:[
       {t:"h2", flag:false, why:"`h2` is the selector. It comes before the braces and picks the elements."},
       " {\n  ",
-      {t:"color", flag:true, why:"A property: it comes before a colon and names what changes."},
+      {t:"color", flag:true, why:"`color` is a property. It comes before a colon and names what changes."},
       ": ",
-      {t:"navy", flag:false, why:"A value: it comes after the colon."},
+      {t:"navy", flag:false, why:"`navy` is a value, because it comes after the colon."},
       ";\n  ",
-      {t:"text-align", flag:true, why:"A property: where the lines of text start."},
+      {t:"text-align", flag:true, why:"`text-align` is a property. It sets where the lines of text start."},
       ": ",
-      {t:"center", flag:false, why:"A value of `text-align`."},
+      {t:"center", flag:false, why:"`center` is a value. It belongs to the property `text-align`."},
       ";\n  ",
-      {t:"font-weight", flag:true, why:"A property: how thick the letters are."},
+      {t:"font-weight", flag:true, why:"`font-weight` is a property. It sets how thick the letters are."},
       ": ",
-      {t:"normal", flag:false, why:"A value. `normal` makes the bold heading upright and thin, like ordinary text."},
+      {t:"normal", flag:false, why:"`normal` is a value. It makes the bold heading thinner, like ordinary text."},
       ";\n}"
     ]},
     {id:"t2u3-l1-x11", type:"mcq", q:"Ana’s rule is `p { background-color: honeydew; font-style: italic; }`. Her page has a heading and three paragraphs. What changes?", after:3, options:[
-      {t:"All three paragraphs get a pale green background and slanted letters; the heading doesn’t change", ok:true, why:"Right. The type selector `p` matches every paragraph, and only paragraphs."},
-      {t:"Only the first paragraph changes", why:"A type selector matches every element of that type, including the first one and all the others."},
-      {t:"The whole page, heading included, turns pale green", why:"The rule’s selector is `p`, so only paragraphs change. The heading is an `h1`."},
-      {t:"The paragraphs’ text turns pale green", why:"`background-color` colors the space behind the text. The text color is set with `color`."}
+      {t:"All three paragraphs get a pale green background and slanted letters; the heading doesn’t change", ok:true, why:"The type selector `p` matches every paragraph and nothing else, so the heading stays as it is."},
+      {t:"Only the first paragraph changes", why:"A type selector matches every element of its type, not just the first one."},
+      {t:"The whole page, heading included, turns pale green", why:"The rule’s selector is `p`, so only the paragraphs change. The heading is an `h1`."},
+      {t:"The paragraphs’ text turns pale green", why:"`background-color` colors the space behind the text. To change the text itself, you’d use `color`."}
     ]},
     {id:"t2u3-l1-x12", type:"sort", q:"Lucía wants to change these things. Sort each one by the property she needs.", buckets:["color","background-color","text-align"], after:3, items:[
       {t:"Make the heading’s letters dark green", b:0, why:"`color` sets the color of the text itself."},
       {t:"Put a pale yellow band behind the heading", b:1, why:"`background-color` fills the space behind the element."},
       {t:"Put the heading in the middle of the line", b:2, why:"`text-align: center` moves lines of text to the middle."},
-      {t:"Make the links in the footer white", b:0, why:"Link text is text, so `color` changes it."},
-      {t:"Make the page behind everything light gray", b:1, why:"A background color on the page’s `body` colors everything behind the content."},
+      {t:"Make the links in the footer white", b:0, why:"The words in a link are text too, so `color` changes them."},
+      {t:"Make the page behind everything light gray", b:1, why:"If you set a background color on the page’s `body`, it colors everything behind the content."},
       {t:"Line the prices up on the right", b:2, why:"`text-align: right` starts lines of text from the right edge."}
     ]}
    ],
@@ -276,47 +276,47 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u3-l1-x2", type:"spot", q:"Tomás’s stylesheet has the rule `.price { font-weight: bold; }`. Tap every element in his page (which starts with `<!doctype html>`) that the rule makes bold.", ask:"the rule styles", mono:true, after:1, parts:[
-      {t:"<p class=\"price\">4.00</p>", flag:true, why:"Its class list is exactly `price`, so `.price` matches."},
+      {t:"<p class=\"price\">4.00</p>", flag:true, why:"This paragraph has the class `price`, so `.price` matches it."},
       "\n",
-      {t:"<p class=\"Price\">2.50</p>", flag:false, why:"Class names are case-sensitive: `Price` with a capital P isn’t `price`."},
+      {t:"<p class=\"Price\">2.50</p>", flag:false, why:"Class names are case-sensitive, so `Price` with a capital P isn’t the same as `price`."},
       "\n",
-      {t:"<span class=\"sale price\">1.99</span>", flag:true, why:"An element can have several classes separated by spaces. `price` is one of them, so it matches."},
+      {t:"<span class=\"sale price\">1.99</span>", flag:true, why:"An element can have several classes, separated by spaces. One of these is `price`, so the rule matches."},
       "\n",
-      {t:"<p id=\"price\">3.00</p>", flag:false, why:"This is an id, not a class. It would need the selector `#price`."},
+      {t:"<p id=\"price\">3.00</p>", flag:false, why:"This paragraph has an id, not a class. To select it, you’d write `#price`."},
       "\n",
-      {t:"<div class=\"prices\">…</div>", flag:false, why:"`prices` is a different class name. A class selector matches whole class names only, not part of one."}
+      {t:"<div class=\"prices\">…</div>", flag:false, why:"`prices` is a different class name. A class selector matches only whole class names, not parts of them."}
     ]},
     {id:"t2u3-l6-x1", type:"mcq", q:"Fatima writes `<p class=\".intro\">Welcome!</p>` and the CSS rule `.intro { font-size: 20px; }`. The paragraph doesn’t change. Why?", after:1, options:[
-      {t:"The HTML has a dot in the class name; it should be `class=\"intro\"`", ok:true, why:"Right. The dot belongs only in the CSS selector. With the dot in the HTML, the class name is literally “.intro”, which `.intro` doesn’t match."},
-      {t:"The CSS needs `#intro` instead of `.intro`", why:"`#` selects an id. This is a class, so the dot is right in the CSS. The problem is the extra dot in the HTML."},
-      {t:"`font-size` can’t be used with a class selector", why:"Any property works with any selector. The selector simply doesn’t match the element."},
-      {t:"Classes only work on `div` elements", why:"Any element can have a class, including paragraphs."}
+      {t:"The HTML has a dot in the class name; it should be `class=\"intro\"`", ok:true, why:"The dot belongs only in the CSS selector. With the dot in the HTML, the class name is literally “.intro”, and `.intro` doesn’t match that."},
+      {t:"The CSS needs `#intro` instead of `.intro`", why:"`#` selects an id. Fatima is using a class, so the dot in her CSS is right. The problem is the extra dot in her HTML."},
+      {t:"`font-size` can’t be used with a class selector", why:"You can use any property with any selector. The problem is that this selector doesn’t match the element."},
+      {t:"Classes only work on `div` elements", why:"Any element can have a class, and that includes paragraphs."}
     ]},
     {id:"t2u3-l1-x3", type:"mcq", q:"Mei wants to style only the links inside her site’s `<nav>`, not the links in the rest of the page. Which selector does that?", after:3, options:[
-      {t:"`nav a`", ok:true, why:"The space makes it a descendant selector: any `a` that is somewhere inside a `nav`."},
-      {t:"`nav, a`", why:"The comma makes a group: it styles the `nav` itself **and** every link on the whole page."},
-      {t:"`nav.a`", why:"With no space, this means a `nav` element that has the class `a`. It doesn’t select any links."},
-      {t:"`a nav`", why:"This is reversed: it means a `nav` inside a link, which isn’t what she has."}
+      {t:"`nav a`", ok:true, why:"The space makes this a descendant selector, so it matches any `a` that is somewhere inside a `nav`."},
+      {t:"`nav, a`", why:"The comma makes a group, so this rule styles the `nav` itself **and** every link on the whole page."},
+      {t:"`nav.a`", why:"Without a space, this means a `nav` element that has the class `a`. It doesn’t select any links."},
+      {t:"`a nav`", why:"The order is reversed. This selector looks for a `nav` inside a link, and Mei’s page doesn’t have that."}
     ]},
     {id:"t2u3-l6-x2", type:"match", q:"Match each selector with what it styles.", after:3, pairs:[
       ["#top","The one element with id=\"top\"","A hash selects by id, and an id is unique on the page."],
-      [".menu li","List items inside the element with class menu","The space means “inside”: a descendant selector."],
-      ["li.special","List items that have the class special","No space: the `li` itself must have the class."],
-      ["h1, h2","Every h1 and also every h2","The comma makes a group: one rule for both."],
-      ["a:hover","Links while the pointer is over them","`:hover` is a pseudo-class: it matches an element in a certain state."]
+      [".menu li","List items inside the element with class menu","The space means “inside”, so this is a descendant selector."],
+      ["li.special","List items that have the class special","There’s no space, so the `li` itself must have the class."],
+      ["h1, h2","Every h1 and also every h2","The comma makes a group, so one rule styles both."],
+      ["a:hover","Links while the pointer is over them","`:hover` is a pseudo-class. It matches an element while it’s in a certain state."]
     ]},
     {id:"t2u3-l6-x3", type:"sort", q:"Kenji’s rule is `.card p { color: gray; }`. Which of these paragraphs turn gray?", buckets:["Turns gray","Doesn’t change"], after:3, items:[
-      {t:"A `<p>` inside `<div class=\"card\">`", b:0, why:"It’s a `p` inside an element with the class `card`."},
-      {t:"A `<p>` inside a `<section>` that is inside `<div class=\"card\">`", b:0, why:"“Inside” means anywhere inside, at any depth, not only directly."},
-      {t:"A `<p class=\"card\">` on its own", b:1, why:"The selector needs a `p` **inside** a `.card`. This paragraph is the card itself, with nothing around it."},
-      {t:"A `<p>` inside `<div class=\"cards\">`", b:1, why:"`cards` is a different class name from `card`."},
-      {t:"A `<p>` inside `<div id=\"card\">`", b:1, why:"That’s an id, not a class. `.card` only matches the class."}
+      {t:"A `<p>` inside `<div class=\"card\">`", b:0, why:"This paragraph is a `p` inside an element with the class `card`, so the selector matches."},
+      {t:"A `<p>` inside a `<section>` that is inside `<div class=\"card\">`", b:0, why:"“Inside” means anywhere inside, at any depth. The paragraph doesn’t have to be directly in the card."},
+      {t:"A `<p class=\"card\">` on its own", b:1, why:"The selector needs a `p` **inside** a `.card`. This paragraph is the card itself, and there’s no other card around it."},
+      {t:"A `<p>` inside `<div class=\"cards\">`", b:1, why:"`cards` and `card` are two different class names, so the selector doesn’t match."},
+      {t:"A `<p>` inside `<div id=\"card\">`", b:1, why:"This `div` has an id, not a class, and `.card` matches only the class."}
     ]},
     {id:"t2u3-l6-x4", type:"mcq", q:"Lucía sees `* { color: navy; }` at the top of a stylesheet. What does it do?", after:4, options:[
-      {t:"Makes the text of every element navy", ok:true, why:"Right. `*` is the universal selector: it matches every element on the page."},
-      {t:"Nothing: `*` is a comment", why:"CSS comments use `/* … */`. A `*` on its own is the universal selector."},
+      {t:"Makes the text of every element navy", ok:true, why:"`*` is the universal selector, so it matches every element on the page."},
+      {t:"Nothing: `*` is a comment", why:"A CSS comment looks like this: `/* … */`. A `*` on its own is the universal selector."},
       {t:"Makes only elements with a class navy", why:"Class selectors start with a dot. `*` matches every element, with or without a class."},
-      {t:"Makes links navy while the pointer is over them", why:"That would be `a:hover`. `*` matches all elements, all the time."}
+      {t:"Makes links navy while the pointer is over them", why:"For links under the pointer, you’d use `a:hover`. The `*` matches all elements, all the time."}
     ]}
    ],
    apply:{intro:"Use classes on your own page.", tasks:[
@@ -431,38 +431,38 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u3-l1-x4", type:"mcq", q:"Oluwaseun’s community garden site has 12 pages. He wants all the headings in the same dark green, and next year he’ll probably change the color again. Where should the CSS go?", after:0, options:[
-      {t:"In one `styles.css` file linked from every page with `<link rel=\"stylesheet\">`", ok:true, why:"One rule in one file reaches all 12 pages, so next year’s change is a single edit. The browser also caches the file between pages."},
-      {t:"In a `<style>` element at the top of each page", why:"It works, but there would be 12 copies to keep identical, and next year he’d have to edit all 12."},
-      {t:"In a `style` attribute on every heading", why:"That’s one copy per heading, possibly dozens, mixed into the HTML. It’s the hardest of the three to change."},
-      {t:"It doesn’t matter, all three are equally easy to maintain", why:"They all display the same, but they differ hugely in how many places you must edit for one change."}
+      {t:"In one `styles.css` file linked from every page with `<link rel=\"stylesheet\">`", ok:true, why:"With one rule in one file, Oluwaseun reaches all 12 pages, so next year he only has to edit one line. The browser also caches the file between pages."},
+      {t:"In a `<style>` element at the top of each page", why:"This works, but he’d have 12 copies to keep identical. Next year, he’d have to edit all 12."},
+      {t:"In a `style` attribute on every heading", why:"He’d have one copy for each heading, possibly dozens, mixed into the HTML. Of the three ways, this is the hardest to change."},
+      {t:"It doesn’t matter, all three are equally easy to maintain", why:"The pages would look the same with all three. But the number of places he’d have to edit for one change is very different."}
     ]},
     {id:"t2u3-l1-x7", type:"sort", q:"Sort these into valid CSS comments and things that are not CSS comments.", buckets:["A CSS comment","Not a CSS comment"], after:1, items:[
-      {t:"`/* header styles */`", b:0, why:"Starts with `/*` and ends with `*/`: the only comment syntax CSS has."},
-      {t:"`// header styles`", b:1, why:"That’s JavaScript’s line comment. In CSS it’s broken syntax that swallows the next declaration or rule."},
+      {t:"`/* header styles */`", b:0, why:"This comment starts with `/*` and ends with `*/`, and CSS has no other way to write a comment."},
+      {t:"`// header styles`", b:1, why:"`//` starts a line comment in JavaScript. In CSS, it’s broken syntax that swallows the next declaration or rule."},
       {t:"A comment that opens with `/*` on one line and closes with `*/` two lines later", b:0, why:"CSS comments can span several lines, as long as they end with `*/`."},
-      {t:"`<!-- header styles -->`", b:1, why:"That’s an HTML comment. It works in HTML files, not inside a stylesheet."},
-      {t:"`/* logo color */` at the end of a line, after `color: teal;`", b:0, why:"A comment can be at the end of a line, after the declaration it explains."}
+      {t:"`<!-- header styles -->`", b:1, why:"`<!-- … -->` is an HTML comment. It works in HTML files, but not inside a stylesheet."},
+      {t:"`/* logo color */` at the end of a line, after `color: teal;`", b:0, why:"You can put a comment at the end of a line, after the declaration it explains."}
     ]},
     {id:"t2u3-l1-x5", type:"spot", q:"Priya’s rule isn’t working as she expected. Tap every declaration the browser will **skip**.", ask:"the browser skips", mono:true, after:3, parts:[
       ".notice {\n  ",
-      {t:"colour: navy;", flag:true, why:"CSS uses the American spelling `color`. `colour` isn’t a property, so this declaration is skipped."},
+      {t:"colour: navy;", flag:true, why:"CSS uses the American spelling `color`. It has no property called `colour`, so the browser skips this declaration."},
       "\n  ",
-      {t:"font-size: 18 px;", flag:true, why:"A number and its unit must touch: `18px`. With a space, the value is invalid and skipped."},
+      {t:"font-size: 18 px;", flag:true, why:"There can’t be a space between a number and its unit: you’d write `18px`. With the space, the value is invalid and the browser skips it."},
       "\n  ",
-      {t:"font-weight: bold;", flag:false, why:"Valid: a real property with a valid value."},
+      {t:"font-weight: bold;", flag:false, why:"`font-weight` is a real property and `bold` is a valid value for it, so this declaration works."},
       "\n  ",
-      {t:"text-align: centre;", flag:true, why:"The keyword is `center`. `centre` is an invalid value, so the declaration is skipped."},
+      {t:"text-align: centre;", flag:true, why:"CSS spells this value `center`. `centre` is invalid, so the browser skips the declaration."},
       "\n  ",
-      {t:"background-color: lightyellow;", flag:false, why:"A valid property and a valid named color."},
+      {t:"background-color: lightyellow;", flag:false, why:"This declaration works, because the property is valid and `lightyellow` is a valid named color."},
       "\n  ",
-      {t:"font-style: italic", flag:false, why:"Valid. The semicolon after the last declaration is optional, because the closing brace ends it."},
+      {t:"font-style: italic", flag:false, why:"This declaration is valid. After the last one, the semicolon is optional, because the closing brace ends it."},
       "\n}"
     ]},
     {id:"t2u3-l1-x6", type:"mcq", q:"Kenji’s heading rule is below. Which declarations does the browser actually apply?\n`h1 {`\n`  color: navy`\n`  font-size: 48px;`\n`  text-align: center;`\n`}`", after:3, options:[
-      {t:"Only `text-align: center`", ok:true, why:"With no semicolon after `navy`, the browser reads `color: navy font-size: 48px` as one declaration with a nonsense value and skips it. Reading starts again after that semicolon, so `text-align` works."},
-      {t:"All three; the browser adds the missing semicolon", why:"Browsers don’t repair missing semicolons. They read on until the next semicolon, which joins two lines into one invalid declaration."},
+      {t:"Only `text-align: center`", ok:true, why:"There’s no semicolon after `navy`, so the browser reads `color: navy font-size: 48px` as one declaration with a nonsense value and skips it. It starts reading again after the next semicolon, so `text-align` works."},
+      {t:"All three; the browser adds the missing semicolon", why:"Browsers don’t repair missing semicolons. They read on until the next one, so two lines turn into one invalid declaration."},
       {t:"`font-size` and `text-align`, but not `color`", why:"It looks as if only the first line is broken. But the missing semicolon pulls the next line into the same invalid declaration, so `font-size` is lost too."},
-      {t:"None of them; the whole rule is skipped", why:"Problems inside a declaration block only affect the declarations involved. A missing semicolon doesn’t drop the whole rule."}
+      {t:"None of them; the whole rule is skipped", why:"A mistake inside a declaration block affects only the declarations involved. A missing semicolon doesn’t make the browser drop the whole rule."}
     ]},
     {id:"t2u3-l1-x8", type:"explain", q:"A club’s website has 30 pages. Explain why keeping its CSS in one linked `.css` file is better than putting `style` attributes on the elements of each page.", after:0, hint:"What happens when the club wants to change its main color?", model:"A linked stylesheet keeps the look separate from the HTML, so one file can style every page. To change the club’s colors, you edit one rule in one file, and all 30 pages update. Inline `style` attributes affect one element each and are mixed into the HTML. So the same change means hunting through every page. They are also hard to override from a stylesheet. A linked file also loads faster on later pages, because the browser reuses its cached copy.", points:["Says one linked file can style every page", "Says a site-wide change means editing one file", "Says inline styles affect one element and must be changed page by page", "Mentions inline styles being hard to override or the cache benefit"]}
    ],
@@ -581,30 +581,30 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u3-l2-x1", type:"mcq", q:"Amara’s stylesheet contains `.button { background-color: steelblue; }` near the top and `.button { background-color: seagreen; }` near the bottom. What color are her buttons?", after:1, options:[
-      {t:"Sea green", ok:true, why:"Both selectors are `.button`, so they’re equally specific (0-1-0). On a tie, the later declaration wins."},
-      {t:"Steel blue", why:"The first rule would only win if it were more specific or marked `!important`. With identical selectors, order decides, and seagreen comes later."},
-      {t:"Neither; the conflict cancels both", why:"Conflicts never cancel. The cascade always picks exactly one winning value."},
-      {t:"It depends on the browser", why:"The cascade is defined by the CSS standard, and every current browser follows it. Equal specificity means the later declaration wins."}
+      {t:"Sea green", ok:true, why:"Both selectors are `.button`, so they’re equally specific (0-1-0). When there’s a tie, the later declaration wins."},
+      {t:"Steel blue", why:"The first rule would win only if it were more specific or marked `!important`. The two selectors are identical, so the order decides, and seagreen comes later."},
+      {t:"Neither; the conflict cancels both", why:"A conflict never cancels both values. The cascade always picks one winner."},
+      {t:"It depends on the browser", why:"The CSS standard defines the cascade, and every current browser follows it. When two rules are equally specific, the later declaration wins."}
     ]},
     {id:"t2u3-l2-x2", type:"order", q:"Put these selectors in order of specificity, from **least** specific to **most** specific.", after:2, items:[
-      {t:"`p`", why:"One type selector: 0-0-1."},
-      {t:"`article p`", why:"Two type selectors: 0-0-2. More types, but still no class."},
-      {t:"`.note`", why:"One class: 0-1-0. Any class beats any number of type selectors."},
-      {t:"`p.note`", why:"A class plus a type: 0-1-1. Ties `.note` on classes, then wins on types."},
-      {t:"`#intro`", why:"One id: 1-0-0. Beats every selector without an id."},
-      {t:"`#intro .note`", why:"An id plus a class: 1-1-0. Ties `#intro` on ids, then wins on classes."}
+      {t:"`p`", why:"`p` is one type selector, so its specificity is 0-0-1."},
+      {t:"`article p`", why:"There are two type selectors, so the specificity is 0-0-2. It’s higher than for one type, but there’s still no class."},
+      {t:"`.note`", why:"`.note` is one class, so its specificity is 0-1-0. One class beats any number of type selectors."},
+      {t:"`p.note`", why:"`p.note` has a class and a type, so its specificity is 0-1-1. It ties with `.note` on classes and wins on types."},
+      {t:"`#intro`", why:"`#intro` is one id, so its specificity is 1-0-0. It beats every selector without an id."},
+      {t:"`#intro .note`", why:"This selector has an id and a class, so its specificity is 1-1-0. It ties with `#intro` on ids and wins on classes."}
     ]},
     {id:"t2u3-l2-x3", type:"mcq", q:"What is the specificity of `nav ul li.active a:hover`, written as ID-CLASS-TYPE?", after:2, options:[
-      {t:"0-2-4", ok:true, why:"No ids. Classes column: `.active` and the pseudo-class `:hover` make 2. Type column: `nav`, `ul`, `li` and `a` make 4."},
-      {t:"0-1-5", why:"`:hover` is a pseudo-class, and pseudo-classes count in the class column, not the type column."},
-      {t:"0-2-3", why:"Count the type selectors again: `nav`, `ul`, `li` and `a` are four."},
-      {t:"1-2-4", why:"There’s no `#` in the selector, so the ID column is 0. A class named `active` isn’t an id."}
+      {t:"0-2-4", ok:true, why:"The selector has no ids. In the class column, `.active` and the pseudo-class `:hover` make 2. In the type column, `nav`, `ul`, `li` and `a` make 4."},
+      {t:"0-1-5", why:"`:hover` is a pseudo-class, and a pseudo-class counts in the class column, not in the type column."},
+      {t:"0-2-3", why:"Count the type selectors again. There are four of them: `nav`, `ul`, `li` and `a`."},
+      {t:"1-2-4", why:"The selector has no `#`, so the ID column is 0. A class named `active` isn’t an id."}
     ]},
     {id:"t2u3-l2-x6", type:"mcq", q:"Dmitri’s `.price` color wasn’t showing, so a teammate added `!important`, and it worked. Now Dmitri wants sale prices (`.price.sale`) in a different color, and his new rule does nothing. What’s the best way forward?", after:4, options:[
-      {t:"Remove `!important`, find the rule that was beating `.price`, and fix it by order or a slightly more specific selector", ok:true, why:"That fixes the real cause and keeps the cascade predictable, so his `.price.sale` rule (0-2-0) can work normally."},
-      {t:"Add `!important` to the sale rule as well", why:"It would work this time, but each `!important` forces the next one. The stylesheet becomes a contest nobody can follow."},
-      {t:"Use an inline style on every sale price", why:"Even inline styles lose to `!important`, so this wouldn’t work, and it would scatter styling through the HTML."},
-      {t:"Give every price an id and style the ids", why:"Ids can’t beat `!important` either, and styling with ids makes future overrides even harder."}
+      {t:"Remove `!important`, find the rule that was beating `.price`, and fix it by order or a slightly more specific selector", ok:true, why:"This fixes the real cause and keeps the cascade predictable. Then Dmitri’s `.price.sale` rule (0-2-0) can work normally."},
+      {t:"Add `!important` to the sale rule as well", why:"It would work this time, but each `!important` makes you add another one later. In the end, nobody can follow which rule wins."},
+      {t:"Use an inline style on every sale price", why:"Even inline styles lose to `!important`, so this wouldn’t work. It would also scatter the styling through the HTML."},
+      {t:"Give every price an id and style the ids", why:"Ids can’t beat `!important` either. And if you style with ids, later changes get even harder to make."}
     ]},
     {id:"t2u3-l2-x8", type:"explain", q:"A stylesheet has `#main p { color: gray; }` near the top and `.note { color: darkred; }` further down. A paragraph with `class=\"note\"` inside `#main` stays gray. Explain why, and how to fix it without `!important`.", after:4, hint:"Count each selector in three columns: ID, class, type. When does order matter?", model:"When rules conflict, the cascade compares specificity before order. Counting ID-class-type, `#main p` is 1-0-1 and `.note` is 0-1-0. The ID column is compared first. One id beats any number of classes, so the gray rule wins even though `.note` comes later. Order only decides between equally specific selectors. Don’t add `!important`. It hides the cause and makes later changes harder. Instead, make the selector specific enough, such as `#main .note`. Or better, style with classes instead of ids.", points:["Counts the specificity of both selectors (1-0-1 and 0-1-0)", "Says the ID column is compared first, so the id rule wins", "Says order only matters when specificity ties", "Gives a fix that adjusts the selector rather than using `!important`"]}
    ],
@@ -714,38 +714,38 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u3-l2-x5", type:"sort", q:"Hana sets each of these properties on a `<section>`. Which ones do the paragraphs inside the section inherit?", buckets:["Inherited by the paragraphs","Not inherited"], after:0, items:[
-      {t:"`color: darkslategray`", b:0, why:"Text color is inherited, which is why setting it on `body` colors the whole page."},
-      {t:"`font-family: Georgia, serif`", b:0, why:"Font properties inherit. So one declaration on a container sets the font for everything inside."},
-      {t:"`font-style: italic`", b:0, why:"A text property, so it inherits."},
-      {t:"`padding: 32px`", b:1, why:"Padding belongs to the section’s own box. If it were inherited, every nested element would get its own padding too."},
-      {t:"`border: 1px solid gray`", b:1, why:"Borders aren’t inherited; otherwise every paragraph would get its own border."},
-      {t:"`background-color: ivory`", b:1, why:"Not inherited, even though the paragraphs **look** ivory. Their own background is transparent, so the section’s background shows through them."}
+      {t:"`color: darkslategray`", b:0, why:"Text color is inherited. If you set it on `body`, it colors the text of the whole page."},
+      {t:"`font-family: Georgia, serif`", b:0, why:"Font properties are inherited, so one declaration on a container sets the font for everything inside it."},
+      {t:"`font-style: italic`", b:0, why:"`font-style` is a text property, so the paragraphs inherit it."},
+      {t:"`padding: 32px`", b:1, why:"Padding belongs to the section’s own box. If it were inherited, every element inside would get its own padding too."},
+      {t:"`border: 1px solid gray`", b:1, why:"Borders aren’t inherited. Otherwise, every paragraph would get its own border."},
+      {t:"`background-color: ivory`", b:1, why:"A background color isn’t inherited, even though the paragraphs **look** ivory. Their own background is transparent, so the section’s background shows through."}
     ]},
     {id:"t2u3-l2-x4", type:"mcq", q:"Lucía’s page has `<div id=\"main\"><p>Opening hours</p></div>`. Her CSS is `#main { color: navy; }` and, further up, `p { color: dimgray; }`. What color is the paragraph?", after:1, options:[
-      {t:"Dim gray", ok:true, why:"The `p` rule targets the paragraph directly. Navy would only reach the paragraph by inheritance from the div. An inherited value always loses to a direct rule, whatever the parent rule’s specificity is."},
-      {t:"Navy, because `#main` is more specific", why:"Specificity only compares rules that match the same element. `#main` matches the div, not the paragraph, so it isn’t in that contest."},
-      {t:"Navy, because `#main` comes later", why:"Order only breaks ties between rules that match the same element. Here only the `p` rule matches the paragraph."},
-      {t:"Black, because the rules conflict", why:"The rules don’t conflict on the paragraph: only one of them targets it."}
+      {t:"Dim gray", ok:true, why:"The `p` rule targets the paragraph directly. Navy could reach it only by inheritance from the div. An inherited value always loses to a direct rule, however specific the parent’s rule is."},
+      {t:"Navy, because `#main` is more specific", why:"Specificity only compares rules that match the same element. `#main` matches the div, not the paragraph, so its specificity doesn’t count here."},
+      {t:"Navy, because `#main` comes later", why:"The order only breaks ties between rules that match the same element. On this page, only the `p` rule matches the paragraph."},
+      {t:"Black, because the rules conflict", why:"The rules don’t conflict on the paragraph, because only one of them targets it."}
     ]},
     {id:"t2u3-l8-x1", type:"mcq", q:"Sione’s footer has `footer { color: white; background-color: darkslategray; }`. The footer text is white, but its links are blue and hard to read. Which rule makes the links white too, and keeps working if he changes the footer color later?", after:2, options:[
-      {t:"`footer a { color: inherit; }`", ok:true, why:"Right. `inherit` takes the parent’s value, so the links follow whatever color the footer has, now and later."},
-      {t:"`footer { color: white !important; }`", why:"`!important` only strengthens the footer’s own declaration. The links still have the browser’s rule aimed at them, which beats anything they inherit."},
-      {t:"`#footer { color: white; }`", why:"A more specific rule on the footer doesn’t help: the links only inherit from it, and the browser’s `a` rule targets them directly."},
-      {t:"`footer a { color: blue; }`", why:"That sets the links to blue on purpose, which is the problem he wants to fix."}
+      {t:"`footer a { color: inherit; }`", ok:true, why:"`inherit` takes the parent’s value, so the links always have the same color as the footer text, even if Sione changes it later."},
+      {t:"`footer { color: white !important; }`", why:"`!important` only makes the footer’s own declaration stronger. The browser has a rule that targets the links directly, and it beats anything they inherit."},
+      {t:"`#footer { color: white; }`", why:"A more specific rule on the footer doesn’t help. The links only inherit from the footer, and the browser’s `a` rule targets them directly."},
+      {t:"`footer a { color: blue; }`", why:"This rule sets the links to blue, and blue links are the problem that Sione wants to fix."}
     ]},
     {id:"t2u3-l2-x7", type:"match", q:"Match what you see in the browser’s developer tools (Styles or Rules pane) with what it tells you.", after:3, pairs:[
-      ["A declaration with a line through it","Another declaration beat it in the cascade","Overridden declarations are struck through, and the winning one is shown without a line."],
-      ["A line through it and a warning icon","The browser didn’t understand the property or value","Invalid declarations are skipped, and the tools flag them so you can spot typos."],
-      ["Values under “Inherited from body”","They came down from a parent element","These values reach the element only by inheritance, so any direct rule would beat them."],
-      ["Your rule isn’t listed at all","Its selector doesn’t match, or the file isn’t loading","The pane lists every rule that matches the element. A missing rule points to the selector or the link."],
-      ["The Computed tab","The final value the browser actually uses","It shows the result of the whole cascade for each property, and which rule it came from."]
+      ["A declaration with a line through it","Another declaration beat it in the cascade","The tools draw a line through declarations that were overridden. The winning one has no line."],
+      ["A line through it and a warning icon","The browser didn’t understand the property or value","The browser skips invalid declarations, and the tools mark them so that you can spot typos."],
+      ["Values under “Inherited from body”","They came down from a parent element","The element only inherits these values, so any direct rule would beat them."],
+      ["Your rule isn’t listed at all","Its selector doesn’t match, or the file isn’t loading","The pane lists every rule that matches the element. If yours is missing, check the selector or the link to the file."],
+      ["The Computed tab","The final value the browser actually uses","The Computed tab shows the result of the whole cascade for each property, and which rule it came from."]
     ]},
     {id:"t2u3-l8-x2", type:"order", q:"Amara’s heading won’t turn teal. Put the debugging routine in the order this lesson recommends.", after:4, items:[
-      {t:"Check that the CSS is loading at all", why:"First, because if the file never reaches the page, nothing else matters."},
-      {t:"Check that the selector matches the heading", why:"Second: a selector that misses the element is the next most common cause."},
-      {t:"Check the declaration for typos, semicolons and braces", why:"Third: a matching rule can still contain a declaration the browser skips."},
-      {t:"Look for another rule that wins the conflict", why:"Fourth: a valid, matching declaration can still lose the cascade."},
-      {t:"Check whether the color is only inherited", why:"Last: a value from a parent loses to any rule aimed at the element itself."}
+      {t:"Check that the CSS is loading at all", why:"This comes first. If the file never reaches the page, the other checks can’t help you."},
+      {t:"Check that the selector matches the heading", why:"The next most common cause is a selector that misses the element, so check it second."},
+      {t:"Check the declaration for typos, semicolons and braces", why:"Even a rule that matches can contain a declaration that the browser skips. That’s your third check."},
+      {t:"Look for another rule that wins the conflict", why:"In the fourth step, look for a conflict. A declaration can be valid and match the heading, and still lose the cascade."},
+      {t:"Check whether the color is only inherited", why:"Check this last. A value that comes from a parent loses to any rule aimed at the element itself."}
     ]}
    ],
    apply:{intro:"The second task needs a computer.", tasks:[
@@ -874,35 +874,35 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u3-l3-x1", type:"number", q:"In the hex color `#1e90ff`, what is the **green** value as an ordinary decimal number (0–255)?", answer:144, tol:0, unit:"", after:1, why:"The pairs are red `1e`, green `90`, blue `ff`. In hexadecimal, `90` is 9 sixteens plus 0: 9 × 16 = **144**.", wrongs:[
-      {v:90, tol:0, why:"That reads `90` as a decimal number. Hex pairs are base 16: `90` means 9 × 16 + 0 = 144."},
+      {v:90, tol:0, why:"You read `90` as a decimal number. Hex pairs are base 16, so `90` means 9 × 16 + 0 = 144."},
       {v:30, tol:0, why:"30 is the decimal value of `1e`, which is the **red** pair (1 × 16 + 14). Green is the middle pair, `90`."},
       {v:255, tol:0, why:"255 is `ff`, the **blue** pair, the last two digits. Green is the middle pair."}
     ], hint2:"Split it into three pairs: red, green, blue. Then the first digit of the pair counts sixteens."},
     {id:"t2u3-l3-x2", type:"mcq", q:"Fatima sees the color `#3a7` in a stylesheet. Which six-digit hex code means exactly the same color?", after:1, options:[
-      {t:"`#33aa77`", ok:true, why:"Three-digit hex doubles each digit: 3 → 33, a → aa, 7 → 77."},
-      {t:"`#3a7000`", why:"Short hex isn’t padded with zeros at the end. Each of the three digits is doubled in place."},
-      {t:"`#03a007`", why:"Short hex isn’t padded with zeros in front of each digit either. `3` becomes `33`."},
-      {t:"`#3a73a7`", why:"The whole code isn’t repeated; each digit is doubled: `33`, `aa`, `77`."}
+      {t:"`#33aa77`", ok:true, why:"A three-digit hex code doubles each digit, so 3 becomes 33, a becomes aa and 7 becomes 77."},
+      {t:"`#3a7000`", why:"A short hex code isn’t filled up with zeros at the end. Each of its three digits is doubled in place."},
+      {t:"`#03a007`", why:"A short hex code doesn’t get a zero in front of each digit. For example, `3` becomes `33`."},
+      {t:"`#3a73a7`", why:"You repeated the whole code. Each digit is doubled on its own: `33`, `aa`, `77`."}
     ]},
     {id:"t2u3-l3-x3", type:"mcq", q:"Ana’s buttons are `hsl(270 50% 40%)`. She wants a pale background of the **same** hue that’s much lighter. Which color should she use?", after:2, options:[
-      {t:"`hsl(270 50% 90%)`", ok:true, why:"Same hue (270) and saturation; only the lightness rises from 40% to 90%, giving a pale lilac."},
-      {t:"`hsl(270 90% 40%)`", why:"This raises the **saturation**, making the purple more vivid, not lighter. Lightness is the third value."},
-      {t:"`hsl(300 50% 40%)`", why:"Changing the first value moves round the color wheel, so this is a different hue (toward magenta), not a lighter purple."},
-      {t:"`hsl(270 50% 20%)`", why:"Lower lightness makes it **darker**. 0% is black; 100% is white."}
+      {t:"`hsl(270 50% 90%)`", ok:true, why:"The hue (270) and the saturation stay the same. Only the lightness goes up from 40% to 90%, and you get a pale lilac."},
+      {t:"`hsl(270 90% 40%)`", why:"You raised the **saturation**, which makes the purple more vivid, not lighter. Lightness is the third value."},
+      {t:"`hsl(300 50% 40%)`", why:"If you change the first value, you move around the color wheel. Ana would get a different hue (toward magenta), not a lighter purple."},
+      {t:"`hsl(270 50% 20%)`", why:"A lower lightness makes the color **darker**. 0% is black and 100% is white."}
     ]},
     {id:"t2u3-l3-x10", type:"mcq", q:"Kenji wrote `:root { --accent: crimson; }`. Which declaration uses that color for a heading’s text?", after:3, options:[
-      {t:"`color: var(--accent);`", ok:true, why:"Right. `var()` reads a custom property, and the name keeps its two hyphens."},
-      {t:"`color: --accent;`", why:"The bare name isn’t a color. You need `var()` around it to read the stored value."},
+      {t:"`color: var(--accent);`", ok:true, why:"`var()` reads a custom property. The name keeps its two hyphens inside the parentheses."},
+      {t:"`color: --accent;`", why:"`--accent` on its own isn’t a color. You need `var()` around it to read the stored value."},
       {t:"`color: var(accent);`", why:"The name of a custom property always includes its two hyphens: `var(--accent)`."},
-      {t:"`--accent: color;`", why:"That would set the custom property to the word “color”. It doesn’t color anything."}
+      {t:"`--accent: color;`", why:"This would set the custom property to the word “color”. It wouldn’t color anything on the page."}
     ]},
     {id:"t2u3-l3-x4", type:"sort", q:"Sort these color pairs by whether they meet WCAG 2.2 level AA.", buckets:["Meets AA","Fails AA"], after:4, items:[
       {t:"Ratio 4.6:1, paragraph text at 16 px", b:0, why:"Normal text needs at least 4.5:1, and 4.6 is above it."},
-      {t:"Ratio 4.48:1, paragraph text at 16 px", b:1, why:"The threshold is exact: WCAG says not to round, so 4.48:1 is below 4.5:1 and fails."},
-      {t:"Ratio 3.2:1, heading text at 32 px", b:0, why:"32 px is large text (18 pt is about 24 px), which needs only 3:1."},
-      {t:"Ratio 3.2:1, paragraph text at 16 px", b:1, why:"16 px regular text is normal-size, so it needs 4.5:1."},
-      {t:"Ratio 2.5:1, the outline that shows where a text box is", b:1, why:"Parts of a control that people need to see it need at least 3:1 against what’s next to them (1.4.11 Non-text Contrast)."},
-      {t:"Ratio 21:1, black text on white", b:0, why:"The highest possible contrast."}
+      {t:"Ratio 4.48:1, paragraph text at 16 px", b:1, why:"WCAG says not to round the ratio. 4.48:1 is below 4.5:1, so it fails."},
+      {t:"Ratio 3.2:1, heading text at 32 px", b:0, why:"32 px counts as large text (18 pt is about 24 px), so it needs only 3:1."},
+      {t:"Ratio 3.2:1, paragraph text at 16 px", b:1, why:"Regular text at 16 px counts as normal size, so it needs 4.5:1."},
+      {t:"Ratio 2.5:1, the outline that shows where a text box is", b:1, why:"When people need to see a part of a control, it must have at least 3:1 against what’s next to it (1.4.11 Non-text Contrast)."},
+      {t:"Ratio 21:1, black text on white", b:0, why:"Black on white has the highest contrast that’s possible."}
     ]}
    ],
    apply:{intro:"Choose colors for a small page, such as a sports club or a café, and check them properly.", tasks:[
@@ -1009,26 +1009,26 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u3-l3-x7", type:"mcq", q:"Sione’s CSS says `font-family: \"Atkinson Hyperlegible\", Verdana, sans-serif;`. A visitor’s phone has neither Atkinson Hyperlegible nor Verdana installed, and no web font is loaded. What happens?", after:0, options:[
-      {t:"The browser uses its default sans-serif font", ok:true, why:"The browser tries each font in order and falls back to the generic family at the end, which always exists."},
-      {t:"The text is invisible", why:"Missing fonts never hide text. That’s what the generic family at the end of the stack guarantees."},
-      {t:"The browser downloads Atkinson Hyperlegible automatically", why:"Browsers only download fonts the page tells them about, as a web font."},
-      {t:"The browser uses its default serif font, such as Times", why:"The stack ends in `sans-serif`, so the fallback is a sans-serif font. The browser’s own default font (often a serif such as Times New Roman) is used only when no font in the stack can be used, which the generic family at the end prevents."}
+      {t:"The browser uses its default sans-serif font", ok:true, why:"The browser tries each font in order. If none is there, it uses the generic family at the end, which always exists."},
+      {t:"The text is invisible", why:"Text never disappears because a font is missing. With a generic family at the end of the stack, there’s always a font to use."},
+      {t:"The browser downloads Atkinson Hyperlegible automatically", why:"A browser downloads a font only if the page tells it about that font as a web font."},
+      {t:"The browser uses its default serif font, such as Times", why:"The stack ends in `sans-serif`, so the fallback is a sans-serif font. The browser uses its own default font (often a serif such as Times New Roman) only when it can’t use any font in the stack. The generic family at the end prevents that."}
     ]},
     {id:"t2u3-l3-x5", type:"number", q:"Kenji sets `h2 { font-size: 1.5rem; }`. The reader hasn’t changed their browser’s default text size, and nothing in the stylesheet changes the root font size. How many pixels tall is the h2’s font size?", answer:24, tol:0, unit:"px", after:2, why:"`rem` is relative to the root font size, which is 16 px by default. 1.5 × 16 = **24 px**.", wrongs:[
-      {v:15, tol:0, why:"That assumes 1rem is 10 px. The default root font size is 16 px, so 1.5rem is 24 px."},
+      {v:15, tol:0, why:"You counted 1rem as 10 px. The default root font size is 16 px, so 1.5rem is 24 px."},
       {v:1.5, tol:0, why:"The question asks for pixels. 1.5rem means 1.5 times the root size of 16 px."},
-      {v:36, tol:0, why:"That multiplies 1.5 by an h2’s default size (24 px). `rem` ignores the element’s own default and always uses the root size."}
+      {v:36, tol:0, why:"You multiplied 1.5 by an h2’s default size (24 px). `rem` ignores the element’s own default and always uses the root size."}
     ]},
     {id:"t2u3-l3-x9", type:"explain", q:"Explain why `rem` is usually a better unit than `px` for font sizes.", size:"2–3 sentences", after:2, hint:"Many people change the default text size in their browser settings. What happens to each unit?", model:"Browsers let people choose a larger default text size in their settings. Many people do, often because they need bigger text to read comfortably. A size in `rem` is relative to the root font size. So a heading at `1.25rem` grows with that choice. One set to `20px` ignores it (page zoom enlarges both). With the usual 16 px default, `1rem` is 16 px. So `rem` sizes look the same as pixels for most people. They still respect those who need bigger text.", points:["Says people can set a larger default text size", "Says `rem` is relative to the root (default) size, so it grows with that setting", "Says `px` text ignores the setting", "Notes that 1rem is normally 16 px"]},
-    {id:"t2u3-l3-x6", type:"number", q:"Mei’s stylesheet has `li { font-size: 0.8em; }`. Her page’s body text is 16 px, and she has a list inside a list item. What font size, in px, do the items of the **inner** list get?", answer:10.24, tol:0.01, unit:"px", after:3, why:"`em` is relative to the parent’s font size. Outer items: 0.8 × 16 = 12.8 px. Inner items are inside an outer item, so 0.8 × 12.8 = **10.24 px**.", wrongs:[
-      {v:12.8, tol:0.01, why:"That’s the outer items’ size. The inner items multiply again by 0.8, because `em` compounds: 0.8 × 12.8 = 10.24."},
-      {v:9.6, tol:0.01, why:"That subtracts 0.2 × 16 twice (16 − 3.2 − 3.2). `em` multiplies the parent’s size each time: 0.8 × 0.8 × 16 = 10.24."}
+    {id:"t2u3-l3-x6", type:"number", q:"Mei’s stylesheet has `li { font-size: 0.8em; }`. Her page’s body text is 16 px, and she has a list inside a list item. What font size, in px, do the items of the **inner** list get?", answer:10.24, tol:0.01, unit:"px", after:3, why:"`em` is relative to the parent’s font size. The outer items are 0.8 × 16 = 12.8 px. The inner items are inside an outer item, so they are 0.8 × 12.8 = **10.24 px**.", wrongs:[
+      {v:12.8, tol:0.01, why:"12.8 px is the size of the outer items. `em` compounds, so for the inner items you multiply by 0.8 again: 0.8 × 12.8 = 10.24."},
+      {v:9.6, tol:0.01, why:"You subtracted 0.2 × 16 twice (16 − 3.2 − 3.2). `em` multiplies the parent’s size each time: 0.8 × 0.8 × 16 = 10.24."}
     ], hint2:"Work out the outer items first, then use their size as the parent for the inner ones."},
     {id:"t2u3-l3-x8", type:"mcq", q:"On a wide monitor, the paragraphs on Tomás’s recipe blog stretch to about 160 characters per line and readers lose their place. Which change fixes this best?", after:4, options:[
-      {t:"Give the main content area `max-width: 60ch`", ok:true, why:"It caps lines at a comfortable length on big screens and changes nothing on narrow ones, where the text is already shorter."},
-      {t:"Make the font size smaller", why:"Smaller text fits **more** characters on each line, making the problem worse and the text harder to read."},
-      {t:"Use `text-align: justify`", why:"Justifying spreads words to fill the line but doesn’t shorten it, and the uneven gaps can make reading harder. WCAG 1.4.8 lists unjustified text as an aid to reading."},
-      {t:"Set `line-height: 3`", why:"More space between lines helps a little, but triple spacing looks broken and the lines are still far too long."}
+      {t:"Give the main content area `max-width: 60ch`", ok:true, why:"This keeps the lines at a comfortable length on big screens. On narrow screens nothing changes, because the lines are already shorter there."},
+      {t:"Make the font size smaller", why:"With smaller text, **more** characters fit on each line. That makes the problem worse and the text harder to read."},
+      {t:"Use `text-align: justify`", why:"Justifying stretches the words to fill the line, but the line stays as long as before. The uneven gaps can also make reading harder. WCAG 1.4.8 lists unjustified text as an aid to reading."},
+      {t:"Set `line-height: 3`", why:"More space between the lines helps a little. But triple spacing looks broken, and the lines are still far too long."}
     ]}
    ],
    apply:{intro:"Set up readable type for a small page. A computer adds one optional step.", tasks:[
@@ -1129,33 +1129,33 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u3-l4-x1", type:"order", q:"Put the four layers of the box model in order, from the **innermost** to the **outermost**.", after:0, items:[
-      {t:"Content", why:"The text or image itself, at the center."},
-      {t:"Padding", why:"Space inside the border, around the content. The background shows through it."},
-      {t:"Border", why:"The frame line around the padding."},
-      {t:"Margin", why:"Transparent space outside the border, separating this box from others."}
+      {t:"Content", why:"The content is the text or image itself, at the center of the box."},
+      {t:"Padding", why:"Padding is the space inside the border, around the content. The background shows through it."},
+      {t:"Border", why:"The border is the line that frames the padding."},
+      {t:"Margin", why:"Margin is transparent space outside the border. It separates this box from others."}
     ]},
     {id:"t2u3-l4-x8", type:"mcq", q:"Oluwaseun writes `padding: 10px 20px 30px;`. How much padding does the **left** side get?", after:1, options:[
-      {t:"20px", ok:true, why:"With three values, they mean top, left-and-right, bottom. So the left copies the right: 20px."},
-      {t:"30px", why:"30px is the bottom. With three values the order is top, then left and right together, then bottom."},
-      {t:"0, because no fourth value was given", why:"A missing fourth value isn’t zero: the left side copies the right side’s value."},
-      {t:"10px", why:"10px is the top. The left side copies the right side’s value, 20px."}
+      {t:"20px", ok:true, why:"Three values mean top, left and right together, and bottom. So the left side gets the same as the right side, 20px."},
+      {t:"30px", why:"30px is for the bottom. With three values, the order is top, then left and right together, then bottom."},
+      {t:"0, because no fourth value was given", why:"A missing fourth value doesn’t mean zero. The left side copies the value of the right side."},
+      {t:"10px", why:"10px is for the top. The left side copies the right side’s value, 20px."}
     ]},
     {id:"t2u3-l4-x5", type:"mcq", q:"Lucía writes `.notice { border: 3px teal; }` but no border appears. Why?", after:1, options:[
-      {t:"There’s no border style, and the default style is `none`", ok:true, why:"A border needs a style such as `solid` to be drawn. `border: 3px solid teal` works."},
+      {t:"There’s no border style, and the default style is `none`", ok:true, why:"The browser draws a border only if it has a style such as `solid`. Lucía could write `border: 3px solid teal`."},
       {t:"`teal` isn’t a valid CSS color", why:"`teal` is one of the named colors. The problem is the missing style."},
-      {t:"Borders need `border-width`, `border-style` and `border-color` written separately", why:"The `border` shorthand is fine; it just needs a style among its values."},
-      {t:"3 px is too thin to see", why:"A 3 px solid border is clearly visible. With no style, though, its width is treated as 0."}
+      {t:"Borders need `border-width`, `border-style` and `border-color` written separately", why:"The `border` shorthand works fine, but one of its values has to be a style."},
+      {t:"3 px is too thin to see", why:"You can easily see a 3 px solid border. But when a border has no style, its width is treated as 0."}
     ]},
-    {id:"t2u3-l4-x2", type:"number", q:"Priya’s card has `width: 300px; padding: 16px; border: 2px solid gray; margin: 16px;` and uses the default `box-sizing`. How wide is the card on screen, from the outer edge of one border to the other?", answer:336, tol:0, unit:"px", after:2, why:"With the default `content-box`, width is the content only. Add padding and border on both sides: 300 + 16 + 16 + 2 + 2 = **336 px**. The margin is outside the border, so it isn’t part of the visible width.", wrongs:[
-      {v:300, tol:0, why:"That’s the content width. By default, padding and border are added outside it."},
-      {v:318, tol:0, why:"That adds the padding and border on one side only. Both left and right count: 300 + 32 + 4."},
-      {v:332, tol:0, why:"That adds the padding but forgets the 2 px border on each side."},
-      {v:368, tol:0, why:"That includes the margin as well. Margin is space outside the border, not part of the card’s visible width."}
+    {id:"t2u3-l4-x2", type:"number", q:"Priya’s card has `width: 300px; padding: 16px; border: 2px solid gray; margin: 16px;` and uses the default `box-sizing`. How wide is the card on screen, from the outer edge of one border to the other?", answer:336, tol:0, unit:"px", after:2, why:"With the default `content-box`, the width is only the content. Add the padding and the border on both sides: 300 + 16 + 16 + 2 + 2 = **336 px**. The margin is outside the border, so it isn’t part of the visible width.", wrongs:[
+      {v:300, tol:0, why:"300 px is only the width of the content. By default, padding and border are added outside it."},
+      {v:318, tol:0, why:"You added the padding and the border on one side only. The card has both a left and a right side: 300 + 32 + 4."},
+      {v:332, tol:0, why:"You added the padding, but you forgot the 2 px border on each side."},
+      {v:368, tol:0, why:"You included the margin as well. It’s space outside the border, so it isn’t part of the card’s visible width."}
     ]},
-    {id:"t2u3-l4-x3", type:"number", q:"Now Priya adds `box-sizing: border-box` to the same card (`width: 300px; padding: 16px; border: 2px solid gray;`). How wide is the **content area** inside the padding?", answer:264, tol:0, unit:"px", after:3, why:"With `border-box`, the 300 px includes padding and border, so the content gets what’s left: 300 − 16 − 16 − 2 − 2 = **264 px**.", wrongs:[
-      {v:300, tol:0, why:"With `border-box`, 300 px is the whole box including padding and border. The content area is smaller."},
-      {v:268, tol:0, why:"That subtracts the padding but forgets the 2 px border on each side."},
-      {v:282, tol:0, why:"That subtracts padding and border from one side only. Both sides count: 300 − 32 − 4."}
+    {id:"t2u3-l4-x3", type:"number", q:"Now Priya adds `box-sizing: border-box` to the same card (`width: 300px; padding: 16px; border: 2px solid gray;`). How wide is the **content area** inside the padding?", answer:264, tol:0, unit:"px", after:3, why:"With `border-box`, the 300 px include the padding and the border. The content gets what’s left: 300 − 16 − 16 − 2 − 2 = **264 px**.", wrongs:[
+      {v:300, tol:0, why:"With `border-box`, 300 px is the whole box, including padding and border. The content area is smaller."},
+      {v:268, tol:0, why:"You subtracted the padding, but you forgot the 2 px border on each side."},
+      {v:282, tol:0, why:"You subtracted the padding and the border on one side only. Take them off both sides: 300 − 32 − 4."}
     ]},
     {id:"t2u3-l4-x9", type:"explain", q:"A box has `width: 300px; padding: 16px; border: 2px solid`. Explain how wide it appears by default, and what `box-sizing: border-box` changes.", after:3, hint:"By default, which layer does `width` set?", model:"By default (`box-sizing: content-box`), `width` sets only the content. Padding and border are added outside it, so the visible width is 300 + 16 + 16 + 2 + 2 = 336 px. Margin isn’t part of that width; it is space outside the border. With `box-sizing: border-box`, `width` includes the padding and the border, so the box is exactly 300 px wide and the content shrinks to 264 px to make room. That makes sizes much easier to plan, which is why many developers set it for every element.", points:["Says by default `width` sets the content only", "Adds padding and border on both sides to get 336 px", "Says with border-box the whole box is 300 px", "Says the content shrinks (to 264 px) to make room"]}
    ],
@@ -1264,35 +1264,35 @@ ICA.addUnit({
     {id:"t2u3-l4-x4", type:"sort", q:"Without any CSS of your own, which of these elements are block boxes and which are inline?", buckets:["Block","Inline"], after:0, items:[
       {t:"`<p>`", b:0, why:"Paragraphs start on a new line and fill the width of their container."},
       {t:"`<h2>`", b:0, why:"All headings are block boxes."},
-      {t:"`<section>`", b:0, why:"Sectioning elements are blocks that group content."},
-      {t:"`<li>`", b:0, why:"List items display as `list-item`, which is a block box with a marker (the bullet or number)."},
-      {t:"`<a>`", b:1, why:"Links are inside a line of text. That’s why setting their width does nothing unless you change `display`."},
-      {t:"`<span>`", b:1, why:"A span is a meaning-free inline wrapper, made for marking part of a line."},
-      {t:"`<strong>`", b:1, why:"Strong importance is marked inline, within a sentence."},
-      {t:"`<em>`", b:1, why:"Emphasis is inline, within a sentence."}
+      {t:"`<section>`", b:0, why:"Sectioning elements such as `<section>` are block boxes that group content."},
+      {t:"`<li>`", b:0, why:"A list item displays as `list-item`. This is a block box with a marker (the bullet or number)."},
+      {t:"`<a>`", b:1, why:"A link sits inside a line of text. If you set its width, nothing happens unless you also change `display`."},
+      {t:"`<span>`", b:1, why:"A span has no meaning of its own. It’s an inline wrapper for marking part of a line."},
+      {t:"`<strong>`", b:1, why:"`<strong>` marks important words within a sentence, so it’s inline."},
+      {t:"`<em>`", b:1, why:"`<em>` emphasizes words within a sentence, so it’s inline."}
     ]},
     {id:"t2u3-l10-x1", type:"mcq", q:"Ana gives her links `padding: 8px 12px;` but the padding above and below overlaps the lines of text around them. Which declaration fixes that and keeps the links side by side?", after:1, options:[
-      {t:"`display: inline-block;`", ok:true, why:"Right. An inline-block stays in the line like inline, but its padding and margins push other lines away like a block."},
-      {t:"`display: block;`", why:"That would stop the overlap, but each link would start on a new line and fill the width. They would no longer be side by side."},
-      {t:"`display: none;`", why:"That removes the links from the page completely."},
+      {t:"`display: inline-block;`", ok:true, why:"An inline-block stays in the line like an inline box. But its padding and margins push the other lines away, like those of a block."},
+      {t:"`display: block;`", why:"The overlap would stop, but each link would start on a new line and fill the width. The links would no longer be side by side."},
+      {t:"`display: none;`", why:"`display: none` removes the links from the page completely."},
       {t:"`margin: 0 auto;`", why:"Automatic margins center a block that has a width. They don’t change how an inline box’s padding behaves."}
     ]},
     {id:"t2u3-l10-x2", type:"mcq", q:"Priya adds `.banner { display: none; }`. What happens to the banner?", after:1, options:[
-      {t:"It disappears, and the space it used closes up", ok:true, why:"Right. `display: none` removes the element from the layout, as if it weren’t in the HTML."},
-      {t:"It becomes invisible, but leaves an empty space", why:"`display: none` takes no space at all. Nothing is left where the banner was."},
-      {t:"It shrinks to the width of its text", why:"That describes an inline box. `none` removes the box completely."},
-      {t:"It is deleted from the HTML file", why:"CSS never changes the HTML file. Remove the rule and the banner comes back."}
+      {t:"It disappears, and the space it used closes up", ok:true, why:"`display: none` takes the element out of the layout, as if it weren’t in the HTML."},
+      {t:"It becomes invisible, but leaves an empty space", why:"`display: none` takes up no space at all, so there’s no gap where the banner was."},
+      {t:"It shrinks to the width of its text", why:"An inline box is as wide as its text. `none` removes the box completely."},
+      {t:"It is deleted from the HTML file", why:"CSS never changes the HTML file. If Priya removes the rule, the banner comes back."}
     ]},
-    {id:"t2u3-l4-x6", type:"number", q:"A heading has `margin-bottom: 32px`. The paragraph straight after it has `margin-top: 20px`. Both are ordinary blocks in normal page flow (not flex or grid). How big is the gap between them?", answer:32, tol:0, unit:"px", after:2, why:"Vertical margins between blocks one above the other collapse: they overlap, and the gap is the larger of the two, **32 px**.", wrongs:[
-      {v:52, tol:0, why:"That adds the two margins. Vertical margins between blocks collapse to the larger one instead."},
-      {v:20, tol:0, why:"The gap is the **larger** margin, not the smaller."},
-      {v:26, tol:0, why:"Margins aren’t averaged. The larger one, 32 px, wins."}
+    {id:"t2u3-l4-x6", type:"number", q:"A heading has `margin-bottom: 32px`. The paragraph straight after it has `margin-top: 20px`. Both are ordinary blocks in normal page flow (not flex or grid). How big is the gap between them?", answer:32, tol:0, unit:"px", after:2, why:"When one block is above another, their vertical margins collapse. They overlap, and the gap is as big as the larger one, **32 px**.", wrongs:[
+      {v:52, tol:0, why:"You added the two margins. Vertical margins between blocks collapse, so only the larger one counts."},
+      {v:20, tol:0, why:"The gap is as big as the **larger** margin, not the smaller one."},
+      {v:26, tol:0, why:"You took the average of the two margins. The gap is as big as the larger one, 32 px."}
     ]},
     {id:"t2u3-l4-x7", type:"mcq", q:"Hana wants her `.card` to be in the middle of the page, horizontally, as a box about 20rem wide. Which CSS does that?", after:3, options:[
-      {t:"`.card { max-width: 20rem; margin: 0 auto; }`", ok:true, why:"Limiting the width leaves spare space, and `auto` left and right margins share it equally, centering the box."},
-      {t:"`.card { text-align: center; }`", why:"That centers the text **inside** the card. The card itself still fills the full width."},
-      {t:"`.card { margin: 0 auto; }`", why:"Without a width limit, a block already fills its container, so there’s no spare space for the auto margins to share."},
-      {t:"`.card { max-width: 20rem; padding: 0 auto; }`", why:"Padding can’t be `auto`, so that declaration is invalid and skipped. Only margins share out spare space."}
+      {t:"`.card { max-width: 20rem; margin: 0 auto; }`", ok:true, why:"When the width is limited, there’s space left over. The `auto` margins on the left and right share it equally, so the box is centered."},
+      {t:"`.card { text-align: center; }`", why:"This centers the text **inside** the card. The card itself still fills the full width."},
+      {t:"`.card { margin: 0 auto; }`", why:"Without a width limit, a block already fills its container. There’s no spare space for the auto margins to share."},
+      {t:"`.card { max-width: 20rem; padding: 0 auto; }`", why:"Padding can’t be `auto`, so the browser skips that declaration as invalid. Only margins can share the spare space."}
     ]}
    ],
    apply:{intro:"Use display and centering on a page of your own.", tasks:[
@@ -1405,33 +1405,33 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u3-l5-x1", type:"mcq", q:"Kaito wants the four `<li>` items of his `<ul class=\"steps\">` side by side in a row. Where does `display: flex` go?", after:1, options:[
-      {t:"On the `ul`: `.steps { display: flex; }`", ok:true, why:"Flexbox is set on the container. Its direct children, the four `li` elements, become flex items and line up in a row."},
-      {t:"On each `li`: `.steps li { display: flex; }`", why:"That makes each `li` a flex container for its own contents. The `li` elements themselves still stack, because their parent isn’t a flex container."},
-      {t:"On the `body`", why:"Only direct children of a flex container become flex items. The `li` elements are inside the `ul`, so a flex `body` would lay out the `ul` and its siblings, not the list items."},
-      {t:"On the `ul` and on every `li`, or it won’t work", why:"Only the container needs it. Adding it to the items too changes how each item’s own contents are arranged."}
+      {t:"On the `ul`: `.steps { display: flex; }`", ok:true, why:"You set flexbox on the container. Its direct children, the four `li` elements, become flex items and line up in a row."},
+      {t:"On each `li`: `.steps li { display: flex; }`", why:"This makes each `li` a flex container for its own contents. The `li` elements still stack, because their parent isn’t a flex container."},
+      {t:"On the `body`", why:"Only the direct children of a flex container become flex items. The `li` elements are inside the `ul`, so a flex `body` would arrange the `ul` and its siblings, not the list items."},
+      {t:"On the `ul` and on every `li`, or it won’t work", why:"Only the container needs it. If you add it to the items too, you change how each item’s own contents are arranged."}
     ]},
     {id:"t2u3-l5-x2", type:"match", q:"A flex container in its default row direction has three items and plenty of spare space. Match each `justify-content` value with what you’d see.", after:2, pairs:[
-      ["flex-start","All three items bunched at the start of the row","It’s what the default does: items start at the beginning of the main axis, and the spare space is left at the end."],
-      ["center","The items bunched together in the middle","The spare space is split equally before the first item and after the last."],
-      ["flex-end","The items bunched at the end of the row","The spare space goes before the first item."],
-      ["space-between","First item at the start, last at the end, equal gaps between the items","The spare space is shared out equally between the items, with none at the two ends."]
+      ["flex-start","All three items bunched at the start of the row","`flex-start` is what the default does. The items start at the beginning of the main axis, and the spare space is left at the end."],
+      ["center","The items bunched together in the middle","Half of the spare space goes before the first item and half goes after the last."],
+      ["flex-end","The items bunched at the end of the row","All of the spare space goes before the first item."],
+      ["space-between","First item at the start, last at the end, equal gaps between the items","The spare space is shared equally between the items, and there’s none at the two ends."]
     ]},
     {id:"t2u3-l5-x3", type:"mcq", q:"Amara’s header is a flex row containing a small logo and a taller block of links. She wants their **vertical** centers lined up. Which declaration on the header does that?", after:3, options:[
-      {t:"`align-items: center`", ok:true, why:"In a row, the cross axis runs vertically, and `align-items` positions items along the cross axis."},
-      {t:"`justify-content: center`", why:"In a row, `justify-content` works horizontally, along the main axis. It would move both items to the middle of the row instead."},
-      {t:"`text-align: center`", why:"That centers lines of text inside each box. It doesn’t align flex items with each other."},
-      {t:"`vertical-align: middle`", why:"`vertical-align` applies to inline boxes and table cells, not to flex items."}
+      {t:"`align-items: center`", ok:true, why:"In a row, the cross axis runs vertically. `align-items` places the items along the cross axis."},
+      {t:"`justify-content: center`", why:"In a row, `justify-content` works horizontally, along the main axis. It would move both items to the middle of the row."},
+      {t:"`text-align: center`", why:"`text-align` centers lines of text inside each box. It doesn’t align flex items with each other."},
+      {t:"`vertical-align: middle`", why:"`vertical-align` works on inline boxes and table cells, not on flex items."}
     ]},
     {id:"t2u3-l5-x10", type:"mcq", q:"Mei’s 12 category buttons are in a flex row. On her phone, the row sticks out past the screen and the page scrolls sideways. What should she add to the container?", after:4, options:[
-      {t:"`flex-wrap: wrap;`", ok:true, why:"Right. Flex items stay on one line by default. `flex-wrap: wrap` lets them flow onto new lines, so they fit the screen."},
-      {t:"`justify-content: center;`", why:"That moves the items to the middle of the row, but they still stay on one line that is too long."},
-      {t:"`gap: 0;`", why:"Removing the gap saves a little space, but 12 buttons still won’t fit on one line of a phone screen."},
-      {t:"`align-items: center;`", why:"That lines the items up across the row. It doesn’t start new lines."}
+      {t:"`flex-wrap: wrap;`", ok:true, why:"By default, flex items stay on one line. With `flex-wrap: wrap`, they can move onto new lines, so they fit the screen."},
+      {t:"`justify-content: center;`", why:"The buttons would move to the middle of the row, but they’d still be on one line that’s too long."},
+      {t:"`gap: 0;`", why:"You’d save a little space without the gap, but 12 buttons still won’t fit on one line of a phone screen."},
+      {t:"`align-items: center;`", why:"`align-items` lines the items up across the row. It doesn’t start new lines."}
     ]},
-    {id:"t2u3-l5-x11", type:"number", q:"A flex container is 920 px wide with `gap: 20px`. Its four items each have `flex: 1`. How wide is each item?", answer:215, tol:0.5, unit:"px", after:4, why:"Take the gaps out first: four items have three gaps, 3 × 20 = 60 px. That leaves 920 − 60 = 860 px, shared equally: 860 ÷ 4 = **215 px**.", wrongs:[
-      {v:230, tol:0.5, why:"That divides the full 920 px by 4 and forgets the gaps. Take out the three 20 px gaps first."},
-      {v:210, tol:0.5, why:"That takes out four gaps. Four items in a row have only three gaps between them."},
-      {v:20, tol:0.5, why:"That’s the gap, the space between items, not the width of an item."}
+    {id:"t2u3-l5-x11", type:"number", q:"A flex container is 920 px wide with `gap: 20px`. Its four items each have `flex: 1`. How wide is each item?", answer:215, tol:0.5, unit:"px", after:4, why:"Take away the gaps first. Four items have three gaps, 3 × 20 = 60 px, so 920 − 60 = 860 px are left. Share them equally: 860 ÷ 4 = **215 px**.", wrongs:[
+      {v:230, tol:0.5, why:"You divided the full 920 px by 4 and forgot the gaps. Take away the three 20 px gaps first."},
+      {v:210, tol:0.5, why:"You took away four gaps. Four items in a row have only three gaps between them."},
+      {v:20, tol:0.5, why:"20 px is the gap between the items, not the width of an item."}
     ], hint2:"Count the gaps between four items, subtract them, then share what’s left equally."}
    ],
    apply:{intro:"Build a page header with flexbox.", tasks:[
@@ -1529,34 +1529,34 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u3-l5-x5", type:"mcq", q:"Which of these means exactly the same as `grid-template-columns: repeat(3, 1fr);`?", after:0, options:[
-      {t:"`grid-template-columns: 1fr 1fr 1fr;`", ok:true, why:"`repeat(3, 1fr)` writes `1fr` three times: three equal columns."},
-      {t:"`grid-template-columns: 3fr;`", why:"That’s a single column taking all the free space. The number of values is the number of columns."},
-      {t:"`grid-template-columns: 33%;`", why:"That’s one column a third wide, with nothing for the other two. Percentages also ignore the gap, so three 33% columns plus gaps could overflow."},
-      {t:"`grid-template-rows: 1fr 1fr 1fr;`", why:"That defines three rows, not three columns."}
+      {t:"`grid-template-columns: 1fr 1fr 1fr;`", ok:true, why:"`repeat(3, 1fr)` is a short way to write `1fr` three times, so you get three equal columns."},
+      {t:"`grid-template-columns: 3fr;`", why:"This makes a single column that takes all the free space. You get as many columns as you write values."},
+      {t:"`grid-template-columns: 33%;`", why:"This makes one column that’s a third of the width, with no other two next to it. Percentages also ignore the gap, so three 33% columns plus gaps could overflow."},
+      {t:"`grid-template-rows: 1fr 1fr 1fr;`", why:"`grid-template-rows` sets rows, so you’d get three rows and not three columns."}
     ]},
-    {id:"t2u3-l5-x4", type:"number", q:"A grid container is exactly 620 px wide (no padding or border) with `grid-template-columns: 1fr 2fr;` and `gap: 20px;`. How wide is the **second** column?", answer:400, tol:0.5, unit:"px", after:1, why:"First take the gap out: 620 − 20 = 600 px of free space. There are 3 fractions (1 + 2), so 1fr = 200 px and the second column, 2fr, is **400 px**.", wrongs:[
-      {v:413.33, tol:0.5, why:"That shares out all 620 px without taking the 20 px gap out first. `fr` divides the space left **after** gaps."},
-      {v:310, tol:0.5, why:"That splits the width in half. `1fr 2fr` gives the second column twice the share of the first, not an equal share."},
-      {v:200, tol:0.5, why:"200 px is one fraction, the width of the **first** column. The second column is 2fr: 400 px."}
+    {id:"t2u3-l5-x4", type:"number", q:"A grid container is exactly 620 px wide (no padding or border) with `grid-template-columns: 1fr 2fr;` and `gap: 20px;`. How wide is the **second** column?", answer:400, tol:0.5, unit:"px", after:1, why:"First take away the gap: 620 − 20 = 600 px of free space. There are 3 fractions (1 + 2), so 1fr = 200 px. The second column is 2fr, which is **400 px**.", wrongs:[
+      {v:413.33, tol:0.5, why:"You shared out all 620 px without taking away the 20 px gap first. `fr` divides the space that’s left **after** the gaps."},
+      {v:310, tol:0.5, why:"You split the width in half. With `1fr 2fr`, the second column gets twice as much as the first."},
+      {v:200, tol:0.5, why:"200 px is one fraction, which is the width of the **first** column. The second column is 2fr, so it’s 400 px."}
     ], hint2:"Subtract the gap, then divide by the total number of fractions."},
     {id:"t2u3-l11-x1", type:"mcq", q:"In `grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));`, what does `minmax(10rem, 1fr)` say about each column?", after:2, options:[
-      {t:"At least 10rem wide, and at most one share of the free space", ok:true, why:"Right. `minmax()` gives a smallest and a largest size. The columns never get narrower than 10rem, and they stretch to fill the row."},
-      {t:"Exactly 10rem wide", why:"10rem is only the smallest size. With `1fr` as the largest, the columns stretch when there is spare room."},
-      {t:"At most 10rem wide", why:"It’s the other way round: 10rem is the minimum, the first value in `minmax()`."},
-      {t:"Ten columns, each one share wide", why:"`10rem` is a length, not a count. The number of columns comes from `auto-fit`."}
+      {t:"At least 10rem wide, and at most one share of the free space", ok:true, why:"`minmax()` sets a smallest and a largest size. The columns never get narrower than 10rem, and they stretch to fill the row."},
+      {t:"Exactly 10rem wide", why:"10rem is only the smallest size. The largest is `1fr`, so the columns stretch when there’s spare room."},
+      {t:"At most 10rem wide", why:"It’s the other way around. 10rem is the first value in `minmax()`, so it’s the minimum."},
+      {t:"Ten columns, each one share wide", why:"`10rem` is a length, not a number of columns. How many columns you get depends on `auto-fit`."}
     ]},
-    {id:"t2u3-l11-x2", type:"number", q:"A grid container is 650 px wide inside, with `gap: 16px` and `grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));`. The root font size is 16 px, and there are eight items. How many columns does the first row have?", answer:3, tol:0, unit:"columns", after:2, why:"Each column needs at least 12 × 16 = 192 px. Three columns need 3 × 192 + 2 × 16 = 608 px, which fits in 650. Four would need 4 × 192 + 3 × 16 = 816 px, which doesn’t. So **3**.", wrongs:[
-      {v:4, tol:0, why:"Four columns need 4 × 192 = 768 px plus three 16 px gaps, 816 px in all. That is more than 650."},
-      {v:8, tol:0, why:"With `auto-fit`, the number of columns comes from the width, not from the number of items. The other items move to the next rows."},
-      {v:1, tol:0, why:"One column is what a phone held upright shows. 650 px has room for more 192 px columns."}
+    {id:"t2u3-l11-x2", type:"number", q:"A grid container is 650 px wide inside, with `gap: 16px` and `grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));`. The root font size is 16 px, and there are eight items. How many columns does the first row have?", answer:3, tol:0, unit:"columns", after:2, why:"Each column needs at least 12 × 16 = 192 px. Three columns need 3 × 192 + 2 × 16 = 608 px, which fits in 650. Four would need 4 × 192 + 3 × 16 = 816 px, which doesn’t. So the first row has **3** columns.", wrongs:[
+      {v:4, tol:0, why:"Four columns need 4 × 192 = 768 px plus three 16 px gaps, so 816 px in all. The container is only 650 px wide."},
+      {v:8, tol:0, why:"With `auto-fit`, the number of columns depends on the width, not on the number of items. The other items move to the next rows."},
+      {v:1, tol:0, why:"On a phone held upright, you’d see one column. 650 px has room for more columns of 192 px."}
     ], hint2:"Work out one column’s minimum in px, then try 3 columns and 4 columns with their gaps."},
     {id:"t2u3-l11-x3", type:"sort", q:"Sort these layouts by the tool that fits them best.", buckets:["Flexbox","Grid"], after:3, items:[
-      {t:"A row of five links in a site’s header", b:0, why:"Items in one line: flexbox’s main job."},
-      {t:"A set of tags that wraps onto new lines", b:0, why:"One direction with wrapping: flexbox with `flex-wrap: wrap`."},
-      {t:"A photo gallery whose columns line up", b:1, why:"Columns and rows lining up in both directions is grid’s job."},
-      {t:"A page with a sidebar column and a main column", b:1, why:"A page layout of columns is a typical grid use."},
-      {t:"A logo on the left and a menu on the right", b:0, why:"Two items at opposite ends of one row: flexbox with `justify-content: space-between`."},
-      {t:"Twelve product cards in equal columns", b:1, why:"A card grid, where every column should line up: grid."}
+      {t:"A row of five links in a site’s header", b:0, why:"The links are items in a single line, and flexbox is made for that."},
+      {t:"A set of tags that wraps onto new lines", b:0, why:"The tags run in one direction and wrap, so use flexbox with `flex-wrap: wrap`."},
+      {t:"A photo gallery whose columns line up", b:1, why:"With grid, you can line up columns and rows in both directions."},
+      {t:"A page with a sidebar column and a main column", b:1, why:"People often use grid for a page layout with columns."},
+      {t:"A logo on the left and a menu on the right", b:0, why:"These are two items at opposite ends of one row. Flexbox can place them there with `justify-content: space-between`."},
+      {t:"Twelve product cards in equal columns", b:1, why:"In a set of cards, every column should line up, so grid fits best."}
     ]}
    ],
    apply:{intro:"Build a gallery that fits any screen.", tasks:[
@@ -1659,31 +1659,31 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u3-l5-x7", type:"mcq", q:"Fatima’s layout switches to one column below 640 px, and it works when she narrows her laptop’s browser window. On her phone, though, she sees a tiny three-column page. What’s the most likely cause?", after:0, options:[
-      {t:"The page is missing `<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">`", ok:true, why:"Without it, the phone lays the page out as if it were about 980 px wide and shrinks it, so the narrow-screen rules never apply."},
-      {t:"Phones don’t support media queries", why:"Every current phone browser supports media queries. They’re just measuring a pretend width of about 980 px here."},
-      {t:"She needs a separate stylesheet for phones", why:"One stylesheet with media queries is enough. The phone just needs to report its real width."},
-      {t:"Her breakpoint should use px instead of rem", why:"Either unit works in media queries. The real issue is the width the phone reports."}
+      {t:"The page is missing `<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">`", ok:true, why:"Without this tag, the phone lays out the page as if it were about 980 px wide and then shrinks it. So the rules for narrow screens never apply."},
+      {t:"Phones don’t support media queries", why:"Every current phone browser supports media queries. On Fatima’s phone, they’re measuring a pretend width of about 980 px."},
+      {t:"She needs a separate stylesheet for phones", why:"One stylesheet with media queries is enough. The phone just has to report its real width."},
+      {t:"Her breakpoint should use px instead of rem", why:"You can use either unit in media queries. The problem is the width that the phone reports."}
     ]},
     {id:"t2u3-l5-x8", type:"mcq", q:"Tomás’s 1600 px wide photo makes his page scroll sideways on phones. The HTML gives it `width=\"1600\" height=\"900\"`. Which CSS fixes it without distorting the photo?", after:1, options:[
-      {t:"`img { max-width: 100%; height: auto; }`", ok:true, why:"The image can shrink to its container’s width but never grows past its natural size, and `height: auto` keeps its proportions."},
-      {t:"`img { width: 100%; height: 100%; }`", why:"`width: 100%` would stretch small images too, and `height: 100%` doesn’t keep the proportions, so photos can be squashed."},
-      {t:"`img { max-width: 100%; }` on its own", why:"The width shrinks, but the `height=\"900\"` attribute still sets the height to 900 px, so the photo is squashed. `height: auto` is needed too."},
-      {t:"`body { overflow: hidden; }`", why:"That hides the overflow instead of fixing it: the right part of the photo (and anything else wide) is cut off and can’t be reached."}
+      {t:"`img { max-width: 100%; height: auto; }`", ok:true, why:"The image can shrink to the width of its container, but it never gets bigger than its natural size. `height: auto` keeps its proportions."},
+      {t:"`img { width: 100%; height: 100%; }`", why:"`width: 100%` would also stretch small images. And `height: 100%` doesn’t keep the proportions, so photos can be squashed."},
+      {t:"`img { max-width: 100%; }` on its own", why:"The width shrinks, but the `height=\"900\"` attribute still makes the photo 900 px high, so it’s squashed. Tomás needs `height: auto` too."},
+      {t:"`body { overflow: hidden; }`", why:"This hides the overflow but doesn’t fix it. The right part of the photo (and anything else that’s too wide) is cut off, and nobody can reach it."}
     ]},
     {id:"t2u3-l5-x6", type:"sort", q:"Ana’s stylesheet has `@media (min-width: 40rem) { … }`. The browsers use the usual default font size of 16 px. At which viewport widths do the rules inside apply?", buckets:["Rules apply","Rules don’t apply"], after:2, items:[
-      {t:"360 px (a phone held upright)", b:1, why:"360 is less than 640 (40 × 16), so the condition is false and the base styles are used."},
-      {t:"639 px", b:1, why:"Just short: the viewport has to be at least 640 px."},
-      {t:"640 px", b:0, why:"`min-width` means “at least”, so exactly 640 px counts."},
-      {t:"800 px (a phone held sideways; or a small tablet)", b:0, why:"800 is at least 640."},
-      {t:"1280 px (a laptop)", b:0, why:"Any width of 640 or more matches."},
-      {t:"412 px", b:1, why:"Below 640, so the rules don’t apply."}
+      {t:"360 px (a phone held upright)", b:1, why:"360 is less than 640 (40 × 16), so the condition is false and the browser uses the base styles."},
+      {t:"639 px", b:1, why:"639 px is one pixel short. The viewport has to be at least 640 px wide."},
+      {t:"640 px", b:0, why:"`min-width` means “at least”, so 640 px counts too."},
+      {t:"800 px (a phone held sideways; or a small tablet)", b:0, why:"800 is more than 640, so the condition is true."},
+      {t:"1280 px (a laptop)", b:0, why:"1280 px is well above 640 px, and every width from 640 px up matches."},
+      {t:"412 px", b:1, why:"412 is less than 640, so the rules don’t apply."}
     ]},
     {id:"t2u3-l5-x9", type:"explain", q:"Explain what “mobile-first” CSS means and why it is the usual approach to responsive design.", after:3, hint:"Which layout goes in the base CSS? What does `@media (min-width: 40rem)` add?", model:"Mobile-first means writing the simple, single-column layout for narrow screens as the base CSS. Then you add media queries such as `@media (min-width: 40rem)`. They adjust the layout when there is more room, for example by switching to three columns. This keeps the base CSS simple. Phones don’t have to apply wide-screen rules only to undo them. It also pushes you to decide what really matters on a small screen.", points:["Says the base CSS is the narrow, single-column layout", "Says `min-width` media queries add changes for wider screens", "Gives a reason, such as simpler CSS or phones not undoing wide rules", "Says it makes you decide what matters most on a small screen"]},
     {id:"t2u3-l12-x1", type:"mcq", q:"Kenji’s CSS has `@media (max-width: 600px) { .menu { flex-direction: column; } }`. His window is exactly 600 px wide. Is the menu stacked?", after:4, options:[
-      {t:"Yes: `max-width` means “at most”, so 600 px counts", ok:true, why:"Right. The rules apply at 600 px and at every narrower width."},
-      {t:"No: the window must be narrower than 600 px", why:"`max-width: 600px` includes 600 itself. Only 601 px and wider are left out."},
-      {t:"No: `max-width` queries only work on phones", why:"Media queries test the viewport width on any device, including a laptop window."},
-      {t:"Only if the page is mobile-first", why:"A media query works the same in any stylesheet. This one is desktop-first, and it still applies at 600 px."}
+      {t:"Yes: `max-width` means “at most”, so 600 px counts", ok:true, why:"The rules apply at 600 px and at every narrower width."},
+      {t:"No: the window must be narrower than 600 px", why:"`max-width: 600px` includes 600 itself. The rules stop applying only at 601 px and wider."},
+      {t:"No: `max-width` queries only work on phones", why:"Media queries test the width of the viewport on any device, and a laptop window counts too."},
+      {t:"Only if the page is mobile-first", why:"A media query works the same way in any stylesheet. Kenji’s is desktop-first, and the rule still applies at 600 px."}
     ]}
    ],
    apply:{intro:"Build a small responsive page, such as a club’s event page. On a phone, turning it sideways is your test. A computer adds one optional step.", tasks:[
@@ -1707,18 +1707,18 @@ ICA.addUnit({
   ],
   checkpoint:["t2u3-q48","t2u3-q05","t2u3-q07","t2u3-q11","t2u3-q14","t2u3-q24","t2u3-q22","t2u3-q34","t2u3-q35","t2u3-q39","t2u3-q43","t2u3-q42"],
   cpBank:[
-    {id:"t2u3-cp01", lesson:"t2u3-l6", level:2, q:"Sam wants to color the `h2` and `h3` headings inside his `.sidebar`, and no other headings. Which selector does exactly that?", options:[{t:"`.sidebar h2, h3`", why:"After a comma, a new selector starts from scratch. This styles the `h2`s inside `.sidebar` and also every `h3` on the whole page."}, {t:"`h2.sidebar, h3.sidebar`", why:"With no space, `h2.sidebar` means an `h2` that itself has the class `sidebar`. Headings inside the sidebar don’t match."}, {t:"`.sidebar h2, .sidebar h3`", ok:true, why:"Each part of a comma list stands alone, so each needs its own `.sidebar` and a space, meaning “inside”."}, {t:"`.sidebar, h2, h3`", why:"Commas only: this styles the sidebar itself, and every `h2` and `h3` on the page, wherever they are."}]},
-    {id:"t2u3-cp02", lesson:"t2u3-l8", level:2, q:"Tomás’s CSS has `.price { color: teal; }`, and his HTML says `<span class=\"Price\">`. In DevTools, his rule isn’t listed at all for that span. What’s the most likely cause?", options:[{t:"The capital P: class names are case-sensitive", ok:true, why:"If a rule isn’t listed, its selector doesn’t match (or the file isn’t loading). Here the capital P is the difference."}, {t:"Another, more specific rule is winning over it", why:"A losing rule is still listed in the Styles pane, with a line through it. Not being listed means it doesn’t match."}, {t:"The value `teal` isn’t a valid CSS color", why:"`teal` is a named color. And an invalid declaration would still be listed, with a warning icon."}, {t:"It needs `!important` before it will show", why:"`!important` only helps a rule that matches. This selector never matches the span."}]},
-    {id:"t2u3-cp03", lesson:"t2u3-l2", level:1, q:"Kim’s page links `theme.css` first and `base.css` second. Both contain an `h1` rule with a different color. Which color do the headings get?", options:[{t:"The one in `theme.css`, because it is linked first", why:"Coming first doesn’t win. When specificity ties, the later rule wins."}, {t:"The one in `base.css`, because it comes later", ok:true, why:"The selectors are equally specific, so the later declaration wins. This includes the order of linked files."}, {t:"A mix of the two colors", why:"The cascade picks one value for each property. Colors are never blended."}, {t:"Whichever file is shorter", why:"File length has nothing to do with it. Here only the order decides."}]},
-    {id:"t2u3-cp04", lesson:"t2u3-l2", level:2, q:"Early in Ana’s CSS: `.card { background-color: white; font-weight: bold; }`. Later: `.card { background-color: ivory; }`. What does a card get?", options:[{t:"An ivory background and normal-weight text", why:"A losing rule doesn’t vanish. Only its conflicting declaration loses, so the bold text stays."}, {t:"A white background and bold text", why:"The selectors are equally specific, so the later declaration, ivory, wins."}, {t:"No background at all, because the rules conflict", why:"Conflicts are normal. The browser always settles them and picks one value."}, {t:"An ivory background and bold text", ok:true, why:"The cascade works one property at a time. The later rule wins the background; the font weight has no rival, so it still applies."}]},
-    {id:"t2u3-cp05", lesson:"t2u3-l2", level:3, q:"Near the top of Leo’s CSS is `a:hover { color: crimson; }`. Further down is `nav a { color: navy; }`. A visitor points at a link in the nav. What color is it?", options:[{t:"Navy, because `nav a` comes later", why:"Order only decides between equally specific selectors, and 0-1-1 beats 0-0-2."}, {t:"Navy, because two type selectors outweigh one pseudo-class", why:"Columns are compared from the left. One in the class column beats any number of type selectors."}, {t:"Crimson: `a:hover` (0-1-1) beats `nav a` (0-0-2)", ok:true, why:"A pseudo-class counts in the class column. Specificity is compared before order, so the earlier rule wins."}, {t:"Crimson, but only if he adds `!important`", why:"No `!important` is needed: `a:hover` already wins on specificity."}]},
-    {id:"t2u3-cp06", lesson:"t2u3-l3", level:1, q:"Lin’s club site uses the same teal in 30 rules, and the committee may change it next year. What’s the best way to write it?", options:[{t:"Write `teal` in all 30 rules and use find-and-replace later", why:"That works, but it’s easy to miss one. A custom property needs only one edit."}, {t:"Store it once as `--club: teal;` and use `var(--club)`", ok:true, why:"Declare the custom property once, in a `:root` rule, and write `color: var(--club);` in each rule. Change it there and every rule that uses it changes too."}, {t:"Put an inline `style` on each element instead", why:"Inline styles scatter the color through the HTML, which makes it harder to change, not easier."}, {t:"Add `!important` so nothing can override the color", why:"`!important` makes styles harder to change later. It doesn’t store the color in one place."}]},
-    {id:"t2u3-cp07", lesson:"t2u3-l9", level:2, q:"Kemal writes only `font-family: \"Garden Sans\";` and loads that font from a font service. Some visitors’ browsers block the download. What do they see?", options:[{t:"No text at all, ever, because the font never arrives", why:"Browsers don’t hide text for good when a font fails. They show a font they have; the question is which one."}, {t:"Verdana, because browsers pick the most similar font they have", why:"Browsers don’t look for a similar font. They try only the fonts listed, then use their default."}, {t:"Garden Sans, because the font is built into the page", why:"A web font is a separate download. If it’s blocked, the visitor doesn’t have it."}, {t:"Text in the browser’s default font, which may be a serif", ok:true, why:"With no fallbacks and no generic family, the browser uses its own default. End every stack with a generic family such as `sans-serif`."}]},
-    {id:"t2u3-cp08", lesson:"t2u3-l10", level:2, q:"Nina’s `.card` has `max-width: 20rem`. She adds `text-align: center` to the card, hoping to put it in the middle of the page. What happens?", options:[{t:"The card moves to the middle of the page", why:"A common mix-up: `text-align` works on the content, not on the box’s position."}, {t:"Nothing, because `text-align` needs a width in px", why:"`text-align` works with any width. It centers the content, not the card."}, {t:"The text centers; the card stays on the left", ok:true, why:"`text-align` centers the content inside a box. To center the box itself, give it `margin: 0 auto`."}, {t:"The card stretches to fill the page", why:"`text-align` doesn’t change the width. The card keeps its `max-width`."}]},
-    {id:"t2u3-cp09", lesson:"t2u3-l4", level:3, q:"A button has `font-size: 1.5rem` and `padding: 0.5em 1em`. The reader uses the usual 16 px default. How much padding does the button get on its **left** side?", options:[{t:"16 px", why:"That treats `em` like `rem`. Here `em` follows the button’s own 24 px text."}, {t:"24 px", ok:true, why:"For properties other than `font-size`, `em` means the element’s own font size: 1.5 × 16 = 24 px. The left and right padding is `1em`, so 24 px."}, {t:"12 px", why:"12 px is the top and bottom padding (`0.5em`). With two values, the second one sets left and right."}, {t:"8 px", why:"That is 0.5 × 16, which mixes up both the side and the unit. The left side gets `1em` of 24 px."}]},
-    {id:"t2u3-cp10", lesson:"t2u3-l11", level:3, q:"Two cards are stacked one above the other in a one-column grid with no `gap`. Each card has `margin: 20px`. How much space is there between them?", options:[{t:"20 px, because vertical margins collapse to the larger one", why:"That’s true for blocks in normal flow, but it doesn’t happen between flex or grid items."}, {t:"0 px, because grid ignores margins", why:"Grid items keep their margins. `gap` is the usual way to space them, but margins still apply."}, {t:"60 px, because the grid adds a gap of its own", why:"With no `gap` set, the grid adds no space. Only the two margins count."}, {t:"40 px, because margins don’t collapse between grid items", ok:true, why:"Margin collapsing happens only between blocks in normal flow. In a grid, the bottom margin and the top margin both count."}]},
-    {id:"t2u3-cp11", lesson:"t2u3-l5", level:1, q:"Ayo’s 15 tag links are in a flex row. On phones they squeeze onto one cramped line. Which declaration on the container lets them flow onto new lines?", options:[{t:"`flex-wrap: wrap;`", ok:true, why:"Flex items squeeze onto one line by default. `flex-wrap: wrap` lets them move onto new lines, and `gap` still spaces them."}, {t:"`justify-content: space-between;`", why:"That shares out space along the row, but the items still stay on one line."}, {t:"`align-items: center;`", why:"That lines items up across the row. It doesn’t start new lines."}, {t:"`display: inline;`", why:"That stops the container being a flex container at all. Wrapping is done with `flex-wrap`."}]},
-    {id:"t2u3-cp12", lesson:"t2u3-l12", level:3, q:"Hana’s CSS has `@media (min-width: 40rem) { .plots { grid-template-columns: repeat(3, 1fr); } }` and, **below** it, `.plots { grid-template-columns: 1fr; }`. On a wide laptop, the plots stay in one column. Why?", options:[{t:"Media queries don’t work on laptop screens", why:"They work on every screen. The query applies here, but its rule loses to the later one."}, {t:"40rem is wider than a laptop screen", why:"With the usual 16 px default, 40rem is 640 px, much narrower than a laptop."}, {t:"Media queries add no specificity, so the later rule wins", ok:true, why:"Both selectors are 0-1-0. The query only decides whether its rules apply; then order settles the tie. Mobile-first CSS puts the base rule first."}, {t:"Rules inside a media query always lose to rules outside it", why:"They follow the normal cascade. They lose here only because the rule outside is equally specific and comes later."}]}
+    {id:"t2u3-cp01", lesson:"t2u3-l6", level:2, q:"Sam wants to color the `h2` and `h3` headings inside his `.sidebar`, and no other headings. Which selector does exactly that?", options:[{t:"`.sidebar h2, h3`", why:"After a comma, a completely new selector begins. This rule styles the `h2`s inside `.sidebar`, but also every `h3` on the whole page."}, {t:"`h2.sidebar, h3.sidebar`", why:"There’s no space, so `h2.sidebar` means an `h2` that has the class `sidebar` itself. Headings inside the sidebar don’t match."}, {t:"`.sidebar h2, .sidebar h3`", ok:true, why:"Each part of a comma list stands alone. So each part needs its own `.sidebar` and a space, which means “inside”."}, {t:"`.sidebar, h2, h3`", why:"There are only commas here, so this styles the sidebar itself and every `h2` and `h3`, wherever they are on the page."}]},
+    {id:"t2u3-cp02", lesson:"t2u3-l8", level:2, q:"Tomás’s CSS has `.price { color: teal; }`, and his HTML says `<span class=\"Price\">`. In DevTools, his rule isn’t listed at all for that span. What’s the most likely cause?", options:[{t:"The capital P: class names are case-sensitive", ok:true, why:"When a rule isn’t listed, its selector doesn’t match (or the file isn’t loading). In the HTML, the class starts with a capital P, so `.price` doesn’t match it."}, {t:"Another, more specific rule is winning over it", why:"A rule that loses is still listed in the Styles pane, with a line through it. If it isn’t listed, it doesn’t match."}, {t:"The value `teal` isn’t a valid CSS color", why:"`teal` is a named color, so it’s valid. An invalid declaration would also still be listed, with a warning icon."}, {t:"It needs `!important` before it will show", why:"`!important` helps only if the rule matches. This selector never matches the span."}]},
+    {id:"t2u3-cp03", lesson:"t2u3-l2", level:1, q:"Kim’s page links `theme.css` first and `base.css` second. Both contain an `h1` rule with a different color. Which color do the headings get?", options:[{t:"The one in `theme.css`, because it is linked first", why:"Coming first is no advantage. When two rules are equally specific, the later one wins."}, {t:"The one in `base.css`, because it comes later", ok:true, why:"The selectors are equally specific, so the later declaration wins. The order of linked files counts too."}, {t:"A mix of the two colors", why:"The cascade picks one value for each property. It never blends colors."}, {t:"Whichever file is shorter", why:"The length of a file doesn’t matter. For these two rules, only the order decides."}]},
+    {id:"t2u3-cp04", lesson:"t2u3-l2", level:2, q:"Early in Ana’s CSS: `.card { background-color: white; font-weight: bold; }`. Later: `.card { background-color: ivory; }`. What does a card get?", options:[{t:"An ivory background and normal-weight text", why:"A rule that loses doesn’t disappear. Only the declaration that conflicts loses, so the bold text stays."}, {t:"A white background and bold text", why:"The selectors are equally specific, so the later declaration, ivory, wins."}, {t:"No background at all, because the rules conflict", why:"Conflicts are normal. The browser always settles them and picks one value."}, {t:"An ivory background and bold text", ok:true, why:"The cascade looks at one property at a time. The later rule wins for the background. No other rule sets the font weight, so bold still applies."}]},
+    {id:"t2u3-cp05", lesson:"t2u3-l2", level:3, q:"Near the top of Leo’s CSS is `a:hover { color: crimson; }`. Further down is `nav a { color: navy; }`. A visitor points at a link in the nav. What color is it?", options:[{t:"Navy, because `nav a` comes later", why:"The order decides only when two selectors are equally specific. Here 0-1-1 beats 0-0-2."}, {t:"Navy, because two type selectors outweigh one pseudo-class", why:"You compare the columns from the left. A one in the class column beats any number of type selectors."}, {t:"Crimson: `a:hover` (0-1-1) beats `nav a` (0-0-2)", ok:true, why:"A pseudo-class counts in the class column. The browser compares specificity before order, so the earlier rule wins here."}, {t:"Crimson, but only if he adds `!important`", why:"Leo doesn’t need `!important`, because `a:hover` already wins on specificity."}]},
+    {id:"t2u3-cp06", lesson:"t2u3-l3", level:1, q:"Lin’s club site uses the same teal in 30 rules, and the committee may change it next year. What’s the best way to write it?", options:[{t:"Write `teal` in all 30 rules and use find-and-replace later", why:"This works, but it’s easy to miss one of them. With a custom property, Lin needs to make only one edit."}, {t:"Store it once as `--club: teal;` and use `var(--club)`", ok:true, why:"Lin declares the custom property once, in a `:root` rule, and writes `color: var(--club);` in each rule. When the stored color changes, every rule that uses it changes too."}, {t:"Put an inline `style` on each element instead", why:"Inline styles scatter the color through the HTML, so it gets harder to change, not easier."}, {t:"Add `!important` so nothing can override the color", why:"`!important` makes styles harder to change later, and it doesn’t store the color in one place."}]},
+    {id:"t2u3-cp07", lesson:"t2u3-l9", level:2, q:"Kemal writes only `font-family: \"Garden Sans\";` and loads that font from a font service. Some visitors’ browsers block the download. What do they see?", options:[{t:"No text at all, ever, because the font never arrives", why:"Browsers don’t hide the text for good when a font fails. They show it in a font they have, so ask yourself which one."}, {t:"Verdana, because browsers pick the most similar font they have", why:"Browsers don’t look for a similar font. They try only the fonts in the list, and then they use their default."}, {t:"Garden Sans, because the font is built into the page", why:"A web font is a separate download. If the browser blocks it, the visitor doesn’t have it."}, {t:"Text in the browser’s default font, which may be a serif", ok:true, why:"The stack has no fallbacks and no generic family, so the browser uses its own default. End every stack with a generic family such as `sans-serif`."}]},
+    {id:"t2u3-cp08", lesson:"t2u3-l10", level:2, q:"Nina’s `.card` has `max-width: 20rem`. She adds `text-align: center` to the card, hoping to put it in the middle of the page. What happens?", options:[{t:"The card moves to the middle of the page", why:"Many people mix this up. `text-align` moves the content of a box, not the box itself."}, {t:"Nothing, because `text-align` needs a width in px", why:"`text-align` works with any width. But it centers the content, not the card."}, {t:"The text centers; the card stays on the left", ok:true, why:"`text-align` centers the content inside a box. To center the box itself, give it `margin: 0 auto`."}, {t:"The card stretches to fill the page", why:"`text-align` doesn’t change the width, so the card keeps its `max-width`."}]},
+    {id:"t2u3-cp09", lesson:"t2u3-l4", level:3, q:"A button has `font-size: 1.5rem` and `padding: 0.5em 1em`. The reader uses the usual 16 px default. How much padding does the button get on its **left** side?", options:[{t:"16 px", why:"You used `em` as if it were `rem`. In padding, `em` is based on the button’s own text, which is 24 px."}, {t:"24 px", ok:true, why:"For properties other than `font-size`, `em` means the element’s own font size, which is 1.5 × 16 = 24 px. The left and right padding is `1em`, so it’s 24 px."}, {t:"12 px", why:"12 px is the padding at the top and bottom (`0.5em`). When there are two values, the second one sets left and right."}, {t:"8 px", why:"You calculated 0.5 × 16, but both numbers are wrong here. `0.5em` is for the top and bottom, and `em` isn’t based on 16 px. The left side gets `1em` of 24 px."}]},
+    {id:"t2u3-cp10", lesson:"t2u3-l11", level:3, q:"Two cards are stacked one above the other in a one-column grid with no `gap`. Each card has `margin: 20px`. How much space is there between them?", options:[{t:"20 px, because vertical margins collapse to the larger one", why:"This is true for blocks in normal flow. Between flex or grid items, margins don’t collapse."}, {t:"0 px, because grid ignores margins", why:"Grid items keep their margins. People usually space them with `gap`, but margins still apply."}, {t:"60 px, because the grid adds a gap of its own", why:"If you don’t set a `gap`, the grid adds no space. Only the two margins count."}, {t:"40 px, because margins don’t collapse between grid items", ok:true, why:"Margins collapse only between blocks in normal flow. In a grid, the bottom margin of one card and the top margin of the next both count."}]},
+    {id:"t2u3-cp11", lesson:"t2u3-l5", level:1, q:"Ayo’s 15 tag links are in a flex row. On phones they squeeze onto one cramped line. Which declaration on the container lets them flow onto new lines?", options:[{t:"`flex-wrap: wrap;`", ok:true, why:"By default, flex items squeeze onto one line. With `flex-wrap: wrap`, they can move onto new lines, and `gap` still spaces them."}, {t:"`justify-content: space-between;`", why:"This shares out the space along the row, but the tags still stay on one line."}, {t:"`align-items: center;`", why:"`align-items` lines items up across the row. It doesn’t start new lines."}, {t:"`display: inline;`", why:"With this, the container isn’t a flex container anymore. To let items wrap, you use `flex-wrap`."}]},
+    {id:"t2u3-cp12", lesson:"t2u3-l12", level:3, q:"Hana’s CSS has `@media (min-width: 40rem) { .plots { grid-template-columns: repeat(3, 1fr); } }` and, **below** it, `.plots { grid-template-columns: 1fr; }`. On a wide laptop, the plots stay in one column. Why?", options:[{t:"Media queries don’t work on laptop screens", why:"Media queries work on every screen. This one does apply on the laptop, but its rule loses to the later one."}, {t:"40rem is wider than a laptop screen", why:"With the usual default of 16 px, 40rem is 640 px. A laptop screen is much wider than that."}, {t:"Media queries add no specificity, so the later rule wins", ok:true, why:"Both selectors are 0-1-0. The query only decides whether its rules apply, and then the order settles the tie. In mobile-first CSS, you put the base rule first."}, {t:"Rules inside a media query always lose to rules outside it", why:"They follow the normal cascade. This one loses only because the rule outside is equally specific and comes later."}]}
   ],
   codex:[
    {id:"css-rules", title:"CSS rules and where CSS goes", aka:["CSS syntax","declaration","property","value","stylesheet","link rel stylesheet","style element","inline style","CSS comments"], tags:["css","basics"],
@@ -2139,436 +2139,436 @@ ICA.addUnit({
   bank:[
    {id:"t2u3-q01", lesson:"t2u3-l1", level:1, q:"In the rule `p { color: navy; }`, what is `color`?", options:[
      {t:"A property", ok:true, why:"The property comes before the colon and names what you’re changing."},
-     {t:"A selector", why:"The selector is `p`, before the braces. It chooses which elements to style."},
-     {t:"A value", why:"The value is `navy`, after the colon."},
-     {t:"A class", why:"A class selector starts with a dot, like `.note`. There’s no class here."}
+     {t:"A selector", why:"The selector here is `p`, before the braces. It chooses which elements to style."},
+     {t:"A value", why:"The value here is `navy`, after the colon."},
+     {t:"A class", why:"A class selector starts with a dot, like `.note`. This rule doesn’t have one."}
    ]},
    {id:"t2u3-q02", lesson:"t2u3-l7", level:1, q:"Which is the recommended way to apply one set of styles to every page of a website?", options:[
-     {t:"A separate `.css` file linked from each page", ok:true, why:"Link one `.css` file from each page with `<link rel=\"stylesheet\">`. One file reaches every page, is cached by the browser, and a change is made in one place."},
-     {t:"A `<style>` element copied into the head of every page", why:"Every page would hold its own copy, so a change means editing every page."},
-     {t:"A `style` attribute on each element", why:"That repeats the styling on every element and is the hardest approach to maintain or override."},
-     {t:"A `<script>` that sets the styles", why:"JavaScript can set styles, but it’s the wrong tool for a site’s basic look and fails if scripts don’t run."}
+     {t:"A separate `.css` file linked from each page", ok:true, why:"Link one `.css` file from each page with `<link rel=\"stylesheet\">`. The file reaches every page, the browser caches it, and you make each change in only one place."},
+     {t:"A `<style>` element copied into the head of every page", why:"Every page would have its own copy, so you’d have to edit every page to make a change."},
+     {t:"A `style` attribute on each element", why:"You’d repeat the styling on every element. It’s the hardest way to maintain or override styles."},
+     {t:"A `<script>` that sets the styles", why:"JavaScript can set styles, but it’s the wrong tool for the basic look of a site. If scripts don’t run, the styles are missing."}
    ]},
    {id:"t2u3-q03", lesson:"t2u3-l7", level:1, q:"Which of these is a valid CSS comment?", options:[
      {t:"`/* main colors */`", ok:true, why:"CSS comments open with `/*` and close with `*/`."},
-     {t:"`// main colors`", why:"That’s a JavaScript comment. In CSS it’s invalid and swallows what follows it."},
-     {t:"`<!-- main colors -->`", why:"That’s an HTML comment; it doesn’t work inside a stylesheet."},
-     {t:"`# main colors`", why:"`#` starts an id selector in CSS, not a comment."}
+     {t:"`// main colors`", why:"`//` starts a comment in JavaScript. In CSS, it’s invalid and swallows what comes after it."},
+     {t:"`<!-- main colors -->`", why:"This is an HTML comment, and it doesn’t work inside a stylesheet."},
+     {t:"`# main colors`", why:"In CSS, `#` starts an id selector, not a comment."}
    ]},
    {id:"t2u3-q04", lesson:"t2u3-l6", level:2, q:"Which selector matches `<p class=\"note warning\">` but **not** a plain `<p>`?", options:[
-     {t:"`.warning`", ok:true, why:"The element’s class list includes `warning`, and a plain `<p>` has no classes."},
+     {t:"`.warning`", ok:true, why:"This element has `warning` in its class list. A plain `<p>` has no classes, so it doesn’t match."},
      {t:"`p`", why:"A type selector matches every paragraph, including plain ones."},
      {t:"`#note`", why:"`#` selects an id. This element has classes, not an id."},
-     {t:"`.note-warning`", why:"That’s a single class name, `note-warning`. The element has two separate classes, `note` and `warning`."}
+     {t:"`.note-warning`", why:"`.note-warning` looks for a single class name, `note-warning`. The element has two separate classes, `note` and `warning`."}
    ]},
    {id:"t2u3-q05", lesson:"t2u3-l6", level:2, q:"What does the selector `.menu li` select?", options:[
-     {t:"Every `li` that is somewhere inside an element with the class `menu`", ok:true, why:"The space is the descendant combinator: the right-hand part must be inside the left-hand part."},
-     {t:"Every element with the class `menu`, and every `li` on the page", why:"That would be `.menu, li`, with a comma. A space means “inside”."},
-     {t:"Only `li` elements that have the class `menu` themselves", why:"That would be `li.menu`, with no space."},
-     {t:"The first `li` inside `.menu` only", why:"Descendant selectors match all matching elements inside, not just the first."}
+     {t:"Every `li` that is somewhere inside an element with the class `menu`", ok:true, why:"The space is the descendant combinator. It means that the element on the right must be inside the element on the left."},
+     {t:"Every element with the class `menu`, and every `li` on the page", why:"You’d write this with a comma: `.menu, li`. A space means “inside”."},
+     {t:"Only `li` elements that have the class `menu` themselves", why:"You’d write this without a space: `li.menu`."},
+     {t:"The first `li` inside `.menu` only", why:"A descendant selector matches every fitting element inside, not just the first one."}
    ]},
    {id:"t2u3-q06", lesson:"t2u3-l7", level:3, q:"Ana’s rule is `.banner { colour: white; background-color: teal; font-size: 20px; }`. What will she see?", options:[
-     {t:"A teal banner with 20px text in the default color", ok:true, why:"`colour` isn’t a CSS property (CSS uses `color`), so only that declaration is skipped. The other two apply."},
-     {t:"Nothing styled at all, because the rule has an error", why:"An unknown property only loses its own declaration. The rest of the rule still works."},
-     {t:"White 20px text on teal, because browsers read `colour` as `color`", why:"They don’t. Browsers only know the property `color`, so `colour: white;` is skipped and the text keeps its default color."},
-     {t:"An error message in the page telling her about the typo", why:"Browsers never show CSS errors on the page. Developer tools would flag it with a warning icon."}
+     {t:"A teal banner with 20px text in the default color", ok:true, why:"CSS has no property called `colour` (it uses `color`), so the browser skips only that declaration. The other two apply."},
+     {t:"Nothing styled at all, because the rule has an error", why:"When the browser doesn’t know a property, it skips only that declaration. The rest of the rule still works."},
+     {t:"White 20px text on teal, because browsers read `colour` as `color`", why:"Browsers know only the property `color`. They skip `colour: white;`, so the text keeps its default color."},
+     {t:"An error message in the page telling her about the typo", why:"Browsers never show CSS errors on the page. In the developer tools, Ana would see a warning icon next to the typo."}
    ]},
    {id:"t2u3-q07", lesson:"t2u3-l7", level:3, q:"Kenji’s `h2` rule has four declarations in this order: `color: navy;`, `font-size: 24px;`, then `font-style: italic` with **no** semicolon, then `text-align: center;`. Which declarations apply?", options:[
-     {t:"`color` and `font-size` only", ok:true, why:"The missing semicolon joins `font-style: italic` and the next line into one declaration with an invalid value, so both are lost. The two lines before it are fine."},
-     {t:"All four", why:"Browsers don’t insert missing semicolons. They read on to the next one."},
-     {t:"`color`, `font-size` and `font-style`", why:"The line without a semicolon is lost too: it swallows `text-align: center` into one invalid value."},
-     {t:"None; the whole rule is dropped", why:"Errors inside a declaration block only affect the declarations involved."}
+     {t:"`color` and `font-size` only", ok:true, why:"Without the semicolon, `font-style: italic` and the next line become one declaration with an invalid value, so both are lost. The two lines before it are fine."},
+     {t:"All four", why:"Browsers don’t add missing semicolons. They read on until the next one."},
+     {t:"`color`, `font-size` and `font-style`", why:"The line without a semicolon is lost too. It joins with `text-align: center` into one invalid value."},
+     {t:"None; the whole rule is dropped", why:"A mistake inside a declaration block affects only the declarations involved."}
    ]},
    {id:"t2u3-q08", lesson:"t2u3-l7", level:3, q:"Mei’s page has `<link rel=\"stylesheet\" href=\"style.css\">`, but her file is saved as `css/style.css`. None of her styles appear. What’s the fix?", options:[
-     {t:"Change the link to `href=\"css/style.css\"`", ok:true, why:"The `href` is a path relative to the page. The browser looked for `style.css` next to the page and found nothing."},
-     {t:"Add `!important` to every declaration", why:"The file isn’t loading at all, so nothing inside it can apply, important or not."},
+     {t:"Change the link to `href=\"css/style.css\"`", ok:true, why:"The `href` is a path that starts from the page. The browser looked for `style.css` next to the page and didn’t find it."},
+     {t:"Add `!important` to every declaration", why:"The file isn’t loading at all. So none of its rules can apply, with or without `!important`."},
      {t:"Change `rel=\"stylesheet\"` to `rel=\"css\"`", why:"`stylesheet` is the correct value. The problem is the path."},
-     {t:"Move the `<link>` to the end of the `<body>`", why:"The position isn’t the problem; the path points at a file that doesn’t exist."}
+     {t:"Move the `<link>` to the end of the `<body>`", why:"The `<link>` can stay where it is. Its path points at a file that doesn’t exist."}
    ]},
    {id:"t2u3-q09", lesson:"t2u3-l6", level:2, q:"Why are classes usually preferred over ids for styling?", options:[
      {t:"A class can be reused on many elements, and an element can have several", ok:true, why:"Classes are made for sharing styles. An id must be unique, and its high specificity makes it hard to override later (Lesson 4)."},
-     {t:"Ids don’t work in CSS", why:"Ids work fine with `#name`; they’re just less flexible for styling."},
-     {t:"Class selectors load faster than id selectors", why:"The difference in speed is negligible. The reasons are reuse and specificity."},
-     {t:"Ids can only be used in JavaScript", why:"Ids are used by CSS, JavaScript and links (`href=\"#top\"`) alike."}
+     {t:"Ids don’t work in CSS", why:"Ids work fine in CSS with `#name`. They’re just less flexible for styling."},
+     {t:"Class selectors load faster than id selectors", why:"The difference in speed is too small to matter. People prefer classes because of reuse and specificity."},
+     {t:"Ids can only be used in JavaScript", why:"You can use ids in CSS, in JavaScript and in links (`href=\"#top\"`)."}
    ]},
    {id:"t2u3-q10", lesson:"t2u3-l2", level:2, q:"A paragraph is `<p class=\"alert notice\">`. The stylesheet has `.alert { color: crimson; }` and, further down, `.notice { color: navy; }`. What color is the text?", options:[
-     {t:"Navy", ok:true, why:"Both selectors are one class (0-1-0), so they tie on specificity. The later declaration wins."},
-     {t:"Crimson, because `alert` comes first in the class attribute", why:"The order of the names inside `class=\"…\"` doesn’t matter. Only the order of the rules in the CSS does."},
-     {t:"A mix of crimson and navy", why:"The cascade picks one value for each property. Colors are never blended."},
+     {t:"Navy", ok:true, why:"Both selectors are one class (0-1-0), so they’re equally specific and the later declaration wins."},
+     {t:"Crimson, because `alert` comes first in the class attribute", why:"The order of the names inside `class=\"…\"` doesn’t matter. The order of the rules in the CSS does."},
+     {t:"A mix of crimson and navy", why:"The cascade picks one value for each property. It never blends colors."},
      {t:"The default color, because the rules conflict", why:"The cascade always picks a winner when rules match."}
    ]},
    {id:"t2u3-q11", lesson:"t2u3-l2", level:1, q:"What is the specificity of `.card .title`, as ID-CLASS-TYPE?", options:[
-     {t:"0-2-0", ok:true, why:"Two class selectors, no ids, no type selectors. The space between them counts nothing."},
-     {t:"0-1-1", why:"`.title` is a class, not a type selector. Type selectors are element names like `p`."},
+     {t:"0-2-0", ok:true, why:"There are two class selectors, no ids and no type selectors. The space between them doesn’t count."},
+     {t:"0-1-1", why:"`.title` is a class, not a type selector. Type selectors are names of elements, such as `p`."},
      {t:"0-0-2", why:"Both parts start with a dot, so both count in the class column."},
-     {t:"2-0-0", why:"The first column counts ids (`#`). There are none here."}
+     {t:"2-0-0", why:"The first column counts ids (`#`), and this selector doesn’t have any."}
    ]},
    {id:"t2u3-q12", lesson:"t2u3-l2", level:2, q:"Which selector wins: `#sidebar a` or `.nav .list .item a`?", options:[
-     {t:"`#sidebar a`, because 1-0-1 beats 0-3-1", ok:true, why:"Compare from the left: one id beats zero ids, however many classes the other has."},
-     {t:"`.nav .list .item a`, because it has more parts", why:"The number of parts doesn’t matter. The ID column is compared first."},
-     {t:"`.nav .list .item a`, because 3 classes add up to more than 1 id", why:"Columns are never added together. One id outranks any number of classes."},
-     {t:"Whichever comes later", why:"Order only matters when specificity is equal, and here it isn’t."}
+     {t:"`#sidebar a`, because 1-0-1 beats 0-3-1", ok:true, why:"Compare the columns from the left. One id beats zero ids, however many classes the other selector has."},
+     {t:"`.nav .list .item a`, because it has more parts", why:"The number of parts doesn’t matter. The browser compares the ID column first."},
+     {t:"`.nav .list .item a`, because 3 classes add up to more than 1 id", why:"You never add the columns together. One id beats any number of classes."},
+     {t:"Whichever comes later", why:"The order matters only when two selectors are equally specific, and these two aren’t."}
    ]},
    {id:"t2u3-q13", lesson:"t2u3-l8", level:2, q:"Which of these properties is inherited by default?", options:[
-     {t:"`font-family`", ok:true, why:"Text properties such as `font-family` and `color` inherit, so setting them on `body` styles the whole page."},
+     {t:"`font-family`", ok:true, why:"Text properties such as `font-family` and `color` are inherited. If you set them on `body`, you style the whole page."},
      {t:"`border`", why:"Borders aren’t inherited. If they were, every nested element would get its own border."},
-     {t:"`padding`", why:"Padding belongs to one box and isn’t passed down."},
-     {t:"`margin`", why:"Margins aren’t inherited."}
+     {t:"`padding`", why:"Padding belongs to one box, and the elements inside don’t get it."},
+     {t:"`margin`", why:"Margins aren’t inherited. They belong to one box only."}
    ]},
    {id:"t2u3-q14", lesson:"t2u3-l8", level:3, q:"Lucía sets `body { color: #333333; }`, but her links stay blue. Why?", options:[
-     {t:"The browser’s own stylesheet targets links directly", ok:true, why:"A rule that targets links directly beats inheritance. Inherited values lose to any rule that targets the element itself, including the browser’s own `a` rule. `a { color: inherit; }` makes links follow the text color."},
-     {t:"Links can’t be recolored with CSS", why:"They can: any rule targeting `a` can set its color."},
-     {t:"Her `body` rule has too low a specificity; it needs an id", why:"Specificity doesn’t help here: the body rule matches the body, not the links, so it never competes with the link rule."},
-     {t:"`color` isn’t an inherited property", why:"`color` is inherited, which is why her paragraphs turned dark gray. Links are different because something targets them directly."}
+     {t:"The browser’s own stylesheet targets links directly", ok:true, why:"Inherited values lose to any rule that targets the element itself, and that includes the browser’s own `a` rule. If Lucía writes `a { color: inherit; }`, the links follow the text color."},
+     {t:"Links can’t be recolored with CSS", why:"You can recolor links with any rule that targets `a`."},
+     {t:"Her `body` rule has too low a specificity; it needs an id", why:"More specificity doesn’t help. Her rule matches the body and not the links, so it never competes with the link rule."},
+     {t:"`color` isn’t an inherited property", why:"`color` is inherited, so Lucía’s paragraphs did turn dark gray. Links are different, because a rule targets them directly."}
    ]},
    {id:"t2u3-q15", lesson:"t2u3-l2", level:3, q:"Priya’s `.alert { color: darkred; }` doesn’t work on `<p class=\"alert\" style=\"color: gray\">`. What’s happening?", options:[
-     {t:"The inline style beats the stylesheet rule", ok:true, why:"Inline styles outrank all normal stylesheet rules, whatever their selector’s specificity. Removing the inline style is the clean fix."},
-     {t:"Class selectors can’t set colors", why:"They can. The inline style is simply stronger."},
-     {t:"The `.alert` rule needs to come before the HTML", why:"The stylesheet’s position doesn’t matter here; inline styles beat stylesheet rules wherever they are."},
+     {t:"The inline style beats the stylesheet rule", ok:true, why:"Inline styles beat all normal stylesheet rules, however specific their selectors are. The cleanest fix is to remove the inline style."},
+     {t:"Class selectors can’t set colors", why:"Class selectors can set colors. The inline style is just stronger."},
+     {t:"The `.alert` rule needs to come before the HTML", why:"The position of the stylesheet doesn’t matter here. Inline styles beat stylesheet rules wherever they are."},
      {t:"`darkred` isn’t a valid color", why:"`darkred` is a named color. The problem is the inline style."}
    ]},
    {id:"t2u3-q16", lesson:"t2u3-l8", level:2, q:"In the browser’s developer tools, a declaration in the Styles pane has a line through it but no warning icon. What does that mean?", options:[
-     {t:"Another declaration overrode it in the cascade", ok:true, why:"Struck-through declarations lost; look higher in the pane for the winning one."},
-     {t:"It has a typo", why:"Invalid declarations are struck through **and** flagged with a warning icon."},
+     {t:"Another declaration overrode it in the cascade", ok:true, why:"A line through a declaration means that it lost. Look higher in the pane to find the one that won."},
+     {t:"It has a typo", why:"If a declaration is invalid, it has a line through it **and** a warning icon."},
      {t:"Its stylesheet failed to load", why:"If the file hadn’t loaded, its rules wouldn’t be listed at all."},
-     {t:"It’s been deleted from the file", why:"The tools show what the browser loaded; deleted code wouldn’t appear."}
+     {t:"It’s been deleted from the file", why:"The tools show what the browser loaded, so you wouldn’t see deleted code."}
    ]},
    {id:"t2u3-q17", lesson:"t2u3-l2", level:3, q:"Tomás’s teammate wants to fix a style that won’t apply by adding `!important`. What’s the best reply?", options:[
-     {t:"Find out which rule is winning, and fix the cause", ok:true, why:"Find the rule that is winning (developer tools help, Lesson 5), then fix its order or specificity. That solves the cause. `!important` can only be beaten by another `!important`, so it makes every later change harder."},
-     {t:"Fine, `!important` is the normal way to make styles work", why:"It’s a last resort. MDN advises never using it unless you absolutely have to."},
-     {t:"Use an inline style instead; it’s stronger than `!important`", why:"An `!important` declaration in a stylesheet beats a normal inline style, and inline styles create their own maintenance problems."},
-     {t:"Give the element an id and style that", why:"An id raises specificity, but piling on ids makes future overrides harder too. Understand the conflict first."}
+     {t:"Find out which rule is winning, and fix the cause", ok:true, why:"The developer tools (Lesson 5) help you find the rule that’s winning, and then you can fix its order or specificity. Only another `!important` can beat an `!important`, so it makes every later change harder."},
+     {t:"Fine, `!important` is the normal way to make styles work", why:"`!important` is a last resort. MDN advises never using it unless you absolutely have to."},
+     {t:"Use an inline style instead; it’s stronger than `!important`", why:"An `!important` declaration in a stylesheet beats a normal inline style. Inline styles are also hard to maintain."},
+     {t:"Give the element an id and style that", why:"An id is more specific, but if you keep adding ids, later changes get harder too. Find out what the conflict is first."}
    ]},
    {id:"t2u3-q18", lesson:"t2u3-l8", level:3, q:"Oluwaseun’s CSS has `.card { font-family: Georgia, serif; }` and `h2 { font-family: Verdana, sans-serif; }`. Which font does an `h2` inside a `.card` use?", options:[
-     {t:"Verdana", ok:true, why:"The `h2` rule targets the heading directly. Georgia only reaches it by inheritance from the card, which always loses to a direct rule."},
+     {t:"Verdana", ok:true, why:"The `h2` rule targets the heading directly. The heading could only inherit Georgia from the card, and an inherited value always loses to a direct rule."},
      {t:"Georgia, because `.card` (0-1-0) beats `h2` (0-0-1)", why:"Specificity compares rules that match the same element. `.card` matches the card, not the heading."},
-     {t:"Georgia, because the heading is inside the card", why:"Being inside the card only matters when nothing targets the heading directly."},
-     {t:"It depends on which rule comes first", why:"Order isn’t needed: only one of the two rules matches the heading."}
+     {t:"Georgia, because the heading is inside the card", why:"The heading would use the card’s font only if no rule targeted the heading directly."},
+     {t:"It depends on which rule comes first", why:"The order doesn’t matter here, because only one of the two rules matches the heading."}
    ]},
    {id:"t2u3-q19", lesson:"t2u3-l3", level:1, q:"What color is `#000000`?", options:[
-     {t:"Black", ok:true, why:"All three channels (red, green, blue) are at zero: no light."},
-     {t:"White", why:"White is `#ffffff`, every channel at full."},
-     {t:"Transparent", why:"Six-digit hex codes are fully opaque. Only an eight-digit code (two extra digits for opacity) or a keyword like `transparent` can be see-through."},
-     {t:"Mid gray", why:"A mid gray has equal middle values, such as `#808080`."}
+     {t:"Black", ok:true, why:"Red, green and blue are all at zero, so there’s no light."},
+     {t:"White", why:"White is `#ffffff`, with every channel at its maximum."},
+     {t:"Transparent", why:"Six-digit hex codes are fully opaque. For a see-through color, you need an eight-digit code (the two extra digits set the opacity) or a keyword like `transparent`."},
+     {t:"Mid gray", why:"In a mid gray, all three values are equal and about halfway, as in `#808080`."}
    ]},
    {id:"t2u3-q20", lesson:"t2u3-l3", level:1, q:"Under WCAG 2.2 level AA, what is the minimum contrast ratio for normal-size body text?", options:[
-     {t:"4.5:1", ok:true, why:"Success criterion 1.4.3 sets 4.5:1 for normal text."},
-     {t:"3:1", why:"3:1 applies to large text (about 24 px, or about 18.7 px bold) and to interface parts, not to normal body text."},
-     {t:"7:1", why:"7:1 is the stricter AAA level (1.4.6), not the AA minimum."},
-     {t:"21:1", why:"21:1 is the maximum possible (black on white), not a minimum."}
+     {t:"4.5:1", ok:true, why:"Success criterion 1.4.3 asks for at least 4.5:1 for normal text."},
+     {t:"3:1", why:"3:1 is for large text (about 24 px, or about 18.7 px bold) and for parts of the interface, not for normal body text."},
+     {t:"7:1", why:"7:1 belongs to the stricter level AAA (1.4.6). The minimum for AA is lower."},
+     {t:"21:1", why:"21:1 is the highest contrast that’s possible (black on white), not a minimum."}
    ]},
    {id:"t2u3-q21", lesson:"t2u3-l9", level:1, q:"Which `font-family` value is written correctly?", options:[
-     {t:"`\"Open Sans\", Arial, sans-serif`", ok:true, why:"A quoted name with spaces, a common fallback, and an unquoted generic family at the end."},
-     {t:"`\"Open Sans\", Arial, \"sans-serif\"`", why:"Quoting `sans-serif` makes it a font literally named “sans-serif”, not the generic family. So there’s no reliable fallback."},
-     {t:"`Open Sans; Arial; sans-serif`", why:"Fonts in a stack are separated by commas. Semicolons end the whole declaration."},
-     {t:"`sans-serif, \"Open Sans\", Arial`", why:"The browser uses the first available font, and a generic family is always available. So Open Sans and Arial would never be used."}
+     {t:"`\"Open Sans\", Arial, sans-serif`", ok:true, why:"The name with a space is in quotes. Then come a common fallback and an unquoted generic family at the end."},
+     {t:"`\"Open Sans\", Arial, \"sans-serif\"`", why:"With quotes, `\"sans-serif\"` means a font that’s literally named “sans-serif”, not the generic family. So this stack has no reliable fallback."},
+     {t:"`Open Sans; Arial; sans-serif`", why:"You separate the fonts in a stack with commas. A semicolon ends the whole declaration."},
+     {t:"`sans-serif, \"Open Sans\", Arial`", why:"The browser uses the first font that’s available, and a generic family always is. So it would never use Open Sans or Arial."}
    ]},
    {id:"t2u3-q22", lesson:"t2u3-l9", level:2, q:"With the default root font size, how big is `0.875rem`?", options:[
-     {t:"14 px", ok:true, why:"1rem is 16 px by default, and 0.875 × 16 = 14."},
-     {t:"8.75 px", why:"That assumes 1rem is 10 px. The default root size is 16 px."},
-     {t:"12 px", why:"0.75rem would be 12 px. 0.875 × 16 = 14."},
-     {t:"It depends on the parent’s font size", why:"That’s true of `em`. `rem` always uses the root font size."}
+     {t:"14 px", ok:true, why:"By default, 1rem is 16 px, and 0.875 × 16 = 14."},
+     {t:"8.75 px", why:"You counted 1rem as 10 px. The default root size is 16 px."},
+     {t:"12 px", why:"12 px would be 0.75rem. For 0.875rem, calculate 0.875 × 16 = 14."},
+     {t:"It depends on the parent’s font size", why:"`em` depends on the parent’s font size. `rem` always uses the root font size."}
    ]},
    {id:"t2u3-q23", lesson:"t2u3-l9", level:2, q:"Why is `rem` better than `px` for font sizes?", options:[
-     {t:"`rem` follows the reader’s chosen text size", ok:true, why:"`rem` font sizes follow the reader’s browser text-size setting; `px` font sizes ignore it. People who need larger text often set a bigger default, and text in rem grows with it."},
-     {t:"`px` can’t be used for fonts", why:"It can; it just ignores the reader’s default text-size preference."},
-     {t:"`rem` text is sharper on high-resolution screens", why:"Both are drawn equally sharply. The difference is how they respond to settings."},
-     {t:"Zoom doesn’t work on `px` text", why:"Page zoom enlarges `px` text too. The difference is the default text-size setting."}
+     {t:"`rem` follows the reader’s chosen text size", ok:true, why:"People who need larger text often set a bigger default size in their browser. Font sizes in `rem` grow with that setting, and sizes in `px` ignore it."},
+     {t:"`px` can’t be used for fonts", why:"You can use `px` for fonts. It just ignores the default text size that the reader has chosen."},
+     {t:"`rem` text is sharper on high-resolution screens", why:"Both are drawn equally sharply. They differ in how they respond to the reader’s settings."},
+     {t:"Zoom doesn’t work on `px` text", why:"Page zoom makes `px` text bigger too. The difference is in the default text-size setting."}
    ]},
    {id:"t2u3-q24", lesson:"t2u3-l3", level:3, q:"Fatima’s design uses mid-gray text `#777777` on white for body text. A checker says 4.48:1. Her colleague says “that rounds to 4.5, it passes”. Who’s right?", options:[
-     {t:"The checker: thresholds aren’t rounded, so 4.48:1 fails", ok:true, why:"The WAI guidance says the ratios are exact thresholds. A slightly darker gray, such as `#767676` (4.54:1), solves it with no visible change in style."},
-     {t:"The colleague: ratios are rounded to one decimal place", why:"WCAG explicitly says not to round; 4.499:1 fails."},
-     {t:"It passes because gray is a neutral color", why:"Contrast depends only on brightness difference, not on which color is used."},
-     {t:"It doesn’t matter; contrast rules only apply to headings", why:"1.4.3 covers all text, and body text most of all."}
+     {t:"The checker: thresholds aren’t rounded, so 4.48:1 fails", ok:true, why:"The WAI guidance says that the ratios are exact thresholds. A slightly darker gray, such as `#767676` (4.54:1), solves the problem, and nobody will see a difference in style."},
+     {t:"The colleague: ratios are rounded to one decimal place", why:"WCAG explicitly says not to round, so even 4.499:1 fails."},
+     {t:"It passes because gray is a neutral color", why:"Contrast depends only on the difference in brightness, not on which color you use."},
+     {t:"It doesn’t matter; contrast rules only apply to headings", why:"Rule 1.4.3 covers all text, and it matters most for body text."}
    ]},
    {id:"t2u3-q25", lesson:"t2u3-l9", level:2, q:"A `<section>` has `font-size: 20px`. A paragraph inside it has `font-size: 1.5em`. How big is the paragraph’s text?", options:[
-     {t:"30 px", ok:true, why:"`em` for `font-size` is relative to the parent’s size: 1.5 × 20 = 30."},
-     {t:"24 px", why:"That uses the root size (1.5 × 16), which is what `rem` would do."},
-     {t:"21.5 px", why:"`em` multiplies; it doesn’t add 1.5 px."},
-     {t:"20 px", why:"The paragraph sets its own size, 1.5 times its parent’s, so it’s larger."}
+     {t:"30 px", ok:true, why:"When you use `em` for `font-size`, it’s relative to the parent’s size: 1.5 × 20 = 30."},
+     {t:"24 px", why:"You used the root size (1.5 × 16). That would be right for `rem`."},
+     {t:"21.5 px", why:"You added 1.5 px to 20 px. `em` multiplies the parent’s size."},
+     {t:"20 px", why:"The paragraph sets its own size. It’s 1.5 times the size of its parent, so it’s larger."}
    ]},
    {id:"t2u3-q26", lesson:"t2u3-l9", level:3, q:"Hana’s club site loads its font from a third-party font service. A member in the EU asks whether that shares their data. What’s accurate?", options:[
-     {t:"The font service sees their IP address", ok:true, why:"Their browser contacts the font service, and any file loaded from another server reveals the visitor’s IP address to it. Hosting the font files on the club’s own site avoids that. In 2022 one German regional court ruled that doing this with Google Fonts without consent breached the GDPR."},
-     {t:"Fonts are just files, so no data is shared", why:"Downloading any file means connecting to the server that sends it, which sees the visitor’s IP address."},
-     {t:"Only visitors who click on text share data", why:"The font loads when the page loads, without any clicks."},
-     {t:"Nothing can be done except removing all custom fonts", why:"Self-hosting the same font files keeps the custom look without contacting a third party."}
+     {t:"The font service sees their IP address", ok:true, why:"When a browser loads a file from another server, that server sees the visitor’s IP address. The club can avoid this if it hosts the font files on its own site. In 2022, one German regional court ruled that loading Google Fonts from another server without consent breached the GDPR."},
+     {t:"Fonts are just files, so no data is shared", why:"To download any file, the browser has to connect to the server that sends it. That server sees the visitor’s IP address."},
+     {t:"Only visitors who click on text share data", why:"The font loads together with the page, without any clicks."},
+     {t:"Nothing can be done except removing all custom fonts", why:"The club can host the same font files on its own site. The pages keep their custom look, and visitors’ browsers don’t contact a third party."}
    ]},
    {id:"t2u3-q27", lesson:"t2u3-l9", level:2, q:"What does `line-height: 1.5` (with no unit) mean?", options:[
-     {t:"Lines are spaced at 1.5 times each element’s own font size", ok:true, why:"A unitless value is a multiplier, and it’s inherited as a ratio, so every element gets spacing that fits its own text."},
-     {t:"Lines are 1.5 px apart", why:"Unitless numbers here aren’t pixels; they multiply the font size."},
-     {t:"There are 1.5 blank lines between paragraphs", why:"`line-height` sets the spacing between lines within text, not between paragraphs."},
+     {t:"Lines are spaced at 1.5 times each element’s own font size", ok:true, why:"A value without a unit is a multiplier. It’s inherited as a ratio, so the spacing of every element fits its own text."},
+     {t:"Lines are 1.5 px apart", why:"A number without a unit doesn’t mean pixels here. It multiplies the font size."},
+     {t:"There are 1.5 blank lines between paragraphs", why:"`line-height` sets the space between the lines of a text, not between paragraphs."},
      {t:"It’s invalid because lengths need a unit", why:"`line-height` accepts plain numbers, and they’re the recommended form."}
    ]},
    {id:"t2u3-q28", lesson:"t2u3-l4", level:1, q:"Which layer of the box model is between the content and the border?", options:[
      {t:"Padding", ok:true, why:"Padding is the space inside the border, around the content."},
-     {t:"Margin", why:"Margin is outside the border."},
+     {t:"Margin", why:"Margin is the space outside the border."},
      {t:"Outline", why:"An outline is drawn outside the border and takes up no space. It isn’t one of the four layers."},
-     {t:"Gap", why:"`gap` is space between flex or grid items, not a layer of a single box."}
+     {t:"Gap", why:"`gap` is the space between flex or grid items. It isn’t a layer of a single box."}
    ]},
    {id:"t2u3-q29", lesson:"t2u3-l4", level:1, q:"What does `box-sizing: border-box` change?", options:[
-     {t:"`width` and `height` include the padding and border", ok:true, why:"The box stays exactly the size you set, and the content area shrinks to make room."},
-     {t:"It adds a border to every box", why:"It doesn’t draw anything; it changes how widths are calculated."},
-     {t:"`width` includes the margin too", why:"Margin is never included in an element’s width."},
-     {t:"It makes inline elements behave like blocks", why:"That’s `display: block` or `inline-block`."}
+     {t:"`width` and `height` include the padding and border", ok:true, why:"The box keeps the size you set, and the content area shrinks to make room."},
+     {t:"It adds a border to every box", why:"`box-sizing` doesn’t draw anything. It changes how widths are calculated."},
+     {t:"`width` includes the margin too", why:"The width of an element never includes its margin."},
+     {t:"It makes inline elements behave like blocks", why:"To change this, you’d use `display: block` or `inline-block`."}
    ]},
    {id:"t2u3-q30", lesson:"t2u3-l4", level:2, q:"Two cards should be side by side. Each has `width: 300px; padding: 10px; border: 1px solid black;` and the default box-sizing, and there is no space between them. How much width do the two cards need together?", options:[
-     {t:"644 px", ok:true, why:"One card is 300 + 10 + 10 + 1 + 1 = 322 px on screen, so two need 644 px. By default, padding and border are added to the width."},
-     {t:"600 px", why:"That would be true with `border-box`. By default, `width` is only the content."},
-     {t:"622 px", why:"That adds the padding and border to one card only. Both cards have them."},
-     {t:"640 px", why:"That adds the padding but forgets the 1 px border on each side of each card."}
+     {t:"644 px", ok:true, why:"By default, padding and border are added to the width. One card is 300 + 10 + 10 + 1 + 1 = 322 px on screen, so two cards need 644 px."},
+     {t:"600 px", why:"With `border-box`, you’d be right. By default, `width` is only the content."},
+     {t:"622 px", why:"You added the padding and border for only one card. Both cards have them."},
+     {t:"640 px", why:"You added the padding, but you forgot the 1 px border on each side of each card."}
    ]},
    {id:"t2u3-q31", lesson:"t2u3-l10", level:2, q:"Which element is an inline box by default?", options:[
-     {t:"`<a>`", ok:true, why:"Links flow inside lines of text, so their default display is inline."},
-     {t:"`<p>`", why:"Paragraphs are block boxes: they start on a new line."},
-     {t:"`<section>`", why:"Sections are block boxes."},
-     {t:"`<h3>`", why:"Headings are block boxes."}
+     {t:"`<a>`", ok:true, why:"Links sit inside lines of text, so they’re inline by default."},
+     {t:"`<p>`", why:"A paragraph is a block box, so it starts on a new line."},
+     {t:"`<section>`", why:"A section is a block box."},
+     {t:"`<h3>`", why:"A heading is a block box."}
    ]},
    {id:"t2u3-q32", lesson:"t2u3-l10", level:3, q:"Sione sets `width: 120px; height: 40px;` on a `<span>` but nothing changes. What’s the fix?", options:[
-     {t:"Give it `display: inline-block` (or `block`)", ok:true, why:"Width and height don’t apply to inline boxes, and spans are inline by default. Inline-block keeps it in the line but respects the sizes."},
-     {t:"Use `!important` on the width and height", why:"The declarations aren’t losing a conflict; they simply don’t apply to inline boxes."},
-     {t:"Use `rem` instead of `px`", why:"The unit isn’t the problem. Inline boxes ignore width and height in any unit."},
-     {t:"Add a border so the box’s new size can be seen", why:"A border would show the span’s actual size, which still follows its text, not 120 × 40."}
+     {t:"Give it `display: inline-block` (or `block`)", ok:true, why:"Width and height don’t work on inline boxes, and spans are inline by default. An inline-block stays in the line and also follows the sizes you set."},
+     {t:"Use `!important` on the width and height", why:"These declarations aren’t losing to another rule. They just don’t apply to inline boxes."},
+     {t:"Use `rem` instead of `px`", why:"The unit isn’t the problem. Inline boxes ignore width and height, whatever unit you use."},
+     {t:"Add a border so the box’s new size can be seen", why:"A border would show how big the span really is. Its size would still depend on its text and not be 120 × 40."}
    ]},
    {id:"t2u3-q33", lesson:"t2u3-l10", level:2, q:"Every paragraph on a page has `margin: 16px 0;`. The paragraphs are ordinary blocks in normal flow. How big is the gap between two paragraphs, one above the other?", options:[
-     {t:"16 px", ok:true, why:"The first paragraph’s 16 px bottom margin and the second’s 16 px top margin collapse into one gap of the larger size, 16 px."},
-     {t:"32 px", why:"Vertical margins between blocks don’t add; they collapse."},
-     {t:"0 px", why:"The margins collapse into one, but one gap is left: the larger margin."},
-     {t:"8 px", why:"Collapsed margins aren’t halved or averaged. The larger one is kept."}
+     {t:"16 px", ok:true, why:"The first paragraph has a 16 px margin at the bottom and the second has one at the top. The two collapse into one gap as big as the larger margin, 16 px."},
+     {t:"32 px", why:"You added the two margins. Vertical margins between blocks collapse."},
+     {t:"0 px", why:"The margins collapse into one, but they don’t disappear. The gap is as big as the larger margin."},
+     {t:"8 px", why:"When margins collapse, they aren’t halved or averaged. The larger one stays."}
    ]},
    {id:"t2u3-q34", lesson:"t2u3-l4", level:3, q:"Dmitri’s search box has `width: 100%; padding: 12px;` and makes his page scroll sideways on phones. Which single change fixes it?", options:[
-     {t:"Add `box-sizing: border-box`", ok:true, why:"Then the padding fits inside the 100%. With the default model, the box is 100% plus 24 px of padding (and any border), which is wider than its container."},
-     {t:"Change `width: 100%` to `width: 110%`", why:"That makes it even wider."},
-     {t:"Remove the `<meta name=\"viewport\">` tag", why:"That would make the whole page tiny on phones, hiding the problem rather than fixing it."},
-     {t:"Add `margin: 0 auto`", why:"Automatic margins center a box that’s narrower than its container. This one is too wide."}
+     {t:"Add `box-sizing: border-box`", ok:true, why:"With `border-box`, the padding fits inside the 100%. By default, the box is 100% plus 24 px of padding (and any border), so it’s wider than its container."},
+     {t:"Change `width: 100%` to `width: 110%`", why:"With 110%, the search box would be even wider."},
+     {t:"Remove the `<meta name=\"viewport\">` tag", why:"Without this tag, the whole page would be tiny on phones. That hides the problem but doesn’t fix it."},
+     {t:"Add `margin: 0 auto`", why:"Automatic margins center a box that’s narrower than its container. This search box is too wide."}
    ]},
    {id:"t2u3-q35", lesson:"t2u3-l10", level:3, q:"Amara’s article column is `.page { width: 45rem; margin: 0 auto; }`. It’s centered on her laptop but too wide for phones. What should she change?", options:[
-     {t:"`width: 45rem` to `max-width: 45rem`", ok:true, why:"`max-width` caps the column on wide screens but lets it shrink to fit a phone; the auto margins still center it."},
-     {t:"`margin: 0 auto` to `margin: 0`", why:"That stops the centering on wide screens and doesn’t make the column any narrower on phones."},
-     {t:"Add `text-align: center`", why:"That centers the text inside the column, not the column’s width."},
-     {t:"Change `45rem` to `720px`", why:"720 px is still wider than a phone; it just ignores the reader’s text size as well."}
+     {t:"`width: 45rem` to `max-width: 45rem`", ok:true, why:"`max-width` limits the column on wide screens but lets it shrink to fit a phone. The auto margins still center it."},
+     {t:"`margin: 0 auto` to `margin: 0`", why:"The column wouldn’t be centered on wide screens anymore, and it would still be too wide on phones."},
+     {t:"Add `text-align: center`", why:"`text-align` centers the text inside the column. It doesn’t change how wide the column is."},
+     {t:"Change `45rem` to `720px`", why:"720 px is still wider than a phone. And unlike rem, px ignores the reader’s text size."}
    ]},
    {id:"t2u3-q36", lesson:"t2u3-l4", level:1, q:"In `margin: 5px 10px 15px 20px;`, which side gets 20px?", options:[
-     {t:"Left", ok:true, why:"Four values go clockwise from the top: top 5px, right 10px, bottom 15px, left 20px."},
-     {t:"Top", why:"The first value is the top: 5px."},
-     {t:"Right", why:"The second value is the right: 10px."},
-     {t:"Bottom", why:"The third value is the bottom: 15px."}
+     {t:"Left", ok:true, why:"Four values go clockwise from the top: top 5px, right 10px, bottom 15px and left 20px."},
+     {t:"Top", why:"The top gets the first value, 5px."},
+     {t:"Right", why:"The right side gets the second value, 10px."},
+     {t:"Bottom", why:"The bottom gets the third value, 15px."}
    ]},
    {id:"t2u3-q37", lesson:"t2u3-l5", level:1, q:"Where do you put `display: flex` to line up a set of items in a row?", options:[
-     {t:"On their parent element, the container", ok:true, why:"The container becomes a flex container and its direct children become flex items."},
-     {t:"On each item", why:"That makes each item a flex container for its own contents; the items themselves don’t line up."},
-     {t:"On the `<html>` element", why:"Only the direct children of a flex container are laid out by it."},
-     {t:"In a media query", why:"Media queries can contain any rules, but flexbox doesn’t need one to work."}
+     {t:"On their parent element, the container", ok:true, why:"The parent becomes a flex container, and its direct children become flex items."},
+     {t:"On each item", why:"This makes each item a flex container for its own contents. The items themselves don’t line up."},
+     {t:"On the `<html>` element", why:"A flex container arranges only its direct children."},
+     {t:"In a media query", why:"You can put any rules in a media query, but flexbox works without one."}
    ]},
    {id:"t2u3-q38", lesson:"t2u3-l5", level:1, q:"What does `gap: 1rem` do in a flex or grid container?", options:[
-     {t:"Adds 1rem of space between items only", ok:true, why:"There’s no space around the outside: `gap` only goes between items (and between rows or lines)."},
-     {t:"Adds 1rem of margin around every item", why:"Margins would also add space at the outer edges. `gap` doesn’t."},
-     {t:"Adds 1rem of padding inside the container", why:"Padding is set with `padding`. `gap` is only between items."},
-     {t:"Sets each item 1rem wide", why:"`gap` sets spacing, not item size."}
+     {t:"Adds 1rem of space between items only", ok:true, why:"`gap` adds space only between items (and between rows or lines). There’s no extra space around the outside."},
+     {t:"Adds 1rem of margin around every item", why:"Margins would also add space at the outer edges, and `gap` doesn’t."},
+     {t:"Adds 1rem of padding inside the container", why:"To add space inside the container, you’d use `padding`. `gap` is only between items."},
+     {t:"Sets each item 1rem wide", why:"`gap` sets the space between items, not their size."}
    ]},
    {id:"t2u3-q39", lesson:"t2u3-l5", level:2, q:"In a flex row, which declaration pushes the first item to the start, the last to the end, and shares the space between them?", options:[
-     {t:"`justify-content: space-between`", ok:true, why:"It distributes items along the main axis with no space at the ends."},
-     {t:"`align-items: space-between`", why:"`align-items` works across the row and doesn’t take `space-between`."},
-     {t:"`justify-content: center`", why:"That groups the items in the middle."},
-     {t:"`flex-wrap: wrap`", why:"That lets items move onto new lines; it doesn’t spread them out."}
+     {t:"`justify-content: space-between`", ok:true, why:"`space-between` spreads the items along the main axis and leaves no space at the ends."},
+     {t:"`align-items: space-between`", why:"`align-items` works across the row, and it doesn’t accept `space-between`."},
+     {t:"`justify-content: center`", why:"With `center`, all the items are grouped in the middle."},
+     {t:"`flex-wrap: wrap`", why:"`flex-wrap` lets items move onto new lines. It doesn’t spread them out."}
    ]},
    {id:"t2u3-q40", lesson:"t2u3-l11", level:2, q:"A grid has `grid-template-columns: 1fr 1fr 2fr;`, no gap, and is 800 px wide. How wide is the last column?", options:[
-     {t:"400 px", ok:true, why:"There are 4 fractions in total (1 + 1 + 2), so 1fr is 200 px and 2fr is 400 px."},
-     {t:"266.67 px", why:"That divides by 3 columns. `fr` divides by the number of fractions, which is 4."},
-     {t:"533.33 px", why:"That gives 2fr two thirds of the space. The total is 4 fractions, so 2fr is half."},
-     {t:"200 px", why:"200 px is one fraction. The last column is two fractions."}
+     {t:"400 px", ok:true, why:"There are 4 fractions in total (1 + 1 + 2). So 1fr is 200 px, and 2fr is 400 px."},
+     {t:"266.67 px", why:"You divided by the 3 columns. Divide by the number of fractions, which is 4."},
+     {t:"533.33 px", why:"You gave 2fr two thirds of the space. There are 4 fractions in total, so 2fr is half."},
+     {t:"200 px", why:"200 px is one fraction. The last column gets two fractions."}
    ]},
    {id:"t2u3-q41", lesson:"t2u3-l12", level:1, q:"What does this line in a page’s `<head>` do: `<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">`?", options:[
-     {t:"Tells phone browsers to use the device’s real width", ok:true, why:"It sets the width the page is laid out at. Without it, many phone browsers assume about 980 px and shrink the page, so mobile layouts never apply."},
-     {t:"Makes the page responsive by itself, with no other CSS", why:"It’s needed, but you still need flexible CSS. It only sets the width the browser lays the page out at."},
-     {t:"Stops readers zooming in", why:"`initial-scale=1` sets the starting zoom. It doesn’t block zooming, and you shouldn’t block it."},
-     {t:"Sets the page’s width to 1 px", why:"`initial-scale=1` means a starting zoom level of 100%, not a width."}
+     {t:"Tells phone browsers to use the device’s real width", ok:true, why:"This line sets the width that the browser uses to lay out the page. Without it, many phone browsers assume about 980 px and shrink the page, so mobile layouts never apply."},
+     {t:"Makes the page responsive by itself, with no other CSS", why:"A responsive page needs this line, but it also needs flexible CSS. The line only sets the width that the browser uses to lay out the page."},
+     {t:"Stops readers zooming in", why:"`initial-scale=1` sets the zoom at the start. Readers can still zoom in, and you shouldn’t block that."},
+     {t:"Sets the page’s width to 1 px", why:"`initial-scale=1` means that the page starts at a zoom of 100%. It isn’t a width."}
    ]},
    {id:"t2u3-q42", lesson:"t2u3-l12", level:2, q:"In mobile-first CSS, which media query adds a layout for wider screens?", options:[
-     {t:"`@media (min-width: 40rem) { … }`", ok:true, why:"Base styles serve phones; this block adds rules once the viewport is at least 40rem wide."},
-     {t:"`@media (max-width: 40rem) { … }`", why:"`max-width` targets narrow screens, which is the desktop-first approach: wide styles first, then fixes for small screens."},
-     {t:"`@media (width: 40rem) { … }`", why:"That matches only at exactly 40rem wide."},
-     {t:"`@media mobile { … }`", why:"There’s no `mobile` media type. Media queries test features such as width."}
+     {t:"`@media (min-width: 40rem) { … }`", ok:true, why:"The base styles are for phones. This block adds rules when the viewport is at least 40rem wide."},
+     {t:"`@media (max-width: 40rem) { … }`", why:"`max-width` targets narrow screens. That’s the desktop-first approach, where you write the wide styles first and then the fixes for small screens."},
+     {t:"`@media (width: 40rem) { … }`", why:"This media query matches only if the screen is 40rem wide, not wider or narrower."},
+     {t:"`@media mobile { … }`", why:"CSS has no `mobile` media type. Media queries test features such as width."}
    ]},
    {id:"t2u3-q43", lesson:"t2u3-l11", level:3, q:"Mei’s gallery uses `grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));`. On a 360 px wide phone (with 16 px default text), how many columns does it show?", options:[
-     {t:"One", ok:true, why:"Each column needs at least 12rem (192 px). Two would need at least 384 px plus the gap, more than the space available, so one column fills the width."},
-     {t:"Two", why:"Two columns of at least 192 px need over 384 px, wider than a 360 px screen."},
-     {t:"Three", why:"Three columns would need at least 576 px."},
-     {t:"It depends on how many photos there are", why:"With `auto-fit`, the column count depends on the available width, not on the number of items (unless there are fewer items than columns that fit)."}
+     {t:"One", ok:true, why:"Each column needs at least 12rem (192 px). Two columns would need at least 384 px plus the gap, which is too much for this phone. So one column fills the width."},
+     {t:"Two", why:"Two columns of at least 192 px need 384 px plus the gap. The phone is only 360 px wide."},
+     {t:"Three", why:"Three columns would need at least 576 px, and the phone is only 360 px wide."},
+     {t:"It depends on how many photos there are", why:"With `auto-fit`, the number of columns depends on the available width, not on the number of items (unless there are fewer items than columns that fit)."}
    ]},
    {id:"t2u3-q44", lesson:"t2u3-l12", level:3, q:"Kenji’s page scrolls sideways on phones. He finds `.banner { width: 900px; }`. What’s the best fix?", options:[
-     {t:"`.banner { max-width: 900px; }`", ok:true, why:"A rem value works too. A fixed width wider than the screen forces sideways scrolling; `max-width` keeps the limit on wide screens and lets it shrink on phones."},
-     {t:"Add a media query that sets `width: 900px` only on phones", why:"That keeps the problem exactly where it’s causing trouble."},
-     {t:"`body { overflow-x: hidden; }`", why:"That hides the overflow, cutting off part of the banner, instead of fixing its size."},
-     {t:"Remove the viewport meta tag", why:"Without it the whole page shrinks to fit a pretend width of about 980 px; text becomes tiny instead."}
+     {t:"`.banner { max-width: 900px; }`", ok:true, why:"When a fixed width is wider than the screen, the page scrolls sideways. With `max-width`, the banner keeps its limit on wide screens and can shrink on phones. You could also use a rem value."},
+     {t:"Add a media query that sets `width: 900px` only on phones", why:"The banner is too wide on phones, and this would keep it at 900 px there."},
+     {t:"`body { overflow-x: hidden; }`", why:"This hides the overflow and cuts off part of the banner. The banner itself is still too wide."},
+     {t:"Remove the viewport meta tag", why:"Without the tag, the whole page shrinks to fit a pretend width of about 980 px, and the text becomes tiny."}
    ]},
    {id:"t2u3-q45", lesson:"t2u3-l11", level:2, q:"Which layout tool fits a photo gallery where columns and rows should line up?", options:[
-     {t:"Grid", ok:true, why:"Grid controls rows and columns together, so cells line up in both directions."},
-     {t:"A table element", why:"HTML tables are for tabular data. Using them for layout is outdated and confuses screen readers."},
-     {t:"Floats", why:"Floats were once used for layout but are outdated for it; they’re for wrapping text around an image."},
-     {t:"Inline styles", why:"Inline styles are a place to put CSS, not a layout method."}
+     {t:"Grid", ok:true, why:"Grid controls rows and columns together, so the photos line up in both directions."},
+     {t:"A table element", why:"HTML tables are for data. Using them for layout is outdated and confuses screen readers."},
+     {t:"Floats", why:"People once used floats for layout, but that’s outdated. Today they’re for wrapping text around an image."},
+     {t:"Inline styles", why:"Inline styles are one place to put CSS. They aren’t a way to build a layout."}
    ]},
    /* ---- New questions (added in the 2026-12 redo) ---- */
    {id:"t2u3-q46", lesson:"t2u3-l1", level:1, q:"In the rule `h1 { color: teal; }`, which part is the selector?", options:[
      {t:"`h1`", ok:true, why:"The selector comes before the braces and picks which elements the rule styles."},
-     {t:"`color`", why:"`color` is the property: the thing that changes. It comes before the colon."},
-     {t:"`teal`", why:"`teal` is the value, after the colon."},
+     {t:"`color`", why:"`color` is the property, so it says what changes. It comes before the colon."},
+     {t:"`teal`", why:"`teal` is the value. It comes after the colon."},
      {t:"The curly braces `{ }`", why:"The braces hold the declaration block. The selector is the part in front of them."}
    ]},
    {id:"t2u3-q47", lesson:"t2u3-l1", level:2, q:"Which declaration is written correctly?", options:[
-     {t:"`font-size: 20px;`", ok:true, why:"Property, colon, value, semicolon: the shape of every declaration."},
+     {t:"`font-size: 20px;`", ok:true, why:"Every declaration has this order: the property, a colon, the value and a semicolon."},
      {t:"`font-size = 20px;`", why:"CSS joins a property and its value with a colon, not an equals sign."},
-     {t:"`font-size 20px;`", why:"The colon between the property and the value is missing, so the browser can’t read it."},
-     {t:"`20px: font-size;`", why:"The property comes first and the value second."}
+     {t:"`font-size 20px;`", why:"There’s no colon between the property and the value, so the browser can’t read this declaration."},
+     {t:"`20px: font-size;`", why:"The order is wrong. The property comes first and the value second."}
    ]},
    {id:"t2u3-q48", lesson:"t2u3-l1", level:2, q:"Amara adds `p { font-style: italic; }` to a page with a heading, three paragraphs and a list. What becomes italic?", options:[
-     {t:"All three paragraphs, and nothing else", ok:true, why:"A type selector matches every element of that type: every `p`, and only paragraphs."},
+     {t:"All three paragraphs, and nothing else", ok:true, why:"A type selector matches every element of its type. This one is `p`, so it matches all the paragraphs and nothing else."},
      {t:"Only the first paragraph", why:"A type selector isn’t limited to the first match. It styles every paragraph."},
-     {t:"The whole page", why:"The selector is `p`, so the heading and the list don’t change."},
-     {t:"Nothing, because the paragraphs need a class first", why:"Classes are one way to choose elements, but a type selector such as `p` works on its own."}
+     {t:"The whole page", why:"The selector is `p`, so the heading and the list stay as they are."},
+     {t:"Nothing, because the paragraphs need a class first", why:"You can choose elements by class, but you don’t have to. A type selector such as `p` works on its own."}
    ]},
    {id:"t2u3-q49", lesson:"t2u3-l1", level:1, q:"On a finished web page, where does a `<style>` element normally go?", options:[
      {t:"Inside the page’s `<head>`", ok:true, why:"The head holds information about the page, including its styles. (The Web Lab lets you practice with it in the body.)"},
-     {t:"Inside every paragraph it styles", why:"One `<style>` element holds rules for the whole page. Its selectors choose the elements."},
-     {t:"After the closing `</html>` tag", why:"Nothing belongs after `</html>`. Styles go in the head."},
-     {t:"In a separate file called style.html", why:"A separate file for CSS is a stylesheet ending in `.css`, connected with `<link>`. A `<style>` element is inside the page."}
+     {t:"Inside every paragraph it styles", why:"One `<style>` element holds the rules for the whole page, and its selectors choose the elements."},
+     {t:"After the closing `</html>` tag", why:"There shouldn’t be any code after `</html>`. Styles go in the head."},
+     {t:"In a separate file called style.html", why:"A separate file for CSS is called a stylesheet. Its name ends in `.css`, and you connect it with `<link>`. A `<style>` element is inside the page."}
    ]},
    {id:"t2u3-q50", lesson:"t2u3-l1", level:3, q:"Kenji’s page has no CSS at all, yet its main heading is big and bold. Lucía says the page must have hidden CSS somewhere. What’s accurate?", options:[
      {t:"The browser’s own built-in styles make headings big and bold", ok:true, why:"Every browser applies a small stylesheet of its own to every page. Kenji’s CSS can change that look."},
-     {t:"The `<h1>` tag fixes the size and weight, and CSS can’t change them", why:"HTML only says it’s a main heading. CSS can change its size and weight."},
-     {t:"The web server adds CSS to every page", why:"The server sends the files. The look comes from the browser’s built-in styles."},
-     {t:"Lucía is right: there must be a hidden stylesheet", why:"No hidden file is needed. The browser’s built-in styles give every page a first look."}
+     {t:"The `<h1>` tag fixes the size and weight, and CSS can’t change them", why:"The `<h1>` tag only says that this is a main heading. CSS can change its size and weight."},
+     {t:"The web server adds CSS to every page", why:"The server only sends the files. The look comes from the browser’s built-in styles."},
+     {t:"Lucía is right: there must be a hidden stylesheet", why:"There doesn’t have to be a hidden file. The browser’s built-in styles give every page a basic look."}
    ]},
    {id:"t2u3-q51", lesson:"t2u3-l6", level:1, q:"Which selector matches `<h2 id=\"hours\">`?", options:[
-     {t:"`#hours`", ok:true, why:"A hash selects by id."},
-     {t:"`.hours`", why:"A dot selects by class. This element has an id, not a class."},
-     {t:"`hours`", why:"A bare name is a type selector. There is no `<hours>` element."},
-     {t:"`h2#`", why:"The id name must follow the hash: `h2#hours` would work, `h2#` doesn’t."}
+     {t:"`#hours`", ok:true, why:"A hash selects by id, and this heading has the id `hours`."},
+     {t:"`.hours`", why:"A dot selects by class, but this heading has an id."},
+     {t:"`hours`", why:"A name without a dot or hash is a type selector. HTML has no `<hours>` element."},
+     {t:"`h2#`", why:"The name of the id has to come after the hash. `h2#hours` would work, but `h2#` doesn’t."}
    ]},
    {id:"t2u3-q52", lesson:"t2u3-l6", level:2, q:"Hana writes `<li class=\"sale new\">Basil</li>`. Which selector matches it?", options:[
-     {t:"`.new`", ok:true, why:"The space in the class attribute separates two classes, `sale` and `new`. Either one on its own matches."},
-     {t:"`.sale-new`", why:"That is one class name with a hyphen. The element has two separate classes."},
-     {t:"`#sale`", why:"A hash selects by id. `sale` is a class here."},
+     {t:"`.new`", ok:true, why:"The space in the class attribute separates two classes, `sale` and `new`. You can match the element with either of them."},
+     {t:"`.sale-new`", why:"`.sale-new` is one class name with a hyphen. The element has two separate classes."},
+     {t:"`#sale`", why:"A hash selects by id, but `sale` is a class."},
      {t:"`.Sale`", why:"Class names are case-sensitive, so `.Sale` doesn’t match `sale`."}
    ]},
    {id:"t2u3-q53", lesson:"t2u3-l6", level:2, q:"What does `a:hover { text-decoration: none; }` do?", options:[
-     {t:"Removes a link’s underline while the mouse pointer is over it", ok:true, why:"`:hover` is a pseudo-class: it matches a link only while the pointer is over it."},
-     {t:"Removes the underline from every link, all the time", why:"That would be `a { text-decoration: none; }`. The `:hover` part limits it to the pointer moment."},
-     {t:"Hides links until someone points at them", why:"It only changes the underline. The links stay visible."},
-     {t:"Works only on phones", why:"Hover belongs to a mouse pointer. On a phone, a tap triggers it only briefly."}
+     {t:"Removes a link’s underline while the mouse pointer is over it", ok:true, why:"`:hover` is a pseudo-class. It matches a link only while the pointer is over it."},
+     {t:"Removes the underline from every link, all the time", why:"To do that, you’d write `a { text-decoration: none; }`. With `:hover`, it happens only while the pointer is over the link."},
+     {t:"Hides links until someone points at them", why:"This rule only changes the underline. The links stay visible."},
+     {t:"Works only on phones", why:"You hover with a mouse pointer. On a phone, a tap triggers `:hover` only briefly."}
    ]},
    {id:"t2u3-q54", lesson:"t2u3-l7", level:2, q:"Ravi writes `// main colors` on the line above his `h1` rule. What happens?", options:[
-     {t:"The `h1` rule after it is skipped", ok:true, why:"`//` isn’t a CSS comment. The browser reads it as broken CSS that swallows the rule after it."},
-     {t:"Nothing: it is a comment", why:"In CSS, only `/* … */` is a comment. `//` works in JavaScript, not here."},
-     {t:"The whole stylesheet stops working", why:"Only the rule right after it is broken. Later rules still work."},
+     {t:"The `h1` rule after it is skipped", ok:true, why:"`//` doesn’t start a comment in CSS. The browser reads it as broken code, and that swallows the rule after it."},
+     {t:"Nothing: it is a comment", why:"In CSS, only `/* … */` is a comment. You can use `//` in JavaScript, but not here."},
+     {t:"The whole stylesheet stops working", why:"Only the rule right after it is broken. The later rules still work."},
      {t:"The words “main colors” appear on the page", why:"CSS never prints text on the page. The rule after it is skipped."}
    ]},
    {id:"t2u3-q55", lesson:"t2u3-l2", level:2, q:"A paragraph is `<p class=\"note\" style=\"color: gray\">`, and the stylesheet has `.note { color: green !important; }`. What color is its text?", options:[
-     {t:"Green", ok:true, why:"`!important` lifts that declaration above all normal ones, including an inline style."},
+     {t:"Green", ok:true, why:"With `!important`, this declaration beats all normal ones, including an inline style."},
      {t:"Gray, because inline styles beat everything", why:"Inline styles beat every normal stylesheet rule, but not an `!important` one."},
-     {t:"A mix of green and gray", why:"The cascade picks one value. Colors are never blended."},
+     {t:"A mix of green and gray", why:"The cascade picks one value. It never blends colors."},
      {t:"The default color, because the two clash", why:"Clashes are normal. The browser always picks a winner."}
    ]},
    {id:"t2u3-q56", lesson:"t2u3-l8", level:1, q:"In a computer’s developer tools, which part shows the final value the browser uses for each property of an element?", options:[
-     {t:"The Computed tab", ok:true, why:"It shows the result of the whole cascade, and you can expand a property to see which rule set it."},
-     {t:"The list of crossed-out declarations", why:"Crossed-out declarations are the ones that lost."},
+     {t:"The Computed tab", ok:true, why:"The Computed tab shows the result of the whole cascade. You can expand a property to see which rule set it."},
+     {t:"The list of crossed-out declarations", why:"The crossed-out declarations are the ones that lost."},
      {t:"The page’s HTML file", why:"The HTML shows the elements, not the final styles."},
-     {t:"The browser’s address bar", why:"The address bar shows where the page came from, not its styles."}
+     {t:"The browser’s address bar", why:"The address bar shows where the page came from. It doesn’t show any styles."}
    ]},
    {id:"t2u3-q57", lesson:"t2u3-l8", level:2, q:"Mei edits `styles.css`, saves it and reloads the page, but nothing changes. Her selectors are correct. What should she try first?", options:[
-     {t:"A hard reload, such as Ctrl + Shift + R, to skip the cached copy", ok:true, why:"The browser may be showing a copy of the old file from its cache. A hard reload fetches it again."},
-     {t:"Add `!important` to every declaration", why:"If the browser is using an old copy, nothing in the new file applies, important or not."},
-     {t:"Rename every class", why:"The selectors are correct. The problem is which copy of the file the browser uses."},
-     {t:"Move the CSS into inline styles", why:"That avoids the question instead of answering it, and makes the site harder to manage."}
+     {t:"A hard reload, such as Ctrl + Shift + R, to skip the cached copy", ok:true, why:"The browser may still be showing an old copy of the file from its cache. With a hard reload, it gets the file again."},
+     {t:"Add `!important` to every declaration", why:"If the browser is using an old copy, no change in the new file has any effect, with or without `!important`."},
+     {t:"Rename every class", why:"The selectors are correct. The problem is that the browser may be using an old copy of the file."},
+     {t:"Move the CSS into inline styles", why:"Then Mei still wouldn’t know why her file isn’t updating, and the site would be harder to manage."}
    ]},
    {id:"t2u3-q58", lesson:"t2u3-l3", level:1, q:"Which color is the same as `#ff0000`?", options:[
-     {t:"`rgb(255 0 0)`", ok:true, why:"`ff` is 255, full red; `00` and `00` are no green and no blue."},
-     {t:"`rgb(0 0 255)`", why:"That is full blue. The first pair in a hex code is red."},
-     {t:"`rgb(100 0 0)`", why:"`ff` is 255, not 100. Hex pairs count sixteens and ones."},
-     {t:"`hsl(0 0% 100%)`", why:"Lightness 100% is white, whatever the hue."}
+     {t:"`rgb(255 0 0)`", ok:true, why:"`ff` is 255, so red is at its maximum. The other two pairs are `00`, so there’s no green and no blue."},
+     {t:"`rgb(0 0 255)`", why:"This is full blue. In a hex code, the first pair is red."},
+     {t:"`rgb(100 0 0)`", why:"`ff` is 255, not 100. A hex pair counts sixteens and ones."},
+     {t:"`hsl(0 0% 100%)`", why:"With 100% lightness, you always get white, whatever the hue is."}
    ]},
    {id:"t2u3-q59", lesson:"t2u3-l3", level:2, q:"Where do people usually declare a custom property such as `--brand: teal;` so that every element can use it?", options:[
-     {t:"In a `:root` rule", ok:true, why:"`:root` selects the `<html>` element, the outermost one, so every element inside can read the value with `var()`."},
-     {t:"In the HTML, as an attribute", why:"Custom properties are CSS. They are declared in a rule."},
+     {t:"In a `:root` rule", ok:true, why:"`:root` selects the `<html>` element, which contains all the others. So every element can read the value with `var()`."},
+     {t:"In the HTML, as an attribute", why:"Custom properties are part of CSS, so you declare them in a rule."},
      {t:"Inside a comment, so the browser remembers it", why:"The browser ignores comments completely."},
-     {t:"In each rule that uses it", why:"That would repeat the value everywhere, which is what a custom property avoids."}
+     {t:"In each rule that uses it", why:"You’d repeat the value everywhere, and a custom property is meant to avoid that."}
    ]},
    {id:"t2u3-q60", lesson:"t2u3-l3", level:3, q:"A sign-up form shows required fields only by making their labels red. What’s the accessibility problem?", options:[
-     {t:"Color alone carries the meaning, so people who can’t tell red apart miss it", ok:true, why:"Add a word or a symbol, such as “(required)” or an asterisk with an explanation."},
-     {t:"Red text is never allowed on the web", why:"Red is fine if it has enough contrast and isn’t the only cue."},
-     {t:"Labels must always be black", why:"Labels can be any color with enough contrast."},
-     {t:"There is no problem, because red means required everywhere", why:"Not everyone can see the red, and not everyone reads it the same way."}
+     {t:"Color alone carries the meaning, so people who can’t tell red apart miss it", ok:true, why:"Some people can’t tell red apart, so color alone isn’t enough. Add a word or a symbol, such as “(required)” or an asterisk with an explanation."},
+     {t:"Red text is never allowed on the web", why:"You can use red if it has enough contrast and isn’t the only sign."},
+     {t:"Labels must always be black", why:"Labels can have any color with enough contrast."},
+     {t:"There is no problem, because red means required everywhere", why:"Not everyone can see the red, and not everyone understands it the same way."}
    ]},
    {id:"t2u3-q61", lesson:"t2u3-l4", level:1, q:"Which layers of a box does its background color fill?", options:[
      {t:"The content and the padding", ok:true, why:"The background shows through the padding. The border is drawn on top, and the margin is always transparent."},
-     {t:"Only the content", why:"The padding shows the background too. That is how you can see where the padding ends."},
-     {t:"The content, padding and margin", why:"The margin is always transparent."},
+     {t:"Only the content", why:"The background also shows through the padding, so you can see where the padding ends."},
+     {t:"The content, padding and margin", why:"The background color doesn’t reach the margin, which is always transparent."},
      {t:"Only the margin", why:"The margin never takes a background color."}
    ]},
    {id:"t2u3-q62", lesson:"t2u3-l10", level:1, q:"What does `display: none` do to an element?", options:[
-     {t:"Removes it from the page, and the space it used closes up", ok:true, why:"The element isn’t drawn and takes no space, as if it weren’t there."},
-     {t:"Makes it transparent but keeps its space", why:"`display: none` keeps no space at all."},
-     {t:"Deletes it from the HTML file", why:"CSS never changes the HTML. Remove the rule and it comes back."},
-     {t:"Turns it into an inline box", why:"That would be `display: inline`."}
+     {t:"Removes it from the page, and the space it used closes up", ok:true, why:"The browser doesn’t draw the element, and it takes up no space, as if it weren’t there."},
+     {t:"Makes it transparent but keeps its space", why:"With `display: none`, the element takes up no space at all."},
+     {t:"Deletes it from the HTML file", why:"CSS never changes the HTML. If you remove the rule, the element comes back."},
+     {t:"Turns it into an inline box", why:"To make it an inline box, you’d write `display: inline`."}
    ]},
    {id:"t2u3-q63", lesson:"t2u3-l10", level:2, q:"A `.column` has `max-width: 30rem`. Which declaration centers it horizontally on a wide screen?", options:[
-     {t:"`margin-inline: auto;`", ok:true, why:"It sets the left and right margins to `auto`, which share the spare space equally, like `margin: 0 auto`."},
-     {t:"`text-align: center;`", why:"That centers the content inside the column, not the column itself."},
+     {t:"`margin-inline: auto;`", ok:true, why:"This sets the left and right margins to `auto`, like `margin: 0 auto`. The two margins share the spare space equally."},
+     {t:"`text-align: center;`", why:"`text-align` centers the content inside the column, not the column itself."},
      {t:"`padding: 0 auto;`", why:"Padding can’t be `auto`, so the browser skips it."},
      {t:"`display: inline;`", why:"An inline box ignores `max-width` and flows inside a line of text."}
    ]},
    {id:"t2u3-q64", lesson:"t2u3-l5", level:1, q:"A flex container has `flex-direction: column`. How are its items arranged?", options:[
-     {t:"Stacked one under another", ok:true, why:"`column` turns the main axis downwards."},
-     {t:"Side by side in a row", why:"That is the default, `flex-direction: row`."},
-     {t:"In a grid of columns and rows", why:"That is grid’s job. Flexbox works in one direction."},
-     {t:"Hidden until there is room", why:"`flex-direction` only changes the direction."}
+     {t:"Stacked one under another", ok:true, why:"`column` makes the main axis run from top to bottom."},
+     {t:"Side by side in a row", why:"Side by side is the default, `flex-direction: row`."},
+     {t:"In a grid of columns and rows", why:"For columns and rows together, you’d use grid. Flexbox works in one direction."},
+     {t:"Hidden until there is room", why:"`flex-direction` only changes the direction. It doesn’t hide any items."}
    ]},
    {id:"t2u3-q65", lesson:"t2u3-l5", level:2, q:"In a flex container with the default row direction, which way does `justify-content` move the items?", options:[
-     {t:"Horizontally, along the row", ok:true, why:"`justify-content` works along the main axis, and in a row the main axis is horizontal."},
-     {t:"Vertically, across the row", why:"That is `align-items`, which works across the main axis."},
-     {t:"Both ways at once", why:"Each property works on one axis."},
-     {t:"It changes the order of the items", why:"It changes where the items are placed, not their order."}
+     {t:"Horizontally, along the row", ok:true, why:"`justify-content` works along the main axis. In a row, the main axis is horizontal."},
+     {t:"Vertically, across the row", why:"To move items across the row, you’d use `align-items`. It works across the main axis."},
+     {t:"Both ways at once", why:"`justify-content` works on only one axis."},
+     {t:"It changes the order of the items", why:"`justify-content` changes where the items are placed, not their order."}
    ]},
    {id:"t2u3-q66", lesson:"t2u3-l5", level:3, q:"A flex row is 600 px wide with no gap. It holds three items: two have `flex: 1` and one has no flex setting and is 100 px wide from its content. Roughly how wide is each `flex: 1` item?", options:[
-     {t:"250 px", ok:true, why:"The 100 px item keeps its size. The two `flex: 1` items share the other 500 px equally: 250 px each."},
-     {t:"200 px", why:"That shares 600 px among all three. The third item doesn’t take a share."},
-     {t:"300 px", why:"That forgets the 100 px item, which keeps its own width."},
-     {t:"500 px", why:"500 px is what the two items share together, not each."}
+     {t:"250 px", ok:true, why:"The 100 px item keeps its size. The two `flex: 1` items share the other 500 px equally, so each gets 250 px."},
+     {t:"200 px", why:"You shared the 600 px among all three items. The third item doesn’t take a share."},
+     {t:"300 px", why:"You forgot the 100 px item, which keeps its own width."},
+     {t:"500 px", why:"500 px is what the two items share. Each of them gets only a part of it."}
    ]},
    {id:"t2u3-q67", lesson:"t2u3-l11", level:1, q:"What does `grid-template-columns: repeat(4, 1fr);` make?", options:[
-     {t:"Four equal columns", ok:true, why:"It is shorthand for `1fr 1fr 1fr 1fr`."},
-     {t:"One column four times wider", why:"`repeat()` writes the value several times. Each value is one column."},
-     {t:"Four rows", why:"Rows would be `grid-template-rows`."},
+     {t:"Four equal columns", ok:true, why:"This is a short way to write `1fr 1fr 1fr 1fr`."},
+     {t:"One column four times wider", why:"`repeat()` writes the value several times, and each value is one column."},
+     {t:"Four rows", why:"To make rows, you’d use `grid-template-rows`."},
      {t:"Columns 4 px wide", why:"`fr` is a share of the free space, not a pixel size."}
    ]},
    {id:"t2u3-q68", lesson:"t2u3-l11", level:2, q:"A grid is 500 px wide with `grid-template-columns: 1fr 1fr;` and `gap: 20px;`. How wide is each column?", options:[
-     {t:"240 px", ok:true, why:"Take the gap out first: 500 − 20 = 480 px, shared by two columns."},
-     {t:"250 px", why:"That shares all 500 px and forgets the gap."},
-     {t:"230 px", why:"That takes out two gaps. Two columns have only one gap between them."},
-     {t:"260 px", why:"The gap is taken out, not added."}
+     {t:"240 px", ok:true, why:"Take away the gap first: 500 − 20 = 480 px. The two columns share this space."},
+     {t:"250 px", why:"You shared all 500 px and forgot the gap."},
+     {t:"230 px", why:"You took away two gaps. Two columns have only one gap between them."},
+     {t:"260 px", why:"You added the gap. Take it away before you share the space."}
    ]},
    {id:"t2u3-q69", lesson:"t2u3-l11", level:2, q:"A grid has three columns and seven items, with no other settings. How many items are in the last row?", options:[
-     {t:"One", ok:true, why:"Items fill the cells in order: three, three, then one left over."},
-     {t:"Three, because the grid adds empty items", why:"The grid doesn’t invent items. The last row has one, and two cells are empty."},
-     {t:"Seven, all in one row", why:"Three columns means a new row starts after every three items."},
-     {t:"None, because seven doesn’t divide by three", why:"The left-over item gets its own row."}
+     {t:"One", ok:true, why:"The items fill the cells in order. Three go in the first row, three in the second, and one is left over."},
+     {t:"Three, because the grid adds empty items", why:"A grid doesn’t create extra items. The last row has one item, and two cells stay empty."},
+     {t:"Seven, all in one row", why:"The grid has three columns, so a new row starts after every three items."},
+     {t:"None, because seven doesn’t divide by three", why:"The item that’s left over gets its own row."}
    ]},
    {id:"t2u3-q70", lesson:"t2u3-l12", level:1, q:"Which media query applies only on screens 480 px wide or narrower?", options:[
      {t:"`@media (max-width: 480px)`", ok:true, why:"`max-width` means “at most”, and it includes 480 itself."},
-     {t:"`@media (min-width: 480px)`", why:"`min-width` means “at least”: 480 px and wider."},
-     {t:"`@media (width: 480px)`", why:"That matches only at exactly 480 px."},
-     {t:"`@media (max-width: 479px)`", why:"That leaves out 480 px itself, which the question includes."}
+     {t:"`@media (min-width: 480px)`", why:"`min-width` means “at least”, so this applies at 480 px and wider."},
+     {t:"`@media (width: 480px)`", why:"This matches only if the screen is 480 px wide. It leaves out all the narrower ones."},
+     {t:"`@media (max-width: 479px)`", why:"With this query, a screen of 480 px doesn’t count, but the question includes it."}
    ]},
    {id:"t2u3-q71", lesson:"t2u3-l12", level:2, q:"How should you choose the breakpoints for a responsive page?", options:[
-     {t:"Widen the window until the content starts to look stretched, and add a breakpoint there", ok:true, why:"Breakpoints should follow your content, not particular devices."},
+     {t:"Widen the window until the content starts to look stretched, and add a breakpoint there", ok:true, why:"Choose breakpoints that fit your content, not particular devices."},
      {t:"Look up the screen width of every popular phone", why:"There are far too many models, and new ones appear every year."},
-     {t:"Always use 320, 768 and 1024 px", why:"Fixed lists don’t know your content. Some pages need fewer or different breakpoints."},
-     {t:"Add one for every 100 px", why:"Most of those would change nothing. Add a breakpoint only where the layout needs it."}
+     {t:"Always use 320, 768 and 1024 px", why:"A fixed list doesn’t know your content. Some pages need fewer breakpoints or different ones."},
+     {t:"Add one for every 100 px", why:"Most of these breakpoints wouldn’t change anything. Add one only where the layout needs it."}
    ]},
    {id:"t2u3-q72", lesson:"t2u3-l12", level:2, q:"Which media query means the same as `@media (min-width: 40rem)`?", options:[
-     {t:"`@media (width >= 40rem)`", ok:true, why:"The newer range form says “width at least 40rem”, the same as `min-width`."},
-     {t:"`@media (width <= 40rem)`", why:"That means at most 40rem, like `max-width`."},
-     {t:"`@media (width > 40rem)`", why:"That leaves out exactly 40rem, which `min-width` includes."},
-     {t:"`@media (max-width: 40rem)`", why:"`max-width` means “at most”, the opposite direction."}
+     {t:"`@media (width >= 40rem)`", ok:true, why:"This is the newer range form. It says “width at least 40rem”, the same as `min-width`."},
+     {t:"`@media (width <= 40rem)`", why:"`<=` means “at most 40rem”, like `max-width`."},
+     {t:"`@media (width > 40rem)`", why:"`>` leaves out a width of 40rem itself, and `min-width` includes it."},
+     {t:"`@media (max-width: 40rem)`", why:"`max-width` means “at most”, so it’s the opposite."}
    ]}
   ]
 });

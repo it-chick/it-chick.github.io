@@ -97,21 +97,21 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u2-l1-x1", after:1, type:"sort", q:"Kenji is designing a sheet for a community bike-repair café. For each item, is it fine as one column, or should it be changed (split into columns, or part of it moved)?", buckets:["Fine as one column","Change it (split or move part of it)"], items:[
-      {t:"Visit date", b:0, why:"One fact per row: the date of that repair visit."},
-      {t:"“Flat tire, fixed in 20 min”", b:1, why:"Two facts: the problem (flat tire) and the time taken (20). Use a `problem` column and a `minutes` column."},
-      {t:"“45 kg”", b:1, why:"A number and a unit. Put `45` in the cell and the unit in the column name (`weight_kg`)."},
-      {t:"Bike type, chosen from city, mountain, cargo or child", b:0, why:"One category per row. A dropdown list (Lesson 10) keeps the spelling consistent."},
-      {t:"“Ana Souza, 0412 555 019”", b:1, why:"A name and a phone number are two facts: two columns, with the phone stored as text."},
-      {t:"Number of volunteers on shift", b:0, why:"A single count per visit: a number you could average."}
+      {t:"Visit date", b:0, why:"Each row needs only one fact in this column, the date of that repair visit."},
+      {t:"“Flat tire, fixed in 20 min”", b:1, why:"This cell holds two facts, the problem (flat tire) and the time it took (20). Use a `problem` column and a `minutes` column."},
+      {t:"“45 kg”", b:1, why:"This is a number and a unit together. Put `45` in the cell and the unit in the column name (`weight_kg`)."},
+      {t:"Bike type, chosen from city, mountain, cargo or child", b:0, why:"Every row has one category here. With a dropdown list (Lesson 10), the spelling stays the same too."},
+      {t:"“Ana Souza, 0412 555 019”", b:1, why:"A name and a phone number are two facts, so they need two columns. Store the phone number as text."},
+      {t:"Number of volunteers on shift", b:0, why:"There’s one count for each visit, and you could work out an average from it."}
     ]},
     {id:"t3u2-l1-x8", after:2, type:"match", q:"Match each sheet’s columns with its answer to “one row = one what?”.", pairs:[
-      ["`date`, `store`, `sales`","One store on one day","Each row holds one store’s sales for one date."],
-      ["`member_id`, `name`, `joined`","One member","Each member appears once, with facts that don’t change from visit to visit."],
-      ["`member_id`, `class_date`, `attended`","One member at one class","A member appears once for every class, so attendance can be counted."],
-      ["`order_id`, `product`, `quantity`","One product in one order","An order with three products has three rows."]
+      ["`date`, `store`, `sales`","One store on one day","Each row has the sales of one store on one date."],
+      ["`member_id`, `name`, `joined`","One member","Each member appears only once, with facts that don’t change from visit to visit."],
+      ["`member_id`, `class_date`, `attended`","One member at one class","A member gets a new row for every class, so you can count how often they came."],
+      ["`order_id`, `product`, `quantity`","One product in one order","If an order has three products, it takes up three rows."]
     ]},
     {id:"t3u2-l1-x3", after:3, type:"spot", q:"Here is the top of a sheet Lucía inherited. Tap every feature that stops it being one clean table that a program can read.", ask:"breaks the table", mono:true, parts:[
-      "Row 1: ", {t:"Survey 2026 (title in A1)", flag:true, why:"A title above the headers means the first row isn’t variable names. Put titles and notes on a separate sheet."}, "\nRow 2: ", {t:"hh_id | village | members", flag:false, why:"One header row with short, unique names: what programs expect."}, "\nRow 3: ", {t:"H01 | Kibo | 7", flag:false, why:"A clean record."}, "\nRow 4: ", {t:"H02 | Mto | 4      Plot table: P1 maize 0.5", flag:true, why:"A second table placed beside the first. A program reads row 4 as one observation mixing household H02 with plot P1."}, "\nRow 5: ", {t:"H03 | Kibo | 5", flag:false, why:"A clean record."}, "\nRow 6: ", {t:"hh_id | village | members", flag:true, why:"A repeated header row becomes a fake record. Freeze the real header instead."}, "\nRow 7: ", {t:"Total members: 16", flag:true, why:"A total isn’t an observation. Calculate it somewhere else, from the data."}
+      "Row 1: ", {t:"Survey 2026 (title in A1)", flag:true, why:"With a title above the headers, the first row no longer holds the variable names. Put titles and notes on a separate sheet."}, "\nRow 2: ", {t:"hh_id | village | members", flag:false, why:"There’s one header row, and its names are short and unique. Programs expect a table to start like this."}, "\nRow 3: ", {t:"H01 | Kibo | 7", flag:false, why:"This row is one clean record."}, "\nRow 4: ", {t:"H02 | Mto | 4      Plot table: P1 maize 0.5", flag:true, why:"Somebody put a second table next to the first one. A program reads row 4 as one observation, so household H02 gets mixed up with plot P1."}, "\nRow 5: ", {t:"H03 | Kibo | 5", flag:false, why:"This row is a clean record too."}, "\nRow 6: ", {t:"hh_id | village | members", flag:true, why:"A program reads the repeated header as a record that isn’t real. Freeze the real header instead."}, "\nRow 7: ", {t:"Total members: 16", flag:true, why:"A total isn’t an observation. Calculate it from the data somewhere else."}
     ]}
    ],
    apply:{intro:"Turn a sheet made for reading into one tidy table.", tasks:[
@@ -199,16 +199,16 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u2-l1-x2", after:0, type:"mcq", q:"A school club records each student’s name, grade level and three test scores, plus every lunchtime session each student attended. What is the best structure?", options:[
-      {t:"Two tables, students and attendance, linked by a student ID", ok:true, why:"Right. Students has one row per student; attendance has one row per student per session. They are different kinds of observation, and the student ID links them without repeating names and grade levels on every attendance row."},
-      {t:"One table with a column for every session date (session_1, session_2 …) added as the school year goes on", why:"That table grows sideways without limit, and the session date is hidden in the column names. Attendance is easier to count and filter as rows."},
-      {t:"A tab for each student, holding their scores and attendance", why:"Dozens of tabs drift apart, and you’d have to combine them all before answering any question about the club."},
-      {t:"One table with one row per session, listing all attending students’ names in one cell", why:"Many names in one cell breaks “one value per cell”: you can’t count a student’s attendance without splitting the text."}
+      {t:"Two tables, students and attendance, linked by a student ID", ok:true, why:"The students table has one row per student, and the attendance table has one row per student per session. These are different kinds of observation. The student ID links them, so names and grade levels aren’t repeated on every attendance row."},
+      {t:"One table with a column for every session date (session_1, session_2 …) added as the school year goes on", why:"That table would get wider and wider, and the session dates would be hidden in the column names. It’s easier to count and filter attendance in rows."},
+      {t:"A tab for each student, holding their scores and attendance", why:"With dozens of tabs, the tabs soon stop matching each other. You’d also have to combine them all before you could answer any question about the club."},
+      {t:"One table with one row per session, listing all attending students’ names in one cell", why:"A cell should hold only one value. With many names in one cell, you can’t count how often a student came without splitting the text."}
     ]},
     {id:"t3u2-l1-x6", after:2, type:"mcq", q:"Hana adds a helper column next to her sample IDs with `=COUNTIF($A$2:$A$300, A2)` filled down. Four rows show **2**. What does that tell her?", options:[
-      {t:"Some IDs appear twice; she should check each copy before fixing them", ok:true, why:"Right. A count above 1 means that ID appears more than once. Both copies of a repeated ID show 2, so four rows of 2 means two IDs are each used twice. She should check which sample each row really is before changing anything."},
-      {t:"All four rows are second copies of samples entered earlier, so she can safely delete them", why:"COUNTIF shows 2 on **both** copies of a duplicated ID: the first copy as well as the second. And a duplicate ID may be two different samples given the same label, so deleting could lose real data."},
-      {t:"The formula is wrong: COUNTIF can’t count text", why:"COUNTIF counts text matches perfectly well; that’s what it’s doing here."},
-      {t:"Those IDs are stored as numbers instead of text", why:"Storage type affects leading zeros, not how many times an ID appears. A count of 2 means a repeat."}
+      {t:"Some IDs appear twice; she should check each copy before fixing them", ok:true, why:"A count above 1 means that the ID appears more than once. Both copies of a repeated ID show 2, so four rows with 2 mean that two IDs are each used twice. Hana should check which sample each row really is before she changes anything."},
+      {t:"All four rows are second copies of samples entered earlier, so she can safely delete them", why:"COUNTIF shows 2 on **both** copies of a repeated ID, so the first copy has a 2 as well. The two rows may also be different samples that got the same label, and deleting one could lose real data."},
+      {t:"The formula is wrong: COUNTIF can’t count text", why:"COUNTIF can count matching text, and it’s doing so here."},
+      {t:"Those IDs are stored as numbers instead of text", why:"The way an ID is stored affects its leading zeros, but not how many times it appears. A count of 2 means that the ID is repeated."}
     ]},
     {id:"t3u2-l1-x7", after:3, type:"explain", q:"A researcher keeps one sheet with a row per plot: each row repeats the household’s village and number of members, then gives the plot’s crop and area. Explain why splitting this into two tables linked by `hh_id` is better.", hint:"Ask “one row = one what?” for each piece of information.", model:"Village and household size describe the household. Crop and area describe each plot. They are two kinds of observation. In one plot-level sheet, household facts are typed again on every plot row. This wastes effort and invites copies that disagree, such as the same household listed in two villages. A households table (one row per household) and a plots table (one row per plot) both carry `hh_id`. They store each fact once, and a lookup can still join them for questions like plot area per village.", points:["Identifies two kinds of observation: households and plots", "Explains the problem of repeating household facts on every row", "Describes two tables linked by the `hh_id` ID column", "Says the tables can be joined again, for example with a lookup"]}
    ],
@@ -285,22 +285,22 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t3u2-l1-x4", after:0, type:"number", q:"A wide sheet has one row for each of **40** households and a column for each of **4** kinds of livestock (oxen, cows, goats, chickens), plus the `hh_id` column. Tomás reshapes it into a long table with the columns `hh_id`, `animal` and `count`. How many data rows (not counting the header) will the long table have?", answer:160, tol:0, unit:"rows", why:"Each household-and-animal pair becomes one row: 40 households × 4 kinds of livestock = **160** rows. The hh_id column doesn’t multiply anything; it’s repeated on each of the 160 rows.", wrongs:[
-      {v:40, tol:0, why:"40 is the number of rows in the wide table. In the long table each household needs one row per kind of animal: 40 × 4 = 160."},
-      {v:200, tol:0, why:"That multiplies by 5, counting hh_id as if it were a kind of livestock. Only the 4 livestock columns turn into rows: 40 × 4 = 160."},
-      {v:44, tol:0, why:"That adds households and animal types. Each household gets a row for each animal: multiply, 40 × 4 = 160."}
+    {id:"t3u2-l1-x4", after:0, type:"number", q:"A wide sheet has one row for each of **40** households and a column for each of **4** kinds of livestock (oxen, cows, goats, chickens), plus the `hh_id` column. Tomás reshapes it into a long table with the columns `hh_id`, `animal` and `count`. How many data rows (not counting the header) will the long table have?", answer:160, tol:0, unit:"rows", why:"Each pair of a household and an animal becomes one row: 40 households × 4 kinds of livestock = **160** rows. The hh_id column doesn’t multiply anything. It’s repeated on each of the 160 rows.", wrongs:[
+      {v:40, tol:0, why:"The wide table has 40 rows. In the long table, each household needs one row for each kind of animal: 40 × 4 = 160."},
+      {v:200, tol:0, why:"You multiplied by 5, so you counted hh_id as a kind of livestock. Only the 4 livestock columns turn into rows: 40 × 4 = 160."},
+      {v:44, tol:0, why:"You added the households and the kinds of animal. Each household gets a row for each animal, so multiply: 40 × 4 = 160."}
     ], hint2:"Count the pairs: every household with every kind of animal."},
     {id:"t3u2-l1-x5", after:3, type:"match", q:"Match each layout with the best description of it.", pairs:[
-      ["station | jan_mm | feb_mm | mar_mm","Wide: months are spread across columns","Each month has its own column, so the month is hidden in the column names."],
-      ["station | month | rain_mm","Long: month is a variable with its own column","Each reading has its own row; adding April means adding rows, not columns."],
-      ["A pivot table with stations as rows and months as columns","A wide summary built from long data","Pivot tables turn long data into wide summaries without changing the source."],
-      ["hh_id | village | members, and separately plot_id | hh_id | crop","Two linked tables for two kinds of observation","Households and plots are different things, joined by hh_id."]
+      ["station | jan_mm | feb_mm | mar_mm","Wide: months are spread across columns","Each month has its own column, so you only find the month in the column names."],
+      ["station | month | rain_mm","Long: month is a variable with its own column","Each reading has its own row. To add April, you add rows and leave the columns as they are."],
+      ["A pivot table with stations as rows and months as columns","A wide summary built from long data","A pivot table turns long data into a wide summary and doesn’t change the source."],
+      ["hh_id | village | members, and separately plot_id | hh_id | crop","Two linked tables for two kinds of observation","Households and plots are different things, so each has its own table. The hh_id joins them."]
     ]},
     {id:"t3u2-l7-x1", after:3, type:"mcq", q:"Priya reshapes a wide table of 12 products × 4 quarters into a long table by copying and pasting. What is the quickest way to catch a value she pasted twice or missed?", options:[
-      {t:"Compare the total of the long table’s values with the total of the wide table’s values", ok:true, why:"Right. A missed or doubled value changes the total, so the two sums no longer match. Also check the row count: 12 × 4 = 48."},
-      {t:"Sort the long table A to Z by product, then scroll through it to look for repeats", why:"Sorting puts rows in order, but a doubled or missing value still looks normal in the list."},
-      {t:"Make the header row bold", why:"Formatting doesn’t check any values."},
-      {t:"Count the columns of the long table", why:"The long table always has three columns (product, quarter, value), whether or not a value went missing."}
+      {t:"Compare the total of the long table’s values with the total of the wide table’s values", ok:true, why:"If Priya missed a value or pasted it twice, the total changes and the two sums no longer match. She should also check the number of rows: 12 × 4 = 48."},
+      {t:"Sort the long table A to Z by product, then scroll through it to look for repeats", why:"After sorting, the rows are in order, but a doubled or missing value still looks normal in the list."},
+      {t:"Make the header row bold", why:"Bold headers don’t check any of the values."},
+      {t:"Count the columns of the long table", why:"The long table always has three columns (product, quarter, value), even when a value is missing."}
     ]}
    ],
    apply:{intro:"Make a wide summary from long data, then reshape a table of your own. The pivot table **needs a computer**; the second task doesn’t.", tasks:[
@@ -405,20 +405,20 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u2-l2-x2", after:1, type:"sort", q:"Sione is choosing column names for a volunteer survey that will later be analyzed in R. Which names work well, and which should he change?", buckets:["Good name","Change it"], items:[
-      {t:"`hours_per_week`", b:0, why:"Lowercase, underscores, meaningful: works everywhere."},
-      {t:"`Hours / week`", b:1, why:"Spaces and a slash. In R he’d need special quote marks around it every time; `hours_per_week` is easier."},
-      {t:"`2nd_language`", b:1, why:"Names starting with a digit aren’t allowed as plain names in R or Python. Try `second_language` or `language_2`."},
-      {t:"`age_years`", b:0, why:"Meaningful, and the unit is in the name."},
-      {t:"`x`", b:1, why:"Too short to understand later. Nobody will know what x held. Use a name that says what the column records."},
-      {t:"`postal_code`", b:0, why:"Short and clear. (Store the values as text.)"}
+      {t:"`hours_per_week`", b:0, why:"This name is lowercase, it has underscores instead of spaces, and it says what it means. It works in every program."},
+      {t:"`Hours / week`", b:1, why:"This name has spaces and a slash. In R he’d have to put special quote marks around it every time, so `hours_per_week` is easier."},
+      {t:"`2nd_language`", b:1, why:"In R and Python, a plain name can’t start with a digit. Try `second_language` or `language_2`."},
+      {t:"`age_years`", b:0, why:"The name says what the column means, and the unit is in it too."},
+      {t:"`x`", b:1, why:"This name is too short, so later nobody will know what x was. Choose a name that says what the column records."},
+      {t:"`postal_code`", b:0, why:"This name is short and clear. (Store the values as text.)"}
     ]},
     {id:"t3u2-l2-x3", after:3, type:"spot", q:"Tomás typed these rows into a food-bank donations sheet. Tap every cell that should be changed so a program can use the data.", ask:"should be changed", mono:true, parts:[
-      "Columns: date | donor_id | weight_kg | note\nRow 1: ", {t:"2026-05-04", flag:false, why:"A real date in year-month-day form: fine."}, " | ", {t:"D-017", flag:false, why:"A consistent text ID: fine."}, " | ", {t:"12.5", flag:false, why:"Just the number; the unit is in the header."}, " | mixed cans\nRow 2: ", {t:"(blank: same date as above)", flag:true, why:"A blank meaning “same as above” is read as missing, and is lost if rows are sorted. Fill in 2026-05-04."}, " | ", {t:"D-021", flag:false, why:"Consistent ID: fine."}, " | ", {t:"8 kg", flag:true, why:"The unit makes this text, so SUM skips it. Type 8; the header already says kg."}, " | ", {t:"cans only", flag:false, why:"A note in the note column: fine."}, "\nRow 3: 2026-05-11 | ", {t:"d17", flag:true, why:"The same donor as D-017 written differently. Use exactly `D-017` so counts per donor work."}, " | ", {t:"20 (approx.)", flag:true, why:"A number with a note is text. Type 20, and record “approximate” in the note column (or an `estimated` column)."}, " | rice"
+      "Columns: date | donor_id | weight_kg | note\nRow 1: ", {t:"2026-05-04", flag:false, why:"This is a real date in year-month-day form, so it’s fine."}, " | ", {t:"D-017", flag:false, why:"This ID is text and follows the same pattern as the others, so it’s fine."}, " | ", {t:"12.5", flag:false, why:"The cell has just the number, and the unit is in the header."}, " | mixed cans\nRow 2: ", {t:"(blank: same date as above)", flag:true, why:"Programs read this blank as missing, and after sorting nobody can tell which date it meant. Fill in 2026-05-04."}, " | ", {t:"D-021", flag:false, why:"This ID follows the same pattern as D-017, so it’s fine."}, " | ", {t:"8 kg", flag:true, why:"The unit turns this into text, so SUM skips it. Type 8, because the header already says kg."}, " | ", {t:"cans only", flag:false, why:"This is a note, and it’s in the note column, so it’s fine."}, "\nRow 3: 2026-05-11 | ", {t:"d17", flag:true, why:"This is the same donor as D-017, but written differently. Always write `D-017`, so that you can count the donations of each donor."}, " | ", {t:"20 (approx.)", flag:true, why:"With the note, this number becomes text. Type 20, and write “approximate” in the note column (or use an `estimated` column)."}, " | rice"
     ]},
     {id:"t3u2-l2-x4", after:3, type:"match", q:"Match each habit with the better way to record the same information.", pairs:[
-      ["Rows for excluded samples shaded gray","An `exclude` column (TRUE / FALSE) and an `exclude_reason`","Columns can be filtered and counted, and survive export to CSV; shading doesn’t."],
-      ["`0 (below threshold)` in a value cell","`0` in the value cell and “below threshold” in a note column","The value stays a number; the note is kept where people and programs can read it."],
-      ["A merged “Site A” cell beside ten rows","A `site` column with “Site A” on each of the ten rows","Every row then carries its own site, and sorting can’t separate rows from their site."],
+      ["Rows for excluded samples shaded gray","An `exclude` column (TRUE / FALSE) and an `exclude_reason`","You can filter and count a column, and it’s still there after an export to CSV. Shading gets lost."],
+      ["`0 (below threshold)` in a value cell","`0` in the value cell and “below threshold” in a note column","The value stays a number, and people and programs can both read the note."],
+      ["A merged “Site A” cell beside ten rows","A `site` column with “Site A” on each of the ten rows","Now every row has its own site, and it keeps it even when you sort the sheet."],
       ["A cell comment saying “scale B used”","A `scale` column","Most analysis programs can’t see cell comments."]
     ]},
     {id:"t3u2-l2-x7", after:3, type:"explain", q:"A colleague marks the rows to leave out of an analysis by shading them gray. Explain why an indicator column is a better way to record this decision.", model:"Color is formatting, not data. Formulas and analysis programs can’t read it, it disappears when the file is saved as CSV, and some people can’t see it. So the decision could be lost or ignored by the analysis. A column such as `exclude` (TRUE or FALSE), with an `exclude_reason`, can be filtered, counted and read by R or Python, and survives export. If people still want the gray, conditional formatting can shade rows from that column, so the color shows the data rather than being it.", points:["Says formulas and analysis programs can’t read color", "Says color is lost when saving as CSV (and not everyone can see it)", "Proposes an indicator column such as `exclude`, ideally with a reason", "Mentions that conditional formatting can still show the column as color"]}
@@ -516,22 +516,22 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u2-l2-x1", after:0, type:"mcq", q:"Mei’s Team column contains `Blue`, `blue`, `Blue ` (with a trailing space) and `BLUE`. In Google Sheets, `=COUNTIF(C2:C200, \"Blue\")` gives 47, and she has 50 Blue team rows. What is the most likely cause?", options:[
-      {t:"Some entries have extra spaces, so they don’t match", ok:true, why:"Right. COUNTIF treats Blue, blue and BLUE as the same, so capitals aren’t the problem. A trailing space (or another hidden character) makes a different value. TRIM the column (or use a dropdown) so every entry is exactly `Blue`."},
-      {t:"COUNTIF is case-sensitive, so it missed `blue` and `BLUE`", why:"COUNTIF ignores capitals in Excel, Google Sheets and LibreOffice Calc. The difference must come from something else, such as spaces."},
-      {t:"COUNTIF can only count up to 47 cells in a range", why:"There is no such limit; COUNTIF can search millions of cells."},
-      {t:"The range C2:C200 is too small", why:"If her 50 rows are inside C2:C200, the range is fine. The mismatch comes from the values, not the range."}
+      {t:"Some entries have extra spaces, so they don’t match", ok:true, why:"COUNTIF treats Blue, blue and BLUE as the same, so capitals aren’t the problem. With a space at the end (or another hidden character), it’s a different value. Mei can TRIM the column (or use a dropdown) so that every entry is `Blue`."},
+      {t:"COUNTIF is case-sensitive, so it missed `blue` and `BLUE`", why:"COUNTIF ignores capitals in Excel, Google Sheets and LibreOffice Calc. Something else must make the difference, such as spaces."},
+      {t:"COUNTIF can only count up to 47 cells in a range", why:"COUNTIF has no limit like this. It can search millions of cells."},
+      {t:"The range C2:C200 is too small", why:"If her 50 rows are inside C2:C200, the range is fine. The problem is in the values."}
     ]},
     {id:"t3u2-l2-x5", after:1, type:"mcq", q:"Ana copies a list of town names from a web page into Excel. `=XLOOKUP(\"Lagos\", A2:A40, B2:B40)` returns #N/A even though Lagos is clearly in the list. A TRIMmed copy of the list still doesn’t match. What’s the most likely cause?", options:[
-      {t:"A non-breaking space from the web page, which Excel’s TRIM doesn’t remove", ok:true, why:"Right. Microsoft’s help says TRIM removes the ordinary space (character 32) but not the non-breaking space (character 160) common on web pages. `=TRIM(SUBSTITUTE(A2, CHAR(160), \" \"))` in a helper column cleans it; pasting as values only helps next time."},
-      {t:"XLOOKUP can’t search text", why:"XLOOKUP looks up text all the time. The town names themselves contain something extra."},
-      {t:"Lagos is in a merged cell", why:"Merged cells cause sorting and copying problems, but nothing in the story points to them. The data came from a web page, which suggests hidden characters."},
-      {t:"The town names are formatted in bold", why:"Formatting doesn’t change a cell’s value, so it can’t stop a match."}
+      {t:"A non-breaking space from the web page, which Excel’s TRIM doesn’t remove", ok:true, why:"Microsoft’s help says TRIM removes the ordinary space (character 32) but not the non-breaking space (character 160), which is common on web pages. `=TRIM(SUBSTITUTE(A2, CHAR(160), \" \"))` in a helper column cleans the names. Pasting as values only helps next time."},
+      {t:"XLOOKUP can’t search text", why:"XLOOKUP can look up text without any problem. The town names must contain something extra."},
+      {t:"Lagos is in a merged cell", why:"Merged cells make sorting and copying harder, but the question doesn’t mention any. The data came from a web page, so hidden characters are more likely."},
+      {t:"The town names are formatted in bold", why:"Bold only changes how a cell looks. The value stays the same, so it can still match."}
     ]},
     {id:"t3u2-l2-x6", after:3, type:"order", q:"Put Priya’s quick consistency check of a new Category column in a sensible order. She will change some entries, so she protects the original before she does anything else.", items:[
-      {t:"Work on a copy of the sheet, not the original", why:"First, protect the original so any mistake can be undone."},
-      {t:"Read the column’s filter list, then sort the column, to find the variants", why:"The filter list shows each different entry once, and sorting brings odd entries together."},
-      {t:"Fix the variants to one spelling and note what you changed", why:"Fix, and record the change so others know what happened."},
-      {t:"Add a dropdown list so new entries stay consistent", why:"Finally, stop the problem coming back (Lesson 10)."}
+      {t:"Work on a copy of the sheet, not the original", why:"Priya protects the original first, so she can undo any mistake."},
+      {t:"Read the column’s filter list, then sort the column, to find the variants", why:"The filter list shows each different entry once. When the column is sorted, odd entries end up next to each other."},
+      {t:"Fix the variants to one spelling and note what you changed", why:"She fixes the variants and writes down what she changed, so other people know what happened."},
+      {t:"Add a dropdown list so new entries stay consistent", why:"At the end, she makes sure the problem doesn’t come back (Lesson 10)."}
     ]}
    ],
    apply:{intro:"Find hidden variants in a column, then practice pasting values. Menus are easier to find on a computer.", tasks:[
@@ -633,34 +633,34 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u2-l3-x1", after:0, type:"sort", q:"Oluwaseun records bird counts at a garden feeder each morning. For each situation, what should go in the count cell?", buckets:["Type 0","Use the missing-value code"], items:[
-      {t:"She watched for the full 15 minutes and no robins came", b:0, why:"She observed, and the count was zero. That’s data."},
-      {t:"She was away and nobody watched that morning", b:1, why:"Nothing was observed, so the count is unknown, not zero."},
-      {t:"She watched for only 2 minutes before rain stopped her, seeing no sparrows", b:1, why:"A 2-minute watch isn’t comparable to the 15-minute method, so the 15-minute count is unknown. Note the reason in a separate column."},
-      {t:"She watched the full time and saw no orioles, which are rare there", b:0, why:"Rare or not, she looked and counted zero. Leaving it blank would hide a real observation."},
-      {t:"The page with Tuesday’s counts got wet and can’t be read", b:1, why:"The count existed but is lost: unknown. Record the reason (“sheet damaged”) in the notes column."}
+      {t:"She watched for the full 15 minutes and no robins came", b:0, why:"She watched the whole time and counted zero robins, so the zero is real data."},
+      {t:"She was away and nobody watched that morning", b:1, why:"Nobody watched, so the count is unknown. A zero would say that no birds came."},
+      {t:"She watched for only 2 minutes before rain stopped her, seeing no sparrows", b:1, why:"You can’t compare 2 minutes with the usual 15, so the 15-minute count is unknown. Write the reason in a separate column."},
+      {t:"She watched the full time and saw no orioles, which are rare there", b:0, why:"She looked and counted zero, even if orioles are rare there. A blank would hide a real observation."},
+      {t:"The page with Tuesday’s counts got wet and can’t be read", b:1, why:"Somebody counted the birds, but the numbers are lost, so they’re unknown now. Write the reason (“sheet damaged”) in the notes column."}
     ]},
-    {id:"t3u2-l3-x2", after:1, type:"number", q:"A column of wait times (minutes) holds 12, 8, −999, 15 and 10, where −999 means “not recorded”. What does `=AVERAGE()` of the five cells return?", answer:-190.8, tol:0.05, unit:"minutes", why:"AVERAGE treats −999 as a number: (12 + 8 − 999 + 15 + 10) ÷ 5 = −954 ÷ 5 = **−190.8**. A negative average wait is impossible, which is the clue that a code got into the calculation. Without it, the average of the four real times is 45 ÷ 4 = 11.25.", wrongs:[
-      {v:11.25, tol:0.01, why:"11.25 is what you’d get if the −999 were blank or text (45 ÷ 4). But −999 is a number, so AVERAGE includes it."},
-      {v:9, tol:0.01, why:"9 treats −999 as 0 (45 ÷ 5). The cell holds −999, not 0, so the total is −954."},
-      {v:-238.5, tol:0.05, why:"That divides −954 by 4. AVERAGE counts every number in the range, including −999, so it divides by 5."}
+    {id:"t3u2-l3-x2", after:1, type:"number", q:"A column of wait times (minutes) holds 12, 8, −999, 15 and 10, where −999 means “not recorded”. What does `=AVERAGE()` of the five cells return?", answer:-190.8, tol:0.05, unit:"minutes", why:"AVERAGE treats −999 as a number: (12 + 8 − 999 + 15 + 10) ÷ 5 = −954 ÷ 5 = **−190.8**. People can’t wait for a negative time, so you can tell that a code got into the calculation. Without it, the average of the four real times is 45 ÷ 4 = 11.25.", wrongs:[
+      {v:11.25, tol:0.01, why:"You’d get 11.25 if the −999 were blank or text (45 ÷ 4). But −999 is a number, so AVERAGE includes it."},
+      {v:9, tol:0.01, why:"You counted the −999 as 0 (45 ÷ 5). The cell holds −999, so the total is −954."},
+      {v:-238.5, tol:0.05, why:"You divided −954 by 4. AVERAGE counts every number in the range, including −999, so it divides by 5."}
     ], hint2:"Add all five numbers, including −999, then divide by how many numbers there are."},
     {id:"t3u2-l3-x3", after:1, type:"match", q:"Each cell is in a range that AVERAGE, COUNT and COUNTA look at. Match what the cell holds with how the functions treat it.", pairs:[
-      ["An empty cell","Skipped by AVERAGE, COUNT and COUNTA","Blank cells are ignored by all three (but count as 0 in direct arithmetic such as =A2+A3)."],
-      ["The text `NA`","Skipped by AVERAGE and COUNT, counted by COUNTA","Text isn’t a number, so AVERAGE and COUNT leave it out; COUNTA counts anything that isn’t empty."],
-      ["The number `0`","Included in all three","Zero is a real number: it lowers an average and is counted."],
-      ["The number `-999`","Included in all three, distorting the average","A number code looks like any other number to a function."]
+      ["An empty cell","Skipped by AVERAGE, COUNT and COUNTA","All three functions ignore blank cells. (In direct arithmetic such as =A2+A3, a blank counts as 0.)"],
+      ["The text `NA`","Skipped by AVERAGE and COUNT, counted by COUNTA","AVERAGE and COUNT leave out text, because it isn’t a number. COUNTA counts anything that isn’t empty."],
+      ["The number `0`","Included in all three","Zero is a real number, so all three count it. It also lowers the average."],
+      ["The number `-999`","Included in all three, distorting the average","For a function, a number code looks like any other number."]
     ]},
     {id:"t3u2-l3-x6", after:2, type:"mcq", q:"Kenji and Lucía are setting up a shared survey sheet. Kenji wants missing answers left blank; Lucía wants `NA` typed in every missing cell. Which statement is most accurate?", options:[
-      {t:"Either can work, if they choose one and write it down", ok:true, why:"Right. What matters is choosing one, never using a number like −999, and writing the choice in the data dictionary. Data Carpentry prefers blanks; Broman and Woo prefer NA so missing values are clearly intended."},
-      {t:"Blank is always wrong because programs can’t read empty cells", why:"Most programs read empty cells as missing; Data Carpentry calls blanks the best option. The risk is only that a blank can’t show whether it was intended."},
-      {t:"NA is always wrong because spreadsheets treat it as text", why:"It is text in a spreadsheet, but that makes arithmetic fail loudly rather than silently, and R reads it as missing. Broman and Woo recommend it."},
-      {t:"They should use −999 so the column stays numeric", why:"Both guides say to avoid number codes: they get included in calculations, as the hook showed."}
+      {t:"Either can work, if they choose one and write it down", ok:true, why:"They should choose one code, never a number like −999, and write their choice in the data dictionary. Data Carpentry prefers blanks. Broman and Woo prefer NA, because it shows that the value is missing on purpose."},
+      {t:"Blank is always wrong because programs can’t read empty cells", why:"Most programs read empty cells as missing, and Data Carpentry calls blanks the best option. The only risk is that you can’t see whether somebody left the cell blank on purpose."},
+      {t:"NA is always wrong because spreadsheets treat it as text", why:"NA is text in a spreadsheet, but then arithmetic gives an error that you can see, and R reads it as missing. Broman and Woo recommend it."},
+      {t:"They should use −999 so the column stays numeric", why:"Both guides say to avoid number codes, because they get included in calculations. You saw this in the example at the start of the lesson."}
     ]},
     {id:"t3u2-l3-x4", after:2, type:"mcq", q:"Dmitri shares a CSV of countries with a column `iso2` (two-letter country codes), and uses `NA` for missing values elsewhere. A colleague opens it in Python with pandas and finds Namibia’s code missing. Why?", options:[
-      {t:"Namibia’s code is `NA`, which pandas reads as a missing value by default", ok:true, why:"Right. pandas (and R) read the text NA as missing unless told otherwise. The colleague can switch that off for the iso2 column, or Dmitri can choose a different missing code and write it in the dictionary."},
-      {t:"pandas can’t read two-letter codes", why:"It reads text of any length. The problem is the specific text `NA`, which is also a common missing-value code."},
-      {t:"The CSV was saved in the wrong encoding", why:"Encoding problems garble accented letters; they don’t make a plain two-letter code vanish."},
-      {t:"Namibia was deleted when the file was sorted", why:"Sorting moves whole rows; it doesn’t delete values. The row is there with its code read as missing."}
+      {t:"Namibia’s code is `NA`, which pandas reads as a missing value by default", ok:true, why:"pandas (and R) read the text NA as missing unless you tell them not to. The colleague can switch that off for the iso2 column. Or Dmitri can choose a different missing code and write it in the dictionary."},
+      {t:"pandas can’t read two-letter codes", why:"pandas can read text of any length. The problem is the text `NA`, because it’s also a common code for missing values."},
+      {t:"The CSV was saved in the wrong encoding", why:"A wrong encoding garbles accented letters. It doesn’t make a plain two-letter code disappear."},
+      {t:"Namibia was deleted when the file was sorted", why:"Sorting moves whole rows and doesn’t delete any values. Namibia’s row is still there, but its code was read as missing."}
     ]},
     {id:"t3u2-l3-x7", after:3, type:"explain", q:"Four households report 3, 0, 5 and 2 cows. Explain why it matters whether the household with no cows is typed as 0 or left blank, and when a blank is the right choice.", hint:"Work out AVERAGE both ways.", model:"A 0 is a measurement: this household has no cows. A blank means “we don’t know”, and AVERAGE skips it. Typed as 0, the average is 10 ÷ 4 = **2.5**; left blank, the household drops out and the average becomes 10 ÷ 3 ≈ **3.3**, which is too high. Neither gives an error. A blank (or the dataset’s one missing-value code) is right only when nobody recorded the count; typing 0 for an unmeasured value would wrongly pull the average down.", points:["Says 0 is a real value and a blank means unknown", "Shows the two averages differ (2.5 against about 3.3)", "Notes that neither mistake produces an error message", "Says to use the missing code only when the value really wasn’t recorded"]}
    ],
@@ -744,21 +744,21 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u2-l3-x5", after:0, type:"spot", q:"Fatima drafted this data dictionary row for her library’s visitor survey. Tap every part that is missing or unclear enough to cause problems later.", ask:"needs fixing", parts:[
-      "Variable: ", {t:"visits", flag:false, why:"A short, clear variable name: fine."}, "\nDescription: ", {t:"How often they come", flag:true, why:"Too vague: per week, per month, in the last year? Use the exact survey question wording, such as “How many times did you visit in the last 30 days?”."}, "\nType: ", {t:"whole number", flag:false, why:"Clear: a count."}, "\nUnit: ", {t:"(left empty)", flag:true, why:"A count of visits over what period? The unit (visits in the last 30 days) is what makes the numbers comparable."}, "\nAllowed values: ", {t:"0–60", flag:false, why:"A sensible range that can become a validation rule."}, "\nMissing: ", {t:"sometimes blank, sometimes 99", flag:true, why:"Two codes, and one is a number that will be averaged as 99 visits. Pick one code (blank or NA) and say so."}
+      "Variable: ", {t:"visits", flag:false, why:"The variable name is short and clear, so it’s fine."}, "\nDescription: ", {t:"How often they come", flag:true, why:"This is too vague. Does it mean per week, per month or in the last year? Use the exact survey question, such as “How many times did you visit in the last 30 days?”."}, "\nType: ", {t:"whole number", flag:false, why:"It’s clear that this column holds a count."}, "\nUnit: ", {t:"(left empty)", flag:true, why:"Readers can’t tell which period the count covers. With a unit (visits in the last 30 days), the numbers can be compared."}, "\nAllowed values: ", {t:"0–60", flag:false, why:"This range makes sense, and Fatima can turn it into a validation rule."}, "\nMissing: ", {t:"sometimes blank, sometimes 99", flag:true, why:"Fatima uses two codes, and one is a number that would be averaged as 99 visits. She should pick one code (blank or NA) and write it down."}
     ]},
     {id:"t3u2-l9-x1", after:2, type:"sort", q:"Hana is documenting a bird-count project. Where does each piece of information belong?", buckets:["Data dictionary","README file"], items:[
-      {t:"`count` is a whole number of birds seen in 15 minutes", b:0, why:"It describes one column: its meaning, type and unit."},
-      {t:"`species` must be one of 12 listed names", b:0, why:"Allowed values for one column belong in its dictionary row."},
-      {t:"The data was collected by three volunteers in spring 2026", b:1, why:"Who, when and how describe the whole project: README."},
-      {t:"`counts.csv` holds one row per species per morning", b:1, why:"What each file holds is project-level information: README."},
-      {t:"This version replaces the one from 2026-05-01", b:1, why:"Versions of the whole dataset go in the README."},
-      {t:"`temp_c` is the air temperature in °C at the start", b:0, why:"Meaning and unit of one column: dictionary."}
+      {t:"`count` is a whole number of birds seen in 15 minutes", b:0, why:"This tells you the meaning, type and unit of one column."},
+      {t:"`species` must be one of 12 listed names", b:0, why:"These are the allowed values for one column, so they go in the dictionary row for that column."},
+      {t:"The data was collected by three volunteers in spring 2026", b:1, why:"Who collected the data, when and how is about the whole project, so it goes in the README."},
+      {t:"`counts.csv` holds one row per species per morning", b:1, why:"This describes a whole file, so it’s information about the project and goes in the README."},
+      {t:"This version replaces the one from 2026-05-01", b:1, why:"This is about the version of the whole dataset, so it goes in the README."},
+      {t:"`temp_c` is the air temperature in °C at the start", b:0, why:"This gives the meaning and unit of one column, so it goes in the dictionary."}
     ]},
     {id:"t3u2-l9-x2", after:2, type:"mcq", q:"While Kenji is still working on his survey workbook, where should the explanation of each column be kept?", options:[
-      {t:"On a separate `dictionary` sheet in the same workbook", ok:true, why:"Right. It stays next to the data but out of the data table. When he shares, he saves it as its own file."},
-      {t:"In the first rows of the data sheet, above the headers", why:"Notes above the headers break the table: programs read them as data, and the real headers are no longer in row 1."},
+      {t:"On a separate `dictionary` sheet in the same workbook", ok:true, why:"The dictionary stays next to the data without being inside the data table. When Kenji shares it, he can save it as a file of its own."},
+      {t:"In the first rows of the data sheet, above the headers", why:"Notes above the headers break the table. Programs read them as data, and the real headers are no longer in row 1."},
       {t:"In cell comments on each header", why:"Most analysis programs can’t see comments, and they are lost when the sheet is saved as CSV."},
-      {t:"Only in his memory until the project ends", why:"Details are forgotten quickly, and nobody else can read his memory. Write the dictionary as you design the sheet."}
+      {t:"Only in his memory until the project ends", why:"People forget details quickly, and nobody else can read his memory. He should write the dictionary while he designs the sheet."}
     ]}
    ],
    apply:{intro:"Document a small dataset of your own. Typing is quicker on a computer.", tasks:[
@@ -843,44 +843,44 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u2-l4-x1", after:0, type:"mcq", q:"In B2 Amara has the date 2026-03-02, stored as 46083. C2 contains `=B2+30`. What happens?", options:[
-      {t:"C2 holds 46113, which shows as 2026-04-01", ok:true, why:"Right. Dates are day counts, so adding 30 adds 30 days. March has 31 days, so March 2 + 30 days = April 1."},
-      {t:"C2 shows 2026-03-32, because the day number goes up by 30", why:"There is no March 32. The app adds days to the serial number, then shows the real date that number stands for: April 1."},
-      {t:"C2 shows #VALUE!, because you can’t add a number to a date", why:"You can: a date is a number underneath, so adding 30 works. #VALUE! would appear if B2 held text that only looked like a date."},
-      {t:"C2 adds 30 months, giving a date in 2028", why:"Adding a plain number adds days. Adding months needs a different function."}
+      {t:"C2 holds 46113, which shows as 2026-04-01", ok:true, why:"Dates are stored as day counts, so adding 30 adds 30 days. March has 31 days, so 30 days after March 2 is April 1."},
+      {t:"C2 shows 2026-03-32, because the day number goes up by 30", why:"There’s no March 32. The app adds the days to the stored number and then shows the real date for that number, April 1."},
+      {t:"C2 shows #VALUE!, because you can’t add a number to a date", why:"A date is a number underneath, so you can add 30 to it. You’d see #VALUE! if B2 held text that only looked like a date."},
+      {t:"C2 adds 30 months, giving a date in 2028", why:"If you add a plain number, you add days. For months, you need a different function."}
     ]},
     {id:"t3u2-l4-x2", after:1, type:"spot", q:"Kenji types these dates, all meant **day first**, into a sheet whose locale reads dates **month first** (as in the United States). Tap every entry that ends up stored wrongly, either as a different date or as text.", ask:"is stored wrongly", mono:true, parts:[
-      "", {t:"12/07/2026", flag:true, why:"Read as month 12, day 7: stored as December 7, not July 12. A real date, but the wrong one, and it looks normal."}, "\n", {t:"13/07/2026", flag:true, why:"There’s no month 13, so the sheet keeps it as text: it won’t sort or subtract with the dates."}, "\n", {t:"01/01/2026", flag:false, why:"Day and month are the same, so either reading gives January 1. Correct, by luck."}, "\n", {t:"2026-07-14", flag:false, why:"Year-month-day has one reading: stored correctly as July 14."}, "\n", {t:"07/08/2026", flag:true, why:"Meant as August 7; read month first as July 8."}, "\n", {t:"25/07/2026", flag:true, why:"No month 25, so it stays as text."}
+      "", {t:"12/07/2026", flag:true, why:"The sheet reads this as month 12, day 7, so it stores December 7 instead of July 12. It’s a real date, so the mistake is hard to notice."}, "\n", {t:"13/07/2026", flag:true, why:"There’s no month 13, so the sheet keeps this as text. It won’t sort with the dates, and you can’t subtract dates with it."}, "\n", {t:"01/01/2026", flag:false, why:"The day and the month are both 1, so it’s January 1 either way. This one is only right by luck."}, "\n", {t:"2026-07-14", flag:false, why:"A date in year-month-day form can only be read one way, so it’s stored correctly as July 14."}, "\n", {t:"07/08/2026", flag:true, why:"Kenji means August 7, but the sheet reads the month first and stores July 8."}, "\n", {t:"25/07/2026", flag:true, why:"There’s no month 25, so this stays as text."}
     ]},
     {id:"t3u2-l4-x8", after:1, type:"explain", q:"Dates typed day-first, such as `05/07/2026` (July 5) and `13/07/2026` (July 13), are entered into a sheet whose locale reads dates month-first. Explain what happens to the column and why it is dangerous.", model:"The sheet reads the first number as the month. `05/07/2026` becomes May 7, 2026: a real date, but the wrong one. `13/07/2026` can’t be a date, because there’s no month 13, so it stays as text. The column ends up half wrong dates and half text, with no error message, so sorting, charts and date arithmetic mix them without warning. Typing dates as YYYY-MM-DD, or stating the date order when importing, prevents it.", points:["Says the sheet reads the first number as the month", "Explains that days 1 to 12 become different, wrong dates", "Explains that days 13 to 31 stay as text", "Says there is no warning, so later sorting or arithmetic goes wrong", "Gives a fix: ISO dates or stating the order on import"]},
     {id:"t3u2-l4-x4", after:2, type:"match", q:"Match each way of recording a date with its main drawback.", pairs:[
-      ["A real date shown in your local style (03/04/2026)","Readers and imports in other countries may read day and month the other way round","The stored value is fine, but the shown and exported text is ambiguous."],
-      ["Separate year, month and day columns","You need DATE() to rebuild a date before calculating with it","The parts are safe numbers, but date arithmetic needs them put back together."],
-      ["Text typed with an apostrophe ('2026-04-03)","No date arithmetic or date sorting until it’s converted","The app keeps it exactly, because it treats it as text."],
-      ["A real date shown as yyyy-mm-dd","An import into another app may still guess its type","It’s clear to people; say the format in the dictionary so programs read it right too."]
+      ["A real date shown in your local style (03/04/2026)","Readers and imports in other countries may read day and month the other way round","The stored value is fine, but other people can misread the text that’s shown or exported."],
+      ["Separate year, month and day columns","You need DATE() to rebuild a date before calculating with it","The three parts are safe numbers, but you have to put them back together before you can calculate with the date."],
+      ["Text typed with an apostrophe ('2026-04-03)","No date arithmetic or date sorting until it’s converted","The app keeps the entry the way you typed it, because it treats it as text."],
+      ["A real date shown as yyyy-mm-dd","An import into another app may still guess its type","People can read this date without any doubt. Write the format in the dictionary, so programs read it correctly too."]
     ]},
     {id:"t3u2-l4-x6", after:2, type:"order", q:"Put Hana’s steps for splitting an interview_date column (real dates in column A) into year, month and day columns in order.", items:[
-      {t:"Check that the dates are real dates: they line up on the right", why:"YEAR, MONTH and DAY need real dates; text dates would give errors or wrong results."},
-      {t:"Add three columns headed year, month and day", why:"Give each part its own variable, with a clear header."},
-      {t:"In row 2 type =YEAR(A2), =MONTH(A2) and =DAY(A2), then fill them down", why:"One formula per part, copied to every row. The columns must exist first."},
-      {t:"Format the three new columns as plain numbers", why:"Some apps show a result such as 2026 as a date until the format is changed."},
-      {t:"Check with =DATE(B2, C2, D2)-A2, which should give 0 in every row", why:"The last step proves that the parts rebuild the original dates."}
+      {t:"Check that the dates are real dates: they line up on the right", why:"YEAR, MONTH and DAY need real dates. With text dates, you’d get errors or wrong results."},
+      {t:"Add three columns headed year, month and day", why:"Each part becomes its own variable, with a clear header."},
+      {t:"In row 2 type =YEAR(A2), =MONTH(A2) and =DAY(A2), then fill them down", why:"You write one formula for each part and copy it to every row. The columns must be there first."},
+      {t:"Format the three new columns as plain numbers", why:"In some apps, a result such as 2026 looks like a date until you change the format."},
+      {t:"Check with =DATE(B2, C2, D2)-A2, which should give 0 in every row", why:"At the end, Hana makes sure that the three parts give her the original dates again."}
     ]},
-    {id:"t3u2-l4-x3", after:3, type:"number", q:"April 3, 2026, is day **46115** in Excel’s 1900 date system and day **44653** in the 1904 system. Tomás pastes dates **as plain numbers** from an old 1904-system workbook into a 1900-system workbook, so no conversion happens. By how many days does every date move?", answer:1462, tol:0, unit:"days", why:"Subtract the two day counts: 46115 − 44653 = **1,462** days, the figure Microsoft gives (four years and one day). The same number means a date 1,462 days earlier in the 1900 system, so every pasted date appears four years and one day too early.", wrongs:[
-      {v:1461, tol:0, why:"Four years of 365.25 days is 1,461, but subtract the two day counts given: 46115 − 44653 = 1,462."},
-      {v:4, tol:0, why:"That’s the difference in years. The question asks for days: 46115 − 44653 = 1,462."},
-      {v:-1462, tol:0, why:"The size of the move is 1,462 days; the dates move earlier. Give the number of days without a minus sign."}
+    {id:"t3u2-l4-x3", after:3, type:"number", q:"April 3, 2026, is day **46115** in Excel’s 1900 date system and day **44653** in the 1904 system. Tomás pastes dates **as plain numbers** from an old 1904-system workbook into a 1900-system workbook, so no conversion happens. By how many days does every date move?", answer:1462, tol:0, unit:"days", why:"Subtract the two day counts: 46115 − 44653 = **1,462** days. Microsoft gives the same figure (four years and one day). In the 1900 system, the same number means a date 1,462 days earlier, so every pasted date is four years and one day too early.", wrongs:[
+      {v:1461, tol:0, why:"Four years of 365.25 days are 1,461 days, but use the two day counts from the question: 46115 − 44653 = 1,462."},
+      {v:4, tol:0, why:"You gave the difference in years. The question asks for days: 46115 − 44653 = 1,462."},
+      {v:-1462, tol:0, why:"The dates move 1,462 days, and they do move earlier. But the question only asks how many days, so leave out the minus sign."}
     ], hint2:"Subtract the smaller day count from the larger one."},
     {id:"t3u2-l4-x5", after:3, type:"mcq", q:"Priya’s lab sends gene lists to people who use Excel, Google Sheets and LibreOffice Calc. According to the 2021 study by Abeysooriya and colleagues, which statement is accurate?", options:[
-      {t:"Excel and Google Sheets converted gene names; text format first prevented it", ok:true, why:"Right. They converted gene names to dates whether the data was opened, pasted or typed. LibreOffice 6.4 and Gnumeric didn’t, and text formatting prevented conversion in Excel and Google Sheets."},
-      {t:"Only Excel converts gene names; Google Sheets never does", why:"The study found Google Sheets converted them too, in all three ways of entering data."},
-      {t:"The problem was solved in 2020 when the genes were renamed, so it no longer matters", why:"Renaming fixed many human gene symbols (SEPT1 became SEPTIN1), but other species’ genes and other codes can still look like dates."},
-      {t:"Making the column bold prevents conversion", why:"Font formatting has no effect on how values are read. Text format (set before entry) does."}
+      {t:"Excel and Google Sheets converted gene names; text format first prevented it", ok:true, why:"Both apps turned gene names into dates, whether people opened, pasted or typed the data. LibreOffice 6.4 and Gnumeric didn’t. Setting the text format first prevented the problem in Excel and Google Sheets."},
+      {t:"Only Excel converts gene names; Google Sheets never does", why:"In the study, Google Sheets converted them too, with all three ways of entering data."},
+      {t:"The problem was solved in 2020 when the genes were renamed, so it no longer matters", why:"Many human genes got new names (SEPT1 became SEPTIN1), and that helped. But genes of other species and other codes can still look like dates."},
+      {t:"Making the column bold prevents conversion", why:"Bold doesn’t change how the app reads a value. Text format does, if you set it before you enter the data."}
     ]},
     {id:"t3u2-l4-x7", after:3, type:"mcq", q:"Sione is typing up handwritten records from a 1987 community festival. The sheets give dates such as “17 Nov” with no year, so he types `17/11`. What will his spreadsheet store?", options:[
-      {t:"November 17 of the current year, which is wrong for these records", ok:true, why:"Right. Apps fill in the current year when none is typed. He should type the full date (1987-11-17) or put year, month and day in separate columns."},
-      {t:"November 17, 1987, because the app can tell the records are old", why:"The app has no way to know; it uses the current year."},
-      {t:"An error, because a date needs a year", why:"Apps accept day and month alone and add the current year, which is why the mistake is easy to miss."},
-      {t:"The text “17/11”, left exactly as typed", why:"Most apps recognize 17/11 as a date in a day-first locale and add a year. (In a month-first locale it might stay as text, which is a different problem.)"}
+      {t:"November 17 of the current year, which is wrong for these records", ok:true, why:"If you don’t type a year, the app fills in the current one. Sione should type the full date (1987-11-17) or put the year, month and day in separate columns."},
+      {t:"November 17, 1987, because the app can tell the records are old", why:"The app can’t know that the records are old. It uses the current year."},
+      {t:"An error, because a date needs a year", why:"Apps accept a day and a month and add the current year themselves. So it’s easy to miss the mistake."},
+      {t:"The text “17/11”, left exactly as typed", why:"In a day-first locale, most apps recognize 17/11 as a date and add a year. (In a month-first locale it might stay as text, which is a different problem.)"}
     ]}
    ],
    apply:{intro:"See how your own app reads dates, then record partial dates safely. Some settings are only in desktop apps.", tasks:[
@@ -953,16 +953,16 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u2-l5-x1", after:2, type:"mcq", q:"Fatima has cleaned her survey data directly in the original file over two weeks. Her supervisor now asks how many answers she changed from “Prefer not to say” to blank. What is the main problem?", options:[
-      {t:"With no untouched original and no record of steps, she can’t compare before and after or show exactly what changed", ok:true, why:"Right. An untouched raw file and a note of each step make cleaning checkable and repeatable. She may be able to recover an earlier version from version history, which is worth trying now."},
-      {t:"Nothing: blank is the right code for missing values, so the change is fine", why:"The choice of code may be fine; the problem is that nobody, including her, can now see what the original data said or how many cells changed."},
-      {t:"She should have used −999 instead of blank", why:"A number code would make things worse: it gets averaged. The issue is the missing raw copy and record, not the code."},
-      {t:"Spreadsheets can’t store “Prefer not to say”", why:"They can store any text. The question is about tracking changes, not storage."}
+      {t:"With no untouched original and no record of steps, she can’t compare before and after or show exactly what changed", ok:true, why:"With an untouched raw file and a note of each step, she could check her cleaning and repeat it. She may still find an earlier version in the version history, so she should try that now."},
+      {t:"Nothing: blank is the right code for missing values, so the change is fine", why:"Blank may be a fine code. The problem is that nobody can see now what the original data said or how many cells changed, not even Fatima."},
+      {t:"She should have used −999 instead of blank", why:"A number code would make things worse, because it gets averaged. The real problem is that there’s no raw copy and no record of the changes."},
+      {t:"Spreadsheets can’t store “Prefer not to say”", why:"Spreadsheets can store any text. Fatima’s problem is that she can’t tell what she changed."}
     ]},
     {id:"t3u2-l5-x9", after:2, type:"mcq", q:"Ana compares a raw column with her cleaned column using `=B2=C2`. Row 7 shows TRUE, but the raw cell says `MALE` and the cleaned cell says `male`. Why?", options:[
-      {t:"An ordinary comparison ignores capital letters; EXACT would show FALSE", ok:true, why:"Right. Spreadsheet comparisons treat capitals and small letters as equal. `=EXACT(B7, C7)` compares every character and shows the change."},
-      {t:"The cleaning didn’t happen in row 7", why:"The two cells differ (MALE and male). The formula just can’t see that kind of difference."},
-      {t:"The formula needs quotes around B2 and C2 to compare the text inside them", why:"With quotes, it would compare the letters “B2” and “C2”, not the cells."},
-      {t:"TRUE means the row was changed", why:"TRUE means the comparison found the two values equal. Here it is fooled by capitals."}
+      {t:"An ordinary comparison ignores capital letters; EXACT would show FALSE", ok:true, why:"For a normal comparison, capitals and small letters are the same. `=EXACT(B7, C7)` compares every character, so it shows the change."},
+      {t:"The cleaning didn’t happen in row 7", why:"The two cells are different (MALE and male). The formula just can’t see this kind of difference."},
+      {t:"The formula needs quotes around B2 and C2 to compare the text inside them", why:"With quotes, the formula would compare the letters “B2” and “C2” instead of the cells."},
+      {t:"TRUE means the row was changed", why:"TRUE means that the comparison treats the two values as equal. It doesn’t notice the change here, because it ignores capitals."}
     ]},
     {id:"t3u2-l5-x8", after:3, type:"explain", q:"Explain why you should keep the raw data file untouched and do all your cleaning on a copy, recording each step as you go.", model:"The raw file is the only record of what was first collected. Suppose you clean that only copy and later find a mistake in your cleaning. You can’t tell what the original said or undo the damage. Instead, keep the raw file read-only and backed up. Work on a copy, with a note of every step. Then you can fix any error by going back to the raw file and redoing the steps. The notes also let others check exactly how the clean file was made.", points:["Says the raw file is the only record of the original values", "Explains that editing it makes mistakes impossible to undo", "Describes working on a copy and recording every step", "Says the steps can be redone or checked by others"]}
    ],
@@ -1050,20 +1050,20 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u2-l5-x2", after:1, type:"match", q:"Match each line of a data dictionary with the validation rule that enforces it.", pairs:[
-      ["`rooms`: whole number, 1 to 20","Whole number between 1 and 20","A range rule refuses 0, 1.5, −3 and a slipped 100."],
-      ["`visit_date`: during fieldwork, 2026-06-01 to 2026-08-31","Date between 2026-06-01 and 2026-08-31","A date rule catches typos in the year and dates outside the study."],
-      ["`roof`: thatch, metal, tile or concrete","List from a range on a lists sheet","A dropdown limits entries to the four spellings."],
-      ["`site_code`: exactly 4 characters","Text length equal to 4","A length rule catches missing or extra characters."],
-      ["`sample_id`: unique","Custom formula with COUNTIF(…)=1","COUNTIF counts how often the ID appears; exactly 1 means unique."]
+      ["`rooms`: whole number, 1 to 20","Whole number between 1 and 20","With this rule, the sheet refuses 0, 1.5, −3 and a 100 that somebody typed by mistake."],
+      ["`visit_date`: during fieldwork, 2026-06-01 to 2026-08-31","Date between 2026-06-01 and 2026-08-31","This rule catches typos in the year and dates outside the study."],
+      ["`roof`: thatch, metal, tile or concrete","List from a range on a lists sheet","With a dropdown, people can only choose one of the four spellings."],
+      ["`site_code`: exactly 4 characters","Text length equal to 4","This rule notices when a character is missing or there’s one too many."],
+      ["`sample_id`: unique","Custom formula with COUNTIF(…)=1","COUNTIF counts how often the ID appears. If the result is 1, the ID is unique."]
     ]},
     {id:"t3u2-l5-x3", after:2, type:"mcq", q:"Tomás set a rule in Excel allowing whole numbers from 1 to 30 in the members column. A week later he finds 45 and 0 in the column. How could they have got in?", options:[
-      {t:"They were pasted, filled in, or there before the rule was set", ok:true, why:"Right. Validation only checks values as they are typed. Microsoft’s help says it doesn’t stop data entered by copying or filling, and rules don’t check existing data. Circle Invalid Data (desktop Excel) will show them, as long as the rule is still on those cells."},
-      {t:"Excel’s validation only works on text, not on whole numbers like these", why:"Whole number and decimal rules are standard validation types. The rule works for typing; the values arrived another way."},
-      {t:"The rule must have been deleted", why:"Not necessarily. An ordinary paste can replace the rule in the cells it is pasted into, but it doesn’t have to: values filled in, pasted as values, or there before the rule get past a rule that is still in place."},
-      {t:"Someone chose “Yes” on a Stop alert", why:"A Stop alert has no option to accept the entry. (A Warning alert does, which is another possible route if he had chosen that style.)"}
+      {t:"They were pasted, filled in, or there before the rule was set", ok:true, why:"Validation only checks values when someone types them. Microsoft’s help says it doesn’t stop data that’s copied or filled in, and rules don’t check data that’s already there. Circle Invalid Data (desktop Excel) will show Tomás these values, as long as the rule is still on those cells."},
+      {t:"Excel’s validation only works on text, not on whole numbers like these", why:"Whole number and decimal rules are standard types of validation. The rule works when people type, but these values got in another way."},
+      {t:"The rule must have been deleted", why:"The rule may still be there. An ordinary paste can replace the rule in the cells you paste into, but it doesn’t have to. Values that were filled in, pasted as values or there before the rule can get past it."},
+      {t:"Someone chose “Yes” on a Stop alert", why:"A Stop alert doesn’t let you accept the entry. (A Warning alert does, so the values could have got in that way if he had chosen that style.)"}
     ]},
     {id:"t3u2-l10-x1", after:2, type:"spot", q:"The rule for `members` is “whole number from 1 to 30”. A check column with `=AND(ISNUMBER(C2), C2>=1, C2<=30, C2=INT(C2))` runs down these values. Tap every value whose check result is FALSE.", ask:"gives FALSE", mono:true, parts:[
-      "members: ", {t:"7", flag:false, why:"A whole number from 1 to 30: TRUE."}, " | ", {t:"0", flag:true, why:"0 is below 1, so C2>=1 is FALSE."}, " | ", {t:"30", flag:false, why:"30 is allowed: C2<=30 includes 30. TRUE."}, " | ", {t:"4.5", flag:true, why:"Not a whole number: 4.5 isn’t equal to INT(4.5), which is 4."}, " | ", {t:"(blank)", flag:true, why:"ISNUMBER of an empty cell is FALSE, so the row is flagged as missing."}, " | ", {t:"19", flag:false, why:"A whole number from 1 to 30: TRUE."}
+      "members: ", {t:"7", flag:false, why:"7 is a whole number from 1 to 30, so the check gives TRUE."}, " | ", {t:"0", flag:true, why:"0 is less than 1, so C2>=1 is FALSE."}, " | ", {t:"30", flag:false, why:"C2<=30 allows 30 itself, so the check gives TRUE."}, " | ", {t:"4.5", flag:true, why:"4.5 isn’t a whole number. INT(4.5) is 4, so the two aren’t equal."}, " | ", {t:"(blank)", flag:true, why:"For an empty cell, ISNUMBER gives FALSE, so the check shows you that a value is missing."}, " | ", {t:"19", flag:false, why:"19 is a whole number from 1 to 30, so the check gives TRUE."}
     ]}
    ],
    apply:{intro:"Add rules to a small dataset, then find what slipped past them. Rules are **easier on a computer**; the phone app can use them once they exist. **Phone only?** Your turns 1 and 2 already practiced the main rules in the Sheets app.", tasks:[
@@ -1156,27 +1156,27 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t3u2-l5-x6", after:1, type:"number", q:"Three cells hold 1.26, 2.34 and 3.48, each formatted to show one decimal place (1.3, 2.3 and 3.5). The sheet is exported to CSV with values written as shown. A colleague adds up the three numbers in the CSV. What total do they get?", answer:7.1, tol:0.001, unit:"", why:"The CSV holds the shown values: 1.3 + 2.3 + 3.5 = **7.1**. The true total of the stored values is 1.26 + 2.34 + 3.48 = 7.08. A small difference here, but rounded values in thousands of rows, or in a ratio, can change results.", wrongs:[
-      {v:7.08, tol:0.001, why:"7.08 is the total of the values stored in the spreadsheet. The CSV was written as shown, so the colleague sees 1.3, 2.3 and 3.5: 7.1."},
-      {v:7, tol:0.001, why:"That rounds the total itself. The colleague adds the three one-decimal values in the file: 1.3 + 2.3 + 3.5 = 7.1."}
+    {id:"t3u2-l5-x6", after:1, type:"number", q:"Three cells hold 1.26, 2.34 and 3.48, each formatted to show one decimal place (1.3, 2.3 and 3.5). The sheet is exported to CSV with values written as shown. A colleague adds up the three numbers in the CSV. What total do they get?", answer:7.1, tol:0.001, unit:"", why:"The CSV holds the values that the sheet shows: 1.3 + 2.3 + 3.5 = **7.1**. The true total of the stored values is 1.26 + 2.34 + 3.48 = 7.08. The difference is small here, but with thousands of rows, or in a ratio, rounded values can change results.", wrongs:[
+      {v:7.08, tol:0.001, why:"The values stored in the spreadsheet add up to 7.08. The CSV was written as shown, so the colleague sees 1.3, 2.3 and 3.5, and they add up to 7.1."},
+      {v:7, tol:0.001, why:"You rounded the total itself. The colleague adds the three values in the file, which have one decimal place: 1.3 + 2.3 + 3.5 = 7.1."}
     ]},
     {id:"t3u2-l5-x4", after:2, type:"sort", q:"Mei is about to export her cleaned sheet to CSV for a colleague using R. Which steps are worth doing first, and which make no difference to the CSV?", buckets:["Do it before exporting","Makes no difference to the CSV"], items:[
-      {t:"Format the date columns as yyyy-mm-dd", b:0, why:"The CSV gets what cells show, so this writes ISO dates."},
-      {t:"Show all the decimals that were measured", b:0, why:"Values are written as shown; a one-decimal format would round the file’s numbers."},
-      {t:"Make the header row bold and centered", b:1, why:"CSV keeps no formatting, so this is lost anyway (harmless, but pointless)."},
-      {t:"Choose the UTF-8 CSV option", b:0, why:"Keeps accented names and other scripts readable."},
-      {t:"Delete the chart on the sheet", b:1, why:"Charts aren’t written to a CSV, so deleting it changes nothing in the file. (Keep it in your working copy if it’s useful.)"},
-      {t:"Make sure the sheet you are on is the one with the data", b:0, why:"A CSV holds only that one sheet."}
+      {t:"Format the date columns as yyyy-mm-dd", b:0, why:"The CSV gets what the cells show, so with this format it has ISO dates."},
+      {t:"Show all the decimals that were measured", b:0, why:"Values are written as they’re shown. If the cells show only one decimal place, the numbers in the file are rounded."},
+      {t:"Make the header row bold and centered", b:1, why:"A CSV doesn’t keep any formatting, so the bold headers get lost anyway. They don’t do any harm."},
+      {t:"Choose the UTF-8 CSV option", b:0, why:"With UTF-8, accented names and other scripts stay readable."},
+      {t:"Delete the chart on the sheet", b:1, why:"Charts aren’t written to a CSV, so the file is the same with or without it. (Keep the chart in your working copy if it’s useful.)"},
+      {t:"Make sure the sheet you are on is the one with the data", b:0, why:"A CSV holds only the one sheet that you’re on."}
     ]},
     {id:"t3u2-l5-x5", after:2, type:"spot", q:"Dmitri opened his exported CSV in a text editor. The dictionary says: comma separator, dot decimal mark, dates YYYY-MM-DD, missing = NA, UTF-8. Tap every value that doesn’t match it.", ask:"doesn’t match the dictionary", mono:true, parts:[
-      "hh_id,name,weight_kg,interview_date\n", {t:"H01", flag:false, why:"A text ID, as expected."}, ",", {t:"Zoë", flag:false, why:"Correct UTF-8 text: the ë is readable."}, ",", {t:"\"62,5\"", flag:true, why:"A decimal comma. The quotes keep it in one column, but a program expecting a dot will read it as text. The dictionary says dot decimals: 62.5."}, ",", {t:"03/04/2026", flag:true, why:"Not YYYY-MM-DD, and ambiguous (April 3 or March 4?). Format the column as yyyy-mm-dd before exporting."}, "\n", {t:"H02", flag:false, why:"A text ID, as expected."}, ",", {t:"SÃ¸ren", flag:true, why:"Garbled text: UTF-8 bytes were read with another encoding at some point (Søren). Import the source again as UTF-8 before exporting."}, ",", {t:"NA", flag:false, why:"The documented missing-value code: fine."}, ",", {t:"2026-04-05", flag:false, why:"An ISO date, as the dictionary says."}
+      "hh_id,name,weight_kg,interview_date\n", {t:"H01", flag:false, why:"This is a text ID, as the dictionary says."}, ",", {t:"Zoë", flag:false, why:"You can read the ë, so this UTF-8 text is correct."}, ",", {t:"\"62,5\"", flag:true, why:"This number has a decimal comma. The quotes keep it in one column, but a program that expects a dot will read it as text. The dictionary asks for dot decimals, so it should be 62.5."}, ",", {t:"03/04/2026", flag:true, why:"This isn’t YYYY-MM-DD, and you can’t tell whether it’s April 3 or March 4. Dmitri should format the column as yyyy-mm-dd before he exports it."}, "\n", {t:"H02", flag:false, why:"This is a text ID too, as the dictionary says."}, ",", {t:"SÃ¸ren", flag:true, why:"The name should be Søren. At some point, its UTF-8 bytes were read with another encoding. Dmitri should import the source again as UTF-8 before he exports it."}, ",", {t:"NA", flag:false, why:"NA is the code for missing values in the dictionary, so it’s fine."}, ",", {t:"2026-04-05", flag:false, why:"This is an ISO date, as the dictionary says."}
     ]},
     {id:"t3u2-l5-x7", after:3, type:"order", q:"Put Ana’s steps for sharing her cleaned survey data in order.", items:[
-      {t:"Confirm the raw file is untouched and backed up", why:"Before anything else, make sure the original is safe."},
-      {t:"In the working copy, set date columns to yyyy-mm-dd and show full decimals", why:"Formats decide what the CSV contains, so fix them before exporting."},
-      {t:"Export the data sheet as CSV UTF-8", why:"Export once the shown values are what you want in the file."},
-      {t:"Open the CSV in a text editor and run through the checklist", why:"See exactly what was written: separator, decimals, dates, codes, accents."},
-      {t:"Send it with the data dictionary and README", why:"The documentation tells the reader the codes, units, separator and encoding."}
+      {t:"Confirm the raw file is untouched and backed up", why:"First of all, Ana makes sure that the original is safe."},
+      {t:"In the working copy, set date columns to yyyy-mm-dd and show full decimals", why:"The formats decide what gets written to the CSV, so she sets them before she exports."},
+      {t:"Export the data sheet as CSV UTF-8", why:"She exports the file once the sheet shows the values as she wants them."},
+      {t:"Open the CSV in a text editor and run through the checklist", why:"In a text editor, she sees what was really written: the separator, decimals, dates, codes and accents."},
+      {t:"Send it with the data dictionary and README", why:"With these files, the reader knows the codes, units, separator and encoding."}
     ]}
    ],
    apply:{intro:"Export a CSV from your working copy and check it. This task **needs a computer**, because you open the file in a text editor. **Phone only?** In the Google Sheets app, tap **⋮ → Share & export → Save as** and look for CSV (menu names vary by version). Then compare your file list with the checklist items you can see.", tasks:[
@@ -1195,65 +1195,65 @@ ICA.addUnit({
   checkpoint:["t3u2-q02","t3u2-q09","t3u2-q06","t3u2-q18","t3u2-q16","t3u2-q21","t3u2-q25","t3u2-q30","t3u2-q37","t3u2-q40","t3u2-q43","t3u2-q45"],
   cpBank:[
    {id:"t3u2-cp01", lesson:"t3u2-l1", level:1, q:"A furniture charity’s sheet has a column `size` with entries such as `120 x 60 cm`. Volunteers want to filter for tables under 100 cm long. What is the best fix?", options:[
-     {t:"Make the column wider so the whole entry is easy to read", why:"Width only changes the display. The cell still holds two numbers and a unit as one piece of text, so it can’t be filtered by length."},
-     {t:"Color the rows of short tables so they stand out", why:"Color is invisible to formulas and lost in a CSV. The real problem is that one cell holds several facts."},
-     {t:"Split it into `length_cm` and `width_cm` columns of plain numbers", ok:true, why:"Each fact gets its own column, and the unit goes in the name. Now “length under 100” is a simple filter."},
-     {t:"Retype every entry as `120x60cm` without spaces, so it is consistent", why:"Consistent text is still text holding two numbers. You still can’t filter or average the length on its own."}]},
+     {t:"Make the column wider so the whole entry is easy to read", why:"A wider column only changes the display. The cell still holds two numbers and a unit as one piece of text, so you can’t filter it by length."},
+     {t:"Color the rows of short tables so they stand out", why:"Formulas can’t see color, and a CSV loses it. The real problem is that one cell holds several facts."},
+     {t:"Split it into `length_cm` and `width_cm` columns of plain numbers", ok:true, why:"Each fact gets its own column, and the unit goes in the name. Now volunteers can easily filter for lengths under 100."},
+     {t:"Retype every entry as `120x60cm` without spaces, so it is consistent", why:"The entries would look the same, but each one would still be text with two numbers. You couldn’t filter or average the length on its own."}]},
    {id:"t3u2-cp02", lesson:"t3u2-l7", level:2, q:"A long table has the columns `stall`, `week` and `sales`, and 96 data rows. Every stall has one row for each week of a 12-week season. Reshaped to wide (one row per stall, one column per week), what do you get?", options:[
-     {t:"12 rows and 8 week columns", why:"This swaps the two. In the wide table each stall is a row, so the rows count stalls (96 ÷ 12 = 8), and the 12 weeks become columns."},
-     {t:"8 rows and 12 week columns", ok:true, why:"96 rows ÷ 12 weeks = 8 stalls. Wide puts one row per stall and one column per week: 8 rows, 12 week columns."},
-     {t:"96 rows and 12 week columns", why:"Reshaping doesn’t add values; it rearranges them. 96 values fit into 8 rows × 12 columns."},
-     {t:"96 rows and 3 columns, because the data doesn’t change", why:"That describes the long table you started with. Going wide moves the weeks into columns, so the row count drops."}]},
+     {t:"12 rows and 8 week columns", why:"You swapped the two. In the wide table each stall is a row, so the number of rows is the number of stalls (96 ÷ 12 = 8). The 12 weeks become columns."},
+     {t:"8 rows and 12 week columns", ok:true, why:"There are 96 rows ÷ 12 weeks = 8 stalls. A wide table has one row per stall and one column per week, so you get 8 rows and 12 week columns."},
+     {t:"96 rows and 12 week columns", why:"When you reshape a table, you only rearrange its values, and no new ones are added. The 96 values fit into 8 rows × 12 columns."},
+     {t:"96 rows and 3 columns, because the data doesn’t change", why:"The long table that you started with looks like this. When you make it wide, the weeks move into columns, so there are fewer rows."}]},
    {id:"t3u2-cp03", lesson:"t3u2-l7", level:3, q:"A youth center’s workbook has a tab for each month (Jan, Feb, Mar …), each with a “Total” row at the bottom. The manager wants a yearly pivot table of visits by activity. What is the best restructure?", options:[
-     {t:"Keep the monthly tabs and add a 13th tab that adds up the totals", why:"Totals can’t be split by activity, and every tab still drifts out of step. The data needs to be in one rectangle first."},
-     {t:"Put the monthly tabs side by side on one sheet, keeping each Total row", why:"Tables side by side make each row hold unrelated records, and Total rows get read as data. Neither suits a pivot table."},
-     {t:"Color each month’s rows differently on one sheet so months stay visible", why:"Color isn’t data: a pivot table can’t group by it. The month needs to be a value in its own column."},
-     {t:"One table with a `month` column and no Total rows; the pivot makes totals", ok:true, why:"A tab per month hides a variable. One rectangle with a month column fixes that, and totals belong in the summary, not the data."}]},
+     {t:"Keep the monthly tabs and add a 13th tab that adds up the totals", why:"You can’t split totals by activity, and the tabs would still stop matching each other over time. The data has to be in one rectangle first."},
+     {t:"Put the monthly tabs side by side on one sheet, keeping each Total row", why:"When tables are side by side, one row holds records that have nothing to do with each other. The Total rows also get read as data, so a pivot table wouldn’t work well."},
+     {t:"Color each month’s rows differently on one sheet so months stay visible", why:"A pivot table can’t group by color. The month needs to be a value in its own column."},
+     {t:"One table with a `month` column and no Total rows; the pivot makes totals", ok:true, why:"When every month has its own tab, the month isn’t in the data. One rectangle with a month column fixes that. The totals belong in the summary, so leave them out of the data."}]},
    {id:"t3u2-cp04", lesson:"t3u2-l2", level:1, q:"A colleague names a column `Total $` in a sheet that will be analyzed in R and Python. Why is it worth renaming?", options:[
-     {t:"The space and `$` cause trouble in code; `total_usd` works without fuss", ok:true, why:"Spaces split names and symbols can mean something in code, so such names must be quoted every time. Underscores avoid this."},
-     {t:"Column names must be written in capital letters to be read by R", why:"R doesn’t need capitals. Lowercase with underscores is a common, safe choice."},
-     {t:"It isn’t: R and Python read any name exactly as it appears", why:"The spreadsheet shows any name, but code makes you quote names with spaces and symbols every time you use them."},
-     {t:"Names must be at least ten letters long to be meaningful", why:"There is no length rule. Names should be short but meaningful, and free of spaces and special characters."}]},
+     {t:"The space and `$` cause trouble in code; `total_usd` works without fuss", ok:true, why:"In code, a space splits a name in two, and a symbol can have a meaning of its own. So you’d have to quote the name every time. With underscores, you avoid this."},
+     {t:"Column names must be written in capital letters to be read by R", why:"R can read names without capitals. Many people use lowercase with underscores, and that’s a safe choice."},
+     {t:"It isn’t: R and Python read any name exactly as it appears", why:"A spreadsheet accepts any name. In code, you have to quote a name with spaces or symbols every time you use it."},
+     {t:"Names must be at least ten letters long to be meaningful", why:"There’s no rule about length. A name should be short but meaningful, without spaces or special characters."}]},
    {id:"t3u2-cp05", lesson:"t3u2-l2", level:2, q:"A walking club’s `distance` column holds entries such as `5 km`, `3.2 km` and `800 m`. `=SUM()` of the column gives 0. What is the best fix?", options:[
-     {t:"Format the cells as Number; the sum will then work", why:"Changing the format doesn’t turn text such as `5 km` into a number, and `800 m` would still be in the wrong unit."},
-     {t:"Delete the letters, leaving 5, 3.2 and 800 in the same column", why:"Now the entries are numbers, but 800 is meters among kilometers. One unit per column must hold, or the sum is wrong."},
-     {t:"One `distance_km` column of plain numbers: 5, 3.2 and 0.8", ok:true, why:"Text like `5 km` is skipped by SUM. Plain numbers in one unit add up correctly; the unit goes in the name and the data dictionary."},
-     {t:"Add a comment to each cell explaining its unit", why:"Most analysis software can’t see cell comments, and the values are still text that SUM skips."}]},
+     {t:"Format the cells as Number; the sum will then work", why:"A new format doesn’t turn text such as `5 km` into a number. `800 m` would also still be in the wrong unit."},
+     {t:"Delete the letters, leaving 5, 3.2 and 800 in the same column", why:"The entries would be numbers, but 800 is in meters and the others are in kilometers. A column needs one unit, or the sum is wrong."},
+     {t:"One `distance_km` column of plain numbers: 5, 3.2 and 0.8", ok:true, why:"SUM skips text like `5 km`. Plain numbers in one unit add up correctly, and the unit goes in the column name and the data dictionary."},
+     {t:"Add a comment to each cell explaining its unit", why:"Most analysis software can’t see cell comments. The values would also still be text, so SUM would skip them."}]},
    {id:"t3u2-cp06", lesson:"t3u2-l3", level:2, q:"A store records daily visitors: 14, 0, (blank), 22, 9. The store was open with no visitors on the day typed 0. The counter broke on the blank day. What does `=AVERAGE()` of the five cells return?", options:[
-     {t:"9", why:"9 divides by 5 (45 ÷ 5), treating the blank as a zero. AVERAGE skips blank cells, so it divides by 4."},
-     {t:"15", why:"15 divides by 3, as if the 0 were skipped too. A 0 is a real value, and AVERAGE includes it."},
-     {t:"An error, because one cell is empty", why:"AVERAGE doesn’t fail on blanks; it skips them silently. That is why blank and 0 must be used carefully."},
-     {t:"11.25", ok:true, why:"AVERAGE skips the blank but counts the real zero: (14 + 0 + 22 + 9) ÷ 4 = 45 ÷ 4 = 11.25."}]},
+     {t:"9", why:"You get 9 when you divide by 5 (45 ÷ 5) and treat the blank as a zero. AVERAGE skips blank cells, so it divides by 4."},
+     {t:"15", why:"You get 15 when you divide by 3, as if the 0 were skipped too. But 0 is a real value, so AVERAGE includes it."},
+     {t:"An error, because one cell is empty", why:"AVERAGE doesn’t give an error for a blank cell. It skips it without telling you, so think carefully about where you use a blank and where you use 0."},
+     {t:"11.25", ok:true, why:"AVERAGE skips the blank cell but counts the real zero: (14 + 0 + 22 + 9) ÷ 4 = 45 ÷ 4 = 11.25."}]},
    {id:"t3u2-cp07", lesson:"t3u2-l3", level:1, q:"A weather volunteer types 0 whenever a temperature reading is missing. Why is this an especially poor code here?", options:[
-     {t:"Because 0 makes the column text, so calculations fail", why:"0 is a number, so calculations run without any warning. That silence is part of the problem."},
-     {t:"Because 0 °C is a real temperature, so a gap looks like a reading", ok:true, why:"A missing code must never be a possible value. Every 0 now could mean “freezing” or “unknown”, and averages include them all."},
-     {t:"It isn’t poor: 0 is the standard missing code in most guides", why:"Data Carpentry lists 0 as “never use”. The unit’s rule is that a missing code is never a number, because it can be mistaken for a real value."},
-     {t:"Because spreadsheets delete zeros when the file is saved", why:"Spreadsheets keep zeros. The problem is meaning: 0 looks exactly like a real reading."}]},
+     {t:"Because 0 makes the column text, so calculations fail", why:"0 is a number, so calculations run without a warning. This makes the problem even harder to notice."},
+     {t:"Because 0 °C is a real temperature, so a gap looks like a reading", ok:true, why:"A code for missing values must never be a value that can really happen. Now every 0 could mean “freezing” or “unknown”, and averages include them all."},
+     {t:"It isn’t poor: 0 is the standard missing code in most guides", why:"Data Carpentry lists 0 as “never use”. In this unit, the rule is that a missing code is never a number, because people can take it for a real value."},
+     {t:"Because spreadsheets delete zeros when the file is saved", why:"Spreadsheets keep zeros when you save. The problem is that a 0 looks like a real reading."}]},
    {id:"t3u2-cp08", lesson:"t3u2-l4", level:2, q:"In a library sheet, C2 holds a loan date and D2 holds `=C2+21` for the due date. D2 shows `46077`. What is the most likely explanation?", options:[
-     {t:"Adding 21 to a date gives nonsense; a date function is needed", why:"Adding days to a date is ordinary date arithmetic: a date is stored as a count of days, so +21 moves it 21 days on."},
-     {t:"46077 is how many days the book has been on loan so far", why:"That would need today’s date minus the loan date. C2 + 21 is itself a date, stored as its day count."},
-     {t:"The result is right, but D2 is formatted as a number, not a date", ok:true, why:"Dates are stored as day counts and the display is only a format. Format D2 as a date and it shows the due date (February 24, 2026, here)."},
-     {t:"The 1904 date system is on, and it shows every date as a number", why:"Both date systems store dates as day counts; they differ by 1,462 days in where they start. Neither decides whether a cell shows a number or a date."}]},
+     {t:"Adding 21 to a date gives nonsense; a date function is needed", why:"You can add days to a date. It’s stored as a count of days, so +21 moves it 21 days later."},
+     {t:"46077 is how many days the book has been on loan so far", why:"For that, you’d take today’s date and subtract the loan date. C2 + 21 is a date itself, stored as its day count."},
+     {t:"The result is right, but D2 is formatted as a number, not a date", ok:true, why:"Dates are stored as day counts, and the format only decides how they look. If you format D2 as a date, it shows the due date (February 24, 2026, here)."},
+     {t:"The 1904 date system is on, and it shows every date as a number", why:"Both date systems store dates as day counts, but they start 1,462 days apart. Neither of them decides whether a cell shows a number or a date."}]},
    {id:"t3u2-cp09", lesson:"t3u2-l11", level:3, q:"Ines works in a day-first locale. Her dates display as `04/03/2026` (March 4). She exports to CSV with values as shown, and a colleague opens it in a month-first app. What happens, and how could she prevent it?", options:[
-     {t:"Nothing goes wrong: a CSV stores the real date, whatever the cell shows", why:"Spreadsheet exports usually write what is displayed, so the CSV holds the text `04/03/2026`, which the next app must guess about."},
-     {t:"The colleague’s app shows an error for every date; she should send an .xlsx instead", why:"Days 1–12 don’t cause errors: they become real but wrong dates. Fixing the date format before export solves it for CSV too."},
-     {t:"All dates become text; she should split them into year, month and day after export", why:"Only days 13–31 stay as text; days 1–12 turn into real dates, which are wrong unless the day and month happen to match. And the fix belongs before export."},
-     {t:"Days 1–12 become wrong dates (April 3); she should export dates as yyyy-mm-dd", ok:true, why:"The CSV holds the displayed text, and the other app reads it month first. ISO dates in the file can’t be read the wrong way round."}]},
+     {t:"Nothing goes wrong: a CSV stores the real date, whatever the cell shows", why:"Spreadsheets usually export what they display. So the CSV holds the text `04/03/2026`, and the next app has to guess what it means."},
+     {t:"The colleague’s app shows an error for every date; she should send an .xlsx instead", why:"Days 1–12 don’t cause an error, because they turn into real dates that are wrong. If Ines fixes the date format before she exports, a CSV works too."},
+     {t:"All dates become text; she should split them into year, month and day after export", why:"Only days 13–31 stay as text. Days 1–12 turn into real dates, and they’re wrong unless the day and month happen to be the same. She also needs to fix this before the export."},
+     {t:"Days 1–12 become wrong dates (April 3); she should export dates as yyyy-mm-dd", ok:true, why:"The CSV holds the text that was displayed, and the other app reads the month first. ISO dates in the file can only be read one way."}]},
    {id:"t3u2-cp10", lesson:"t3u2-l10", level:3, q:"Yusuf’s `village` column has a dropdown rule allowing only `Kibo` or `Mto`. After a volunteer pastes 200 rows from another file, the filter list shows `kibo ` and `MTO` too. Why, and what should Yusuf do?", options:[
-     {t:"The dropdown rule was deleted by the paste; he should add it again and trust it", why:"The paste may well have replaced the rule in those cells. But re-adding the rule doesn’t check values already in the cells, so he can’t just trust it. He still needs to find and fix what slipped in."},
-     {t:"Validation checks only typing; he should mark the invalid data and fix it", ok:true, why:"Validation doesn’t stop pasted values, and an ordinary paste can even replace the rule. He checks the rule is still there (and adds it again if not). Then Circle Invalid Data, Mark Invalid Data or a check column finds the bad values, and he harmonizes the spellings."},
-     {t:"Nothing is wrong: COUNTIF ignores capitals, so `MTO` and `Mto` count the same", why:"Some spreadsheet functions ignore capitals, but R and Python don’t, and the trailing space breaks matching everywhere."},
-     {t:"The other file used a different encoding; he should save the sheet as UTF-8", why:"Encoding affects letters from other scripts, not capitals or spaces. These are inconsistent entries that bypassed the rule."}]},
+     {t:"The dropdown rule was deleted by the paste; he should add it again and trust it", why:"The paste may well have replaced the rule in those cells. But if Yusuf adds it again, it doesn’t check values that are already there, so he can’t just trust it. He still needs to find and fix the wrong entries."},
+     {t:"Validation checks only typing; he should mark the invalid data and fix it", ok:true, why:"Validation doesn’t stop pasted values, and an ordinary paste can even replace the rule. Yusuf checks that the rule is still there (and adds it again if not). Then he finds the bad values with Circle Invalid Data, Mark Invalid Data or a check column, and makes the spellings the same."},
+     {t:"Nothing is wrong: COUNTIF ignores capitals, so `MTO` and `Mto` count the same", why:"Some spreadsheet functions ignore capitals, but R and Python don’t. The space at the end stops values from matching everywhere."},
+     {t:"The other file used a different encoding; he should save the sheet as UTF-8", why:"Encoding affects letters from other scripts. It doesn’t change capitals or spaces, so these are inconsistent entries that got past the rule."}]},
    {id:"t3u2-cp11", lesson:"t3u2-l11", level:2, q:"A cell holds 0.4567 and is formatted as a percentage with no decimals, so it shows `46%`. The sheet is exported to CSV with values written as shown. What will a colleague’s R script find in that cell?", options:[
-     {t:"0.4567, because the CSV keeps the stored value", why:"Exports usually write what the cell displays. To keep 0.4567, show full precision before exporting."},
-     {t:"0.46, because CSV rounds to two decimals", why:"CSV has no rounding rule of its own. It writes the displayed text, which here is `46%`."},
-     {t:"The text `46%`, which R reads as text, not a number", ok:true, why:"The display becomes the data: rounded, with a % sign, so R reads it as text. Set number columns to plain numbers with full precision before export."},
-     {t:"An empty value, because CSV can’t store percentages", why:"A CSV holds any text. The trouble is that the text `46%` is rounded and won’t be read as a number."}]},
+     {t:"0.4567, because the CSV keeps the stored value", why:"Exports usually write what the cell displays. To keep 0.4567, show all the decimals before you export."},
+     {t:"0.46, because CSV rounds to two decimals", why:"A CSV has no rounding rule of its own. It holds the text that was displayed, and here that’s `46%`."},
+     {t:"The text `46%`, which R reads as text, not a number", ok:true, why:"The CSV gets what the cell shows, so the number is rounded and has a % sign, and R reads it as text. Before you export, set number columns to plain numbers with all their decimals."},
+     {t:"An empty value, because CSV can’t store percentages", why:"A CSV can hold any text. The trouble is that `46%` is rounded, and R won’t read it as a number."}]},
    {id:"t3u2-cp12", lesson:"t3u2-l4", level:3, q:"In a community history survey, some people remember the exact day they arrived; others remember only the year (such as 2019). How should arrival dates be recorded?", options:[
-     {t:"Type 2019-07-01 for year-only answers, as a fair middle-of-year guess", why:"A made-up day pretends to know more than you do, and later analysis can’t tell guessed dates from real ones."},
-     {t:"Type `about 2019` in the date column for year-only answers", why:"A text note in a date column mixes text with dates, so sorting and arithmetic break. Notes belong in their own column."},
-     {t:"Separate year, month and day columns, leaving unknown parts blank", ok:true, why:"Separate parts allow partial dates without inventing a day. The data dictionary should say what a blank month or day means."},
-     {t:"Leave the whole date blank for anyone who knows only the year", why:"That throws away the year, which is real information. Separate columns can keep the year and leave only the day blank."}]},
+     {t:"Type 2019-07-01 for year-only answers, as a fair middle-of-year guess", why:"If you make up a day, you pretend to know more than you do. Later, nobody can tell the guessed dates from the real ones."},
+     {t:"Type `about 2019` in the date column for year-only answers", why:"A note like this mixes text with dates in one column, so you can’t sort or calculate properly. Put notes in a column of their own."},
+     {t:"Separate year, month and day columns, leaving unknown parts blank", ok:true, why:"With separate parts, you can record the year without inventing a day. The data dictionary should say what a blank month or day means."},
+     {t:"Leave the whole date blank for anyone who knows only the year", why:"You’d lose the year, and the person did remember that. With separate columns, you can keep the year and leave only the unknown parts blank."}]},
   ],
   codex:[
    {id:"tidy-data-principles", title:"Tidy data principles in depth", aka:["variables in columns","observations in rows","one rectangle","long format","wide format","unpivot","observational unit","Data Carpentry spreadsheet rules"], tags:["data","spreadsheets"],
@@ -1489,434 +1489,434 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 · One row = one what? ---- */
    {id:"t3u2-q01", lesson:"t3u2-l1", level:1, q:"Which habit matches one of the five principles listed at the start of this unit?", options:[
-     {t:"Leave the raw data raw: don’t change the original", ok:true, why:"It’s the fourth of the five principles: work on a copy so you always know where you started."},
-     {t:"Use a separate tab for each day of data collection", why:"The principles say the opposite: one table, with a date column, rather than a tab per day."},
-     {t:"Combine related facts in one cell to keep the sheet compact", why:"The third principle is the opposite: don’t combine several pieces of information in one cell."},
-     {t:"Save analysis-ready data in the spreadsheet’s own format", why:"The fifth principle is to export cleaned data to a text format such as CSV."}
+     {t:"Leave the raw data raw: don’t change the original", ok:true, why:"This is the fourth of the five principles. You work on a copy, so you always know where you started."},
+     {t:"Use a separate tab for each day of data collection", why:"The principles say the opposite. Use one table with a date column instead of a tab for each day."},
+     {t:"Combine related facts in one cell to keep the sheet compact", why:"The third principle says the opposite: don’t combine several pieces of information in one cell."},
+     {t:"Save analysis-ready data in the spreadsheet’s own format", why:"The fifth principle is to export the cleaned data to a text format such as CSV."}
    ]},
    {id:"t3u2-q02", lesson:"t3u2-l1", level:2, q:"A cell in a livestock survey reads `3, (oxen , cows)`. What is the best fix?", options:[
-     {t:"One count column for each kind of livestock", ok:true, why:"One fact per cell: each count becomes a number you can sum, average and filter, and the total is just the sum of the row."},
-     {t:"Keep it, but use a semicolon instead of a comma", why:"Changing the punctuation still leaves three facts in one text cell that no function can use."},
+     {t:"One count column for each kind of livestock", ok:true, why:"Each cell should hold one fact. Then every count is a number that you can sum, average and filter, and you get the total by adding up the row."},
+     {t:"Keep it, but use a semicolon instead of a comma", why:"With a semicolon, there are still three facts in one text cell, and no function can use them."},
      {t:"Move the text into a cell comment", why:"Analysis programs can’t see cell comments, and the counts still wouldn’t be numbers."},
-     {t:"Color the cell to show it contains cows", why:"Color isn’t data that formulas or CSV files can use."}
+     {t:"Color the cell to show it contains cows", why:"Formulas and CSV files can’t use color."}
    ]},
    {id:"t3u2-q03", lesson:"t3u2-l1", level:1, q:"In a tidy table, what is an observation?", options:[
-     {t:"One thing studied at one time, stored as one row", ok:true, why:"An example is one household interview. Each observation gets its own row, and you should be able to say “one row = one what?”."},
-     {t:"One property recorded for every thing studied, stored as a column", why:"That’s a variable. Variables are columns; observations are rows."},
-     {t:"A note an interviewer writes about a household", why:"Notes may be recorded, in their own column, but an observation is the whole row about one thing."},
-     {t:"A summary such as a total", why:"Totals are calculated from observations and don’t belong among them."}
+     {t:"One thing studied at one time, stored as one row", ok:true, why:"One household interview is an example. Each observation gets its own row, and you should be able to say “one row = one what?”."},
+     {t:"One property recorded for every thing studied, stored as a column", why:"A property that you record for everything is a variable. Variables go in columns, and observations go in rows."},
+     {t:"A note an interviewer writes about a household", why:"You can record notes in their own column. But an observation is the whole row about one thing."},
+     {t:"A summary such as a total", why:"Totals are calculated from the observations, so they don’t belong among them."}
    ]},
    {id:"t3u2-q07", lesson:"t3u2-l1", level:3, q:"Tomás inherits a sheet where the header row is repeated every 40 rows so it stays visible when printed. He’ll analyze the data in R. What should he do?", options:[
-     {t:"Delete the repeated headers and freeze the top row instead", ok:true, why:"Repeated headers become fake records for any program. Freezing the header (and the print setting that repeats title rows) keeps headers visible without putting them in the data."},
-     {t:"Leave them in; R will skip any row that looks like a header row", why:"R will read them as data rows, often turning number columns into text."},
-     {t:"Color the repeated headers gray so R ignores them", why:"Color is invisible to R. The rows are still in the data."},
-     {t:"Merge each repeated header across the columns", why:"Merging makes things worse: it breaks the table and sorting."}
+     {t:"Delete the repeated headers and freeze the top row instead", ok:true, why:"To any program, repeated headers look like records. If Tomás freezes the header row, he always sees it, and it’s only in the data once. For paper, there’s a print setting that repeats the title rows."},
+     {t:"Leave them in; R will skip any row that looks like a header row", why:"R will read these rows as data. This often turns number columns into text."},
+     {t:"Color the repeated headers gray so R ignores them", why:"R can’t see color, so the rows are still in the data."},
+     {t:"Merge each repeated header across the columns", why:"Merged cells make things worse, because they break the table and the sorting."}
    ]},
    {id:"t3u2-q46", lesson:"t3u2-l1", level:2, q:"A sheet has two header rows: a merged cell “week 4” above the names `date`, `weight` and `glucose`. What is the best fix?", options:[
-     {t:"A single header row, with the week in each name or in its own column", ok:true, why:"Programs expect exactly one row of names. Putting the week into the names, or into its own column, keeps that information."},
-     {t:"Keep both rows and freeze them so they stay visible", why:"Freezing changes only what you see. A program still reads the second header row as data."},
-     {t:"Color the “week 4” row so it stands out", why:"Color doesn’t change what a program reads: it still finds two header rows."},
-     {t:"Delete the “week 4” row and keep the rest of the sheet exactly as it is", why:"Then the information about which week each measurement belongs to is lost."}
+     {t:"A single header row, with the week in each name or in its own column", ok:true, why:"Programs expect one row of names and no more. If you put the week in the names or in its own column, you keep that information."},
+     {t:"Keep both rows and freeze them so they stay visible", why:"Freezing only changes what you see. A program still reads the second header row as data."},
+     {t:"Color the “week 4” row so it stands out", why:"A program doesn’t notice the color. It still finds two header rows."},
+     {t:"Delete the “week 4” row and keep the rest of the sheet exactly as it is", why:"Then nobody would know which week each measurement belongs to."}
    ]},
    {id:"t3u2-q47", lesson:"t3u2-l1", level:3, q:"Hana keeps one tab per site (North, South, East), each with the columns `date`, `visitors`. She wants total visitors per site. What is the best layout?", options:[
-     {t:"One table with a `site` column; one SUMIF per site gives each total", ok:true, why:"The site becomes a value in its own column, so one formula pattern answers the question for any site, and new sites need no new tab."},
-     {t:"Keep the three tabs and add a fourth tab that adds up each tab’s total", why:"That works today, but every new question needs work on every tab, and the tabs drift apart."},
-     {t:"Put the three tables side by side on one sheet", why:"Then each row mixes three unrelated records, which programs can’t read."},
-     {t:"Split each site’s tab into one tab per month as well", why:"More tabs make combining and analyzing harder. A column holds the site (and the date) instead."}
+     {t:"One table with a `site` column; one SUMIF per site gives each total", ok:true, why:"The site becomes a value in its own column, so the same formula answers the question for every site. A new site doesn’t need a new tab."},
+     {t:"Keep the three tabs and add a fourth tab that adds up each tab’s total", why:"It would work today. But for every new question you’d have to change every tab, and over time the tabs would stop matching each other."},
+     {t:"Put the three tables side by side on one sheet", why:"Each row would then mix three records that have nothing to do with each other, and programs can’t read that."},
+     {t:"Split each site’s tab into one tab per month as well", why:"The more tabs you have, the harder it is to combine and analyze the data. Put the site (and the date) in a column instead."}
    ]},
    /* ---- Lesson 2 · Linked tables and ID columns ---- */
    {id:"t3u2-q04", lesson:"t3u2-l6", level:3, q:"Priya records each café visit (date, table, number of customers) and, separately, each item ordered on that visit. She currently types all ordered items into one cell per visit. What structure is best?", options:[
-     {t:"A visits table with a `visit_id`, and an orders table with one row per item, using the same `visit_id`", ok:true, why:"Two kinds of observation, two tables, linked by an ID. Visit facts are written once; each item is its own row."},
-     {t:"One row per visit with columns `item_1`, `item_2` … up to `item_20`", why:"That spreads one variable (item) across many columns and leaves most cells blank. One row per item is easier to count and filter."},
-     {t:"Keep the items in one cell but separate them with line breaks", why:"Line breaks inside cells cause trouble in CSV files, and the items still can’t be counted."},
-     {t:"A new tab for every day’s visits", why:"Tabs per day make combining and analyzing harder; a date column does the job."}
+     {t:"A visits table with a `visit_id`, and an orders table with one row per item, using the same `visit_id`", ok:true, why:"Visits and items are two kinds of observation, so they get two tables, linked by an ID. The facts about a visit are written once, and each item has its own row."},
+     {t:"One row per visit with columns `item_1`, `item_2` … up to `item_20`", why:"This spreads one variable (item) across many columns and leaves most cells blank. You can count and filter the items more easily with one row for each."},
+     {t:"Keep the items in one cell but separate them with line breaks", why:"Line breaks inside cells cause trouble in CSV files, and you still couldn’t count the items."},
+     {t:"A new tab for every day’s visits", why:"It’s harder to combine and analyze data when every day has its own tab. With a date column, you don’t need the tabs."}
    ]},
    {id:"t3u2-q08", lesson:"t3u2-l6", level:1, q:"What makes a good ID column?", options:[
-     {t:"Unique, never reused, and it doesn’t change", ok:true, why:"These let the ID name each record, link tables and survive sorting and export. Store it as text if it has leading zeros or letters."},
-     {t:"The row number, because it’s always unique", why:"Row numbers change whenever rows are sorted, inserted or deleted."},
-     {t:"The person’s last name, because it’s meaningful", why:"Last names repeat and change; an ID should be unique and stable."},
-     {t:"Any column, as long as it’s the first one", why:"Position doesn’t matter; uniqueness and stability do."}
+     {t:"Unique, never reused, and it doesn’t change", ok:true, why:"An ID like this names each record, links tables and still works after sorting and exporting. Store it as text if it has leading zeros or letters."},
+     {t:"The row number, because it’s always unique", why:"Row numbers change whenever you sort, insert or delete rows."},
+     {t:"The person’s last name, because it’s meaningful", why:"Two people can have the same last name, and names can change. An ID should be unique and stay the same."},
+     {t:"Any column, as long as it’s the first one", why:"It doesn’t matter which column comes first. An ID has to be unique and stay the same."}
    ]},
    {id:"t3u2-q09", lesson:"t3u2-l6", level:3, q:"Kenji’s helper column `=COUNTIF($A$2:$A$800, A2)` shows 1 on every row except two, which show 2. Both rows have the ID S-114 but different dates and sites. What should he do?", options:[
-     {t:"Check the records, then give one of the two samples a new ID", ok:true, why:"Different dates and sites suggest two real samples given the same label. Deleting one would lose data; check the paper records or the person who labeled them, then make the IDs unique."},
-     {t:"Delete either row, since one of them is a duplicate", why:"Different dates and sites mean the rows describe different things. Deleting would lose a real sample."},
-     {t:"Rewrite the formula, because COUNTIF can’t handle the hyphen", why:"COUNTIF matches text with hyphens perfectly well. The result is correct."},
-     {t:"Leave both, since an ID that appears twice is normal in any key column", why:"In a table where each row is one sample, the ID must be unique. (It can repeat in a linked table, such as one listing several tests per sample.)"}
+     {t:"Check the records, then give one of the two samples a new ID", ok:true, why:"The dates and sites are different, so these are probably two real samples with the same label. Kenji would lose data if he deleted one. He should check the paper records or ask the person who labeled them, and then make the IDs unique."},
+     {t:"Delete either row, since one of them is a duplicate", why:"The dates and sites are different, so the rows describe different things. If Kenji deletes one, he loses a real sample."},
+     {t:"Rewrite the formula, because COUNTIF can’t handle the hyphen", why:"COUNTIF can match text with hyphens, so the result is correct."},
+     {t:"Leave both, since an ID that appears twice is normal in any key column", why:"When each row is one sample, every ID must be unique. (It can repeat in a linked table, such as one that lists several tests per sample.)"}
    ]},
    {id:"t3u2-q48", lesson:"t3u2-l6", level:2, q:"On the plots sheet, `=XLOOKUP(B2, households!$A$2:$A$3, households!$B$2:$B$3)` brings each plot’s village across. What does `households!$B$2:$B$3` do?", options:[
-     {t:"It is the column to bring back: the villages on the households sheet", ok:true, why:"XLOOKUP’s third part is what to return. `households!` names the sheet, and the `$` signs keep the range fixed when the formula is filled down."},
-     {t:"It is the range to search: the list of household IDs on the households sheet", why:"The value to find is the first part, `B2`: this plot’s household ID."},
-     {t:"It is where the answer will be written", why:"The answer appears in the cell that holds the formula. The ranges say where to look and what to bring back."},
-     {t:"It counts how many households there are", why:"Nothing here counts. COUNTA or COUNTIF would do that."}
+     {t:"It is the column to bring back: the villages on the households sheet", ok:true, why:"The third part of XLOOKUP says what to bring back. `households!` names the sheet, and the `$` signs keep the range fixed when you fill the formula down."},
+     {t:"It is the range to search: the list of household IDs on the households sheet", why:"XLOOKUP searches in the second part, `households!$A$2:$A$3`. It looks there for the value in `B2`, this plot’s household ID."},
+     {t:"It is where the answer will be written", why:"The answer appears in the cell with the formula. The ranges say where to look and what to bring back."},
+     {t:"It counts how many households there are", why:"This formula doesn’t count anything. For that, you’d use COUNTA or COUNTIF."}
    ]},
    {id:"t3u2-q49", lesson:"t3u2-l6", level:2, q:"A plots table holds the household ID H09, but the households table has no H09. What does the XLOOKUP for that plot show?", options:[
-     {t:"#N/A, a sign that an ID is missing or mistyped", ok:true, why:"XLOOKUP couldn’t find H09, so it shows #N/A. That is often how a typo in an ID is found: check the plot’s ID against the households table."},
-     {t:"0", why:"A failed lookup doesn’t give 0; it shows the #N/A error."},
-     {t:"The village of the nearest ID, H08", why:"XLOOKUP does an exact match by default, so it doesn’t take a nearby ID."},
-     {t:"An empty cell", why:"It shows #N/A, which is easier to spot than an empty cell."}
+     {t:"#N/A, a sign that an ID is missing or mistyped", ok:true, why:"XLOOKUP couldn’t find H09, so it shows #N/A. People often find a typo in an ID this way. Check the plot’s ID against the households table."},
+     {t:"0", why:"When XLOOKUP finds nothing, it doesn’t give 0. It shows the #N/A error."},
+     {t:"The village of the nearest ID, H08", why:"By default, XLOOKUP looks for an exact match, so it doesn’t use an ID that’s close."},
+     {t:"An empty cell", why:"XLOOKUP shows #N/A here, and that’s easier to notice than an empty cell."}
    ]},
    {id:"t3u2-q50", lesson:"t3u2-l6", level:1, q:"Households and plots are kept in two tables, both with an `hh_id` column. In which table must `hh_id` be unique?", options:[
-     {t:"In the households table, where one row is one household", ok:true, why:"Each household appears once there. In the plots table, the same ID repeats once for every plot the household farms."},
-     {t:"In the plots table, so that each plot links to one household", why:"A household can farm several plots, so its ID appears on several plot rows. That is correct."},
-     {t:"In both tables", why:"Then a household could farm only one plot. The plots table has its own unique ID, `plot_id`."},
-     {t:"In neither table", why:"Without a unique ID in the households table, a lookup can’t tell which household a plot belongs to."}
+     {t:"In the households table, where one row is one household", ok:true, why:"Each household appears only once in that table. In the plots table, the ID repeats for every plot that the household farms."},
+     {t:"In the plots table, so that each plot links to one household", why:"A household can farm several plots, so its ID can be on several plot rows. This is correct."},
+     {t:"In both tables", why:"If it were unique in both, a household could farm only one plot. The plots table has a unique ID of its own, `plot_id`."},
+     {t:"In neither table", why:"If the IDs in the households table aren’t unique, a lookup can’t tell which household a plot belongs to."}
    ]},
    /* ---- Lesson 3 · Long and wide tables ---- */
    {id:"t3u2-q05", lesson:"t3u2-l7", level:2, q:"A wide table has 25 students as rows and 6 quiz columns, plus a `student_id` column. Reshaped to long (`student_id`, `quiz`, `score`), how many data rows will it have?", options:[
-     {t:"150", ok:true, why:"Each student-and-quiz pair becomes a row: 25 × 6 = 150."},
-     {t:"25", why:"That’s the wide table’s row count. In long form each student has 6 rows."},
-     {t:"31", why:"That adds 25 and 6. Each student gets a row for every quiz: multiply."},
-     {t:"175", why:"That multiplies by 7, counting student_id as a quiz. Only the 6 quiz columns become rows."}
+     {t:"150", ok:true, why:"Each pair of a student and a quiz becomes a row: 25 × 6 = 150."},
+     {t:"25", why:"The wide table has 25 rows. In the long table, each student has 6 rows."},
+     {t:"31", why:"You added 25 and 6. Each student gets a row for every quiz, so multiply."},
+     {t:"175", why:"You multiplied by 7, so you counted student_id as a quiz. Only the 6 quiz columns become rows."}
    ]},
    {id:"t3u2-q06", lesson:"t3u2-l7", level:2, q:"Which statement about long and wide layouts is accurate?", options:[
-     {t:"Either can be tidy, depending on what one observation is", ok:true, why:"Tidiness depends on the observation. Long is usually easier for filtering, SUMIF and pivot tables, and a pivot table can make a wide summary from it."},
-     {t:"Wide is always untidy and should never be used", why:"Wide layouts are fine for reading and for a few fixed measurements per unit, such as counts of each livestock type."},
-     {t:"Long is only for databases, not spreadsheets", why:"Pivot tables, filters and SUMIF work best on long spreadsheet data."},
-     {t:"Converting long to wide always loses some of the data for good", why:"A pivot table builds a wide summary while the long data stays untouched underneath."}
+     {t:"Either can be tidy, depending on what one observation is", ok:true, why:"It depends on what one observation is. Long data is usually easier for filtering, SUMIF and pivot tables, and you can make a wide summary from it with a pivot table."},
+     {t:"Wide is always untidy and should never be used", why:"A wide layout is fine for reading. It’s also fine for a few fixed measurements per unit, such as the count of each kind of livestock."},
+     {t:"Long is only for databases, not spreadsheets", why:"In a spreadsheet, pivot tables, filters and SUMIF work best on long data."},
+     {t:"Converting long to wide always loses some of the data for good", why:"A pivot table builds a wide summary, and the long data underneath doesn’t change."}
    ]},
    {id:"t3u2-q51", lesson:"t3u2-l7", level:1, q:"A long rainfall table has the columns `station`, `month`, `rain_mm`. How do you add April’s readings?", options:[
-     {t:"Add one row per station for April", ok:true, why:"A long table grows by adding rows. The month is a value in the `month` column."},
-     {t:"Add a new column called `apr_mm` for April", why:"That is how a wide table grows. In the long table, April is a value, not a column."},
-     {t:"Start a new table for April", why:"Then the months are split across tables and have to be combined again."},
-     {t:"Add a new tab for April", why:"A tab per month splits the data. One table with a month column holds them all."}
+     {t:"Add one row per station for April", ok:true, why:"A long table grows when you add rows. The month is a value in the `month` column."},
+     {t:"Add a new column called `apr_mm` for April", why:"You’d do that in a wide table. In the long table, April is a value in the `month` column."},
+     {t:"Start a new table for April", why:"The months would be in separate tables, and you’d have to combine them again later."},
+     {t:"Add a new tab for April", why:"If every month has its own tab, the data is split up. One table with a month column can hold all the months."}
    ]},
    {id:"t3u2-q52", lesson:"t3u2-l7", level:2, q:"Mei reshaped a wide table to long by hand. The long table’s value column adds up to 395, but all the values in the wide table add up to 407. What does that tell her?", options:[
-     {t:"A value was missed or mistyped while copying; she should find it before using the table", ok:true, why:"Reshaping moves values without changing them, so the two totals must match. A difference of 12 points to a missed or wrong value."},
-     {t:"Long tables always add up to less, because of the repeated labels", why:"Labels aren’t added. The same values in a different shape give the same total."},
-     {t:"Nothing: small differences are normal after reshaping", why:"Any difference means the data changed. The totals must be equal."},
-     {t:"The wide table must be wrong, because it has fewer rows", why:"The number of rows doesn’t change the total. The wide table is the original; the copy is where the error is."}
+     {t:"A value was missed or mistyped while copying; she should find it before using the table", ok:true, why:"Reshaping only moves the values, so the two totals must match. They differ by 12, so a value was missed or typed wrong."},
+     {t:"Long tables always add up to less, because of the repeated labels", why:"Labels aren’t added up. The same values give the same total in any shape."},
+     {t:"Nothing: small differences are normal after reshaping", why:"If the totals are different, the data changed. They must be equal."},
+     {t:"The wide table must be wrong, because it has fewer rows", why:"The number of rows doesn’t change the total. The wide table is the original, so the mistake is in the copy."}
    ]},
    {id:"t3u2-q53", lesson:"t3u2-l7", level:2, q:"Lucía stores her data long, but a report needs a wide summary with one column per month. What should she do?", options:[
-     {t:"Build a pivot table from the long data", ok:true, why:"A pivot table makes the wide summary on demand and leaves the long data untouched underneath."},
-     {t:"Retype the data as a wide table by hand and delete the long one", why:"Retyping invites copying mistakes, and deleting the long table throws away the layout that is easiest to analyze."},
-     {t:"Sort the long table by month", why:"Sorting changes the order of rows, not the shape of the table."},
-     {t:"Color each month’s rows differently", why:"Color changes the look only. The table is still long."}
+     {t:"Build a pivot table from the long data", ok:true, why:"Lucía can make the wide summary with a pivot table whenever she needs it, and the long data stays as it is."},
+     {t:"Retype the data as a wide table by hand and delete the long one", why:"It’s easy to make mistakes when you retype data. If she deletes the long table, she also loses the layout that’s easiest to analyze."},
+     {t:"Sort the long table by month", why:"Sorting changes the order of the rows, but the table keeps its shape."},
+     {t:"Color each month’s rows differently", why:"Color only changes how the table looks, so it would still be long."}
    ]},
    {id:"t3u2-q54", lesson:"t3u2-l7", level:3, q:"A market tracks sales for 25 stalls over 12 weeks and wants to add 4 more weeks. In a long table (`stall`, `week`, `sales`), what changes?", options:[
-     {t:"100 rows are added (25 stalls × 4 weeks), and no columns", ok:true, why:"A long table grows by rows: one row per stall per new week. Formulas such as SUMIF keep working if their ranges cover the new rows."},
-     {t:"4 new columns are added", why:"That is how the wide table (one column per week) would grow."},
+     {t:"100 rows are added (25 stalls × 4 weeks), and no columns", ok:true, why:"In a long table, you add one row per stall for each new week. Formulas such as SUMIF keep working if their ranges cover the new rows."},
+     {t:"4 new columns are added", why:"A wide table, with one column per week, would get 4 new columns."},
      {t:"4 rows are added, one per week", why:"Each week needs a row for every stall: 25 × 4 = 100."},
-     {t:"Nothing can be added without starting a new table", why:"Long tables are easy to extend: just add rows."}
+     {t:"Nothing can be added without starting a new table", why:"You can easily make a long table longer by adding rows."}
    ]},
    /* ---- Lesson 4 · Consistent codes and column names ---- */
    {id:"t3u2-q10", lesson:"t3u2-l2", level:2, q:"Four volunteers record the same answer as `Yes`, `yes`, `Y` and `YES`. The data will go to R. What fixes the problem at its source?", options:[
-     {t:"Agree on one code, such as `Yes`, and use it every time", ok:true, why:"Consistency is the first rule. R treats each spelling as a different category, so one agreed code (ideally from a dropdown list) prevents the split."},
-     {t:"Nothing: R treats them all as the same answer", why:"R compares text exactly, capitals included, so these are four categories."},
+     {t:"Agree on one code, such as `Yes`, and use it every time", ok:true, why:"Consistency is the first rule. To R, each spelling is a different category. If everyone uses one code (ideally from a dropdown list), the answers stay together."},
+     {t:"Nothing: R treats them all as the same answer", why:"R compares every character of a text, including capitals, so these are four categories."},
      {t:"Color each variant so people can see them", why:"Color doesn’t change the values, and R can’t see it."},
-     {t:"Give each volunteer their own tab", why:"Separate tabs keep the variants and add the work of combining tabs."}
+     {t:"Give each volunteer their own tab", why:"The different spellings would still be there, and someone would also have to combine the tabs."}
    ]},
    {id:"t3u2-q11", lesson:"t3u2-l2", level:1, q:"Which column name follows this lesson’s advice best?", options:[
-     {t:"`max_temp_c`", ok:true, why:"Short, meaningful, no spaces or symbols, and the unit is in the name."},
-     {t:"`Maximum Temp (°C)`", why:"Spaces, parentheses and a symbol make it awkward in R, Python and databases."},
-     {t:"`1st_temp`", why:"Names starting with a digit cause problems in many programs."},
-     {t:"`mt`", why:"Too short to understand later. Short, but not too short."}
+     {t:"`max_temp_c`", ok:true, why:"This name is short and clear, it has no spaces or symbols, and the unit is in it."},
+     {t:"`Maximum Temp (°C)`", why:"The spaces, the parentheses and the symbol make this name awkward in R, Python and databases."},
+     {t:"`1st_temp`", why:"Many programs have problems with names that start with a digit."},
+     {t:"`mt`", why:"This name is too short. Later, nobody will know what it means."}
    ]},
    {id:"t3u2-q13", lesson:"t3u2-l2", level:2, q:"Where should the note “below detection limit” go for a measurement recorded as 0?", options:[
-     {t:"In a separate note column, with 0 in the value cell", ok:true, why:"The value stays a number and the note is kept where people and programs can read it."},
-     {t:"In the value cell: `0 (below detection limit)`", why:"That turns the value into text, which calculations skip."},
+     {t:"In a separate note column, with 0 in the value cell", ok:true, why:"The value stays a number, and people and programs can both read the note."},
+     {t:"In the value cell: `0 (below detection limit)`", why:"With the note in the cell, the value becomes text, and calculations skip it."},
      {t:"In a cell comment", why:"Most analysis programs can’t see cell comments."},
-     {t:"As red text color on the 0", why:"Color is lost in CSV files and invisible to formulas."}
+     {t:"As red text color on the 0", why:"Formulas can’t see color, and it gets lost in a CSV file."}
    ]},
    {id:"t3u2-q14", lesson:"t3u2-l2", level:3, q:"Aoi has a survey sheet in which suspicious rows were highlighted in yellow. She needs to leave them out of an analysis in R. What should she do in the spreadsheet first?", options:[
-     {t:"Add a `suspect` column marking the highlighted rows TRUE", ok:true, why:"The other rows get FALSE. R can filter on a column; it can’t see highlighting. Conditional formatting can then keep the yellow for people."},
-     {t:"Save as CSV; the color will be kept as a code", why:"CSV keeps no formatting, so the information would be lost."},
-     {t:"Nothing; R reads cell colors automatically", why:"Standard ways of reading data in R don’t read cell colors."},
-     {t:"Delete the yellow rows from the original file before sharing it", why:"That loses data and changes the original. Flag them in a column and decide in the analysis."}
+     {t:"Add a `suspect` column marking the highlighted rows TRUE", ok:true, why:"The other rows get FALSE. R can’t see highlighting, but it can filter on a column. Aoi can still show the yellow to people with conditional formatting."},
+     {t:"Save as CSV; the color will be kept as a code", why:"A CSV doesn’t keep any formatting, so the information would be lost."},
+     {t:"Nothing; R reads cell colors automatically", why:"The standard ways of reading data in R don’t read cell colors."},
+     {t:"Delete the yellow rows from the original file before sharing it", why:"Aoi would lose data and change the original. It’s better to mark the rows in a column and decide during the analysis."}
    ]},
    {id:"t3u2-q15", lesson:"t3u2-l2", level:2, q:"Why is leaving cells blank to mean “same as the row above” risky?", options:[
-     {t:"Programs read them as missing, and sorting can lose what they meant", ok:true, why:"After sorting, there may be no way to tell which value each blank meant. Fill the value in every row."},
-     {t:"Blank cells make the file much larger", why:"Blanks take almost no space; the problem is meaning, not size."},
-     {t:"Spreadsheets refuse to sort or filter a column that has blanks in it", why:"They sort and filter them fine, which is what separates the blanks from the rows they belonged with."},
-     {t:"Blanks are turned into zeros when the file is saved as CSV", why:"Blanks stay blank in a saved file; the issue is that they read as missing."}
+     {t:"Programs read them as missing, and sorting can lose what they meant", ok:true, why:"After sorting, you may not be able to tell which value each blank meant. Fill in the value in every row."},
+     {t:"Blank cells make the file much larger", why:"Blank cells take up almost no space. The problem is that programs misunderstand them."},
+     {t:"Spreadsheets refuse to sort or filter a column that has blanks in it", why:"Spreadsheets sort and filter columns with blanks without any trouble. That’s how the blanks end up away from the rows they belonged to."},
+     {t:"Blanks are turned into zeros when the file is saved as CSV", why:"Blanks stay blank in a saved file. The problem is that programs read them as missing."}
    ]},
    {id:"t3u2-q18", lesson:"t3u2-l2", level:3, q:"Lucía’s team uses the codes `S01`, `s1`, `Site 1` and `site-01` for the same site across four monthly files. What will happen when the files are combined for analysis?", options:[
-     {t:"It will look like four different sites until the codes are made the same", ok:true, why:"Programs treat each spelling as a separate value. Consistent IDs and layouts across files save this work."},
-     {t:"Most analysis programs will recognize that all four codes mean the same site", why:"Programs compare characters exactly (R and Python even tell capitals apart); they can’t know these mean the same."},
-     {t:"Only the first file’s code will be kept", why:"Combining files keeps every value as written."},
-     {t:"Nothing, as long as the files are CSV", why:"File format doesn’t change the values; the inconsistency travels with them."}
+     {t:"It will look like four different sites until the codes are made the same", ok:true, why:"Programs treat each spelling as a separate value. If all the files use the same IDs and layout, the team has less work later."},
+     {t:"Most analysis programs will recognize that all four codes mean the same site", why:"Programs compare text character by character (R and Python even tell capitals apart). They can’t know that these codes mean the same site."},
+     {t:"Only the first file’s code will be kept", why:"When you combine files, every value stays the way it was written."},
+     {t:"Nothing, as long as the files are CSV", why:"The file format doesn’t change the values, so the four different codes would still be there."}
    ]},
    /* ---- Lesson 5 · Hidden characters and clean pasting ---- */
    {id:"t3u2-q12", lesson:"t3u2-l8", level:2, q:"In Excel, Google Sheets and LibreOffice Calc, a column holds `Yes`, `yes`, `YES` and `yes ` (with a trailing space). What does `=COUNTIF(B2:B5, \"yes\")` return?", options:[
-     {t:"3", ok:true, why:"COUNTIF ignores capitals, so Yes, yes and YES match. The trailing space makes `yes ` a different value."},
-     {t:"4", why:"The trailing space makes one entry different; COUNTIF doesn’t trim spaces."},
-     {t:"1", why:"COUNTIF isn’t case-sensitive, so it matches all three capitalizations."},
-     {t:"0", why:"There are exact and case-variant matches; only the spaced one is missed."}
+     {t:"3", ok:true, why:"COUNTIF ignores capitals, so Yes, yes and YES match. With the space at the end, `yes ` is a different value."},
+     {t:"4", why:"One entry has a space at the end, so it’s different. COUNTIF doesn’t remove spaces."},
+     {t:"1", why:"COUNTIF ignores capitals, so it matches all three ways of writing the word."},
+     {t:"0", why:"COUNTIF finds the exact match and the ones with different capitals. It misses only the entry with the space."}
    ]},
    {id:"t3u2-q16", lesson:"t3u2-l8", level:3, q:"Dmitri pastes a column of city names from a web page into Excel. `=LEN(A2)` gives 5 for a cell that shows Lima, and `=TRIM(A2)=\"Lima\"` gives FALSE. Which formula gives clean text he can match?", options:[
-     {t:"`=TRIM(SUBSTITUTE(A2, CHAR(160), \" \"))`", ok:true, why:"Web pages often contain non-breaking spaces (character 160), which Excel’s TRIM doesn’t remove. SUBSTITUTE swaps them for ordinary spaces first, then TRIM removes them."},
-     {t:"`=TRIM(A2)`", why:"He has already seen that TRIM alone leaves the hidden character in Excel."},
-     {t:"`=LEN(A2)-1`", why:"That gives a number (4), not clean text, and it would be wrong for cells without the hidden character."},
-     {t:"`=UPPER(A2)`", why:"UPPER changes letters to capitals; the hidden space is still there."}
+     {t:"`=TRIM(SUBSTITUTE(A2, CHAR(160), \" \"))`", ok:true, why:"Web pages often contain non-breaking spaces (character 160), and Excel’s TRIM doesn’t remove them. SUBSTITUTE first changes them into ordinary spaces, and then TRIM takes them away."},
+     {t:"`=TRIM(A2)`", why:"Dmitri has already seen that TRIM alone leaves the hidden character in Excel."},
+     {t:"`=LEN(A2)-1`", why:"This gives him a number (4) instead of clean text. It would also be wrong for cells without the hidden character."},
+     {t:"`=UPPER(A2)`", why:"UPPER changes the letters to capitals, but the hidden space is still there."}
    ]},
    {id:"t3u2-q17", lesson:"t3u2-l8", level:1, q:"Which is the best way to paste text from a word processor into a data sheet?", options:[
-     {t:"Paste values only", ok:true, why:"Apps call it Paste Values, Values only, Paste Unformatted Text, or Paste and Match Style. It brings in the text without fonts, links and other formatting."},
-     {t:"An ordinary paste, then delete the formatting cell by cell", why:"Slow and easy to miss something; paste values only does it at once."},
-     {t:"Take a screenshot and insert it", why:"An image isn’t data; nothing in it can be sorted or calculated."},
-     {t:"Paste into a cell comment", why:"Comments aren’t data that analysis programs can read."}
+     {t:"Paste values only", ok:true, why:"This brings in the text without fonts, links and other formatting. Apps call it Paste Values, Values only, Paste Unformatted Text, or Paste and Match Style."},
+     {t:"An ordinary paste, then delete the formatting cell by cell", why:"This is slow, and it’s easy to miss something. If you paste values only, it’s done in one step."},
+     {t:"Take a screenshot and insert it", why:"You can’t sort an image or calculate with it, so it isn’t data."},
+     {t:"Paste into a cell comment", why:"Analysis programs can’t read comments as data."}
    ]},
    {id:"t3u2-q55", lesson:"t3u2-l8", level:2, q:"`=LEN(A2)` gives 6 for a cell that shows `Oslo`. What does that suggest?", options:[
-     {t:"The cell holds two characters you can’t see, such as spaces", ok:true, why:"Oslo has 4 letters. LEN counts every character, so 2 extra ones are hidden. TRIM (or SUBSTITUTE for non-breaking spaces) removes them."},
-     {t:"LEN counts the first and last letters twice", why:"LEN counts each character once."},
-     {t:"Oslo is stored as a number", why:"Oslo is text. The extra count comes from hidden characters."},
-     {t:"The cell is formatted in bold", why:"Formatting doesn’t change the characters in the cell, so LEN ignores it."}
+     {t:"The cell holds two characters you can’t see, such as spaces", ok:true, why:"Oslo has 4 letters, and LEN counts every character, so there must be 2 hidden ones. TRIM (or SUBSTITUTE for non-breaking spaces) removes them."},
+     {t:"LEN counts the first and last letters twice", why:"LEN counts each character only once."},
+     {t:"Oslo is stored as a number", why:"Oslo is text. The count is higher because of hidden characters."},
+     {t:"The cell is formatted in bold", why:"Bold doesn’t change the characters in the cell, so LEN ignores it."}
    ]},
    {id:"t3u2-q56", lesson:"t3u2-l8", level:2, q:"A notes cell contains a line break typed with Alt + Enter. Why can it cause trouble later?", options:[
-     {t:"In a CSV file, a careless program can read the one record as two", ok:true, why:"A CSV uses a new line to start a new row. Values with line breaks must be handled carefully, and not every program does."},
-     {t:"It deletes everything after the break when the file is saved as a CSV", why:"The text is kept; it is shown on a second line inside the cell."},
-     {t:"It turns the cell into a date", why:"Line breaks have nothing to do with dates."},
-     {t:"It makes COUNTIF case-sensitive", why:"COUNTIF ignores capitals whatever the cell contains."}
+     {t:"In a CSV file, a careless program can read the one record as two", ok:true, why:"In a CSV, a new line starts a new row. Values with line breaks need special care, and not every program handles them well."},
+     {t:"It deletes everything after the break when the file is saved as a CSV", why:"The text after the break is kept. It’s shown on a second line inside the cell."},
+     {t:"It turns the cell into a date", why:"A line break can’t turn a cell into a date."},
+     {t:"It makes COUNTIF case-sensitive", why:"COUNTIF ignores capitals, whatever is in the cell."}
    ]},
    {id:"t3u2-q57", lesson:"t3u2-l8", level:3, q:"Kenji searches a notes column for `don't`, typed with a straight apostrophe. Rows that clearly say “don’t” are not found. What is the likely reason?", options:[
-     {t:"Those rows use a curly apostrophe (’), which doesn’t match the straight one", ok:true, why:"Curly quotes and apostrophes are different characters from the straight ones you type. Paste text as values only, and search for both forms when cleaning."},
-     {t:"Spreadsheet search skips any word that contains an apostrophe or a quote mark", why:"Searches find apostrophes; it just has to be the same character."},
-     {t:"The rows are hidden by a filter", why:"Nothing in the story points to a filter. The rows are visible, so the characters must differ."},
-     {t:"Search only works on numbers", why:"Searching text is a normal spreadsheet task."}
+     {t:"Those rows use a curly apostrophe (’), which doesn’t match the straight one", ok:true, why:"Curly quotes and apostrophes are different characters from the straight ones that you type. Paste text as values only, and search for both forms when you clean the data."},
+     {t:"Spreadsheet search skips any word that contains an apostrophe or a quote mark", why:"A search can find apostrophes, but it has to be the same kind of apostrophe."},
+     {t:"The rows are hidden by a filter", why:"Kenji can see the rows, so no filter is hiding them. The characters must be different."},
+     {t:"Search only works on numbers", why:"You can search for text in any spreadsheet."}
    ]},
    /* ---- Lesson 6 · Zero, blank or missing? ---- */
    {id:"t3u2-q19", lesson:"t3u2-l3", level:1, q:"What is the difference between a 0 and a blank in a count column?", options:[
-     {t:"0 means you counted none; a blank means the value is unknown", ok:true, why:"A zero is data (you counted and found none); a blank is read as missing. Record zeros as zeros."},
-     {t:"There is no difference; both mean that none were found", why:"Programs treat them differently: AVERAGE skips a blank but includes a 0."},
-     {t:"A blank means you counted none; 0 means the value is unknown", why:"It’s the other way round."},
-     {t:"Blanks are for text columns and zeros for number columns", why:"Both kinds of column can have missing values; zero is only for real zeros."}
+     {t:"0 means you counted none; a blank means the value is unknown", ok:true, why:"With a zero, you counted and found none, so it’s data. A blank is read as missing. If you counted zero, type 0."},
+     {t:"There is no difference; both mean that none were found", why:"Programs treat them differently. AVERAGE skips a blank, but it includes a 0."},
+     {t:"A blank means you counted none; 0 means the value is unknown", why:"It’s the other way around. If you counted and found none, you have a number to write down."},
+     {t:"Blanks are for text columns and zeros for number columns", why:"Values can be missing in both kinds of column. Use zero only when the number really is zero."}
    ]},
    {id:"t3u2-q20", lesson:"t3u2-l3", level:2, q:"Five scores are 6, 8, (blank), 7, 9. What does `=AVERAGE()` of the five cells return?", options:[
-     {t:"7.5", ok:true, why:"AVERAGE skips the blank: (6 + 8 + 7 + 9) ÷ 4 = 30 ÷ 4 = 7.5."},
-     {t:"6", why:"That divides 30 by 5, treating the blank as 0. AVERAGE leaves blanks out."},
+     {t:"7.5", ok:true, why:"AVERAGE skips the blank cell: (6 + 8 + 7 + 9) ÷ 4 = 30 ÷ 4 = 7.5."},
+     {t:"6", why:"You divided 30 by 5, as if the blank were a 0. AVERAGE leaves blanks out."},
      {t:"30", why:"30 is the total of the four scores. AVERAGE divides it by the number of values, 4."},
-     {t:"#VALUE!", why:"AVERAGE skips blanks; it doesn’t give an error."}
+     {t:"#VALUE!", why:"AVERAGE skips blank cells, so there’s no error."}
    ]},
    {id:"t3u2-q21", lesson:"t3u2-l3", level:2, q:"Lucía’s team is choosing a missing-value code for an age column. Which choice breaks a rule that both guides in this lesson agree on?", options:[
-     {t:"−999", ok:true, why:"Both guides say never to use a number: −999 isn’t read as missing and gets included in averages."},
-     {t:"A blank cell", why:"Data Carpentry calls blanks the best option; Broman and Woo prefer NA but don’t forbid blanks."},
+     {t:"−999", ok:true, why:"Both guides say never to use a number. Programs don’t read −999 as missing, so it gets included in averages."},
+     {t:"A blank cell", why:"Data Carpentry calls blanks the best option. Broman and Woo prefer NA, but they don’t forbid blanks."},
      {t:"NA", why:"Data Carpentry calls NA a good option, and Broman and Woo prefer it."},
-     {t:"Blank, written down in the data dictionary", why:"That follows all three shared rules: one code, not a number, and written down."}
+     {t:"Blank, written down in the data dictionary", why:"This follows all three shared rules: it’s one code, it isn’t a number, and it’s written down."}
    ]},
    {id:"t3u2-q22", lesson:"t3u2-l3", level:1, q:"In a spreadsheet, what does `=A2+A3` give if A2 is 10 and A3 contains the text NA?", options:[
-     {t:"#VALUE!", ok:true, why:"Arithmetic on text fails visibly, which is one advantage of a text missing code."},
-     {t:"10", why:"That’s what you’d get if A3 were blank: blanks count as 0 in arithmetic."},
-     {t:"NA", why:"Spreadsheets don’t pass the text through; they report an error."},
-     {t:"0", why:"The calculation can’t be done, so it gives an error rather than a number."}
+     {t:"#VALUE!", ok:true, why:"If you add text to a number, you see an error. This is one advantage of using text as the missing code."},
+     {t:"10", why:"You’d get 10 if A3 were blank, because blanks count as 0 in arithmetic."},
+     {t:"NA", why:"A spreadsheet doesn’t just show the text as the result. It reports an error."},
+     {t:"0", why:"The spreadsheet can’t do this calculation, so it gives an error instead of a number."}
    ]},
    {id:"t3u2-q23", lesson:"t3u2-l3", level:3, q:"Sione’s survey has an income column. Some people refused to answer; some weren’t asked because they have no paid work. How should he record this?", options:[
-     {t:"The missing code in the income column, and the reason in a separate column", ok:true, why:"The value cell holds the value or the code; the reason (refused or not asked) is information of its own, kept in its own column."},
-     {t:"Type the words “refused” or “not asked” in the income column instead of a number", why:"That makes the column text and mixes values with notes. Use a separate reason column."},
-     {t:"Type 0 for both, since neither person gave an income", why:"Zero would claim these people have no income, which isn’t what was recorded."},
-     {t:"Leave both blank, since the reasons don’t matter for analysis", why:"The reasons mean different things and would be lost."}
+     {t:"The missing code in the income column, and the reason in a separate column", ok:true, why:"The income cell holds the income or the code. The reason (refused or not asked) is a separate piece of information, so it gets a column of its own."},
+     {t:"Type the words “refused” or “not asked” in the income column instead of a number", why:"With words in it, the column becomes text and mixes values with notes. Use a separate column for the reason."},
+     {t:"Type 0 for both, since neither person gave an income", why:"A zero would say that these people have no income, and nobody recorded that."},
+     {t:"Leave both blank, since the reasons don’t matter for analysis", why:"The two reasons mean different things, and Sione would lose them."}
    ]},
    {id:"t3u2-q24", lesson:"t3u2-l3", level:2, q:"Ana’s CSV uses `-` for missing ages. Her colleague opens it in Python with the pandas add-on, using the default settings. What is likely to happen?", options:[
-     {t:"The `-` isn’t read as missing, so the ages become text", ok:true, why:"pandas reads codes such as blank, NA and N/A as missing, but not a lone hyphen. One code it doesn’t know turns the whole column into text."},
-     {t:"pandas replaces each `-` with 0 and keeps the column as numbers", why:"pandas doesn’t invent zeros; it keeps the hyphen as text."},
-     {t:"pandas deletes the rows with `-`", why:"Rows are kept; the column’s type is what changes."},
-     {t:"Nothing: every program treats `-` as missing", why:"Data Carpentry lists `-` among the codes to avoid because many programs don’t."}
+     {t:"The `-` isn’t read as missing, so the ages become text", ok:true, why:"pandas reads codes such as blank, NA and N/A as missing, but not a hyphen on its own. One code that it doesn’t know turns the whole column into text."},
+     {t:"pandas replaces each `-` with 0 and keeps the column as numbers", why:"pandas doesn’t make up zeros. It keeps the hyphen as text."},
+     {t:"pandas deletes the rows with `-`", why:"pandas keeps the rows, but the type of the column changes."},
+     {t:"Nothing: every program treats `-` as missing", why:"Many programs don’t, so Data Carpentry lists `-` among the codes to avoid."}
    ]},
    {id:"t3u2-q27", lesson:"t3u2-l3", level:3, q:"Fatima’s country list uses two-letter codes, and her team types NA for missing values. A colleague says Namibia vanished when the file was read in R. What is the best fix?", options:[
-     {t:"Tell R not to read NA as missing for that column, and write it down", ok:true, why:"NA is Namibia’s code and also R’s usual missing value. Changing that for the column (or using a different missing code), and writing it down, fixes it."},
-     {t:"Delete Namibia’s rows from the dataset to avoid the clash", why:"That loses real data to work around a coding clash."},
-     {t:"Switch to −999 for missing values in every column of the data", why:"That creates a worse problem: number codes get included in calculations."},
-     {t:"Convert the file to .xlsx", why:"The clash is between a value and a code, whatever the file format."}
+     {t:"Tell R not to read NA as missing for that column, and write it down", ok:true, why:"NA is Namibia’s code, but R also uses it for missing values. The team can change that for this column (or use a different missing code) and write it down."},
+     {t:"Delete Namibia’s rows from the dataset to avoid the clash", why:"The data about Namibia is real, and you’d lose it only because two codes clash."},
+     {t:"Switch to −999 for missing values in every column of the data", why:"This would cause a bigger problem, because number codes get included in calculations."},
+     {t:"Convert the file to .xlsx", why:"A country code and the missing code are the same here, and a different file format doesn’t change that."}
    ]},
    /* ---- Lesson 7 · Data dictionaries and README files ---- */
    {id:"t3u2-q25", lesson:"t3u2-l9", level:1, q:"What does a data dictionary describe?", options:[
-     {t:"Each column’s name, meaning, type, unit and allowed values", ok:true, why:"It also gives each column’s missing-value code. It describes the variables, so others (and future you) can understand and check the data."},
-     {t:"The meanings of everyday words used in the survey questions", why:"A data dictionary is about the dataset’s columns, not a language dictionary."},
-     {t:"Every row of the data, with a comment", why:"It describes columns, not individual rows."},
-     {t:"The formulas used in the workbook", why:"Formulas may be noted in cleaning notes; a dictionary describes the variables."}
+     {t:"Each column’s name, meaning, type, unit and allowed values", ok:true, why:"The dictionary also gives the missing-value code for each column. With it, other people (and you, later) can understand and check the data."},
+     {t:"The meanings of everyday words used in the survey questions", why:"A data dictionary isn’t a dictionary of words. It explains the columns of the dataset."},
+     {t:"Every row of the data, with a comment", why:"A data dictionary describes the columns. It doesn’t comment on every row."},
+     {t:"The formulas used in the workbook", why:"You can mention formulas in your cleaning notes. A data dictionary describes the variables."}
    ]},
    {id:"t3u2-q26", lesson:"t3u2-l9", level:2, q:"Tomás writes notes explaining each column in rows 1–5 of his data sheet, above the headers. What is the problem, and the fix?", options:[
-     {t:"Programs read the notes as data; move them to a dictionary sheet or file", ok:true, why:"Notes above the headers break the table: the real headers are no longer in row 1. A separate dictionary sheet (or file) keeps both usable."},
-     {t:"There is no problem, as long as the notes are short", why:"Even one note row above the headers is read as data by programs."},
-     {t:"The notes should be in cell comments instead", why:"Comments aren’t seen by most analysis programs and are lost in CSV."},
-     {t:"The notes should be colored gray so programs skip them", why:"Programs don’t see color; the rows are still read as data."}
+     {t:"Programs read the notes as data; move them to a dictionary sheet or file", ok:true, why:"With notes above them, the real headers are no longer in row 1, and that breaks the table. On a separate dictionary sheet (or in a file), the notes don’t get in the way of the data."},
+     {t:"There is no problem, as long as the notes are short", why:"Programs read every row above the headers as data, even if there’s only one."},
+     {t:"The notes should be in cell comments instead", why:"Most analysis programs don’t see comments, and they get lost in a CSV."},
+     {t:"The notes should be colored gray so programs skip them", why:"Programs don’t see the color, so they still read these rows as data."}
    ]},
    {id:"t3u2-q58", lesson:"t3u2-l9", level:1, q:"Which of these belongs in a README file rather than in the data dictionary?", options:[
-     {t:"Who collected the data, and when", ok:true, why:"A README describes the whole project: who, when, where, how, which files there are and which version is current."},
-     {t:"The unit of the `weight_kg` column", why:"That describes one column, so it belongs in the dictionary."},
-     {t:"The allowed values of `wall_type`", why:"Allowed values for one column belong in its dictionary row."},
-     {t:"The exact question behind the `members` column", why:"The meaning of one column belongs in its dictionary row."}
+     {t:"Who collected the data, and when", ok:true, why:"A README describes the whole project: who, when, where and how, which files there are, and which version is the current one."},
+     {t:"The unit of the `weight_kg` column", why:"A unit describes one column, so it belongs in the dictionary."},
+     {t:"The allowed values of `wall_type`", why:"These are the allowed values for one column, so they go in its row in the dictionary."},
+     {t:"The exact question behind the `members` column", why:"The question tells you what one column means, so it goes in that column’s row in the dictionary."}
    ]},
    {id:"t3u2-q59", lesson:"t3u2-l9", level:2, q:"A dictionary describes `members` only as “household size”. Why is that weak?", options:[
-     {t:"It doesn’t say who counts, such as people who slept there last night", ok:true, why:"Two interviewers could count differently (relatives who visit, workers who stay). The exact question or rule makes the numbers comparable."},
-     {t:"It is too long", why:"It is short. The problem is what it leaves out."},
-     {t:"Dictionary rows should list the allowed values, not describe the column in words", why:"A good dictionary has both: a description and the allowed values."},
-     {t:"Column names should never be explained", why:"Explaining each column is the whole point of a dictionary."}
+     {t:"It doesn’t say who counts, such as people who slept there last night", ok:true, why:"Two interviewers could count in different ways (relatives who visit, workers who stay). With the exact question or rule, you can compare the numbers."},
+     {t:"It is too long", why:"The description is short. The problem is what it leaves out."},
+     {t:"Dictionary rows should list the allowed values, not describe the column in words", why:"A good dictionary has both the description and the allowed values."},
+     {t:"Column names should never be explained", why:"A dictionary is there to explain each column."}
    ]},
    {id:"t3u2-q60", lesson:"t3u2-l9", level:3, q:"Fatima’s dictionary row for `visits` has no unit. Two volunteers record visits per week; a third records visits per month. What goes wrong?", options:[
-     {t:"The numbers can’t be compared, and nobody can tell which rows used which period", ok:true, why:"A unit (such as visits in the last 30 days) makes every value mean the same thing. Without it, an average mixes weeks and months."},
-     {t:"Nothing, because visits are whole numbers either way", why:"Whole numbers can still measure different things. 4 a week and 4 a month are very different."},
-     {t:"The spreadsheet shows an error", why:"Spreadsheets can’t know the units, so no error appears. That is why it is dangerous."},
-     {t:"The values turn into text", why:"They stay numbers; their meaning is what differs."}
+     {t:"The numbers can’t be compared, and nobody can tell which rows used which period", ok:true, why:"With a unit (such as visits in the last 30 days), every value means the same thing. Without one, an average mixes weeks and months."},
+     {t:"Nothing, because visits are whole numbers either way", why:"Whole numbers can still measure different things. 4 visits a week and 4 visits a month are very different."},
+     {t:"The spreadsheet shows an error", why:"A spreadsheet can’t know the units, so it doesn’t show an error. This makes the problem dangerous."},
+     {t:"The values turn into text", why:"The values stay numbers, but they don’t all mean the same thing."}
    ]},
    {id:"t3u2-q61", lesson:"t3u2-l9", level:2, q:"Kenji adds a column `water_source` halfway through a project. What should he do with the documentation?", options:[
-     {t:"Add a dictionary row for it, and note the change, with the date, in the README", ok:true, why:"An up-to-date dictionary and a dated note tell readers what changed and when."},
-     {t:"Nothing until the project ends", why:"By then the details may be forgotten, and others may be using an out-of-date dictionary."},
-     {t:"Explain it in a note above the column header", why:"A note above the header breaks the table. The dictionary is the place."},
-     {t:"Start a separate dictionary file just for the new column, and leave the old one as it was", why:"One dictionary for the dataset is easier to keep correct than several."}
+     {t:"Add a dictionary row for it, and note the change, with the date, in the README", ok:true, why:"With an up-to-date dictionary and a dated note, readers know what changed and when."},
+     {t:"Nothing until the project ends", why:"By then, Kenji may have forgotten the details, and other people may be using an old dictionary."},
+     {t:"Explain it in a note above the column header", why:"A note above the header breaks the table. Put the explanation in the dictionary."},
+     {t:"Start a separate dictionary file just for the new column, and leave the old one as it was", why:"It’s easier to keep one dictionary correct than several."}
    ]},
    /* ---- Lesson 8 · Dates that survive the move ---- */
    {id:"t3u2-q28", lesson:"t3u2-l4", level:1, q:"In Excel, July 2, 2014, is stored as 41822. What does `=B2+90` give if B2 holds that date?", options:[
-     {t:"41912, shown as September 30, 2014", ok:true, why:"Dates are day counts, so adding 90 adds 90 days; the app handles month lengths."},
-     {t:"October 2, 2014, because 90 days is three months", why:"Three months from July 2 is October 2, but 90 days is September 30."},
-     {t:"An error, because you can’t add to a date", why:"You can: underneath, the date is a number."},
-     {t:"July 2, 2104, because 90 is added to the year", why:"Adding a number adds days, not years."}
+     {t:"41912, shown as September 30, 2014", ok:true, why:"Dates are day counts, so adding 90 adds 90 days. The app knows how long each month is."},
+     {t:"October 2, 2014, because 90 days is three months", why:"Three months after July 2 is October 2, but 90 days after it is September 30."},
+     {t:"An error, because you can’t add to a date", why:"A date is a number underneath, so you can add to it."},
+     {t:"July 2, 2104, because 90 is added to the year", why:"When you add a number to a date, you add days. The year doesn’t go up by 90."}
    ]},
    {id:"t3u2-q29", lesson:"t3u2-l4", level:2, q:"Dates arrive in your workbook as April 2, 2022, where the sender meant April 3, 2026. They were sent as plain day counts. What most likely happened?", options:[
-     {t:"Day counts from a 1904-system workbook were read in the 1900 system", ok:true, why:"The two systems are 1,462 days apart (four years and a day). 44653 means April 3, 2026, in the 1904 system but April 2, 2022, in the 1900 system."},
-     {t:"Day and month were swapped by the locale", why:"Swapping the day and month would give a date in the same year. A shift of four years and a day points to the date systems."},
-     {t:"The year was typed wrongly in every row", why:"A typo wouldn’t move every date by exactly four years and a day."},
-     {t:"The dates were rounded when exported", why:"Rounding doesn’t move dates by years."}
+     {t:"Day counts from a 1904-system workbook were read in the 1900 system", ok:true, why:"The two systems are 1,462 days apart (four years and a day). In the 1904 system, 44653 means April 3, 2026, but in the 1900 system it means April 2, 2022."},
+     {t:"Day and month were swapped by the locale", why:"If the day and month were swapped, the year would stay the same. When dates are off by four years and a day, it’s because of the two date systems."},
+     {t:"The year was typed wrongly in every row", why:"A typo wouldn’t move every date by the same four years and a day."},
+     {t:"The dates were rounded when exported", why:"Rounding can’t move a date by years."}
    ]},
    {id:"t3u2-q30", lesson:"t3u2-l4", level:3, q:"Kenji’s spreadsheet reads dates month first. A colleague in a day-first country needs to type May 3, May 14 and May 28, 2026, into it. How should she type them so all three are stored correctly?", options:[
-     {t:"`2026-05-03`, `2026-05-14`, `2026-05-28`", ok:true, why:"Year-month-day has only one reading, so every locale stores the right dates."},
-     {t:"`03/05/2026`, `14/05/2026`, `28/05/2026`", why:"In a month-first sheet, the first becomes March 5 and the other two stay as text: a half-wrong column."},
-     {t:"`03/05/2026`, `14/05/2026`, `28/05/2026`, typed in bold", why:"Bold changes the look, not how the date is read."},
-     {t:"`03/05/26`, `14/05/26`, `28/05/26`, with two-digit years", why:"A shorter year doesn’t fix the order of day and month."}
+     {t:"`2026-05-03`, `2026-05-14`, `2026-05-28`", ok:true, why:"A date in year-month-day order can only be read one way, so every locale stores it correctly."},
+     {t:"`03/05/2026`, `14/05/2026`, `28/05/2026`", why:"In a month-first sheet, the first one becomes March 5, and the other two stay as text. The column would be partly wrong dates and partly text."},
+     {t:"`03/05/2026`, `14/05/2026`, `28/05/2026`, typed in bold", why:"Bold only changes how the date looks. The sheet still reads it the same way."},
+     {t:"`03/05/26`, `14/05/26`, `28/05/26`, with two-digit years", why:"With a shorter year, the sheet still reads the day and month in the wrong order."}
    ]},
    {id:"t3u2-q31", lesson:"t3u2-l4", level:2, q:"Mei will share a date column with people in several countries. Which way of writing the dates can be read only one way?", options:[
-     {t:"YYYY-MM-DD, such as 2026-04-03", ok:true, why:"Year-month-day (ISO 8601) has only one reading and sorts in time order."},
-     {t:"DD/MM/YYYY, such as 03/04/2026", why:"Day-first dates are misread in month-first locales."},
-     {t:"MM/DD/YY, such as 04/03/26", why:"Two-digit years and month-first order add confusion."},
-     {t:"Whatever her computer shows by default", why:"Defaults differ between computers, which is exactly the problem."}
+     {t:"YYYY-MM-DD, such as 2026-04-03", ok:true, why:"There’s only one way to read a date in year-month-day order (ISO 8601). These dates also sort in time order."},
+     {t:"DD/MM/YYYY, such as 03/04/2026", why:"In a month-first locale, people and programs misread dates that start with the day."},
+     {t:"MM/DD/YY, such as 04/03/26", why:"The two-digit year and the month-first order make this date more confusing."},
+     {t:"Whatever her computer shows by default", why:"Every computer can have a different default, so readers couldn’t be sure which way she wrote the dates."}
    ]},
    {id:"t3u2-q32", lesson:"t3u2-l4", level:2, q:"What is the main advantage of separate year, month and day columns?", options:[
-     {t:"Plain numbers that no app or locale changes; partial dates are easy", ok:true, why:"Separate numbers avoid confusion between day and month, and differences between date systems. A missing day can simply be blank."},
-     {t:"It makes date arithmetic easier", why:"You need DATE() to rebuild a date before subtracting, so arithmetic is slightly harder."},
-     {t:"It saves space in the file", why:"Three columns take more space, not less; the benefit is safety."},
-     {t:"Most spreadsheet apps can’t sort or filter a column of full dates correctly", why:"They can; the issue is how reliably dates survive moves between apps and countries."}
+     {t:"Plain numbers that no app or locale changes; partial dates are easy", ok:true, why:"With separate numbers, nobody can mix up day and month, and the different date systems don’t matter. If you don’t know the day, you can leave it blank."},
+     {t:"It makes date arithmetic easier", why:"Before you can subtract dates, you need DATE() to put them back together. So the arithmetic gets slightly harder."},
+     {t:"It saves space in the file", why:"Three columns take up more space than one. You choose them because they’re safer."},
+     {t:"Most spreadsheet apps can’t sort or filter a column of full dates correctly", why:"Most apps can sort and filter full dates. The problem is that dates can change when you move them between apps and countries."}
    ]},
    {id:"t3u2-q33", lesson:"t3u2-l4", level:3, q:"Amara types a list of age bands (`1-2`, `3-5`, `6-12`) into a new Excel sheet with default settings. What is likely, and how can she prevent it?", options:[
-     {t:"Some become dates; she should format the column as Text first", ok:true, why:"Number-dash-number looks like a date, such as February 1 or January 2. Text format set beforehand keeps each band as typed."},
-     {t:"They become subtraction results (−1, −2, −6); she should add an equals sign", why:"Without an equals sign, nothing is calculated; the risk is date conversion."},
-     {t:"Nothing changes; Excel never converts entries with hyphens", why:"Entries such as 1-2 are typical date conversions."},
+     {t:"Some become dates; she should format the column as Text first", ok:true, why:"A number, a dash and another number look like a date, such as February 1 or January 2. If Amara sets Text format first, each band stays as she typed it."},
+     {t:"They become subtraction results (−1, −2, −6); she should add an equals sign", why:"Excel doesn’t calculate anything without an equals sign. The risk is that it reads the bands as dates."},
+     {t:"Nothing changes; Excel never converts entries with hyphens", why:"Excel often turns entries such as 1-2 into dates."},
      {t:"They become text automatically, so no action is needed", why:"With the default General format, Excel guesses, and 1-2 looks like a date."}
    ]},
    {id:"t3u2-q34", lesson:"t3u2-l4", level:2, q:"Priya sends a list of gene names to a colleague who uses Google Sheets. Is it safe for the colleague to paste it into a new sheet?", options:[
-     {t:"No: in 2021 tests it also turned them into dates; format the column as text first", ok:true, why:"Abeysooriya and colleagues found Excel and Google Sheets converted gene names whether the data was opened, pasted or typed. Text format set first prevented it."},
-     {t:"Yes: the gene-name problem was only ever found in Excel, so Google Sheets is safe to use", why:"The study found Google Sheets converted them too."},
-     {t:"Yes: pasting never converts anything", why:"Pasting was one of the three ways that caused conversion."},
-     {t:"No, and nothing can prevent it", why:"Formatting the column as text before pasting prevented conversion in the tests."}
+     {t:"No: in 2021 tests it also turned them into dates; format the column as text first", ok:true, why:"Abeysooriya and colleagues found that Excel and Google Sheets converted gene names whether people opened, pasted or typed the data. Setting the text format first prevented it."},
+     {t:"Yes: the gene-name problem was only ever found in Excel, so Google Sheets is safe to use", why:"In the study, Google Sheets converted gene names too."},
+     {t:"Yes: pasting never converts anything", why:"Pasting was one of the three ways of entering data that led to the conversion."},
+     {t:"No, and nothing can prevent it", why:"In the tests, the names stayed the same when the column was formatted as text before pasting."}
    ]},
    {id:"t3u2-q35", lesson:"t3u2-l4", level:2, q:"Kenji switched off some of Excel’s automatic conversions. He sends a file of codes such as `JAN1` to Hana, who uses another app. Is the file now protected?", options:[
-     {t:"No: the setting changes only Kenji’s copy of Excel, not the file or Hana’s app", ok:true, why:"The conversions happen when an app reads the data. Hana’s app uses its own settings, so the codes should be stored as text or imported with column types."},
-     {t:"Yes: the setting is saved inside the file", why:"It is a setting of Kenji’s Excel, not of the file."},
-     {t:"Yes: no app converts codes once Excel stops", why:"Each app decides for itself how to read what it opens."},
-     {t:"No, because that setting only works in Excel for the web, not in desktop Excel", why:"The setting is in desktop Excel. The point is that it affects only that copy of Excel."}
+     {t:"No: the setting changes only Kenji’s copy of Excel, not the file or Hana’s app", ok:true, why:"The conversion happens when an app reads the data, and Hana’s app uses its own settings. Kenji should store the codes as text, or Hana can choose the column types when she imports the file."},
+     {t:"Yes: the setting is saved inside the file", why:"The setting belongs to Kenji’s Excel, so it isn’t saved in the file."},
+     {t:"Yes: no app converts codes once Excel stops", why:"Each app decides for itself how it reads a file."},
+     {t:"No, because that setting only works in Excel for the web, not in desktop Excel", why:"Desktop Excel does have this setting. But it only changes that one copy of Excel."}
    ]},
    {id:"t3u2-q36", lesson:"t3u2-l4", level:3, q:"Mei is typing a family history with dates from 1871 to 1950 into Excel. What problem should she expect, and what is a safe approach?", options:[
-     {t:"Dates before 1900 stay as text; record year, month and day as separate numbers", ok:true, why:"Excel can’t store dates before 1900 as real dates, so the column will be mixed. Separate number columns treat every year the same way in every app."},
-     {t:"Excel changes all dates before 1900 into the year 1900", why:"It leaves them as text rather than changing them, which makes a mixed column."},
-     {t:"There is no problem; Excel handles any date in history", why:"Excel’s date system starts in 1900, so earlier dates aren’t real dates there."},
-     {t:"She should type only the years and invent January 1 for every date", why:"Inventing days records more than she knows; separate columns let the day and month be blank when unknown."}
+     {t:"Dates before 1900 stay as text; record year, month and day as separate numbers", ok:true, why:"Excel can’t store dates before 1900 as real dates, so the column would be a mix of dates and text. With separate number columns, every year is treated the same way in every app."},
+     {t:"Excel changes all dates before 1900 into the year 1900", why:"Excel doesn’t change these dates. It leaves them as text, so the column ends up mixed."},
+     {t:"There is no problem; Excel handles any date in history", why:"Excel’s date system starts in 1900, so it can’t treat earlier dates as real dates."},
+     {t:"She should type only the years and invent January 1 for every date", why:"If Mei makes up a day, she records more than she knows. With separate columns, she can leave the day and month blank when she doesn’t know them."}
    ]},
    /* ---- Lesson 9 · Keep raw data raw ---- */
    {id:"t3u2-q37", lesson:"t3u2-l5", level:1, q:"What does “keep raw data raw” mean in practice?", options:[
-     {t:"Keep the original file untouched and clean a copy, noting each step", ok:true, why:"Ideally the original is read-only and backed up. Then any mistake in cleaning can be found and redone from the original."},
-     {t:"Never clean data at all", why:"Cleaning is fine and often needed; it just happens in a copy."},
-     {t:"Store data only on paper", why:"Raw data can be digital; the point is not editing the original."},
-     {t:"Delete the original once the clean version is ready, to avoid confusion", why:"That removes the only way to check or redo the cleaning."}
+     {t:"Keep the original file untouched and clean a copy, noting each step", ok:true, why:"It’s best if the original is read-only and backed up. If you make a mistake while cleaning, you can start again from the original."},
+     {t:"Never clean data at all", why:"You can clean data, and you’ll often need to. Just do it in a copy."},
+     {t:"Store data only on paper", why:"Raw data can be on a computer too. Just don’t edit the original."},
+     {t:"Delete the original once the clean version is ready, to avoid confusion", why:"Without the original, you can’t check the cleaning or do it again."}
    ]},
    {id:"t3u2-q38", lesson:"t3u2-l5", level:2, q:"Lucía keeps adding formulas and a chart to her raw data file “just for a quick look”. What is the risk?", options:[
-     {t:"Working in the file often makes it likely that a value gets changed by accident", ok:true, why:"That is Broman and Woo’s reason for keeping the raw file free of calculations: do them in a copy."},
-     {t:"Formulas and charts in the same file slowly change the raw values that they read from", why:"Formulas and charts only read values; they don’t change them. The risk is an accidental edit while working in the file."},
-     {t:"Charts make the file too large to open", why:"Size isn’t the problem; accidental changes are."},
-     {t:"Formulas stop working in raw files", why:"They work; the risk is to the data, not the formulas."}
+     {t:"Working in the file often makes it likely that a value gets changed by accident", ok:true, why:"Broman and Woo give this reason for keeping calculations out of the raw file. Lucía can make her formulas and charts in a copy."},
+     {t:"Formulas and charts in the same file slowly change the raw values that they read from", why:"Formulas and charts only read the values. The risk is that Lucía changes one by accident while she’s working in the file."},
+     {t:"Charts make the file too large to open", why:"A chart doesn’t make the file too big. The risk is that she changes something by accident."},
+     {t:"Formulas stop working in raw files", why:"Formulas work in a raw file too. The risk is that the data gets changed."}
    ]},
    {id:"t3u2-q62", lesson:"t3u2-l5", level:2, q:"B2 holds `YES` (raw) and C2 holds `Yes` (cleaned). Which formula shows that the value was changed?", options:[
-     {t:"`=EXACT(B2, C2)`, which gives FALSE", ok:true, why:"EXACT compares every character, capitals included, so it finds the change."},
-     {t:"`=B2=C2`, which gives FALSE", why:"An ordinary comparison ignores capitals, so it gives TRUE here and misses the change."},
-     {t:"`=LEN(B2)=LEN(C2)`, which gives FALSE", why:"Both have 3 characters, so this gives TRUE and misses the change."},
-     {t:"`=COUNTIF(B2, C2)`, which gives 0", why:"COUNTIF also ignores capitals, so it gives 1 and misses the change."}
+     {t:"`=EXACT(B2, C2)`, which gives FALSE", ok:true, why:"EXACT compares every character, including capitals, so it finds the change."},
+     {t:"`=B2=C2`, which gives FALSE", why:"A normal comparison ignores capitals, so it gives TRUE here and misses the change."},
+     {t:"`=LEN(B2)=LEN(C2)`, which gives FALSE", why:"Both words have 3 characters, so this gives TRUE and misses the change."},
+     {t:"`=COUNTIF(B2, C2)`, which gives 0", why:"COUNTIF ignores capitals too, so it gives 1 and misses the change."}
    ]},
    {id:"t3u2-q63", lesson:"t3u2-l5", level:1, q:"A colleague emails you a spreadsheet they say is already clean. Is it raw data for you?", options:[
-     {t:"Yes: save it untouched first, and work on a copy", ok:true, why:"Whatever happened before, this file is your starting point. If your own cleaning goes wrong, you can go back to it."},
-     {t:"No: only data you collected yourself is raw", why:"Data you receive is raw for you, too."},
-     {t:"No: a cleaned file can be edited directly", why:"Editing it directly leaves you nothing to go back to."},
-     {t:"Only if it is a CSV file", why:"The file format doesn’t matter; what matters is keeping an untouched starting copy."}
+     {t:"Yes: save it untouched first, and work on a copy", ok:true, why:"Whatever happened to this file before, it’s your starting point. If you make a mistake while cleaning, you can go back to it."},
+     {t:"No: only data you collected yourself is raw", why:"Data that you get from someone else is raw data for you, too."},
+     {t:"No: a cleaned file can be edited directly", why:"If you edit the file directly, you can’t go back to the version you received."},
+     {t:"Only if it is a CSV file", why:"The file format doesn’t matter. Always keep an untouched copy of what you started with."}
    ]},
    {id:"t3u2-q64", lesson:"t3u2-l5", level:2, q:"What should a cleaning log record for each step?", options:[
-     {t:"The date, what changed, how many rows, and why", ok:true, why:"With these, anyone can check the cleaning, or redo it from the raw file."},
-     {t:"Only the final number of rows", why:"That doesn’t say what was done, so nobody could repeat or check it."},
-     {t:"Screenshots of the sheet before and after", why:"Pictures can’t easily be compared or repeated. A short written step can."},
-     {t:"Nothing, if the steps were simple", why:"Simple steps are the easiest to forget. Write every one down."}
+     {t:"The date, what changed, how many rows, and why", ok:true, why:"With this information, anyone can check the cleaning or do it again from the raw file."},
+     {t:"Only the final number of rows", why:"The final number doesn’t say what you did, so nobody could repeat it or check it."},
+     {t:"Screenshots of the sheet before and after", why:"It’s hard to compare pictures or repeat a step from them. A short written note works better."},
+     {t:"Nothing, if the steps were simple", why:"Simple steps are the easiest to forget, so write down every one."}
    ]},
    {id:"t3u2-q65", lesson:"t3u2-l5", level:3, q:"Mei saves over `survey.xlsx` every evening as she cleans it. Which habit would protect her data best?", options:[
-     {t:"A read-only original, plus numbered working versions such as `survey_v01.xlsx`", ok:true, why:"The original can never be changed by accident, and each version shows where she was on a given day."},
-     {t:"Saving more often during the day", why:"Saving more often just overwrites more often. The original is still lost."},
-     {t:"Turning on bold for the cells she changed", why:"Formatting isn’t a record, and it doesn’t keep the original values."},
-     {t:"Emailing the finished file to herself once, at the very end of all the cleaning", why:"That keeps only the final version, not the original."}
+     {t:"A read-only original, plus numbered working versions such as `survey_v01.xlsx`", ok:true, why:"Mei can’t change the original by accident, and the versions show how far she had got at each stage."},
+     {t:"Saving more often during the day", why:"If she saves more often, she only overwrites the file more often. The original is still lost."},
+     {t:"Turning on bold for the cells she changed", why:"Bold cells don’t tell her what the original values were, and they aren’t a proper record."},
+     {t:"Emailing the finished file to herself once, at the very end of all the cleaning", why:"This keeps only the final version, so she wouldn’t have the original."}
    ]},
    /* ---- Lesson 10 · Validation rules ---- */
    {id:"t3u2-q39", lesson:"t3u2-l10", level:2, q:"In desktop Excel, which data validation error style refuses an invalid entry outright?", options:[
-     {t:"Stop", ok:true, why:"Stop doesn’t allow the entry; Warning asks whether to continue; Information only tells you."},
-     {t:"Warning", why:"Warning lets the person choose to keep the value."},
-     {t:"Information", why:"Information shows a message but accepts the value."},
-     {t:"Input Message", why:"An input message is the help shown when a cell is selected, not an error style."}
+     {t:"Stop", ok:true, why:"Stop doesn’t allow the entry. Warning asks whether you want to continue, and Information only tells you about the problem."},
+     {t:"Warning", why:"With Warning, people can still choose to keep the value."},
+     {t:"Information", why:"Information shows a message, but the value is accepted."},
+     {t:"Input Message", why:"An input message is the help text you see when you select a cell. It isn’t an error style."}
    ]},
    {id:"t3u2-q40", lesson:"t3u2-l10", level:3, q:"Oluwaseun added a 1–30 rule to the members column after the data was entered. How can she find values that already break the rule?", options:[
-     {t:"Use Circle Invalid Data, or a check column filtered for FALSE", ok:true, why:"Circle Invalid Data is in desktop Excel; LibreOffice calls it Mark Invalid Data. Rules don’t check existing data; these tools find every cell that breaks the rule."},
-     {t:"Nothing is needed: a new rule checks and fixes the values already in the column", why:"Rules never change existing values, and they don’t check them either."},
-     {t:"Delete and retype the whole column", why:"Slow and error-prone; marking invalid cells finds just the ones to check."},
-     {t:"Sort by color", why:"Invalid values aren’t colored unless you use a marking tool or a check."}
+     {t:"Use Circle Invalid Data, or a check column filtered for FALSE", ok:true, why:"Rules don’t check data that’s already there, but these tools find every cell that breaks the rule. Circle Invalid Data is in desktop Excel, and LibreOffice calls it Mark Invalid Data."},
+     {t:"Nothing is needed: a new rule checks and fixes the values already in the column", why:"A new rule doesn’t change the values that are already there, and it doesn’t check them either."},
+     {t:"Delete and retype the whole column", why:"This takes a long time, and it’s easy to make new mistakes. If she marks the invalid cells, she only has to check those."},
+     {t:"Sort by color", why:"Invalid values don’t have a color unless you use a marking tool or a check."}
    ]},
    {id:"t3u2-q41", lesson:"t3u2-l10", level:2, q:"A column has a validation rule. Which of these can still put an invalid value into it?", options:[
-     {t:"Copying, filling, formulas and macros", ok:true, why:"Validation acts only on typing; these routes get around it. An ordinary paste can even replace the rule."},
-     {t:"Only values typed in capital letters", why:"Capital letters have nothing to do with it."},
+     {t:"Copying, filling, formulas and macros", ok:true, why:"Validation only checks what people type, so values can get in these other ways. An ordinary paste can even replace the rule."},
+     {t:"Only values typed in capital letters", why:"It makes no difference whether a value is typed in capital letters."},
      {t:"Only values typed on a Mac", why:"Validation works the same on Windows and Mac."},
-     {t:"Nothing can get past it", why:"Microsoft’s help says copying, filling, formulas and macros can."}
+     {t:"Nothing can get past it", why:"Microsoft’s help says that copying, filling, formulas and macros can get past validation."}
    ]},
    {id:"t3u2-q66", lesson:"t3u2-l10", level:3, q:"A household of 25 people is unusual but possible in Fatima’s survey. Which error alert suits a rule that questions members above 20?", options:[
-     {t:"Warning, so a real large household can still be recorded", ok:true, why:"Warning asks the person to confirm. Stop would refuse a true value and push people to type a wrong one."},
-     {t:"Stop, so nobody can type 25", why:"Stop is for values that are always wrong. 25 is possible, so refusing it loses real data."},
-     {t:"No rule at all, because validation rules can’t handle numbers that large", why:"Rules handle any range; the question is how strict to be."},
-     {t:"A dropdown list of every number from 1 to 30", why:"A dropdown is for categories. A number range rule is simpler and does the job."}
+     {t:"Warning, so a real large household can still be recorded", ok:true, why:"Warning asks the person to confirm the number. Stop would refuse a true value, and people might type a wrong one instead."},
+     {t:"Stop, so nobody can type 25", why:"Use Stop for values that are always wrong. A household of 25 is possible, so Fatima would lose real data."},
+     {t:"No rule at all, because validation rules can’t handle numbers that large", why:"A rule can cover any range of numbers. Fatima only has to decide how strict it should be."},
+     {t:"A dropdown list of every number from 1 to 30", why:"A dropdown is good for categories. For numbers, a range rule is simpler and works just as well."}
    ]},
    {id:"t3u2-q67", lesson:"t3u2-l10", level:2, q:"Why keep a dropdown list’s allowed values on a separate `lists` sheet?", options:[
-     {t:"Editing the list once updates every cell that uses it", ok:true, why:"The rule points at the range, so adding a category means editing one list."},
-     {t:"Dropdowns can’t hold more than five items unless the list is on its own sheet", why:"Dropdowns can be long. The benefit is one place to edit."},
-     {t:"It makes the values case-sensitive", why:"Where the list is kept doesn’t change how values are compared."},
-     {t:"It stops pasted values getting in", why:"No rule stops pasted values. The benefit is easier editing."}
+     {t:"Editing the list once updates every cell that uses it", ok:true, why:"The rule uses the range on the `lists` sheet, so you can add a category there once and it works everywhere."},
+     {t:"Dropdowns can’t hold more than five items unless the list is on its own sheet", why:"A dropdown can be long. A separate sheet is useful because you only have to edit the list in one place."},
+     {t:"It makes the values case-sensitive", why:"It doesn’t matter where the list is. The values are compared in the same way."},
+     {t:"It stops pasted values getting in", why:"No rule stops pasted values. A separate sheet just makes the list easier to edit."}
    ]},
    {id:"t3u2-q68", lesson:"t3u2-l10", level:2, q:"In Google Sheets, a rule “is between 1 and 30” on a members column accepts 2.5. How can Hana allow only whole numbers?", options:[
-     {t:"Use a custom formula: `=AND(C2>=1, C2<=30, C2=INT(C2))`", ok:true, why:"INT drops the decimal part, so `C2=INT(C2)` is TRUE only for whole numbers. AND requires all three tests to be TRUE."},
-     {t:"Format the column to show no decimals", why:"Formatting hides the decimal but the value 2.5 is still stored."},
-     {t:"Change “between” to “greater than 1”", why:"That still allows 2.5, and it removes the upper limit."},
-     {t:"Use a dropdown from a range", why:"A dropdown suits categories. A custom formula is the way to require whole numbers."}
+     {t:"Use a custom formula: `=AND(C2>=1, C2<=30, C2=INT(C2))`", ok:true, why:"INT removes the decimal part, so `C2=INT(C2)` is TRUE only for whole numbers. With AND, all three tests must be TRUE."},
+     {t:"Format the column to show no decimals", why:"The format hides the decimal, but the value 2.5 is still stored."},
+     {t:"Change “between” to “greater than 1”", why:"This rule would still allow 2.5, and there’d be no upper limit anymore."},
+     {t:"Use a dropdown from a range", why:"A dropdown is better for categories. To allow only whole numbers, use a custom formula."}
    ]},
    /* ---- Lesson 11 · Exporting a CSV ---- */
    {id:"t3u2-q42", lesson:"t3u2-l11", level:2, q:"A cell holds 0.123456 formatted to show two decimals. You export the sheet to CSV in LibreOffice Calc with default settings. What does the CSV contain for that cell?", options:[
-     {t:"0.12", ok:true, why:"“Save cell content as shown” is on by default, so the shown value is written."},
-     {t:"0.123456", why:"That would need “Save cell content as shown” to be switched off."},
-     {t:"12%", why:"Only if the cell were formatted as a percentage."},
-     {t:"Nothing: formatted cells are skipped", why:"Every cell’s value is written, as shown."}
+     {t:"0.12", ok:true, why:"“Save cell content as shown” is on by default, so Calc writes the value that the cell shows."},
+     {t:"0.123456", why:"For this, “Save cell content as shown” would have to be switched off."},
+     {t:"12%", why:"You’d only get this if the cell were formatted as a percentage."},
+     {t:"Nothing: formatted cells are skipped", why:"Calc writes the value of every cell, the way it’s shown."}
    ]},
    {id:"t3u2-q43", lesson:"t3u2-l11", level:3, q:"Lucía in Spain sends a “CSV” from Excel for Windows. Her colleague’s app puts each whole line into column A. What’s the likely cause and fix?", options:[
-     {t:"Excel used semicolons; import with semicolon as the separator", ok:true, why:"Her region uses a decimal comma, so Excel writes semicolons between values. Import dialogs let you choose the separator."},
-     {t:"The file was damaged when it was sent and must be made again", why:"The data is fine; it’s separated by a different character."},
-     {t:"CSV files made in one country can’t be opened in other countries", why:"They can, once the separator is set correctly."},
-     {t:"The colleague needs a newer computer", why:"The issue is the separator setting, not the hardware."}
+     {t:"Excel used semicolons; import with semicolon as the separator", ok:true, why:"People in her region use a decimal comma, so Excel puts semicolons between the values. You can choose the separator when you import a file."},
+     {t:"The file was damaged when it was sent and must be made again", why:"The data is fine. The values are just separated by a different character."},
+     {t:"CSV files made in one country can’t be opened in other countries", why:"You can open them anywhere, as long as you set the right separator."},
+     {t:"The colleague needs a newer computer", why:"A newer computer wouldn’t help. The colleague needs to change the separator setting."}
    ]},
    {id:"t3u2-q44", lesson:"t3u2-l11", level:1, q:"Which encoding should you choose when exporting a CSV that contains names in several languages?", options:[
-     {t:"UTF-8", ok:true, why:"UTF-8 can store every writing system and is the web’s standard."},
-     {t:"An older region-based encoding", why:"Older region-based encodings can’t store many scripts, so names can be damaged."},
-     {t:"Whichever option is first in the list", why:"The first option is often an older encoding. Choose UTF-8 on purpose."},
-     {t:"Encoding doesn’t matter for CSV", why:"A CSV is text, so its encoding decides whether names survive."}
+     {t:"UTF-8", ok:true, why:"UTF-8 can store every writing system, and it’s the standard on the web."},
+     {t:"An older region-based encoding", why:"Older encodings made for one region can’t store many scripts, so some names could be damaged."},
+     {t:"Whichever option is first in the list", why:"The first option in the list is often an older encoding, so look for UTF-8 and choose it yourself."},
+     {t:"Encoding doesn’t matter for CSV", why:"A CSV is text, so the encoding decides whether the names stay readable."}
    ]},
    {id:"t3u2-q45", lesson:"t3u2-l11", level:3, q:"Priya will share a cleaned dataset with a partner organization. Which package best follows this unit’s advice?", options:[
-     {t:"A checked UTF-8 CSV with a dictionary and README; the raw file stays with her", ok:true, why:"Plain text that any program reads, documented codes and formats, and an untouched original."},
-     {t:"Her working .xlsx file with color-coded rows and a notes tab", why:"Color isn’t data, and the partner may read the file differently; a CSV plus documentation is clearer."},
-     {t:"A CSV only, since tidy data explains itself", why:"Without a dictionary and README, the partner can’t know units, codes, separator or date format."},
+     {t:"A checked UTF-8 CSV with a dictionary and README; the raw file stays with her", ok:true, why:"Any program can read this file, the codes and formats are explained, and the original stays untouched."},
+     {t:"Her working .xlsx file with color-coded rows and a notes tab", why:"The partner’s program may not read the .xlsx in the same way, and color isn’t data. A CSV with documentation is clearer."},
+     {t:"A CSV only, since tidy data explains itself", why:"Without a dictionary and a README, the partner can’t know the units, codes, separator or date format."},
      {t:"Screenshots of the spreadsheet in a PDF", why:"Nobody can analyze data from screenshots."}
    ]},
    {id:"t3u2-q69", lesson:"t3u2-l11", level:2, q:"A colleague opens your CSV and the first column name shows as `ï»¿hh_id`. What is the likely cause?", options:[
-     {t:"A byte-order mark at the start of a UTF-8 file, read without choosing UTF-8", ok:true, why:"Excel’s CSV UTF-8 adds this invisible marker. Importing the file as UTF-8 makes it disappear."},
-     {t:"Someone typed those letters into the header", why:"The characters come from an invisible marker, not from typing."},
-     {t:"The file uses semicolons", why:"A separator problem puts whole lines into one column; it doesn’t add letters to the first name."},
-     {t:"The header is formatted in bold", why:"CSV files hold no formatting at all."}
+     {t:"A byte-order mark at the start of a UTF-8 file, read without choosing UTF-8", ok:true, why:"Excel’s CSV UTF-8 adds this invisible marker. When you import the file as UTF-8, it disappears."},
+     {t:"Someone typed those letters into the header", why:"Nobody typed these characters. They come from an invisible marker in the file."},
+     {t:"The file uses semicolons", why:"When the separator is wrong, whole lines end up in one column. It doesn’t add letters to the first name."},
+     {t:"The header is formatted in bold", why:"A CSV file has no formatting at all."}
    ]},
    {id:"t3u2-q70", lesson:"t3u2-l11", level:2, q:"Lucía’s numbers use a decimal comma (62,5). Which file type avoids a clash between the decimal mark and the separator?", options:[
-     {t:"A TSV file, with tabs between values", ok:true, why:"Tabs never appear inside a number, so 62,5 stays one value. Say the separator and decimal mark in the README."},
-     {t:"A CSV with commas between values and no quotes", why:"Then 62,5 would be read as two values, 62 and 5."},
-     {t:"A CSV saved in bold", why:"CSV files can’t hold formatting, and bold wouldn’t change the separator."},
-     {t:"Any file type, because programs know which comma is which", why:"Programs can’t tell a decimal comma from a separator comma without quotes or another separator."}
+     {t:"A TSV file, with tabs between values", ok:true, why:"A number never has a tab in it, so 62,5 stays one value. Lucía should name the separator and the decimal mark in the README."},
+     {t:"A CSV with commas between values and no quotes", why:"A program would read 62,5 as two values, 62 and 5."},
+     {t:"A CSV saved in bold", why:"A CSV can’t hold formatting. Even if it could, bold wouldn’t change the separator."},
+     {t:"Any file type, because programs know which comma is which", why:"Without quotes or a different separator, programs can’t tell which comma is a decimal comma and which one separates two values."}
    ]}
   ]
 });

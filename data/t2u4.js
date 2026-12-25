@@ -134,32 +134,32 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u4-l1-x1", type:"sort", after:0, q:"Amara is building a page for her family’s bakery. Which layer does each job belong to?", buckets:["HTML","CSS","JavaScript"], items:[
-      {t:"The list of breads and their prices", b:0, why:"That’s content, so it belongs in the HTML (for example a list or a table)."},
-      {t:"Prices shown in a warm brown color", b:1, why:"Color is presentation, which is CSS’s job."},
-      {t:"Show “Fresh out of the oven!” when someone taps a loaf", b:2, why:"Reacting to a tap is behavior, which needs JavaScript."},
-      {t:"A heading for each section of the menu", b:0, why:"Headings are structure: `<h2>` elements in the HTML."},
-      {t:"Count down the minutes until the bakery opens", b:2, why:"The page has to calculate and update itself as time passes, which takes JavaScript."},
-      {t:"Two columns on wide screens, one on phones", b:1, why:"Layout that adapts to the screen is CSS (flexbox or grid with a media query)."}
+      {t:"The list of breads and their prices", b:0, why:"The breads and their prices are content, so they belong in the HTML (for example in a list or a table)."},
+      {t:"Prices shown in a warm brown color", b:1, why:"A color changes how the prices look, and you set the look of a page with CSS."},
+      {t:"Show “Fresh out of the oven!” when someone taps a loaf", b:2, why:"The page has to react when someone taps. That’s behavior, so it needs JavaScript."},
+      {t:"A heading for each section of the menu", b:0, why:"A heading is part of the page’s structure, so you write it in the HTML with an `<h2>` element."},
+      {t:"Count down the minutes until the bakery opens", b:2, why:"The page has to calculate the minutes and update itself as time passes, so you need JavaScript."},
+      {t:"Two columns on wide screens, one on phones", b:1, why:"You use CSS when the layout should adapt to the screen (flexbox or grid with a media query)."}
     ]},
     {id:"t2u4-l1-x7", type:"mcq", after:0, q:"Tomás’s friend says: “JavaScript is just the lightweight version of Java for websites.” What’s the accurate reply?", options:[
-      {t:"They’re separate languages; the name was a marketing choice", ok:true, why:"Right. JavaScript was named in 1995 to ride on Java’s popularity. The languages are designed differently and run in different ways."},
-      {t:"True: JavaScript is Java with fewer features", why:"JavaScript isn’t a subset of Java. Code written for one doesn’t run in the other."},
-      {t:"True, but only in older browsers", why:"At no point has JavaScript been a version of Java. Browsers once had a separate Java plug-in, which is now gone."},
-      {t:"JavaScript is the old name for ECMAScript, which is Java’s web edition", why:"ECMAScript is the official standard **for JavaScript**, published by Ecma International. It has nothing to do with Java."}
+      {t:"They’re separate languages; the name was a marketing choice", ok:true, why:"JavaScript got its name in 1995 because Java was popular at the time. The two languages are designed differently and run in different ways."},
+      {t:"True: JavaScript is Java with fewer features", why:"JavaScript isn’t a smaller version of Java. If you write code for one, it won’t run in the other."},
+      {t:"True, but only in older browsers", why:"JavaScript has never been a version of Java, not even in old browsers. Browsers once had a separate plug-in for Java, but it’s gone now."},
+      {t:"JavaScript is the old name for ECMAScript, which is Java’s web edition", why:"ECMAScript is the official standard **for JavaScript**, and Ecma International publishes it. It has nothing to do with Java."}
     ]},
     {id:"t2u4-l1-x9", type:"mcq", q:"Hana types two lines in her script:\n\n`console.log(\"3 + 4\");`\n`console.log(3 + 4);`\n\nWhat does **Console output** show?", after:2, options:[
-      {t:"`3 + 4`, then `7`", ok:true, why:"Right. The first line has quotes, so `3 + 4` is text and is shown as written. The second has no quotes, so JavaScript works out the sum and shows 7."},
-      {t:"`7`, then `7`", why:"The quotes in the first line make `3 + 4` a piece of text (a string). Text is shown exactly as written, not worked out."},
+      {t:"`3 + 4`, then `7`", ok:true, why:"The first line has quotes, so `3 + 4` is text and appears as Hana wrote it. The second line has no quotes, so JavaScript works out the sum and shows 7."},
+      {t:"`7`, then `7`", why:"In the first line, the quotes turn `3 + 4` into a piece of text (a string). JavaScript shows text as it’s written and doesn’t work it out."},
       {t:"`3 + 4`, then `3 + 4`", why:"The second line has no quotes, so JavaScript treats `3 + 4` as a calculation and shows 7."},
-      {t:"`7`, then `3 + 4`", why:"The lines run from top to bottom, and the first one is the text in quotes. So `3 + 4` comes first, then 7."}
+      {t:"`7`, then `3 + 4`", why:"JavaScript runs the lines from top to bottom, and the text in quotes is on the first line. So you see `3 + 4` first, then 7."}
     ]},
-    {id:"t2u4-l1-x10", type:"number", q:"How many lines appear under **Console output** when this script runs?\n\n`// Garden jobs`\n`console.log(\"Water the beans\");`\n`// console.log(\"Weed the path\");`\n`console.log(\"Pick tomatoes\"); // before noon`\n`console.log(\"Done\");`", after:3, answer:3, tol:0, unit:"lines", why:"Line 1 is a comment and line 3 is commented out, so neither shows anything. Line 4 runs: the comment comes after the statement. So three lines appear: **Water the beans**, **Pick tomatoes** and **Done**.", wrongs:[
-      {v:2, tol:0, why:"Line 4 still runs. A `//` after a statement only hides the rest of that line, not the statement before it."},
+    {id:"t2u4-l1-x10", type:"number", q:"How many lines appear under **Console output** when this script runs?\n\n`// Garden jobs`\n`console.log(\"Water the beans\");`\n`// console.log(\"Weed the path\");`\n`console.log(\"Pick tomatoes\"); // before noon`\n`console.log(\"Done\");`", after:3, answer:3, tol:0, unit:"lines", why:"Line 1 is a comment and line 3 is commented out, so they don’t show anything. Line 4 does run, because its comment comes after the statement. You see three lines: **Water the beans**, **Pick tomatoes** and **Done**.", wrongs:[
+      {v:2, tol:0, why:"Line 4 still runs. When `//` comes after a statement, JavaScript ignores only the rest of that line, not the statement before it."},
       {v:4, tol:0, why:"Line 3 starts with `//`, so the whole line is a comment and doesn’t run."},
-      {v:5, tol:0, why:"Comments never show in the Console. Lines 1 and 3 are comments."}
+      {v:5, tol:0, why:"You counted every line, but comments never show in the Console. Lines 1 and 3 are comments."}
     ]},
     {id:"t2u4-l1-x4", type:"spot", after:3, q:"Tap every part of this script that JavaScript **ignores** when it runs.", ask:"ignored when it runs", mono:true, parts:[
-      {t:"// Greet the visitor", flag:true, why:"A line comment: everything from `//` to the end of the line is skipped."}, "\n", {t:"console.log(\"Hi there\");", flag:false, why:"A normal statement. It runs and logs Hi there."}, "\n", {t:"/* console.log(\"Old greeting\"); */", flag:true, why:"This statement is inside `/* … */`, so it’s commented out and never runs. A handy way to switch a line off."}, "\n", {t:"console.log(\"Visit https://example.com\");", flag:false, why:"The `//` is inside quotes, so it’s just part of the text. This line runs and logs the whole address."}, "\n", {t:"console.log(2 + 3);", flag:false, why:"A normal statement: it runs and logs 5."}, " ", {t:"// shows 5", flag:true, why:"A comment can follow code on the same line. Everything from `//` onwards is skipped; the statement before it still runs."}
+      {t:"// Greet the visitor", flag:true, why:"JavaScript skips everything from `//` to the end of the line, so this whole line is a comment."}, "\n", {t:"console.log(\"Hi there\");", flag:false, why:"This is a normal statement, so JavaScript runs it and logs Hi there."}, "\n", {t:"/* console.log(\"Old greeting\"); */", flag:true, why:"The statement is inside `/* … */`, so it’s commented out and never runs. This is a handy way to switch a line off."}, "\n", {t:"console.log(\"Visit https://example.com\");", flag:false, why:"The `//` is inside quotes, so it’s part of the text. This line runs and logs the whole address."}, "\n", {t:"console.log(2 + 3);", flag:false, why:"This is a normal statement, so JavaScript runs it and logs 5."}, " ", {t:"// shows 5", flag:true, why:"You can put a comment after code on the same line. JavaScript skips everything from `//` onwards, but it still runs the statement before it."}
     ]}
    ],
    apply:{intro:"Write a short script of your own and check every line of its output.", tasks:[
@@ -300,26 +300,26 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u4-l1-x6", type:"mcq", after:2, q:"Priya’s script has three lines: line 1 logs `A`, line 2 contains a ReferenceError, line 3 logs `C`. The rest of the code is valid. What appears in the Console?", options:[
-      {t:"`A`, then the ReferenceError. `C` never appears", ok:true, why:"Right. Statements run top to bottom. Line 1 runs; line 2 throws a runtime error, which stops the script; line 3 is never reached."},
-      {t:"Only the ReferenceError, because errors stop the whole script before it starts", why:"That’s how a **syntax** error behaves. A ReferenceError is a runtime error: it only happens when line 2 actually runs, so line 1 has already logged `A`."},
+      {t:"`A`, then the ReferenceError. `C` never appears", ok:true, why:"Statements run from top to bottom, so line 1 logs `A`. Line 2 then throws a runtime error, and the script stops before it reaches line 3."},
+      {t:"Only the ReferenceError, because errors stop the whole script before it starts", why:"Only a **syntax** error stops a script before it starts. A ReferenceError is a runtime error, so it happens when line 2 runs, and by then line 1 has already logged `A`."},
       {t:"`A`, the error, then `C`", why:"An uncaught error stops the script at that line, so line 3 never runs."},
-      {t:"`A` and `C`; the browser skips the broken line", why:"Browsers skip CSS they don’t understand, but JavaScript stops at an uncaught error."}
+      {t:"`A` and `C`; the browser skips the broken line", why:"Browsers skip CSS that they don’t understand, but JavaScript stops when it meets an uncaught error."}
     ]},
     {id:"t2u4-l6-x1", type:"sort", q:"For each error message, did any lines of the script run before it?", buckets:["Nothing ran","Lines before it ran"], after:2, items:[
-      {t:"`SyntaxError: missing ) after argument list`", b:0, why:"A SyntaxError means the grammar is broken. The engine finds it before running anything, so no line runs."},
-      {t:"`ReferenceError: totl is not defined`", b:1, why:"A ReferenceError happens while the script runs, when it reaches the unknown name. The lines before it have run."},
-      {t:"`SyntaxError: Invalid or unexpected token`", b:0, why:"Another SyntaxError, often a quote that is never closed or a curly quote. Nothing runs."},
-      {t:"`TypeError: console.Log is not a function`", b:1, why:"A TypeError happens while the script runs, so the lines before it have run."},
-      {t:"`ReferenceError: Console is not defined`", b:1, why:"The script ran until it reached `Console` with a capital C."}
+      {t:"`SyntaxError: missing ) after argument list`", b:0, why:"A SyntaxError means that the grammar of the code is broken. The engine finds the mistake before it runs anything, so none of the lines run."},
+      {t:"`ReferenceError: totl is not defined`", b:1, why:"A ReferenceError happens while the script is running, when JavaScript reaches the unknown name. The lines before it have already run."},
+      {t:"`SyntaxError: Invalid or unexpected token`", b:0, why:"This is a SyntaxError too, so nothing runs. Often a quote is never closed, or someone used a curly quote."},
+      {t:"`TypeError: console.Log is not a function`", b:1, why:"A TypeError happens while the script is running, so the lines before it have already run."},
+      {t:"`ReferenceError: Console is not defined`", b:1, why:"The script ran until it reached `Console` with a capital C. JavaScript doesn’t know that name."}
     ]},
     {id:"t2u4-l6-x2", type:"spot", q:"**Check my code** says `JavaScript · line 3` and `ReferenceError: prise is not defined`. Tap the part of the script that causes it.", ask:"causes the error", mono:true, after:3, parts:[
-      {t:"console.log(\"Price list\");", flag:false, why:"Line 1 is fine. It runs and logs Price list."}, "\n", {t:"console.log(\"Tea: 2\");", flag:false, why:"Line 2 is fine. It runs too."}, "\n", "console.log(", {t:"prise", flag:true, why:"This is the unknown name on line 3. It has no quotes, so JavaScript looks for something called `prise`, and nothing has that name. In quotes, `\"prise\"` would just be text."}, ");\n", {t:"console.log(\"Done\");", flag:false, why:"Line 4 never runs, because the script stopped on line 3. It isn’t the cause."}
+      {t:"console.log(\"Price list\");", flag:false, why:"Line 1 is fine. It runs and logs Price list."}, "\n", {t:"console.log(\"Tea: 2\");", flag:false, why:"Line 2 is fine, and it runs too."}, "\n", "console.log(", {t:"prise", flag:true, why:"JavaScript doesn’t know this name on line 3. There are no quotes, so it looks for something called `prise` and finds nothing. In quotes, `\"prise\"` would just be text."}, ");\n", {t:"console.log(\"Done\");", flag:false, why:"The script stopped on line 3, so line 4 never runs. It didn’t cause the error."}
     ]},
     {id:"t2u4-l6-x3", type:"mcq", q:"Fatima’s script on the Blank page has three `console.log` lines. The Console shows none of them, only one message that starts with ⚠. What is the most likely cause?", after:3, options:[
-      {t:"A syntax error, such as a missing bracket or a curly quote, so nothing ran", ok:true, why:"Right. With a syntax error, nothing in the script runs, so nothing is logged. The ⚠ message names the error, and **Check my code** gives its line."},
-      {t:"A runtime error on line 2", why:"A runtime error on line 2 would still let line 1 run, so one line of Console output would appear."},
-      {t:"`console.log` doesn’t work on phones", why:"It works in the Web Lab on any device. The Blank page shows its output in the Console."},
-      {t:"The Lab needs more time; she should wait and look again", why:"The Lab runs the script as you type. Missing output means the script couldn’t run."}
+      {t:"A syntax error, such as a missing bracket or a curly quote, so nothing ran", ok:true, why:"When a script has a syntax error, none of it runs, so nothing is logged. The ⚠ message names the error, and **Check my code** tells her which line it’s on."},
+      {t:"A runtime error on line 2", why:"With a runtime error on line 2, line 1 would still run, so she’d see one line of Console output."},
+      {t:"`console.log` doesn’t work on phones", why:"In the Web Lab, `console.log` works on any device, and the Blank page shows its output in the Console."},
+      {t:"The Lab needs more time; she should wait and look again", why:"The Lab runs the script while she types, so waiting won’t help. If the output is missing, the script couldn’t run."}
     ]},
     {id:"t2u4-l6-x4", type:"explain", q:"Explain the difference between a syntax error and a runtime error. Say which lines of a script run in each case.", after:2, hint:"When does the engine find each kind of mistake: before it runs anything, or while it runs?", model:"A syntax error means the code breaks the grammar of the language, for example a missing bracket or a quote that is never closed. The engine reads the whole script before running it, so it finds the problem first. No line of the script runs, not even the lines before the mistake. A runtime error happens while valid code is running, for example when a line uses a name that doesn’t exist (a ReferenceError). The lines before that line have already run, and the lines after it don’t run.", points:["Says a syntax error breaks the grammar (for example a missing bracket)", "Says nothing in the script runs with a syntax error", "Says a runtime error happens while the code runs", "Says lines before a runtime error run, and lines after it don’t"]}
    ],
@@ -453,35 +453,35 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t2u4-l2-x2", type:"number", after:1, q:"What does this log?\n\n`let tickets = 3;`\n`tickets = tickets + 2;`\n`tickets = tickets * 2;`\n`console.log(tickets);`", answer:10, tol:0, unit:"", why:"Run the lines in order: tickets starts at 3, becomes 3 + 2 = 5, then 5 × 2 = **10**. Each `=` replaces the old value with the newly calculated one.", wrongs:[
-      {v:8, tol:0, why:"That does the multiplication first (3 × 2 = 6) and then adds 2. Statements run top to bottom, so the + 2 happens first: 5, then 10."},
-      {v:5, tol:0, why:"That stops after the second line. The third line runs too, doubling 5 to 10."},
-      {v:6, tol:0, why:"That doubles the starting value and forgets the + 2 line. Each line uses the value left by the line before."}
+    {id:"t2u4-l2-x2", type:"number", after:1, q:"What does this log?\n\n`let tickets = 3;`\n`tickets = tickets + 2;`\n`tickets = tickets * 2;`\n`console.log(tickets);`", answer:10, tol:0, unit:"", why:"Follow the lines in order: tickets starts at 3, becomes 3 + 2 = 5, and then 5 × 2 = **10**. Each `=` replaces the old value with the new one.", wrongs:[
+      {v:8, tol:0, why:"You multiplied first (3 × 2 = 6) and then added 2. JavaScript runs the lines from top to bottom, so the + 2 comes first: you get 5, then 10."},
+      {v:5, tol:0, why:"You stopped after the second line. The third line runs too, and it doubles 5 to 10."},
+      {v:6, tol:0, why:"You doubled the starting value and left out the + 2 line. Each line works with the value from the line before."}
     ]},
     {id:"t2u4-l2-x3", type:"mcq", after:2, q:"Fatima’s page will keep a **running total** of a basket that changes as items are added, and a **store name** that never changes. Which declarations fit best?", options:[
-      {t:"`let basketTotal = 0;` and `const storeName = \"Fatima’s Fabrics\";`", ok:true, why:"Right. The total is reassigned every time an item is added, so it needs `let`. The name is never reassigned, so `const` protects it and tells readers it won’t change."},
-      {t:"`const basketTotal = 0;` and `const storeName = \"Fatima’s Fabrics\";`", why:"The first `basketTotal = basketTotal + 5` would throw `TypeError: Assignment to constant variable.` A value you reassign needs `let`."},
-      {t:"`var basketTotal = 0;` and `var storeName = \"Fatima’s Fabrics\";`", why:"`var` still runs, but it’s the older, error-prone keyword. Modern code uses `let` and `const`, which catch mistakes `var` hides."},
-      {t:"`let basketTotal = 0;` and `let storeName = \"Fatima’s Fabrics\";`", why:"It works, but `const` is the better choice for a value that never changes: it prevents accidental reassignment and documents your intent."}
+      {t:"`let basketTotal = 0;` and `const storeName = \"Fatima’s Fabrics\";`", ok:true, why:"The total gets a new value every time someone adds an item, so it needs `let`. The name never changes. With `const` it’s protected, and people who read the code can see that it stays the same."},
+      {t:"`const basketTotal = 0;` and `const storeName = \"Fatima’s Fabrics\";`", why:"The first time the code runs `basketTotal = basketTotal + 5`, it would throw `TypeError: Assignment to constant variable.` If a value will be reassigned, use `let`."},
+      {t:"`var basketTotal = 0;` and `var storeName = \"Fatima’s Fabrics\";`", why:"`var` still works, but it’s the older keyword, and it’s easier to make mistakes with it. Modern code uses `let` and `const`, because they catch mistakes that `var` hides."},
+      {t:"`let basketTotal = 0;` and `let storeName = \"Fatima’s Fabrics\";`", why:"This works, but `const` is better for a name that never changes. Nobody can reassign it by accident, and people who read the code see what Fatima intended."}
     ]},
     {id:"t2u4-l2-x7", type:"mcq", after:3, q:"Dmitri writes `let nextMeeting;` and then `console.log(nextMeeting);`. What appears?", options:[
-      {t:"`undefined`", ok:true, why:"Right. A `let` created without a value holds `undefined` until something is assigned."},
-      {t:"`null`", why:"`null` is only there if someone assigns it on purpose. JavaScript’s own “not set yet” value is `undefined`."},
-      {t:"`0`", why:"JavaScript doesn’t assume a number. Nothing has been assigned, so the value is `undefined`."},
-      {t:"A ReferenceError", why:"The variable exists (it was declared on the line before), so there’s no ReferenceError. It just has no value yet."}
+      {t:"`undefined`", ok:true, why:"If you create a variable with `let` but don’t give it a value, it holds `undefined` until you assign something."},
+      {t:"`null`", why:"You only get `null` if someone assigns it on purpose. When a variable has no value yet, JavaScript uses `undefined`."},
+      {t:"`0`", why:"JavaScript doesn’t start variables at 0. Dmitri hasn’t assigned anything yet, so the value is `undefined`."},
+      {t:"A ReferenceError", why:"Dmitri declared the variable on the line before, so it exists and there’s no ReferenceError. It just has no value yet."}
     ]},
     {id:"t2u4-l2-x1", type:"sort", after:3, q:"Sort each value by its type.", buckets:["String","Number","Boolean","Empty (undefined or null)"], items:[
-      {t:"`\"Hana\"`", b:0, why:"Text in quotes is a string."},
-      {t:"`42`", b:1, why:"Digits without quotes make a number."},
-      {t:"`\"42\"`", b:0, why:"The quotes make this text, even though it contains only digits. `typeof \"42\"` is `\"string\"`."},
-      {t:"`true`", b:2, why:"`true` and `false` (no quotes) are the two boolean values."},
-      {t:"`\"false\"`", b:0, why:"In quotes, it’s just a five-letter string. It isn’t the boolean `false`."},
-      {t:"`null`", b:3, why:"`null` means deliberately empty."},
-      {t:"`3.75`", b:1, why:"Decimals are numbers too; JavaScript uses one number type for both."},
+      {t:"`\"Hana\"`", b:0, why:"“Hana” is text in quotes, so it’s a string."},
+      {t:"`42`", b:1, why:"42 is written in digits without quotes, so it’s a number."},
+      {t:"`\"42\"`", b:0, why:"There are only digits here, but the quotes turn them into text. `typeof \"42\"` is `\"string\"`."},
+      {t:"`true`", b:2, why:"The two boolean values are `true` and `false`, written without quotes."},
+      {t:"`\"false\"`", b:0, why:"Because of the quotes, this is just a string with five letters. It isn’t the boolean `false`."},
+      {t:"`null`", b:3, why:"Programmers use `null` to say that something is empty on purpose."},
+      {t:"`3.75`", b:1, why:"Decimals are numbers too. JavaScript has one number type for whole numbers and decimals."},
       {t:"A `let` declared with no value", b:3, why:"A variable that hasn’t been given a value holds `undefined`."}
     ]},
     {id:"t2u4-l2-x6", type:"spot", after:4, q:"Lucía wrote these variable names. Tap every one that JavaScript will **reject** as a name.", ask:"not a valid name", mono:true, parts:[
-      "let ", {t:"2ndPlace", flag:true, why:"Names can’t start with a digit. `secondPlace` or `place2` would work."}, " = \"Ana\";\nlet ", {t:"firstName", flag:false, why:"Valid, and in the recommended lower camel case."}, " = \"Lucía\";\nlet ", {t:"first-name", flag:true, why:"A hyphen is the minus sign, so this reads as `first` minus `name`. Use `firstName`."}, " = \"Lucía\";\nlet ", {t:"total_cost", flag:false, why:"Underscores are allowed. Camel case (`totalCost`) is the usual JavaScript style, but this is valid."}, " = 12;\nlet ", {t:"let", flag:true, why:"`let` is a keyword in this position, so it can’t be used as a variable name."}, " = 5;\nlet ", {t:"$price", flag:false, why:"`$` is allowed anywhere in a name, so this is valid (if unusual)."}, " = 4;"
+      "let ", {t:"2ndPlace", flag:true, why:"A name can’t start with a digit. Lucía could use `secondPlace` or `place2`."}, " = \"Ana\";\nlet ", {t:"firstName", flag:false, why:"JavaScript accepts this name, and it’s in lower camel case, the recommended style."}, " = \"Lucía\";\nlet ", {t:"first-name", flag:true, why:"JavaScript reads the hyphen as a minus sign, so this means `first` minus `name`. Use `firstName`."}, " = \"Lucía\";\nlet ", {t:"total_cost", flag:false, why:"Underscores are allowed, so this name is valid. The usual JavaScript style is camel case (`totalCost`)."}, " = 12;\nlet ", {t:"let", flag:true, why:"`let` is a keyword here, so you can’t use it as the name of a variable."}, " = 5;\nlet ", {t:"$price", flag:false, why:"You can use `$` anywhere in a name, so this one is valid (if a bit unusual)."}, " = 4;"
     ]}
    ],
    apply:{intro:"Write two short programs with variables, and check every line of output. Use the Web Lab, or `script.js` from Lesson 2 on a computer.", tasks:[
@@ -601,27 +601,27 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u4-l7-x1", type:"mcq", q:"What does `console.log(\"Total: \" + 2 + 3);` show?", after:0, options:[
-      {t:"`Total: 23`", ok:true, why:"Right. JavaScript works from left to right. `\"Total: \" + 2` is the string `\"Total: 2\"`, and adding 3 to a string joins again: `\"Total: 23\"`."},
-      {t:"`Total: 5`", why:"That would happen if 2 + 3 were worked out first. But `+` goes from left to right, and the first `+` already has a string on its left, so everything is joined."},
-      {t:"`Total: 2 3`", why:"`+` never adds spaces. The pieces are joined with nothing between them."},
-      {t:"An error, because you can’t add a number to text", why:"JavaScript doesn’t complain: it turns the numbers into text and joins them."}
+      {t:"`Total: 23`", ok:true, why:"JavaScript works from left to right. First, `\"Total: \" + 2` gives the string `\"Total: 2\"`. When you add 3 to a string, it joins again, so you get `\"Total: 23\"`."},
+      {t:"`Total: 5`", why:"You’d get 5 if JavaScript worked out 2 + 3 first. But `+` goes from left to right, and the first `+` already has a string on its left, so everything is joined."},
+      {t:"`Total: 2 3`", why:"`+` never adds spaces. It joins the pieces with nothing between them."},
+      {t:"An error, because you can’t add a number to text", why:"You don’t get an error. JavaScript turns the numbers into text and joins them."}
     ]},
     {id:"t2u4-l2-x5", type:"mcq", after:1, q:"Sione’s code has `const guest = \"Sione\";` and `const seats = 2;`, then logs this template literal (written between backticks):\n\n`${guest} booked ${seats + 1} seats`\n\nWhat appears in the Console?", options:[
-      {t:"Sione booked 3 seats", ok:true, why:"Right. In a template literal, each `${…}` is worked out first: `guest` is \"Sione\" and `seats + 1` is 3."},
-      {t:"Sione booked 21 seats", why:"That would happen with string joining, such as `\"…\" + seats + 1`. Inside `${ }`, `seats + 1` is plain number arithmetic: 3."},
-      {t:"${guest} booked ${seats + 1} seats", why:"That’s what you’d get with ordinary quotes. Backticks make it a template literal, so the `${ }` parts are filled in."},
-      {t:"An error, because you can’t do math inside text", why:"Any expression can go inside `${ }`, including arithmetic."}
+      {t:"Sione booked 3 seats", ok:true, why:"In a template literal, JavaScript works out each `${…}` first. `guest` is \"Sione\" and `seats + 1` is 3."},
+      {t:"Sione booked 21 seats", why:"You’d get 21 if you joined strings, as in `\"…\" + seats + 1`. Inside `${ }`, JavaScript calculates `seats + 1` with numbers, so it’s 3."},
+      {t:"${guest} booked ${seats + 1} seats", why:"You’d see this with ordinary quotes. Backticks make it a template literal, so JavaScript fills in the `${ }` parts."},
+      {t:"An error, because you can’t do math inside text", why:"You can put any expression inside `${ }`, even a calculation."}
     ]},
-    {id:"t2u4-l7-x2", type:"number", q:"`const message = \"Hi, Ana!\";` What is `message.length`?", after:2, answer:8, tol:0, unit:"characters", why:"Count every character: H, i, the comma, the space, A, n, a and the exclamation mark make **8**.", wrongs:[
-      {v:5, tol:0, why:"That counts only the letters. `length` counts every character, including the comma, the space and the `!`."},
-      {v:7, tol:0, why:"Check the space after the comma: it counts as a character too."},
-      {v:10, tol:0, why:"That includes the two quote marks. The quotes only mark where the string starts and ends; they aren’t part of it."}
+    {id:"t2u4-l7-x2", type:"number", q:"`const message = \"Hi, Ana!\";` What is `message.length`?", after:2, answer:8, tol:0, unit:"characters", why:"Count every character: H, i, the comma, the space, A, n, a and the exclamation mark. Together they make **8**.", wrongs:[
+      {v:5, tol:0, why:"You counted only the letters. `length` counts every character, including the comma, the space and the `!`."},
+      {v:7, tol:0, why:"Look at the space after the comma. It counts as a character too."},
+      {v:10, tol:0, why:"You counted the two quote marks as well. They only show where the string starts and ends, so they aren’t part of it."}
     ]},
     {id:"t2u4-l7-x3", type:"match", q:"`const name = \" Lucía \";` (one space at each end). Match each expression with its value.", after:2, pairs:[
-      ["`name.length`","`7`","Five letters and two spaces."],
-      ["`name.trim()`","`\"Lucía\"`","`trim()` removes the spaces at both ends."],
-      ["`name.trim().toUpperCase()`","`\"LUCÍA\"`","First trim, then capitals: each dot works on the result before it."],
-      ["`name.includes(\"lucía\")`","`false`","`includes` is case-sensitive, and the name starts with a capital L."]
+      ["`name.length`","`7`","`length` counts the five letters and the two spaces."],
+      ["`name.trim()`","`\"Lucía\"`","`trim()` removes the spaces at both ends, so only the name is left."],
+      ["`name.trim().toUpperCase()`","`\"LUCÍA\"`","JavaScript trims the string first and then turns it into capitals, because each dot works on the result before it."],
+      ["`name.includes(\"lucía\")`","`false`","For `includes`, a capital L and a small l are different letters, and this name starts with a capital L."]
     ]}
    ],
    apply:{intro:"Build a small piece of text from variables, and check it character by character.", tasks:[
@@ -736,26 +736,26 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t2u4-l8-x1", type:"number", q:"What does `console.log(20 - 4 * 3);` show?", after:0, answer:8, tol:0, unit:"", why:"Multiplication comes first: 4 × 3 = 12. Then 20 − 12 = **8**.", wrongs:[
-      {v:48, tol:0, why:"That works from left to right: (20 − 4) × 3. But `*` happens before `-`, unless there are parentheses."},
-      {v:12, tol:0, why:"12 is only the 4 × 3 part. Then it is taken away from 20."}
+    {id:"t2u4-l8-x1", type:"number", q:"What does `console.log(20 - 4 * 3);` show?", after:0, answer:8, tol:0, unit:"", why:"JavaScript multiplies first: 4 × 3 = 12. Then 20 − 12 = **8**.", wrongs:[
+      {v:48, tol:0, why:"You worked from left to right: (20 − 4) × 3. But `*` happens before `-`, unless there are parentheses."},
+      {v:12, tol:0, why:"You worked out 4 × 3 = 12. Now take it away from 20."}
     ]},
-    {id:"t2u4-l8-x2", type:"number", q:"A film is 135 minutes long. What does `135 % 60` give: the minutes left over after the whole hours?", after:0, answer:15, tol:0, unit:"minutes", why:"60 goes into 135 twice (120), with **15** left over. So the film is 2 hours and 15 minutes.", wrongs:[
-      {v:2, tol:0, why:"2 is the number of whole hours. `%` gives the remainder, the part left over: 15."},
-      {v:2.25, tol:0.01, why:"That’s 135 ÷ 60 as a decimal. `%` doesn’t divide; it gives what is left over after dividing."}
+    {id:"t2u4-l8-x2", type:"number", q:"A film is 135 minutes long. What does `135 % 60` give: the minutes left over after the whole hours?", after:0, answer:15, tol:0, unit:"minutes", why:"60 fits into 135 twice (120), and **15** is left over. So the film is 2 hours and 15 minutes long.", wrongs:[
+      {v:2, tol:0, why:"You found the number of whole hours. `%` gives you the remainder, the part that’s left over: 15."},
+      {v:2.25, tol:0.01, why:"You divided 135 by 60 and got a decimal. `%` gives you what’s left over after dividing."}
     ]},
     {id:"t2u4-l8-x3", type:"mcq", q:"`const price = 4.5;` What does `typeof price.toFixed(2)` give?", after:1, options:[
-      {t:"`\"string\"`", ok:true, why:"Right. `toFixed` gives back a string, here `\"4.50\"`, ready for display. Do your math before you call it."},
-      {t:"`\"number\"`", why:"`price` is a number, but `toFixed` gives back a string. That’s why you use it last, only for display."},
-      {t:"`4.50`", why:"That is the value of `price.toFixed(2)`. `typeof` gives the type’s name instead: `\"string\"`."},
-      {t:"`\"decimal\"`", why:"JavaScript has no type called decimal. Numbers of every kind are `\"number\"`, and `toFixed` gives a `\"string\"`."}
+      {t:"`\"string\"`", ok:true, why:"`toFixed` gives back a string, here `\"4.50\"`, that’s ready to show on the page. Do your math before you call it."},
+      {t:"`\"number\"`", why:"`price` is a number, but `toFixed` gives back a string. So use it last, only for showing the price."},
+      {t:"`4.50`", why:"You’d get this from `price.toFixed(2)`. `typeof` gives you the name of the type instead: `\"string\"`."},
+      {t:"`\"decimal\"`", why:"JavaScript doesn’t have a type called decimal. Every kind of number is a `\"number\"`, and `toFixed` gives a `\"string\"`."}
     ]},
     {id:"t2u4-l2-x4", type:"match", after:3, q:"Match each expression with what JavaScript gives back.", pairs:[
-      ["`\"5\" + 1`","`\"51\"` (a string)","With a string involved, `+` joins text: the 1 is converted to \"1\" and stuck on the end."],
-      ["`\"5\" * 1`","`5` (a number)","`*` only works on numbers, so the string \"5\" is converted to the number 5 first."],
-      ["`\"5\" - 1`","`4`","Like `*`, `-` converts the string to a number, then subtracts."],
-      ["`\"five\" * 2`","`NaN`","\"five\" can’t be converted to a number, so the result is NaN, “not a number”."],
-      ["`0.1 + 0.2`","`0.30000000000000004`","0.1 and 0.2 can’t be stored exactly in binary, so the sum is very slightly off."]
+      ["`\"5\" + 1`","`\"51\"` (a string)","If one side is a string, `+` joins text. JavaScript turns the 1 into \"1\" and puts it on the end."],
+      ["`\"5\" * 1`","`5` (a number)","`*` only works with numbers, so JavaScript first turns the string \"5\" into the number 5."],
+      ["`\"5\" - 1`","`4`","`-` works like `*` here: JavaScript turns the string into a number and then subtracts."],
+      ["`\"five\" * 2`","`NaN`","JavaScript can’t turn \"five\" into a number, so the result is NaN, which means “not a number”."],
+      ["`0.1 + 0.2`","`0.30000000000000004`","A computer can’t store 0.1 and 0.2 exactly in binary, so the sum is very slightly off."]
     ]},
     {id:"t2u4-l2-x8", type:"explain", after:3, q:"Kenji’s page adds the numbers typed into two boxes. He types 3 and 2 and the page shows 32. Explain why, and how to fix it.", hint:"What type is a value typed into a form box? What does `+` do with that type?", model:"Whatever someone types into a form box reaches JavaScript as a string, even if it is digits, so the values are `\"3\"` and `\"2\"`. The `+` operator prefers joining strings, so it glues them together as text: `\"32\"`. This quiet conversion is called type coercion; other operators such as `*` and `-` convert to numbers instead, which is why the bug is easy to miss. The fix is to convert each value on purpose with `Number(…)` before adding, then check the result isn’t `NaN` (and that the box wasn’t empty).", points:["Says values from form boxes are strings", "Says `+` joins strings instead of adding", "Fixes it by converting with `Number(…)` before adding", "Mentions checking for NaN or empty boxes"]}
    ],
@@ -891,31 +891,31 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t2u4-l3-x9", type:"number", q:"A swimming pool charges by age. What does this log?\n\n`const age = 15;`\n`let price;`\n`if (age < 5) {`\n`  price = 0;`\n`} else if (age < 18) {`\n`  price = 3;`\n`} else {`\n`  price = 6;`\n`}`\n`console.log(price);`", after:2, answer:3, tol:0, unit:"", why:"`15 < 5` is false, so the first block is skipped. `15 < 18` is true, so `price` becomes **3**, and the `else` is skipped.", wrongs:[
-      {v:6, tol:0, why:"The `else` only runs when every condition above it is false. `15 < 18` is true."},
+    {id:"t2u4-l3-x9", type:"number", q:"A swimming pool charges by age. What does this log?\n\n`const age = 15;`\n`let price;`\n`if (age < 5) {`\n`  price = 0;`\n`} else if (age < 18) {`\n`  price = 3;`\n`} else {`\n`  price = 6;`\n`}`\n`console.log(price);`", after:2, answer:3, tol:0, unit:"", why:"`15 < 5` is false, so JavaScript skips the first block. `15 < 18` is true, so `price` becomes **3**, and the `else` is skipped too.", wrongs:[
+      {v:6, tol:0, why:"The `else` only runs when every condition above it is false, but `15 < 18` is true."},
       {v:0, tol:0, why:"`15 < 5` is false, so the first block doesn’t run."}
     ]},
     {id:"t2u4-l3-x2", type:"mcq", after:2, q:"Hana’s museum charges children (under 12) 3, adults 8, and seniors (65 and over) 5. She writes:\n\n`if (age >= 12) { price = 8; }`\n`else if (age >= 65) { price = 5; }`\n`else { price = 3; }`\n\nWhat price does a 70-year-old get, and why?", options:[
-      {t:"8, because 70 matches `age >= 12` first and the senior check is never reached", ok:true, why:"Right. JavaScript runs the first block whose condition is true. Checking `age >= 65` first (or writing `age >= 12 && age < 65`) fixes it."},
-      {t:"5, because 70 is over 65", why:"The senior check never runs. The first condition, `age >= 12`, is already true for 70, and only the first true block runs."},
-      {t:"Both 8 and 5, one after the other", why:"An `if … else if … else` chain runs exactly one block: the first whose condition is true."},
-      {t:"3, because `else` catches everyone left over", why:"`else` only runs if none of the conditions above it were true. For 70, the first condition was true."}
+      {t:"8, because 70 matches `age >= 12` first and the senior check is never reached", ok:true, why:"JavaScript runs the first block whose condition is true, and `70 >= 12` is true. Hana can fix it by checking `age >= 65` first (or by writing `age >= 12 && age < 65`)."},
+      {t:"5, because 70 is over 65", why:"JavaScript never gets to the senior check. The first condition, `age >= 12`, is already true for 70, and only the first true block runs."},
+      {t:"Both 8 and 5, one after the other", why:"In an `if … else if … else` chain, only one block runs: the first one whose condition is true."},
+      {t:"3, because `else` catches everyone left over", why:"The `else` only runs if none of the conditions above it are true. For 70, the first one is true."}
     ]},
     {id:"t2u4-l3-x1", type:"sort", after:3, q:"Does each expression give `true` or `false`?", buckets:["true","false"], items:[
-      {t:"`5 === 5`", b:0, why:"Same type, same value."},
-      {t:"`\"5\" === 5`", b:1, why:"A string and a number are different types, and `===` checks the type too."},
-      {t:"`\"5\" == 5`", b:0, why:"Loose `==` converts the string to a number first, so it says true. That conversion is why `===` is preferred."},
-      {t:"`\"10\" < \"9\"`", b:0, why:"Both are strings, so they’re compared as text, character by character, and \"1\" comes before \"9\". As numbers, 10 < 9 would be false."},
-      {t:"`10 > 9 && 2 > 3`", b:1, why:"`&&` needs both sides to be true. 10 > 9 is true, but 2 > 3 is false."},
-      {t:"`10 > 9 || 2 > 3`", b:0, why:"`||` needs at least one side to be true, and 10 > 9 is."},
-      {t:"`!true`", b:1, why:"`!` flips the value: not true is false."},
-      {t:"`NaN === NaN`", b:1, why:"NaN is the one value that isn’t equal to itself. Test with `Number.isNaN(x)`."}
+      {t:"`5 === 5`", b:0, why:"Both sides have the same type and the same value."},
+      {t:"`\"5\" === 5`", b:1, why:"One side is a string and the other is a number. `===` checks the type too, so they aren’t equal."},
+      {t:"`\"5\" == 5`", b:0, why:"The loose `==` turns the string into a number first, so it says true. Because of this hidden conversion, most people prefer `===`."},
+      {t:"`\"10\" < \"9\"`", b:0, why:"Both are strings, so JavaScript compares them as text, one character at a time, and \"1\" comes before \"9\". With numbers, 10 < 9 would be false."},
+      {t:"`10 > 9 && 2 > 3`", b:1, why:"With `&&`, both sides have to be true. 10 > 9 is true, but 2 > 3 is false."},
+      {t:"`10 > 9 || 2 > 3`", b:0, why:"With `||`, one true side is enough, and 10 > 9 is true."},
+      {t:"`!true`", b:1, why:"The `!` turns a value into its opposite, so not true is false."},
+      {t:"`NaN === NaN`", b:1, why:"NaN is the only value that isn’t equal to itself. To test for it, use `Number.isNaN(x)`."}
     ]},
     {id:"t2u4-l3-x7", type:"mcq", after:4, q:"Oluwaseun’s order form asks how many extra plates are needed, and stores the answer as a number in `plates`. His code says `if (plates) { … } else { showMessage(\"Please answer\"); }`. A guest types 0. What happens?", options:[
-      {t:"The guest is told to answer, because 0 is falsy", ok:true, why:"Right. 0 counts as false in an `if`, so a real answer of 0 is treated like no answer. Check what you mean instead, such as `plates >= 0`, or check for a missing value separately."},
-      {t:"The form accepts 0 normally, because a number is always truthy", why:"Numbers aren’t always truthy: 0 (and NaN) are falsy."},
-      {t:"JavaScript shows an error, because `if` needs a boolean", why:"`if` accepts any value and converts it. No error; just the wrong branch for 0."},
-      {t:"It depends on the browser", why:"Truthy and falsy are defined by the language standard, so every browser behaves the same."}
+      {t:"The guest is told to answer, because 0 is falsy", ok:true, why:"In an `if`, 0 counts as false, so the code treats a real answer of 0 like no answer. Oluwaseun should check what he means, for example `plates >= 0`, or check separately whether a value is missing."},
+      {t:"The form accepts 0 normally, because a number is always truthy", why:"Not every number is truthy. 0 is falsy, and so is NaN."},
+      {t:"JavaScript shows an error, because `if` needs a boolean", why:"`if` accepts any value and converts it, so there’s no error. With 0, the code just takes the wrong branch."},
+      {t:"It depends on the browser", why:"The language standard says what is truthy and falsy, so every browser does the same."}
     ]},
     {id:"t2u4-l3-x8", type:"explain", after:4, q:"A quiz checks `if (answer == 0)`, where `answer` is read from a text box. Someone leaves the box empty and is marked as answering 0. Explain why, and how `===` helps.", hint:"What does an empty box give you? What does `==` do before it compares?", model:"A text box’s value is a string, and an empty box gives the empty string `\"\"`. Loose equality, `==`, converts values before comparing, using rules few people remember, and `\"\" == 0` is true, so the empty answer counts as 0. Strict equality, `===`, asks whether the type and the value are both the same, without converting: `\"\" === 0` is false. So use `===`, convert on purpose with `Number(…)` when you need a number, and check for an empty box first, since `Number(\"\")` is also 0.", points:["Says the empty box gives the empty string", "Says `==` converts before comparing, so `\"\" == 0` is true", "Says `===` compares type and value without converting", "Suggests converting on purpose and checking for an empty box"]}
    ],
@@ -1060,33 +1060,33 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t2u4-l3-x3", type:"number", after:0, q:"`const days = [\"Mon\", \"Tue\", \"Wed\", \"Thu\", \"Fri\"];`\n\nWhat index do you write inside `days[ ]` to get `\"Thu\"`?", answer:3, tol:0, unit:"", why:"Indexes start at 0: Mon is 0, Tue 1, Wed 2, **Thu 3**, Fri 4.", wrongs:[
-      {v:4, tol:0, why:"That counts from 1, as people usually do. Array indexes start at 0, so Thu is at 3 (and `days[4]` is Fri)."},
-      {v:5, tol:0, why:"5 is the array’s `length`. The last valid index is 4, and Thu is at 3."}
+    {id:"t2u4-l3-x3", type:"number", after:0, q:"`const days = [\"Mon\", \"Tue\", \"Wed\", \"Thu\", \"Fri\"];`\n\nWhat index do you write inside `days[ ]` to get `\"Thu\"`?", answer:3, tol:0, unit:"", why:"Indexes start at 0, so Mon is 0, Tue is 1, Wed is 2, **Thu is 3** and Fri is 4.", wrongs:[
+      {v:4, tol:0, why:"You counted from 1, as people usually do. Array indexes start at 0, so Thu is at 3 (and `days[4]` is Fri)."},
+      {v:5, tol:0, why:"The `length` of the array is 5, but the last index is 4, and Thu is at 3."}
     ]},
-    {id:"t2u4-l9-x1", type:"number", q:"Trace this loop. What is logged?\n\n`let total = 0;`\n`for (const n of [4, 6, 5]) {`\n`  total = total + n * 2;`\n`}`\n`console.log(total);`", after:1, answer:30, tol:0, unit:"", why:"Round 1 adds 4 × 2 = 8, so total is 8. Round 2 adds 12: 20. Round 3 adds 10: **30**.", wrongs:[
-      {v:15, tol:0, why:"That adds 4 + 6 + 5 and forgets the `* 2`. Each round adds `n * 2`."},
-      {v:20, tol:0, why:"That stops after two rounds. The loop runs once for each of the three items."}
+    {id:"t2u4-l9-x1", type:"number", q:"Trace this loop. What is logged?\n\n`let total = 0;`\n`for (const n of [4, 6, 5]) {`\n`  total = total + n * 2;`\n`}`\n`console.log(total);`", after:1, answer:30, tol:0, unit:"", why:"Round 1 adds 4 × 2 = 8, so total is 8. Round 2 adds 12, which makes 20. Round 3 adds 10, which makes **30**.", wrongs:[
+      {v:15, tol:0, why:"You added 4 + 6 + 5 and left out the `* 2`. Each round adds `n * 2`."},
+      {v:20, tol:0, why:"You stopped after two rounds. There are three items, so the loop runs three times."}
     ]},
     {id:"t2u4-l3-x5", type:"order", after:2, q:"Put the steps of `for (let i = 0; i < 3; i++) { … }` in the order they happen.", items:[
       {t:"Run `let i = 0` (only once)", why:"The first part runs once, before the loop starts."},
-      {t:"Check `i < 3`: it’s true", why:"The condition is checked before every round, including the first."},
-      {t:"Run the block with `i` equal to 0", why:"Because the check was true, the body runs."},
-      {t:"Run `i++`, so `i` becomes 1", why:"The third part runs after each round."},
-      {t:"Check `i < 3` again, and keep repeating until it’s false", why:"The loop goes round with i = 1 and i = 2; when i reaches 3, the check is false."},
-      {t:"Leave the loop and run the line after it", why:"A false check ends the loop."}
+      {t:"Check `i < 3`: it’s true", why:"JavaScript checks the condition before every round, even before the first one."},
+      {t:"Run the block with `i` equal to 0", why:"The condition was true, so the block runs."},
+      {t:"Run `i++`, so `i` becomes 1", why:"The third part of the `for` line runs after each round."},
+      {t:"Check `i < 3` again, and keep repeating until it’s false", why:"The loop runs again with i = 1 and i = 2. When i reaches 3, the condition is false."},
+      {t:"Leave the loop and run the line after it", why:"When the condition is false, the loop ends and the script goes on below it."}
     ]},
-    {id:"t2u4-l3-x4", type:"number", after:2, q:"What does this log?\n\n`let total = 0;`\n`for (let i = 1; i <= 4; i++) {`\n`  total = total + i * 2;`\n`}`\n`console.log(total);`", answer:20, tol:0, unit:"", why:"`i` takes the values 1, 2, 3 and 4 (the condition is `<=`, so 4 is included). Each round adds `i * 2`: 2 + 4 + 6 + 8 = **20**.", wrongs:[
-      {v:12, tol:0, why:"That stops at i = 3 (2 + 4 + 6). The condition is `i <= 4`, so the round with i = 4 also runs and adds 8."},
-      {v:10, tol:0, why:"That adds 1 + 2 + 3 + 4 and forgets the `* 2`. Multiplication happens before the addition here: each round adds i × 2."},
-      {v:30, tol:0, why:"That starts i at 0 and goes to 5, or adds an extra round. The loop starts at 1 and stops after 4."}
+    {id:"t2u4-l3-x4", type:"number", after:2, q:"What does this log?\n\n`let total = 0;`\n`for (let i = 1; i <= 4; i++) {`\n`  total = total + i * 2;`\n`}`\n`console.log(total);`", answer:20, tol:0, unit:"", why:"`i` is 1, 2, 3 and then 4 (the condition is `<=`, so 4 is included). Each round adds `i * 2`, so you get 2 + 4 + 6 + 8 = **20**.", wrongs:[
+      {v:12, tol:0, why:"You stopped at i = 3 (2 + 4 + 6). The condition is `i <= 4`, so there’s one more round with i = 4, and it adds 8."},
+      {v:10, tol:0, why:"You added 1 + 2 + 3 + 4 and left out the `* 2`. JavaScript multiplies before it adds, so each round adds i × 2."},
+      {v:30, tol:0, why:"You added one round too many (10). The loop starts at 1 and stops after 4, so there’s no round with i = 5."}
     ]},
-    {id:"t2u4-l9-x2", type:"number", q:"How many times does the block run?\n\n`let money = 5;`\n`let rounds = 0;`\n`while (money < 60) {`\n`  money = money + 20;`\n`  rounds = rounds + 1;`\n`}`", after:3, answer:3, tol:0, unit:"times", why:"Trace it: 5 → 25 (round 1), 45 (round 2), 65 (round 3). Now `65 < 60` is false, so the loop stops after **3** rounds.", wrongs:[
-      {v:2, tol:0, why:"After two rounds `money` is 45, which is still less than 60, so a third round runs."},
-      {v:4, tol:0, why:"After round 3, `money` is 65, and `65 < 60` is false, so there is no fourth round."}
+    {id:"t2u4-l9-x2", type:"number", q:"How many times does the block run?\n\n`let money = 5;`\n`let rounds = 0;`\n`while (money < 60) {`\n`  money = money + 20;`\n`  rounds = rounds + 1;`\n`}`", after:3, answer:3, tol:0, unit:"times", why:"Follow `money` through the loop: it goes from 5 to 25 (round 1), 45 (round 2) and 65 (round 3). Now `65 < 60` is false, so the loop stops after **3** rounds.", wrongs:[
+      {v:2, tol:0, why:"After two rounds, `money` is 45. That’s still less than 60, so there’s a third round."},
+      {v:4, tol:0, why:"After round 3, `money` is 65, and `65 < 60` is false. The loop stops there, so there’s no fourth round."}
     ]},
     {id:"t2u4-l3-x6", type:"spot", after:4, q:"This loop never ends. Tap the line that causes it.", ask:"causes the infinite loop", mono:true, parts:[
-      {t:"let count = 0;", flag:false, why:"Starting a counter at 0 is fine."}, "\n", {t:"while (count < 5) {", flag:false, why:"A sensible condition, as long as something inside makes count grow."}, "\n  ", {t:"console.log(count);", flag:false, why:"Logging doesn’t change anything, so it isn’t the cause."}, "\n  ", {t:"count + 1;", flag:true, why:"This works out count + 1 and throws the answer away: nothing is assigned. `count` stays 0 forever. It should be `count = count + 1;` (or `count++;`)."}, "\n}"
+      {t:"let count = 0;", flag:false, why:"It’s fine to start a counter at 0."}, "\n", {t:"while (count < 5) {", flag:false, why:"This condition is fine, as long as something inside the loop makes count grow."}, "\n  ", {t:"console.log(count);", flag:false, why:"This line only shows the value and doesn’t change it, so it isn’t the cause."}, "\n  ", {t:"count + 1;", flag:true, why:"JavaScript works out count + 1, but the answer isn’t stored anywhere, so `count` stays 0 forever. The line should be `count = count + 1;` (or `count++;`)."}, "\n}"
     ]}
    ],
    apply:{intro:"Write loops of your own and check them against a trace. Type every loop from top to bottom, closing `}` last.", tasks:[
@@ -1207,25 +1207,25 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u4-l4-x3", type:"match", after:2, q:"In this code, match each part with its role:\n\n`function splitBill(total, people) { return total / people; }`\n`const share = splitBill(60, 4);`", pairs:[
-      ["`splitBill`","The function’s name","The name comes straight after `function`, and it’s what you call."],
-      ["`total` and `people`","Parameters","Placeholder names in the definition, which receive values when it’s called."],
-      ["`60` and `4`","Arguments","The actual values passed in the call, matched to parameters by position."],
+      ["`splitBill`","The function’s name","The name comes right after `function`, and you use it to call the function."],
+      ["`total` and `people`","Parameters","These names are placeholders in the definition. They get their values when you call the function."],
+      ["`60` and `4`","Arguments","These are the real values that you pass in the call. The first goes to the first parameter, the second to the second."],
       ["`return total / people;`","Sends the result back to the caller","`return` hands the result back, and `share` stores it (15)."],
-      ["`splitBill(60, 4)`","A call that runs the function","A name followed by parentheses runs the function."]
+      ["`splitBill(60, 4)`","A call that runs the function","When you write the name with parentheses after it, the function runs."]
     ]},
-    {id:"t2u4-l4-x2", type:"number", after:2, q:"What does `price(3, 4)` return?\n\n`function price(qty, each) {`\n`  return qty * each + 2;`\n`}`", answer:14, tol:0, unit:"", why:"`qty` is 3 and `each` is 4. Multiplication comes first: 3 × 4 = 12, then + 2 = **14**.", wrongs:[
-      {v:18, tol:0, why:"That adds first: 3 × (4 + 2). Without parentheses, `*` happens before `+`, so it’s 3 × 4 + 2 = 14."},
-      {v:9, tol:0, why:"That adds everything: 3 + 4 + 2. The function multiplies qty by each."},
-      {v:12, tol:0, why:"That’s 3 × 4 without the + 2. The `return` line adds 2 after multiplying."}
+    {id:"t2u4-l4-x2", type:"number", after:2, q:"What does `price(3, 4)` return?\n\n`function price(qty, each) {`\n`  return qty * each + 2;`\n`}`", answer:14, tol:0, unit:"", why:"`qty` is 3 and `each` is 4. JavaScript multiplies first, 3 × 4 = 12, and then adds 2, which makes **14**.", wrongs:[
+      {v:18, tol:0, why:"You added first: 3 × (4 + 2). Without parentheses, `*` happens before `+`, so it’s 3 × 4 + 2 = 14."},
+      {v:9, tol:0, why:"You added everything: 3 + 4 + 2. The function multiplies qty by each."},
+      {v:12, tol:0, why:"You worked out 3 × 4 but left out the + 2. The `return` line adds 2 after multiplying."}
     ]},
     {id:"t2u4-l4-x1", type:"mcq", after:2, q:"Priya writes a function that works out a total and `console.log`s it, with no `return`. The Console shows the right number, but `const total = basketTotal(prices);` leaves `total` as `undefined`. Why?", options:[
-      {t:"Without `return`, the function gives back `undefined`", ok:true, why:"Right. `console.log` only displays the value: logging shows the number to a person; returning hands it to the program. Add `return` with the total at the end of the function."},
-      {t:"`const` can’t store the result of a function", why:"`const` can store any value, including a function’s return value. There just isn’t one to store yet."},
-      {t:"The function ran twice and the second time it was empty", why:"Calling it once runs it once. The problem is that nothing is returned."},
-      {t:"The variable name `total` is reserved", why:"`total` is an ordinary name. The `undefined` comes from the missing `return`."}
+      {t:"Without `return`, the function gives back `undefined`", ok:true, why:"`console.log` shows the number to a person, but it doesn’t give it to the rest of the program. Priya needs `return` with the total at the end of the function."},
+      {t:"`const` can’t store the result of a function", why:"`const` can store any value, even one that a function returns. Here the function doesn’t return a value yet."},
+      {t:"The function ran twice and the second time it was empty", why:"If you call a function once, it runs once. The trouble is that it doesn’t return anything."},
+      {t:"The variable name `total` is reserved", why:"You can use `total` as a name. It’s `undefined` because the function has no `return`."}
     ]},
     {id:"t2u4-l4-x4", type:"spot", after:3, q:"Running this script gives `ReferenceError: tip is not defined`. Tap the line that causes it.", ask:"causes the ReferenceError", mono:true, parts:[
-      {t:"function addTip(bill) {", flag:false, why:"An ordinary function declaration."}, "\n  ", {t:"const tip = bill * 0.2;", flag:false, why:"Creating `tip` here is fine; it just only exists inside this function."}, "\n  ", {t:"return bill + tip;", flag:false, why:"Inside the function, `tip` is visible, so this works."}, "\n}\n", {t:"console.log(addTip(50));", flag:false, why:"Calls the function and logs 60. No problem."}, "\n", {t:"console.log(tip);", flag:true, why:"`tip` is local to `addTip`. Outside the function it doesn’t exist, so this line throws the ReferenceError. Use the returned value instead."}
+      {t:"function addTip(bill) {", flag:false, why:"This line declares the function in the ordinary way, so it’s fine."}, "\n  ", {t:"const tip = bill * 0.2;", flag:false, why:"You can create `tip` here without any trouble, but it only exists inside this function."}, "\n  ", {t:"return bill + tip;", flag:false, why:"This line is inside the function, where `tip` exists, so it works."}, "\n}\n", {t:"console.log(addTip(50));", flag:false, why:"This line calls the function and logs 60, so it’s fine."}, "\n", {t:"console.log(tip);", flag:true, why:"`tip` was created inside `addTip`, and it doesn’t exist outside that function, so this line throws the ReferenceError. Use the value that the function returns instead."}
     ]},
     {id:"t2u4-l4-x8", type:"explain", after:2, q:"Explain the difference between a function that `return`s its result and one that only `console.log`s it. Use `splitBill(60, 4)` as your example.", hint:"Can the rest of the program use what appears in the Console?", model:"`console.log` only shows a value to a human in the Console. The program can’t use it. Suppose `splitBill` only logged its answer. Then `const share = splitBill(60, 4)` would give `undefined`, because a function with no `return` hands back `undefined`. The code couldn’t show 15 on the page or add a tip to it. `return` sends the value back to the code that called the function, and ends the function straight away. With `return total / people`, `share` holds 15 and the program can use it however it likes.", points:["Says console.log only displays a value for a person", "Says a function without `return` gives back `undefined`", "Says `return` hands the value back to the calling code", "Uses the example to show the returned value (15) can be stored or reused"]}
    ],
@@ -1326,26 +1326,26 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u4-l10-x1", type:"spot", q:"Tap every **property name** in this object.", ask:"a property name", mono:true, after:0, parts:[
-      "const ", {t:"event", flag:false, why:"This is the variable’s name, not a property. The properties are inside the braces."}, " = {\n  ", {t:"name", flag:true, why:"A property name: it comes before the colon."}, ": ", {t:"\"Quiz night\"", flag:false, why:"A value: what is stored under `name`."}, ",\n  ", {t:"seats", flag:true, why:"A property name, before the colon."}, ": ", {t:"40", flag:false, why:"A value: the number stored under `seats`."}, ",\n  ", {t:"isFree", flag:true, why:"A property name, before the colon."}, ": ", {t:"true", flag:false, why:"A value: a boolean."}, "\n};"
+      "const ", {t:"event", flag:false, why:"`event` is the name of the variable, not of a property. You’ll find the properties inside the braces."}, " = {\n  ", {t:"name", flag:true, why:"`name` comes before the colon, so it’s a property name."}, ": ", {t:"\"Quiz night\"", flag:false, why:"`\"Quiz night\"` is a value. It’s stored under `name`."}, ",\n  ", {t:"seats", flag:true, why:"`seats` is a property name, because it comes before the colon."}, ": ", {t:"40", flag:false, why:"The number 40 is a value. It’s stored under `seats`."}, ",\n  ", {t:"isFree", flag:true, why:"You can see that `isFree` is a property name, because it comes before the colon."}, ": ", {t:"true", flag:false, why:"`true` is a value, and its type is boolean."}, "\n};"
     ]},
     {id:"t2u4-l4-x6", type:"mcq", after:1, q:"`const pet = { name: \"Biscuit\", age: 4 };` What does `console.log(pet.color);` show?", options:[
-      {t:"`undefined`", ok:true, why:"Right. Reading a property that doesn’t exist gives `undefined`, without an error. (So a typo such as `pet.nmae` also gives `undefined`: useful to know when debugging.)"},
-      {t:"A ReferenceError", why:"ReferenceErrors are for unknown **variable** names. `pet` exists; a missing property on it just gives `undefined`."},
-      {t:"`null`", why:"JavaScript doesn’t use `null` for missing properties; that’s `undefined`. `null` appears only when something is set to it."},
-      {t:"An empty string", why:"Nothing is created automatically. A missing property reads as `undefined`."}
+      {t:"`undefined`", ok:true, why:"If you read a property that doesn’t exist, you get `undefined` and no error. (A typo such as `pet.nmae` gives `undefined` too, so remember this when you’re debugging.)"},
+      {t:"A ReferenceError", why:"You get a ReferenceError when JavaScript doesn’t know the name of a **variable**. `pet` exists, and if one of its properties is missing, you just get `undefined`."},
+      {t:"`null`", why:"For a missing property, JavaScript gives `undefined`, not `null`. You only see `null` when something has been set to it."},
+      {t:"An empty string", why:"JavaScript doesn’t create anything for you. If a property is missing, you get `undefined`."}
     ]},
     {id:"t2u4-l4-x5", type:"sort", after:2, q:"Each line works with `const book = { title: \"Atlas\", describe() { … } }` or with strings and arrays. Is it reading a property or calling a method?", buckets:["Reads a property","Calls a method"], items:[
-      {t:"`book.title`", b:0, why:"No parentheses: it just reads the value stored under `title`."},
-      {t:"`book.describe()`", b:1, why:"The parentheses call the function stored in `describe`."},
-      {t:"`\"hi\".toUpperCase()`", b:1, why:"`toUpperCase` is a string method; the parentheses call it."},
-      {t:"`guests.length`", b:0, why:"`length` is a property of arrays (and strings), read without parentheses."},
-      {t:"`guests.push(\"Mei\")`", b:1, why:"`push` is an array method, called with the value to add."},
-      {t:"`book[\"title\"]`", b:0, why:"Bracket notation reads a property by its name as a string; no call happens."}
+      {t:"`book.title`", b:0, why:"There are no parentheses, so this line just reads the value that’s stored under `title`."},
+      {t:"`book.describe()`", b:1, why:"Because of the parentheses, JavaScript calls the function that’s stored in `describe`."},
+      {t:"`\"hi\".toUpperCase()`", b:1, why:"`toUpperCase` is a string method, and the parentheses call it."},
+      {t:"`guests.length`", b:0, why:"Arrays (and strings) have a `length` property, and you read it without parentheses."},
+      {t:"`guests.push(\"Mei\")`", b:1, why:"`push` is an array method. You call it with the value that you want to add."},
+      {t:"`book[\"title\"]`", b:0, why:"With brackets, you read a property by writing its name as a string. This line doesn’t call anything."}
     ]},
-    {id:"t2u4-l4-x7", type:"number", after:3, q:"How many plants does this count?\n\n`const plants = [`\n`  { name: \"Basil\", water: 2 },`\n`  { name: \"Fern\", water: 5 },`\n`  { name: \"Cactus\", water: 0 },`\n`  { name: \"Mint\", water: 3 }`\n`];`\n`let thirsty = 0;`\n`for (const p of plants) {`\n`  if (p.water > 1) { thirsty++; }`\n`}`", answer:3, tol:0, unit:"plants", why:"Check each plant’s `water`: Basil 2 > 1 yes, Fern 5 yes, Cactus 0 no, Mint 3 yes. That’s **3**.", wrongs:[
-      {v:4, tol:0, why:"That counts every plant. Cactus has `water: 0`, and 0 > 1 is false, so it isn’t counted."},
-      {v:10, tol:0, why:"That adds up the water amounts (2 + 5 + 0 + 3). The loop adds 1 to `thirsty` for each matching plant; it never adds the water values."},
-      {v:2, tol:0, why:"Check Basil again: 2 > 1 is true. Only Cactus fails the test."}
+    {id:"t2u4-l4-x7", type:"number", after:3, q:"How many plants does this count?\n\n`const plants = [`\n`  { name: \"Basil\", water: 2 },`\n`  { name: \"Fern\", water: 5 },`\n`  { name: \"Cactus\", water: 0 },`\n`  { name: \"Mint\", water: 3 }`\n`];`\n`let thirsty = 0;`\n`for (const p of plants) {`\n`  if (p.water > 1) { thirsty++; }`\n`}`", answer:3, tol:0, unit:"plants", why:"Look at the `water` of each plant. Basil (2), Fern (5) and Mint (3) are above 1, but Cactus (0) isn’t. So the loop counts **3** plants.", wrongs:[
+      {v:4, tol:0, why:"You counted every plant. Cactus has `water: 0`, and 0 > 1 is false, so it isn’t counted."},
+      {v:10, tol:0, why:"You added up the water amounts (2 + 5 + 0 + 3). The loop only adds 1 to `thirsty` for each plant that passes the test."},
+      {v:2, tol:0, why:"Look at Basil again: 2 > 1 is true. Only Cactus fails the test."}
     ]}
    ],
    apply:{intro:"Model a small list of your own as an array of objects. Use the Web Lab, or `script.js` on a computer.", tasks:[
@@ -1477,27 +1477,27 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u4-l5-x1", type:"mcq", after:1, q:"A page has three paragraphs with `class=\"price\"`. What does `document.querySelector(\".price\")` give back?", options:[
-      {t:"The first paragraph with that class", ok:true, why:"Right. `querySelector` returns the first match in the page’s order. Use `querySelectorAll(\".price\")` to get all three."},
-      {t:"All three paragraphs, as a list", why:"That’s `querySelectorAll`. Plain `querySelector` stops at the first match."},
-      {t:"The last paragraph with that class", why:"It searches from the top of the document and returns the first match, not the last."},
-      {t:"`null`, because more than one element matches", why:"`null` means **no** element matched. Several matches is fine: you get the first."}
+      {t:"The first paragraph with that class", ok:true, why:"`querySelector` gives back the first match, going down the page. If you want all three, use `querySelectorAll(\".price\")`."},
+      {t:"All three paragraphs, as a list", why:"You’d get all three with `querySelectorAll`. `querySelector` stops at the first match."},
+      {t:"The last paragraph with that class", why:"The search starts at the top of the document and stops at the first match, so you don’t get the last one."},
+      {t:"`null`, because more than one element matches", why:"You get `null` when **no** element matches. If several match, you get the first one."}
     ]},
     {id:"t2u4-l5-x2", type:"spot", after:2, q:"Kenji’s community bulletin board runs this code. Tap every line that could let a visitor’s typing run as code (an XSS risk).", ask:"is an XSS risk", mono:true, parts:[
-      {t:"title.textContent = \"Bulletin board\";", flag:false, why:"Fixed text, and `textContent` never treats text as HTML. Safe."}, "\n", {t:"note.innerHTML = noteBox.value;", flag:true, why:"Whatever the visitor typed is parsed as HTML, so typed HTML with an event handler would run. Use `textContent`."}, "\n", {t:"list.innerHTML = \"\";", flag:false, why:"Setting it to an empty string just clears the list. Nothing from a visitor is involved."}, "\n", {t:"banner.innerHTML = \"<strong>New!</strong>\";", flag:false, why:"Fixed HTML written by Kenji himself, with no outside data. That’s the one acceptable use."}, "\n", {t:"author.innerHTML = `By ${nameBox.value}`;", flag:true, why:"A template literal doesn’t make it safe: the visitor’s name still goes into `innerHTML` and is parsed as HTML. Use `textContent`."}, "\n", {t:"count.textContent = noteBox.value.length;", flag:false, why:"`textContent` shows the number as plain text. Safe."}
+      {t:"title.textContent = \"Bulletin board\";", flag:false, why:"This line is safe. The text is fixed, and `textContent` never treats text as HTML."}, "\n", {t:"note.innerHTML = noteBox.value;", flag:true, why:"The browser reads whatever the visitor typed as HTML, so HTML with an event handler in it would run. Use `textContent`."}, "\n", {t:"list.innerHTML = \"\";", flag:false, why:"An empty string just clears the list. No text from a visitor is involved, so this is safe."}, "\n", {t:"banner.innerHTML = \"<strong>New!</strong>\";", flag:false, why:"Kenji wrote this HTML himself, and it contains no data from anyone else. This is the one case where `innerHTML` is acceptable."}, "\n", {t:"author.innerHTML = `By ${nameBox.value}`;", flag:true, why:"The template literal doesn’t make this safe. The visitor’s name still goes into `innerHTML`, and the browser reads it as HTML. Use `textContent`."}, "\n", {t:"count.textContent = noteBox.value.length;", flag:false, why:"This line is safe, because `textContent` shows the number as plain text."}
     ]},
     {id:"t2u4-l5-x8", type:"explain", after:2, q:"A guestbook page shows each visitor’s typed name. Explain why it should use `textContent` rather than `innerHTML` to display the name.", hint:"What does `innerHTML` do with a string that contains tags?", model:"`innerHTML` reads the string it is given as HTML and builds elements from it. Suppose a visitor types HTML instead of a name, for example an image tag with an `onerror` attribute. `innerHTML` turns it into a real element, and its code runs. On a guestbook, that code would then run in every other visitor’s browser, with their login. This is cross-site scripting (XSS). `textContent` never treats text as HTML. It shows exactly the characters typed, so it is safe with anything. Keep `innerHTML` for fixed HTML you wrote yourself.", points:["Says `innerHTML` turns the string into real HTML elements", "Says typed HTML can run code (cross-site scripting)", "Says it could affect other visitors", "Says `textContent` shows the text as plain characters, so it is safe"]},
     {id:"t2u4-l5-x5", type:"match", after:3, q:"`panel` currently has the class `open`. Match each line with what it does.", pairs:[
-      ["`panel.classList.add(\"dark\")`","Adds `dark`; `open` stays","`add` puts a class on without removing others."],
-      ["`panel.classList.remove(\"open\")`","Removes `open`","`remove` takes the named class off."],
-      ["`panel.classList.toggle(\"open\")`","Removes `open`, because it was there; a second toggle adds it back","`toggle` adds a class if it’s missing and removes it if it’s present."],
-      ["`panel.classList.contains(\"open\")`","Gives back `true` and changes nothing","`contains` only asks a question."]
+      ["`panel.classList.add(\"dark\")`","Adds `dark`; `open` stays","`add` gives the panel one more class and keeps the ones it already has."],
+      ["`panel.classList.remove(\"open\")`","Removes `open`","`remove` takes away the class that you name."],
+      ["`panel.classList.toggle(\"open\")`","Removes `open`, because it was there; a second toggle adds it back","`toggle` adds a class if it’s missing and removes it if it’s there."],
+      ["`panel.classList.contains(\"open\")`","Gives back `true` and changes nothing","`contains` only checks whether the class is there."]
     ]},
     {id:"t2u4-l1-x2", type:"order", after:4, q:"A page has `<script src=\"script.js\" defer><\/script>` in its `<head>`. Put what the browser does in order.", items:[
-      {t:"Starts reading the HTML from the top", why:"Every page load starts with the browser reading the HTML."},
-      {t:"Meets the script element and starts downloading `script.js`", why:"The `<script>` is in the `<head>`, so the browser sees it early and starts fetching."},
-      {t:"Keeps reading the rest of the HTML while the download continues", why:"That’s what `defer` allows: no pause. Without `defer`, reading would stop here."},
-      {t:"Finishes reading the whole page", why:"Deferred scripts wait for this point."},
-      {t:"Runs `script.js`, which can now find any element on the page", why:"The script runs last, so `document.querySelector` finds elements in the body."}
+      {t:"Starts reading the HTML from the top", why:"When a page loads, the browser always starts by reading the HTML."},
+      {t:"Meets the script element and starts downloading `script.js`", why:"The `<script>` is in the `<head>`, so the browser meets it early and starts the download."},
+      {t:"Keeps reading the rest of the HTML while the download continues", why:"Because of `defer`, the browser doesn’t have to pause. Without it, the browser would stop reading here."},
+      {t:"Finishes reading the whole page", why:"A script with `defer` waits until the browser has read the whole page."},
+      {t:"Runs `script.js`, which can now find any element on the page", why:"The script runs last, so `document.querySelector` can find the elements in the body."}
     ]},
     {id:"t2u4-l1-x8", type:"explain", after:4, q:"A script linked in the `<head>` without `defer` tries to change a paragraph in the `<body>` and fails with “Cannot set properties of null”. Explain why, and what adding `defer` changes.", hint:"The browser reads HTML from top to bottom. What has it read when the script runs?", model:"A browser reads HTML from top to bottom. When it meets a plain `<script>` without `defer`, it stops reading, downloads the script and runs it straight away. At that moment the `<body>` hasn’t been read, so the paragraph doesn’t exist yet. `querySelector` finds nothing and returns `null`. Setting a property on `null` causes the error. With `defer`, the browser downloads the script while it keeps reading the HTML. It runs the script only once the whole page has been read, so the paragraph is there to find.", points:["Says a plain script runs as soon as the browser reaches it", "Says the body (the paragraph) doesn’t exist yet at that point", "Links the error to `querySelector` returning `null`", "Says `defer` runs the script after the whole page has been read"]}
    ],
@@ -1646,39 +1646,39 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u4-l5-x3", type:"mcq", after:2, q:"Kaito writes `button.addEventListener(\"click\", showTotal());`. When the page loads, the total appears straight away, and later clicks do nothing. Why?", options:[
-      {t:"The parentheses call `showTotal` immediately", ok:true, why:"Right. The listener receives its result instead of the function. `showTotal()` runs once, now, and returns `undefined`, so there’s no function left to run on clicks. Pass the function itself: `addEventListener(\"click\", showTotal)`."},
-      {t:"The event name should be `\"onclick\"`", why:"The event is called `\"click\"`; `onclick` is the name of the old HTML attribute. The problem is the parentheses."},
-      {t:"A button can only be clicked once", why:"Listeners run on every click. This one never got a function to run."},
-      {t:"`addEventListener` only works with arrow functions", why:"Any function works: a named one like `showTotal`, or an arrow function. It just has to be passed, not called."}
+      {t:"The parentheses call `showTotal` immediately", ok:true, why:"`showTotal()` runs once, right away, and returns `undefined`. The listener gets that result instead of the function, so later clicks have nothing to run. Pass the function itself: `addEventListener(\"click\", showTotal)`."},
+      {t:"The event name should be `\"onclick\"`", why:"The event is called `\"click\"`, and `onclick` is the name of the old HTML attribute. Look at the parentheses instead."},
+      {t:"A button can only be clicked once", why:"A listener runs on every click. This one never got a function that it could run."},
+      {t:"`addEventListener` only works with arrow functions", why:"You can use any function, a named one like `showTotal` or an arrow function. But you have to pass it, not call it."}
     ]},
     {id:"t2u4-l5-x7", type:"mcq", after:3, q:"Tomás writes `const name = input.value;` at the top of his script, and inside the click listener he shows `Hi, ${name}!`. Whatever he types, it shows “Hi, !”. Why?", options:[
-      {t:"`input.value` was read once, when the page loaded and the box was empty", ok:true, why:"Right. `name` holds the empty string from page load. Read `input.value` inside the listener, so you get what’s there at the moment of the click."},
-      {t:"Template literals can’t include variables", why:"They can, with `${…}`. The variable itself is empty."},
-      {t:"`const` variables are cleared after each click", why:"`const` keeps its value. That’s the problem: it keeps the empty string from page load."},
-      {t:"Inputs only give their value after the form is submitted", why:"`value` is always available and always current. It was just read at the wrong moment."}
+      {t:"`input.value` was read once, when the page loaded and the box was empty", ok:true, why:"`name` still holds the empty string from when the page loaded. If Tomás reads `input.value` inside the listener, he gets the text that’s there at the moment of the click."},
+      {t:"Template literals can’t include variables", why:"Template literals can include variables, with `${…}`. Here the variable itself is empty."},
+      {t:"`const` variables are cleared after each click", why:"A `const` keeps its value, and here that causes the trouble. It still holds the empty string from when the page loaded."},
+      {t:"Inputs only give their value after the form is submitted", why:"You can read `value` at any time, and it’s always up to date. Tomás just read it at the wrong moment."}
     ]},
-    {id:"t2u4-l5-x4", type:"number", after:3, q:"Two number boxes contain 12 and 8. The script does `result.textContent = a.value + b.value;`. What does the page show?", answer:128, tol:0, unit:"", why:"`value` is always a string, so this is \"12\" + \"8\", which joins the text: **128**. Write `Number(a.value) + Number(b.value)` to get 20.", wrongs:[
-      {v:20, tol:0, why:"That’s what was meant, but `value` gives strings even for number inputs, and `+` joins strings. Convert with `Number(…)` first."},
-      {v:96, tol:0, why:"Nothing multiplies here. With strings, `+` joins them: \"12\" + \"8\" is \"128\"."}
+    {id:"t2u4-l5-x4", type:"number", after:3, q:"Two number boxes contain 12 and 8. The script does `result.textContent = a.value + b.value;`. What does the page show?", answer:128, tol:0, unit:"", why:"`value` is always a string, so this is \"12\" + \"8\", and `+` joins the text to **128**. To get 20, write `Number(a.value) + Number(b.value)`.", wrongs:[
+      {v:20, tol:0, why:"The author wanted 20, but `value` gives you strings, even from number inputs, and `+` joins strings. Convert them with `Number(…)` first."},
+      {v:96, tol:0, why:"This line doesn’t multiply. The values are strings, so `+` joins them: \"12\" + \"8\" is \"128\"."}
     ]},
     {id:"t2u4-l1-x3", type:"mcq", after:5, q:"Kenji puts `<script src=\"app.js\"><\/script>` (no `defer`) in his page’s `<head>`. The script’s first line is `document.querySelector(\"h1\").textContent = \"Welcome\";`. The Console says `Cannot set properties of null`. What’s the most likely cause?", options:[
-      {t:"The script ran before the `<h1>` existed, so `querySelector` found nothing and gave back `null`", ok:true, why:"Right. Without `defer`, the script runs as soon as the browser meets it in the `<head>`, before the body has been read. Adding `defer` (or moving the script to the end of the body) fixes it."},
-      {t:"`textContent` only works on paragraphs, not headings", why:"`textContent` works on any element. The message says the value is `null`: there was no element at all."},
-      {t:"The file name must be `script.js`, not `app.js`", why:"Any file name works if `src` matches it. The script clearly ran, because it produced an error."},
-      {t:"Headings can’t be changed by JavaScript", why:"JavaScript can change any element’s text. The problem is timing, not permission."}
+      {t:"The script ran before the `<h1>` existed, so `querySelector` found nothing and gave back `null`", ok:true, why:"Without `defer`, the script runs as soon as the browser meets it in the `<head>`, before it has read the body. Kenji can add `defer` (or move the script to the end of the body)."},
+      {t:"`textContent` only works on paragraphs, not headings", why:"`textContent` works on any element. The message says `null`, which means there was no element at all."},
+      {t:"The file name must be `script.js`, not `app.js`", why:"The file can have any name, as long as `src` matches it. We know that the script ran, because it produced an error."},
+      {t:"Headings can’t be changed by JavaScript", why:"JavaScript can change the text of any element, headings too. Here the script ran at the wrong time."}
     ]},
     {id:"t2u4-l1-x5", type:"match", after:5, q:"Match each error message with its most likely cause.", pairs:[
-      ["SyntaxError: missing ) after argument list","A parenthesis was left out, so the script couldn’t start at all","A SyntaxError means the grammar is broken. Nothing in the script runs until it’s fixed."],
-      ["ReferenceError: totl is not defined","A name was misspelled, or the variable was never created","ReferenceError means JavaScript doesn’t know that name. Compare it with where you created the variable."],
-      ["TypeError: Cannot set properties of null (setting 'textContent')","`querySelector` found no matching element","`null` is what `querySelector` gives back when nothing matches, and `null` has no `textContent`. Check the selector and that the script runs after the page is read."],
-      ["TypeError: button.addeventListener is not a function","A method name has the wrong capitals","It’s `addEventListener`. JavaScript is case-sensitive, so the misspelled name doesn’t exist."]
+      ["SyntaxError: missing ) after argument list","A parenthesis was left out, so the script couldn’t start at all","A SyntaxError means that the grammar of the code is broken. Nothing in the script runs until you fix it."],
+      ["ReferenceError: totl is not defined","A name was misspelled, or the variable was never created","A ReferenceError means that JavaScript doesn’t know this name. Compare it with the line where you created the variable."],
+      ["TypeError: Cannot set properties of null (setting 'textContent')","`querySelector` found no matching element","`querySelector` gives back `null` when nothing matches, and `null` has no `textContent`. Check the selector, and check that the script runs after the page has been read."],
+      ["TypeError: button.addeventListener is not a function","A method name has the wrong capitals","The method is called `addEventListener`. JavaScript cares about capital letters, so it can’t find the name with the wrong ones."]
     ]},
     {id:"t2u4-l5-x6", type:"order", after:5, q:"Lucía’s “Add to basket” button does nothing and shows no error. Put a sensible debugging routine in order.", items:[
-      {t:"Reproduce it: click the button with the Console open", why:"First see the problem happen while you can watch the Console."},
-      {t:"Check the Console for errors, and fix the first one if there is one", why:"An error message is the fastest clue. Here there is none, so move on to logging."},
-      {t:"Add `console.log(\"clicked\")` as the first line inside the listener", why:"This tells you whether the listener runs at all. If “clicked” never appears, the problem is the listener (wrong element, event name, or a called function)."},
-      {t:"Log the values the listener uses, just before the line that misbehaves", why:"If the listener runs, compare the real values with what you expected, for example a string instead of a number."},
-      {t:"Fix one thing, test again, then remove the extra logs", why:"One change at a time shows which change fixed it."}
+      {t:"Reproduce it: click the button with the Console open", why:"Start by making the problem happen while you can watch the Console."},
+      {t:"Check the Console for errors, and fix the first one if there is one", why:"An error message is the fastest clue. Lucía’s button doesn’t give one, so she goes on to logging."},
+      {t:"Add `console.log(\"clicked\")` as the first line inside the listener", why:"Now you can see whether the listener runs at all. If “clicked” never appears, look at the listener (wrong element, wrong event name, or a function that was called instead of passed)."},
+      {t:"Log the values the listener uses, just before the line that misbehaves", why:"If the listener runs, compare the real values with the ones you expected. You might find a string instead of a number, for example."},
+      {t:"Fix one thing, test again, then remove the extra logs", why:"If you change only one thing at a time, you know which change fixed the problem."}
     ]}
    ],
    apply:{intro:"Finish the bill splitter, then break it on purpose and use the clues to fix it. The first task uses the Web Lab; the last task is for a computer.", tasks:[
@@ -1704,18 +1704,18 @@ ICA.addUnit({
   ],
   checkpoint:["t2u4-q02","t2u4-q06","t2u4-q11","t2u4-q13","t2u4-q14","t2u4-q22","t2u4-q17","t2u4-q29","t2u4-q35","t2u4-q37","t2u4-q40","t2u4-q44"],
   cpBank:[
-    {id:"t2u4-cp01", lesson:"t2u4-l1", level:2, q:"What does this line store in `site`?\n\n`const site = \"https://club.example\"; // our home page`", options:[{t:"`\"https:\"`", why:"That treats the first `//` as the start of a comment. Inside a string, it’s ordinary text."}, {t:"Nothing, because the whole line is a comment", why:"A comment runs from `//` to the end of the line, but only when that `//` is outside quotes. The statement before it runs."}, {t:"`\"https://club.example // our home page\"`", why:"The comment after the semicolon is outside the string, so JavaScript ignores it. It isn’t added to the text."}, {t:"`\"https://club.example\"`", ok:true, why:"Inside quotes, `//` is just text. The comment starts only at the `//` after the semicolon."}]},
-    {id:"t2u4-cp02", lesson:"t2u4-l6", level:1, q:"Bilal types `Console.log(\"Ready\");` with a capital C. Which kind of error does the Console report?", options:[{t:"A SyntaxError, because a bracket is missing", why:"The brackets and quotes are all there, so the grammar is fine. The problem is the name."}, {t:"A ReferenceError, because `Console` is a name that doesn’t exist", ok:true, why:"JavaScript is case-sensitive, so `Console` and `console` are different names. A name that doesn’t exist gives a ReferenceError."}, {t:"No error, because JavaScript ignores capital letters", why:"JavaScript is case-sensitive. `Console.log` and `console.Log` are both errors."}, {t:"A TypeError, because `\"Ready\"` is a string", why:"Logging a string is completely normal. The capital C is the problem."}]},
-    {id:"t2u4-cp03", lesson:"t2u4-l8", level:2, q:"What does `typeof (\"five\" * 2)` give?", options:[{t:"`\"string\"`", why:"`*` prefers numbers, so the result isn’t text. It’s NaN, and NaN’s type is `\"number\"`."}, {t:"`\"NaN\"`", why:"NaN is a value, not a type. `typeof NaN` gives `\"number\"`."}, {t:"`\"number\"`", ok:true, why:"`\"five\" * 2` gives NaN, and, confusingly, `typeof NaN` is `\"number\"`."}, {t:"`\"undefined\"`", why:"The calculation does give a value: NaN. Its type is `\"number\"`."}]},
-    {id:"t2u4-cp04", lesson:"t2u4-l8", level:2, q:"`const boxes = \"6\";` What does `console.log(boxes * 2, boxes + 2);` show?", options:[{t:"`12 62`", ok:true, why:"`*` prefers numbers, so `\"6\"` becomes 6 and the result is 12. `+` prefers joining text, so it gives `\"62\"`."}, {t:"`12 8`", why:"`+` with a string joins text, so `\"6\" + 2` is `\"62\"`, not 8."}, {t:"`66 62`", why:"`*` doesn’t repeat text. It converts `\"6\"` to a number and multiplies."}, {t:"`NaN NaN`", why:"`\"6\"` converts cleanly to a number, so both work. Only text that isn’t a number gives NaN."}]},
-    {id:"t2u4-cp05", lesson:"t2u4-l8", level:3, q:"Raj’s bill splitter converts both boxes with `Number(…)` but doesn’t check the number of people. Someone enters a bill of 60 and **0** people. The code shows `(bill / people).toFixed(2)`. What appears?", options:[{t:"An error message in the Console", why:"Dividing by zero doesn’t cause an error. It gives `Infinity`."}, {t:"`Infinity`", ok:true, why:"Dividing by zero isn’t an error in JavaScript: `60 / 0` is `Infinity`, and `toFixed(2)` keeps it as `\"Infinity\"`. Check for zero before dividing."}, {t:"`0.00`", why:"That would be 0 ÷ 60. Here 60 is divided by 0, which gives `Infinity`."}, {t:"`NaN`", why:"NaN comes from calculations with no sensible number, such as `\"five\" * 2`. 60 ÷ 0 gives `Infinity`."}]},
-    {id:"t2u4-cp06", lesson:"t2u4-l9", level:1, q:"`const basket = [];` Then: `if (basket.length) { show(\"Checkout\"); } else { show(\"Your basket is empty\"); }`, where `show` puts a message on the page. What is shown?", options:[{t:"Checkout", why:"The condition is `basket.length`, which is 0. 0 is falsy, so the `if` block is skipped."}, {t:"Both messages, one after the other", why:"`if … else` runs exactly one of its two blocks, never both."}, {t:"Your basket is empty", ok:true, why:"An empty array’s `length` is 0, and 0 is falsy, so the `else` block runs."}, {t:"An error, because the condition isn’t `true` or `false`", why:"An `if` accepts any value and converts it. 0 counts as false."}]},
-    {id:"t2u4-cp07", lesson:"t2u4-l9", level:2, q:"How many times does the body of `for (let i = 10; i > 0; i = i - 3) { … }` run?", options:[{t:"3", why:"That misses the round where `i` is 1, which is still greater than 0."}, {t:"4", ok:true, why:"`i` is 10, 7, 4 and then 1, and each passes `i > 0`. Then `i` becomes -2, the check fails, and the loop ends."}, {t:"10", why:"`i` goes down by 3 each round, not by 1, so there are far fewer rounds."}, {t:"It never ends", why:"`i` gets smaller every round, so `i > 0` becomes false in the end."}]},
-    {id:"t2u4-cp08", lesson:"t2u4-l11", level:3, q:"Two input boxes hold 25 and 100. Asha’s code says `if (a.value > b.value) { … }`. Does the block run?", options:[{t:"Yes: `.value` gives strings, and `\"25\" > \"100\"` is true as text", ok:true, why:"Strings compare character by character, and “2” comes after “1”. Convert with `Number(…)` before comparing amounts."}, {t:"No, because 25 is less than 100", why:"That’s true for numbers, but `.value` is always a string. As text, `\"25\"` comes after `\"100\"`."}, {t:"No, because comparing two strings causes an error", why:"Strings can be compared without any error. The result just follows text order."}, {t:"Yes, because JavaScript turns typed digits into numbers", why:"`.value` stays a string, even for `<input type=\"number\">`. The block runs only because of text order."}]},
-    {id:"t2u4-cp09", lesson:"t2u4-l4", level:1, q:"`function ticket(price, qty = 1) { return price * qty; }` What is `ticket(8)`?", options:[{t:"NaN", why:"That’s what happens without a default: `8 * undefined`. Here `qty = 1` fills the gap."}, {t:"undefined", why:"The function has a `return`, so it gives back a value: 8."}, {t:"An error, because an argument is missing", why:"Leaving out an argument is allowed. The parameter gets its default, or `undefined` if it has none."}, {t:"8", ok:true, why:"The second argument is missing, so `qty` uses its default value, 1: 8 × 1 = 8."}]},
-    {id:"t2u4-cp10", lesson:"t2u4-l4", level:3, q:"`const half = (n) => { n / 2; };` What does `console.log(half(10));` show?", options:[{t:"`undefined`", ok:true, why:"With braces, an arrow function has an ordinary body and needs `return`. Without it, the function gives back `undefined`."}, {t:"`5`", why:"The value is worked out but never returned. Only an arrow with no braces returns its expression automatically."}, {t:"An error, because arrow functions can’t use braces", why:"Braces are allowed. They just mean you have to write `return` yourself."}, {t:"The text `n / 2`", why:"JavaScript doesn’t show code as text here. The function returns nothing, so `undefined` is logged."}]},
-    {id:"t2u4-cp11", lesson:"t2u4-l10", level:3, q:"`const stall = { name: \"Plant swap\", tables: 12 };` Later the code runs `stall.tables = stall.tables + 2;`. What happens?", options:[{t:"A TypeError: assignment to a constant variable", why:"That error comes from reassigning the name itself, as in `stall = …`. Changing a property is allowed."}, {t:"Nothing changes, because `const` objects are read-only", why:"`const` doesn’t make the contents read-only, just as you can still `push` to a `const` array."}, {t:"It works: `stall.tables` becomes 14", ok:true, why:"`const` stops the name `stall` pointing to a different object. It doesn’t freeze the object’s properties."}, {t:"It adds a second `tables` property", why:"An object has one property for each name. Assigning to `stall.tables` replaces its value."}]},
-    {id:"t2u4-cp12", lesson:"t2u4-l5", level:2, q:"Nia wants every `.price` on the page to get the class `sale`. `document.querySelector(\".price\").classList.add(\"sale\");` changes only the first one. What fixes it?", options:[{t:"Change the selector to `#price`", why:"An id matches one element at most. She needs every matching element."}, {t:"Run the same line again once for each price", why:"Each run of `querySelector(\".price\")` finds the same first element again."}, {t:"Use `classList.toggle` instead of `add`", why:"`toggle` still changes only that one element. The problem is that only one element was found."}, {t:"Use `querySelectorAll(\".price\")` and add the class in a `for...of` loop", ok:true, why:"`querySelector` gives back only the first match. `querySelectorAll` gives all of them, in a list you can loop over."}]}
+    {id:"t2u4-cp01", lesson:"t2u4-l1", level:2, q:"What does this line store in `site`?\n\n`const site = \"https://club.example\"; // our home page`", options:[{t:"`\"https:\"`", why:"You took the first `//` for the start of a comment. Inside a string, `//` is ordinary text."}, {t:"Nothing, because the whole line is a comment", why:"A comment does run from `//` to the end of the line, but only if the `//` is outside quotes. The statement before it still runs."}, {t:"`\"https://club.example // our home page\"`", why:"The comment comes after the semicolon, outside the string. JavaScript ignores it and doesn’t add it to the text."}, {t:"`\"https://club.example\"`", ok:true, why:"Inside the quotes, `//` is just text. The comment only starts at the `//` after the semicolon."}]},
+    {id:"t2u4-cp02", lesson:"t2u4-l6", level:1, q:"Bilal types `Console.log(\"Ready\");` with a capital C. Which kind of error does the Console report?", options:[{t:"A SyntaxError, because a bracket is missing", why:"All the brackets and quotes are there, so the grammar is fine. The trouble is in the name."}, {t:"A ReferenceError, because `Console` is a name that doesn’t exist", ok:true, why:"JavaScript cares about capital letters, so `Console` and `console` are different names. If a name doesn’t exist, you get a ReferenceError."}, {t:"No error, because JavaScript ignores capital letters", why:"JavaScript does care about capital letters. Both `Console.log` and `console.Log` give an error."}, {t:"A TypeError, because `\"Ready\"` is a string", why:"You can log a string without any trouble. The capital C causes the error."}]},
+    {id:"t2u4-cp03", lesson:"t2u4-l8", level:2, q:"What does `typeof (\"five\" * 2)` give?", options:[{t:"`\"string\"`", why:"`*` prefers numbers, so you don’t get text. The result is NaN, and the type of NaN is `\"number\"`."}, {t:"`\"NaN\"`", why:"NaN is a value, not a type. `typeof NaN` gives `\"number\"`."}, {t:"`\"number\"`", ok:true, why:"`\"five\" * 2` gives NaN. It’s confusing, but `typeof NaN` is `\"number\"`."}, {t:"`\"undefined\"`", why:"The calculation does give a value. It’s NaN, and its type is `\"number\"`."}]},
+    {id:"t2u4-cp04", lesson:"t2u4-l8", level:2, q:"`const boxes = \"6\";` What does `console.log(boxes * 2, boxes + 2);` show?", options:[{t:"`12 62`", ok:true, why:"`*` prefers numbers, so `\"6\"` becomes 6 and you get 12. `+` prefers to join text, so you get `\"62\"`."}, {t:"`12 8`", why:"The 12 is right. But when one side is a string, `+` joins text, so `\"6\" + 2` is `\"62\"`, not 8."}, {t:"`66 62`", why:"`*` doesn’t repeat text. It turns `\"6\"` into a number and multiplies."}, {t:"`NaN NaN`", why:"JavaScript can turn `\"6\"` into a number, so both calculations work. You only get NaN when the text isn’t a number."}]},
+    {id:"t2u4-cp05", lesson:"t2u4-l8", level:3, q:"Raj’s bill splitter converts both boxes with `Number(…)` but doesn’t check the number of people. Someone enters a bill of 60 and **0** people. The code shows `(bill / people).toFixed(2)`. What appears?", options:[{t:"An error message in the Console", why:"JavaScript doesn’t show an error when you divide by zero. It gives you `Infinity`."}, {t:"`Infinity`", ok:true, why:"In JavaScript, dividing by zero isn’t an error. `60 / 0` is `Infinity`, and `toFixed(2)` turns it into `\"Infinity\"`. Raj should check for zero before he divides."}, {t:"`0.00`", why:"You’d get 0.00 from 0 ÷ 60. Here the code divides 60 by 0, and that gives `Infinity`."}, {t:"`NaN`", why:"You get NaN when a calculation has no sensible number as its answer, such as `\"five\" * 2`. 60 ÷ 0 gives `Infinity`."}]},
+    {id:"t2u4-cp06", lesson:"t2u4-l9", level:1, q:"`const basket = [];` Then: `if (basket.length) { show(\"Checkout\"); } else { show(\"Your basket is empty\"); }`, where `show` puts a message on the page. What is shown?", options:[{t:"Checkout", why:"The condition is `basket.length`, and that’s 0. JavaScript treats 0 as falsy, so it skips the `if` block."}, {t:"Both messages, one after the other", why:"In an `if … else`, only one of the two blocks runs, never both."}, {t:"Your basket is empty", ok:true, why:"The array is empty, so its `length` is 0. Because 0 is falsy, the `else` block runs."}, {t:"An error, because the condition isn’t `true` or `false`", why:"An `if` accepts any value and converts it, and 0 counts as false."}]},
+    {id:"t2u4-cp07", lesson:"t2u4-l9", level:2, q:"How many times does the body of `for (let i = 10; i > 0; i = i - 3) { … }` run?", options:[{t:"3", why:"You missed the round where `i` is 1. That’s still greater than 0."}, {t:"4", ok:true, why:"`i` is 10, 7, 4 and then 1, and `i > 0` is true each time. Then `i` becomes -2, the condition is false, and the loop ends."}, {t:"10", why:"`i` goes down by 3 in each round, not by 1, so there are far fewer rounds."}, {t:"It never ends", why:"`i` gets smaller in every round, so at some point `i > 0` is false and the loop ends."}]},
+    {id:"t2u4-cp08", lesson:"t2u4-l11", level:3, q:"Two input boxes hold 25 and 100. Asha’s code says `if (a.value > b.value) { … }`. Does the block run?", options:[{t:"Yes: `.value` gives strings, and `\"25\" > \"100\"` is true as text", ok:true, why:"JavaScript compares strings one character at a time, and “2” comes after “1”. Asha should convert both with `Number(…)` before she compares amounts."}, {t:"No, because 25 is less than 100", why:"With numbers you’d be right, but `.value` is always a string. As text, `\"25\"` comes after `\"100\"`."}, {t:"No, because comparing two strings causes an error", why:"You can compare two strings without an error. JavaScript just goes by the order of the text."}, {t:"Yes, because JavaScript turns typed digits into numbers", why:"`.value` stays a string, even with `<input type=\"number\">`. The block only runs because JavaScript compares the two as text."}]},
+    {id:"t2u4-cp09", lesson:"t2u4-l4", level:1, q:"`function ticket(price, qty = 1) { return price * qty; }` What is `ticket(8)`?", options:[{t:"NaN", why:"You’d get NaN without a default, because the function would work out `8 * undefined`. Here, `qty = 1` fills the gap."}, {t:"undefined", why:"The function has a `return`, so it gives back a value: 8."}, {t:"An error, because an argument is missing", why:"You’re allowed to leave out an argument. The parameter then gets its default, or `undefined` if it doesn’t have one."}, {t:"8", ok:true, why:"The call leaves out the second argument, so `qty` gets its default value, 1, and 8 × 1 = 8."}]},
+    {id:"t2u4-cp10", lesson:"t2u4-l4", level:3, q:"`const half = (n) => { n / 2; };` What does `console.log(half(10));` show?", options:[{t:"`undefined`", ok:true, why:"An arrow function with braces needs `return`, like an ordinary function. This one doesn’t have it, so it gives back `undefined`."}, {t:"`5`", why:"The function works out the value but never returns it. An arrow function only returns its expression automatically if it has no braces."}, {t:"An error, because arrow functions can’t use braces", why:"Arrow functions can use braces. You just have to write `return` yourself."}, {t:"The text `n / 2`", why:"JavaScript doesn’t show the code as text here. The function returns nothing, so you see `undefined`."}]},
+    {id:"t2u4-cp11", lesson:"t2u4-l10", level:3, q:"`const stall = { name: \"Plant swap\", tables: 12 };` Later the code runs `stall.tables = stall.tables + 2;`. What happens?", options:[{t:"A TypeError: assignment to a constant variable", why:"You’d get this error if you reassigned the name itself, as in `stall = …`. You’re allowed to change a property."}, {t:"Nothing changes, because `const` objects are read-only", why:"`const` doesn’t make the contents read-only. In the same way, you can still `push` to a `const` array."}, {t:"It works: `stall.tables` becomes 14", ok:true, why:"Because of `const`, the name `stall` can’t point to a different object. The properties inside the object can still change."}, {t:"It adds a second `tables` property", why:"An object can only have one property with each name. When you assign to `stall.tables`, you replace its value."}]},
+    {id:"t2u4-cp12", lesson:"t2u4-l5", level:2, q:"Nia wants every `.price` on the page to get the class `sale`. `document.querySelector(\".price\").classList.add(\"sale\");` changes only the first one. What fixes it?", options:[{t:"Change the selector to `#price`", why:"An id belongs to one element at most, and Nia needs every element with this class."}, {t:"Run the same line again once for each price", why:"Each time you run `querySelector(\".price\")`, it finds the same first element again."}, {t:"Use `classList.toggle` instead of `add`", why:"`toggle` would still change only that one element, because the code found only one."}, {t:"Use `querySelectorAll(\".price\")` and add the class in a `for...of` loop", ok:true, why:"`querySelector` gives back only the first match. With `querySelectorAll`, Nia gets all of them in a list, and she can loop over it."}]}
   ],
   codex:[
    {id:"js-what-it-does", title:"What JavaScript does, and where it runs", aka:["JavaScript","JS","ECMAScript","script element","defer"], tags:["javascript","basics","web"],
@@ -2178,416 +2178,416 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 · Meet JavaScript ---- */
    {id:"t2u4-q01", lesson:"t2u4-l1", level:1, q:"What does JavaScript add to a web page that HTML and CSS can’t?", options:[
-     {t:"Behavior: reacting to what visitors do", ok:true, why:"Responding to taps and typing, calculating, and changing the page while it’s open. HTML gives structure and CSS gives presentation; reacting and calculating need a programming language."},
-     {t:"The text and headings", why:"Content is HTML’s job. JavaScript can change text, but the page’s content belongs in the HTML."},
-     {t:"Colors, fonts and the layout of the page", why:"That’s CSS. JavaScript can switch classes that CSS styles, but the styling itself is in CSS."},
-     {t:"The web address of the page", why:"Addresses come from where the file is hosted, not from JavaScript."}
+     {t:"Behavior: reacting to what visitors do", ok:true, why:"JavaScript can respond to taps and typing, calculate, and change the page while it’s open. HTML gives the page its structure and CSS its look, but for reacting and calculating you need a programming language."},
+     {t:"The text and headings", why:"The text and headings belong in the HTML. JavaScript can change text, but the page gets its content from the HTML."},
+     {t:"Colors, fonts and the layout of the page", why:"You style a page with CSS. JavaScript can switch classes on and off, but the styles for them are still in the CSS."},
+     {t:"The web address of the page", why:"The address depends on where the file is hosted, not on JavaScript."}
    ]},
    {id:"t2u4-q02", lesson:"t2u4-l1", level:1, q:"Where does the JavaScript of an ordinary web page run?", options:[
-     {t:"In the visitor’s browser, on their own device", ok:true, why:"The script is downloaded with the page and the browser’s JavaScript engine runs it locally."},
-     {t:"Only on the website’s server", why:"Some sites also run JavaScript on servers (for example with Node.js), but a page’s own scripts run in the browser."},
-     {t:"Inside a Java program that must be installed", why:"JavaScript isn’t Java, and it needs no extra installation. Every browser includes a JavaScript engine."},
-     {t:"In a separate app that each website installs on your device", why:"Nothing is installed for each site. The page’s scripts run in the browser’s own JavaScript engine."}
+     {t:"In the visitor’s browser, on their own device", ok:true, why:"The browser downloads the script together with the page. Then its own JavaScript engine runs the script on the visitor’s device."},
+     {t:"Only on the website’s server", why:"Some sites also run JavaScript on a server (for example with Node.js), but the scripts of a page run in the browser."},
+     {t:"Inside a Java program that must be installed", why:"JavaScript isn’t Java, and you don’t have to install anything for it. Every browser includes a JavaScript engine."},
+     {t:"In a separate app that each website installs on your device", why:"Websites don’t install anything for this. The browser runs the scripts of every page in its own JavaScript engine."}
    ]},
    {id:"t2u4-q04", lesson:"t2u4-l1", level:1, q:"Which of these is the normal way to write a comment in a JavaScript file?", options:[
      {t:"`// check the stock first`", ok:true, why:"`//` starts a comment that runs to the end of the line."},
-     {t:"`<!-- check the stock first -->`", why:"That’s an HTML comment, which belongs in HTML files. JavaScript comments use `//` or `/* … */`."},
-     {t:"`# check the stock first`", why:"`#` starts comments in Python and the command line, not in JavaScript."},
-     {t:"`console.log(\"// check the stock\");`", why:"Inside quotes, `//` is just text. This line runs and logs it."}
+     {t:"`<!-- check the stock first -->`", why:"You’d write a comment like this in an HTML file. In JavaScript, comments use `//` or `/* … */`."},
+     {t:"`# check the stock first`", why:"A `#` starts a comment in Python and on the command line, but not in JavaScript."},
+     {t:"`console.log(\"// check the stock\");`", why:"The `//` is inside quotes, so it’s just text. This line runs and logs it."}
    ]},
    {id:"t2u4-q08", lesson:"t2u4-l1", level:1, q:"What is ECMAScript?", options:[
-     {t:"The official standard for the JavaScript language", ok:true, why:"Ecma International publishes it, and the TC39 committee updates it every year. Browsers implement it."},
-     {t:"A newer version of Java for web pages", why:"It has nothing to do with Java; it’s the standard for JavaScript."},
-     {t:"A browser made by Ecma", why:"It’s a specification document, not a browser."},
-     {t:"A library you must install before you can use JavaScript", why:"Nothing needs installing: browsers already implement the ECMAScript standard."}
+     {t:"The official standard for the JavaScript language", ok:true, why:"Ecma International publishes the standard, and its TC39 committee updates it every year. Browsers are built to follow it."},
+     {t:"A newer version of Java for web pages", why:"ECMAScript has nothing to do with Java. It’s the standard for JavaScript."},
+     {t:"A browser made by Ecma", why:"Ecma doesn’t make a browser. ECMAScript is a document that describes the language."},
+     {t:"A library you must install before you can use JavaScript", why:"You don’t have to install anything, because browsers already follow the ECMAScript standard."}
    ]},
    {id:"t2u4-q46", lesson:"t2u4-l1", level:1, q:"What does `console.log(\"2 + 2\");` show in the Console?", options:[
-     {t:"`2 + 2`", ok:true, why:"The quotes make `2 + 2` a piece of text (a string), so it is shown exactly as written."},
-     {t:"`4`", why:"That needs a calculation without quotes: `console.log(2 + 2);`."},
-     {t:"`\"2 + 2\"` with the quotes", why:"The quotes only mark where the text starts and ends. They aren’t shown."},
-     {t:"An error, because numbers can’t go in quotes", why:"Anything can go in quotes. It just becomes text."}
+     {t:"`2 + 2`", ok:true, why:"The quotes make `2 + 2` a piece of text (a string), so you see it the way it’s written."},
+     {t:"`4`", why:"You’d get 4 from a calculation without quotes: `console.log(2 + 2);`."},
+     {t:"`\"2 + 2\"` with the quotes", why:"The quotes only mark where the text starts and ends. You don’t see them in the Console."},
+     {t:"An error, because numbers can’t go in quotes", why:"You can put anything in quotes, even numbers. It just becomes text."}
    ]},
    {id:"t2u4-q47", lesson:"t2u4-l1", level:2, q:"Which line shows the number 15 in the Console?", options:[
-     {t:"`console.log(5 * 3);`", ok:true, why:"No quotes, so `5 * 3` is a calculation, and `*` means multiply: 15."},
-     {t:"`console.log(\"5 * 3\");`", why:"The quotes make it text, so it shows `5 * 3`, not 15."},
-     {t:"`Console.log(15);`", why:"JavaScript is case-sensitive. `Console` with a capital C doesn’t exist, so the script stops with an error before anything is shown."},
-     {t:"`console.log(5 x 3);`", why:"JavaScript multiplies with `*`. To JavaScript, the letter x is just a name here, so this line can’t run."}
+     {t:"`console.log(5 * 3);`", ok:true, why:"There are no quotes, so JavaScript calculates `5 * 3`. The `*` means multiply, so you get 15."},
+     {t:"`console.log(\"5 * 3\");`", why:"Because of the quotes, this is text. The Console shows `5 * 3`, not 15."},
+     {t:"`Console.log(15);`", why:"JavaScript cares about capital letters. `Console` with a capital C doesn’t exist, so the script stops with an error before it shows anything."},
+     {t:"`console.log(5 x 3);`", why:"In JavaScript, you multiply with `*`. The letter x is just a name to JavaScript, so this line can’t run."}
    ]},
    /* ---- Lesson 2 · Reading error messages ---- */
    {id:"t2u4-q05", lesson:"t2u4-l6", level:3, q:"Ana’s 10-line script has a missing `)` on line 4. Line 1 is `console.log(\"Starting\");`, but the Console shows only an error and no “Starting”. Why?", options:[
-     {t:"A syntax error stops the whole script before any of it runs", ok:true, why:"The engine reads the entire script first. Broken grammar anywhere means none of it runs, including line 1."},
-     {t:"Line 1 must also be wrong", why:"Line 1 is fine. Syntax errors prevent the whole script from starting."},
-     {t:"The Console only shows the most recent message", why:"The Console keeps all messages. “Starting” was never logged."},
-     {t:"Errors always delete earlier output", why:"Errors don’t remove earlier messages. A runtime error on line 4 would have left “Starting” visible."}
+     {t:"A syntax error stops the whole script before any of it runs", ok:true, why:"The engine reads the whole script before it runs anything. If the grammar is broken anywhere, no line runs, not even line 1."},
+     {t:"Line 1 must also be wrong", why:"Line 1 is fine, but with a syntax error the whole script can’t start."},
+     {t:"The Console only shows the most recent message", why:"The Console keeps all its messages. “Starting” isn’t there because it was never logged."},
+     {t:"Errors always delete earlier output", why:"An error doesn’t remove earlier messages. With a runtime error on line 4, you’d still see “Starting”."}
    ]},
    {id:"t2u4-q06", lesson:"t2u4-l6", level:2, q:"The Console shows `Uncaught ReferenceError: totl is not defined` with `app.js:7:15`. Where should you look first?", options:[
-     {t:"Line 7 of app.js, around the 15th character, for the name `totl`", ok:true, why:"The location is file:line:column. A ReferenceError on an unknown name is usually a typo, here probably for `total`."},
-     {t:"Line 15 of app.js", why:"The first number after the file name is the line (7); the second is the character position (15)."},
-     {t:"The 7th script file on the page", why:"The location names the file directly: app.js. The 7 is a line number."},
-     {t:"Anywhere: errors don’t say where they happened", why:"They do: the file, line and column are right there, and clicking them in the Console jumps to the line."}
+     {t:"Line 7 of app.js, around the 15th character, for the name `totl`", ok:true, why:"The numbers after the file name give the line and the column. When JavaScript doesn’t know a name, it’s usually a typo, and here someone probably meant `total`."},
+     {t:"Line 15 of app.js", why:"The first number after the file name is the line (7). The second one is the position of the character (15)."},
+     {t:"The 7th script file on the page", why:"The message gives you the name of the file, app.js. The 7 is a line number."},
+     {t:"Anywhere: errors don’t say where they happened", why:"The message does say where: it gives the file, the line and the column. If you click them in the Console, you jump to the line."}
    ]},
    {id:"t2u4-q07", lesson:"t2u4-l6", level:3, q:"Kenji gets a message in a game’s chat: “Open your browser Console on the game site and paste this code to unlock free coins.” What should he do?", options:[
-     {t:"Not paste it: it could take over his account", ok:true, why:"Code in the Console runs with his login on that site. This is a known scam: Console code can do anything the page can do as him. Some browsers warn about pasting for exactly this reason."},
-     {t:"Paste it, because the Console can’t change anything important", why:"The Console runs real JavaScript on the page, with his session: it can read and send his data."},
-     {t:"Paste it, but only on a phone", why:"Phones have no Console anyway, and the risk is the same wherever the code runs."},
-     {t:"Paste it and then close the tab quickly", why:"The code runs the instant it’s entered; closing the tab afterwards doesn’t undo what it did."}
+     {t:"Not paste it: it could take over his account", ok:true, why:"Code that he pastes into the Console runs with his login and can do anything on that site that the page can do as him. This is a known scam, and some browsers warn you about pasting for this reason."},
+     {t:"Paste it, because the Console can’t change anything important", why:"The Console runs real JavaScript on the page while Kenji is logged in, so the code can read his data and send it away."},
+     {t:"Paste it, but only on a phone", why:"Phones don’t have a Console anyway, and the code is just as risky on any device."},
+     {t:"Paste it and then close the tab quickly", why:"The code runs the moment he enters it. If he closes the tab afterwards, he can’t undo what it did."}
    ]},
    {id:"t2u4-q09", lesson:"t2u4-l6", level:3, q:"Hana types `console.log(\"Hello\")` into the Console. It shows `Hello`, then a gray `undefined`. What does the `undefined` mean?", options:[
-     {t:"`console.log` gives back no value", ok:true, why:"The Console prints the value of each line you enter. `console.log` displays its message and returns nothing, which shows as `undefined`. It isn’t an error."},
-     {t:"Her code has an error", why:"Errors appear in red with a type such as ReferenceError. This is just a value."},
-     {t:"The word Hello wasn’t defined", why:"`\"Hello\"` is a string, and it was logged successfully."},
-     {t:"The browser doesn’t support console.log", why:"Every browser supports it; the Hello line proves it worked."}
+     {t:"`console.log` gives back no value", ok:true, why:"After each line you enter, the Console shows the value it gives back. `console.log` shows its message but returns nothing, so you see `undefined`. It isn’t an error."},
+     {t:"Her code has an error", why:"An error would be red and have a type such as ReferenceError. This gray word is just a value."},
+     {t:"The word Hello wasn’t defined", why:"`\"Hello\"` is a string, and the Console logged it without any trouble."},
+     {t:"The browser doesn’t support console.log", why:"Every browser supports `console.log`. You can see that it worked, because Hello appeared."}
    ]},
    {id:"t2u4-q48", lesson:"t2u4-l6", level:1, q:"Which mistake gives a **SyntaxError**?", options:[
-     {t:"A closing quote is missing: `console.log(\"Hello);`", ok:true, why:"A string that is never closed breaks the grammar, so the engine can’t read the script: `SyntaxError: Invalid or unexpected token`."},
-     {t:"A name is misspelled: `consol.log(\"Hello\");`", why:"The grammar is fine, but the name doesn’t exist. That is a ReferenceError, found while the script runs."},
-     {t:"A method has the wrong capitals: `console.Log(\"Hello\");`", why:"The grammar is fine. `console` exists but has no `Log`, so this is a TypeError while the script runs."},
-     {t:"A line starts with `//`", why:"That is a comment. JavaScript skips it; it isn’t an error at all."}
+     {t:"A closing quote is missing: `console.log(\"Hello);`", ok:true, why:"If a string is never closed, the engine can’t read the script, and you get `SyntaxError: Invalid or unexpected token`."},
+     {t:"A name is misspelled: `consol.log(\"Hello\");`", why:"The grammar is fine, but there’s nothing called `consol`. You get a ReferenceError while the script runs."},
+     {t:"A method has the wrong capitals: `console.Log(\"Hello\");`", why:"The grammar is fine. `console` exists, but it has no `Log`, so you get a TypeError while the script runs."},
+     {t:"A line starts with `//`", why:"A line that starts with `//` is a comment. JavaScript skips it, so there’s no error at all."}
    ]},
    {id:"t2u4-q49", lesson:"t2u4-l6", level:3, q:"For Mei’s script, **Check my code** shows `JavaScript · line 6` and `ReferenceError: tota is not defined`. Console output shows three lines. What does this tell her?", options:[
-     {t:"The script ran until line 6, where it used a name that doesn’t exist", ok:true, why:"A ReferenceError is a runtime error: the lines before it ran (and logged three lines), then line 6 stopped the script. `tota` is probably a typo for `total`."},
-     {t:"Nothing in her script ran", why:"That happens with a SyntaxError. Here three lines were logged, so the script ran until line 6."},
-     {t:"Lines 1 to 3 have mistakes", why:"Those lines ran fine. The message points to line 6."},
-     {t:"The Lab is broken, because errors should stop the whole script", why:"Only a syntax error stops the whole script. A runtime error stops it at the line where it happens."}
+     {t:"The script ran until line 6, where it used a name that doesn’t exist", ok:true, why:"A ReferenceError is a runtime error. The lines before it ran (and logged three lines), and then line 6 stopped the script. Mei probably meant `total` when she typed `tota`."},
+     {t:"Nothing in her script ran", why:"With a SyntaxError, nothing would have run. Here three lines were logged, so the script ran until line 6."},
+     {t:"Lines 1 to 3 have mistakes", why:"Those lines ran without any trouble. The message points to line 6."},
+     {t:"The Lab is broken, because errors should stop the whole script", why:"Only a syntax error stops the whole script. With a runtime error, the script stops at the line where it happens."}
    ]},
    /* ---- Lesson 3 · Values and variables ---- */
    {id:"t2u4-q10", lesson:"t2u4-l2", level:1, q:"What does `typeof \"42\"` give?", options:[
-     {t:"`\"string\"`", ok:true, why:"The quotes make it text, even though it contains only digits."},
+     {t:"`\"string\"`", ok:true, why:"There are only digits, but the quotes turn them into text."},
      {t:"`\"number\"`", why:"Without quotes, `42` would be a number. With quotes, it’s a string."},
-     {t:"`\"boolean\"`", why:"Booleans are only `true` and `false`."},
-     {t:"`42`", why:"`typeof` always gives back the type’s name as a string, not the value."}
+     {t:"`\"boolean\"`", why:"There are only two booleans, `true` and `false`."},
+     {t:"`42`", why:"`typeof` gives you the name of the type as a string. It doesn’t give you the value."}
    ]},
    {id:"t2u4-q11", lesson:"t2u4-l2", level:2, q:"A page stores its club name, which will never be reassigned. Which declaration fits best?", options:[
-     {t:"`const clubName = \"Riverside Readers\";`", ok:true, why:"`const` is the default for names that won’t be reassigned; it prevents accidents and tells readers it won’t change."},
-     {t:"`let clubName = \"Riverside Readers\";`", why:"It works, but `let` signals the value will change. Use `const` when you can."},
-     {t:"`var clubName = \"Riverside Readers\";`", why:"`var` is the older, error-prone keyword. Modern code uses `const` or `let`."},
-     {t:"`clubName = \"Riverside Readers\";`", why:"Without `const` or `let`, the variable isn’t declared properly. Some scripts stop with an error here, and a typo in the name would make a new variable without any warning."}
+     {t:"`const clubName = \"Riverside Readers\";`", ok:true, why:"Use `const` whenever a name won’t be reassigned. It prevents accidents, and people who read the code can see that the name won’t change."},
+     {t:"`let clubName = \"Riverside Readers\";`", why:"This works, but `let` tells people that the value will change. Use `const` when you can."},
+     {t:"`var clubName = \"Riverside Readers\";`", why:"`var` is the older keyword, and it’s easier to make mistakes with it. Modern code uses `const` or `let`."},
+     {t:"`clubName = \"Riverside Readers\";`", why:"Without `const` or `let`, you haven’t declared the variable properly. Some scripts stop with an error here. In others, a typo in the name would create a new variable without any warning."}
    ]},
    {id:"t2u4-q15", lesson:"t2u4-l2", level:1, q:"Which of these is **not** a valid JavaScript variable name?", options:[
-     {t:"`first-name`", ok:true, why:"A hyphen is the minus operator, so this reads as `first` minus `name`. Use `firstName`."},
-     {t:"`firstName`", why:"Valid, and the usual lower camel case style."},
-     {t:"`total_2`", why:"Letters, digits and underscores are allowed, as long as it doesn’t start with a digit."},
-     {t:"`$price`", why:"`$` is allowed in names."}
+     {t:"`first-name`", ok:true, why:"JavaScript reads the hyphen as a minus, so this means `first` minus `name`. Use `firstName` instead."},
+     {t:"`firstName`", why:"This name is valid, and it’s in the usual lower camel case."},
+     {t:"`total_2`", why:"You can use letters, digits and underscores in a name, as long as it doesn’t start with a digit."},
+     {t:"`$price`", why:"You’re allowed to use `$` in a name."}
    ]},
    {id:"t2u4-q18", lesson:"t2u4-l2", level:1, q:"What is the usual difference between `undefined` and `null`?", options:[
-     {t:"`undefined`: never set; `null`: empty on purpose", ok:true, why:"`undefined` means nothing has been set; `null` is a value someone chose to mean “empty”. JavaScript produces `undefined` for unset things; code and browser features use `null` on purpose, such as `querySelector` finding no match."},
-     {t:"They are exactly the same value", why:"They’re different values of different types (`null === undefined` is false), though both mean “no real value”."},
-     {t:"`null` means an error happened and `undefined` doesn’t", why:"Neither is an error by itself; errors happen when you try to use them like real values."},
-     {t:"`undefined` is a string and `null` is a number", why:"Each is its own type. `typeof undefined` is \"undefined\"; `typeof null` is \"object\" only because of an old bug."}
+     {t:"`undefined`: never set; `null`: empty on purpose", ok:true, why:"JavaScript gives you `undefined` when nothing has been set. `null` is a value that someone chose to mean “empty”. Code and browser features use it on purpose, for example when `querySelector` finds no match."},
+     {t:"They are exactly the same value", why:"Both mean “no real value”, but they’re different values with different types (`null === undefined` is false)."},
+     {t:"`null` means an error happened and `undefined` doesn’t", why:"Neither of them is an error. You only get an error when you try to use them like real values."},
+     {t:"`undefined` is a string and `null` is a number", why:"Each one has its own type. `typeof undefined` is \"undefined\", and `typeof null` is \"object\" only because of an old bug."}
    ]},
    {id:"t2u4-q50", lesson:"t2u4-l2", level:2, q:"What does this log?\n\n`let points = 4;`\n`points = points * 2;`\n`points = points - 1;`\n`console.log(points);`", options:[
-     {t:"7", ok:true, why:"The lines run in order: 4, then 4 × 2 = 8, then 8 − 1 = 7."},
-     {t:"4", why:"Each assignment gives `points` a new value. The last value is 7."},
-     {t:"8", why:"That stops after the second line. The third line takes 1 away."},
-     {t:"An error, because `let` can’t change", why:"`let` is exactly the keyword for values that change."}
+     {t:"7", ok:true, why:"Follow the lines in order: `points` starts at 4, then 4 × 2 = 8, and then 8 − 1 = 7."},
+     {t:"4", why:"`points` starts at 4, but each assignment gives it a new value. At the end it’s 7."},
+     {t:"8", why:"You stopped after the second line. The third line takes 1 away."},
+     {t:"An error, because `let` can’t change", why:"A variable that you declare with `let` can change. You’d only get an error with `const`."}
    ]},
    {id:"t2u4-q51", lesson:"t2u4-l2", level:2, q:"Which script stops with `TypeError: Assignment to constant variable.`?", options:[
-     {t:"`const pets = 2;` then `pets = 3;`", ok:true, why:"A `const` can’t be given a new value, so the second line is a TypeError."},
-     {t:"`let pets = 2;` then `pets = 3;`", why:"A `let` can be given a new value. This runs without an error."},
-     {t:"`const pets = 2;` then `console.log(pets + 1);`", why:"This only reads `pets` and logs 3. Nothing is assigned to it."},
-     {t:"`let pets;` then `pets = 3;`", why:"A `let` can start empty and get a value later."}
+     {t:"`const pets = 2;` then `pets = 3;`", ok:true, why:"You can’t give a `const` a new value, so the second line throws a TypeError."},
+     {t:"`let pets = 2;` then `pets = 3;`", why:"You can give a `let` a new value, so this runs without an error."},
+     {t:"`const pets = 2;` then `console.log(pets + 1);`", why:"This only reads `pets` and logs 3. It doesn’t assign anything to it."},
+     {t:"`let pets;` then `pets = 3;`", why:"A `let` can start empty and get its value later."}
    ]},
    /* ---- Lesson 4 · Working with text ---- */
    {id:"t2u4-q12", lesson:"t2u4-l7", level:2, q:"What does this log?\n\n`let a = \"3\";`\n`let b = 4;`\n`console.log(a + b);`", options:[
-     {t:"`34`", ok:true, why:"`a` is a string, so `+` joins: \"3\" + 4 becomes \"34\"."},
-     {t:"`7`", why:"That would need two numbers. One is the string \"3\", so `+` joins them as text."},
-     {t:"`NaN`", why:"Joining a string and a number is allowed; nothing here fails to be a number in a calculation."},
-     {t:"An error", why:"JavaScript converts types instead of complaining. That’s why type surprises are easy to miss."}
+     {t:"`34`", ok:true, why:"`a` is a string, so `+` joins the two, and \"3\" + 4 becomes \"34\"."},
+     {t:"`7`", why:"You’d need two numbers to get 7. One of these is the string \"3\", so `+` joins them as text."},
+     {t:"`NaN`", why:"JavaScript can join a string and a number, so you get text. You’d only see NaN if a calculation needed a number and couldn’t get one."},
+     {t:"An error", why:"JavaScript converts the types and doesn’t complain, so it’s easy to miss a surprise like this."}
    ]},
    {id:"t2u4-q13", lesson:"t2u4-l7", level:2, q:"Sione writes `console.log(\"Hi ${name}\");` (with double quotes), where `name` is \"Ana\". What appears?", options:[
-     {t:"`Hi ${name}`", ok:true, why:"Only template literals (written between backticks) fill in `${…}`. In double quotes it’s plain text."},
-     {t:"`Hi Ana`", why:"That needs backticks instead of double quotes."},
-     {t:"`Hi undefined`", why:"The variable isn’t looked up at all inside ordinary quotes; the characters are printed as they are."},
-     {t:"A SyntaxError", why:"It’s a valid string that happens to contain a dollar sign and braces."}
+     {t:"`Hi ${name}`", ok:true, why:"JavaScript only fills in `${…}` in a template literal, which you write between backticks. In double quotes, it’s plain text."},
+     {t:"`Hi Ana`", why:"To get this, Sione needs backticks instead of double quotes."},
+     {t:"`Hi undefined`", why:"Inside ordinary quotes, JavaScript doesn’t look up the variable at all. It prints the characters as they are."},
+     {t:"A SyntaxError", why:"This is a valid string. It just has a dollar sign and braces in it."}
    ]},
    {id:"t2u4-q52", lesson:"t2u4-l7", level:1, q:"Which of these gives back a copy of a string in capital letters?", options:[
-     {t:"`toUpperCase()`", ok:true, why:"`\"tea\".toUpperCase()` gives `\"TEA\"`. The original string doesn’t change."},
-     {t:"`trim()`", why:"`trim()` removes spaces at both ends. It doesn’t change any letters."},
-     {t:"`includes()`", why:"`includes()` asks whether the text contains something, and gives `true` or `false`."},
-     {t:"`length`", why:"`length` is a property: the number of characters. It changes nothing."}
+     {t:"`toUpperCase()`", ok:true, why:"`\"tea\".toUpperCase()` gives you `\"TEA\"`. The original string stays the same."},
+     {t:"`trim()`", why:"`trim()` removes the spaces at both ends, but it doesn’t change any letters."},
+     {t:"`includes()`", why:"`includes()` checks whether the text contains something, and it gives back `true` or `false`."},
+     {t:"`length`", why:"`length` is a property that tells you the number of characters. It doesn’t change the string."}
    ]},
    {id:"t2u4-q53", lesson:"t2u4-l7", level:2, q:"What is `\" tea \".length` (one space at each end)?", options:[
-     {t:"5", ok:true, why:"`length` counts every character: three letters and two spaces."},
-     {t:"3", why:"That counts only the letters. Spaces are characters too."},
-     {t:"7", why:"That counts the quote marks. They only mark the string; they aren’t part of it."},
-     {t:"An error, because strings with spaces have no length", why:"Every string has a `length`, spaces included."}
+     {t:"5", ok:true, why:"`length` counts every character, so you get three letters and two spaces."},
+     {t:"3", why:"You counted only the letters. Spaces are characters too."},
+     {t:"7", why:"You counted the quote marks too. They only mark the string and aren’t part of it."},
+     {t:"An error, because strings with spaces have no length", why:"Every string has a `length`, and the spaces count too."}
    ]},
    {id:"t2u4-q54", lesson:"t2u4-l7", level:2, q:"`const name = \"Mei\";` Which way of writing the message logs `Hi, Mei!`?", options:[
-     {t:"`Hi, ${name}!` written between backticks", ok:true, why:"Backticks make a template literal, so `${name}` is replaced by Mei."},
-     {t:"`\"Hi, ${name}!\"` in double quotes", why:"With double quotes, `${name}` is ordinary text and is shown as typed."},
-     {t:"`\"Hi,\" + name + \"!\"`", why:"This joins the pieces with no space after the comma: `Hi,Mei!`."},
-     {t:"`\"Hi, \" + \"name\" + \"!\"`", why:"`\"name\"` in quotes is the word name, not the variable: `Hi, name!`."}
+     {t:"`Hi, ${name}!` written between backticks", ok:true, why:"With backticks you get a template literal, so JavaScript replaces `${name}` with Mei."},
+     {t:"`\"Hi, ${name}!\"` in double quotes", why:"In double quotes, `${name}` is ordinary text, so you see it the way it’s typed."},
+     {t:"`\"Hi,\" + name + \"!\"`", why:"This joins the pieces without a space after the comma, so you get `Hi,Mei!`."},
+     {t:"`\"Hi, \" + \"name\" + \"!\"`", why:"In quotes, `\"name\"` is just the word name, not the variable, so you get `Hi, name!`."}
    ]},
    {id:"t2u4-q55", lesson:"t2u4-l7", level:3, q:"A store’s search box checks `item.includes(word)`. The item is `\"Garden gloves\"` and the visitor types `garden`. The result is `false`. What is the most likely reason, and a fix?", options:[
-     {t:"`includes` is case-sensitive; compare lower-case copies: `item.toLowerCase().includes(word.toLowerCase())`", ok:true, why:"\"Garden\" has a capital G, so it doesn’t contain \"garden\" exactly. Making both sides lower case first ignores capitals."},
-     {t:"`includes` only finds whole sentences", why:"It finds any part of the text, such as `\"den\"` inside `\"garden\"`. The problem is the capital G."},
-     {t:"The visitor’s word needs `trim()`", why:"`trim()` removes spaces at the ends. Here there are none; the capital G is the difference."},
-     {t:"`includes` only works with numbers", why:"`includes` is a string method (arrays have one too). It works on text."}
+     {t:"`includes` is case-sensitive; compare lower-case copies: `item.toLowerCase().includes(word.toLowerCase())`", ok:true, why:"\"Garden\" has a capital G, so `includes` can’t find \"garden\" in it. If you turn both sides into lower case first, capitals don’t matter anymore."},
+     {t:"`includes` only finds whole sentences", why:"`includes` finds any part of the text, such as `\"den\"` inside `\"garden\"`. Here, the capital G is the reason."},
+     {t:"The visitor’s word needs `trim()`", why:"`trim()` removes spaces at the ends, but this word doesn’t have any. The two differ in the capital G."},
+     {t:"`includes` only works with numbers", why:"`includes` is a string method, so it works on text (arrays have one too)."}
    ]},
    /* ---- Lesson 5 · Numbers ---- */
    {id:"t2u4-q14", lesson:"t2u4-l8", level:3, q:"Mei’s page adds two amounts typed into boxes, 15 and 25, and shows 1525 instead of 40. What’s the fix?", options:[
-     {t:"Convert each value with `Number(…)`", ok:true, why:"Convert before adding. Typed values arrive as strings, and `+` joins strings. `Number(\"15\") + Number(\"25\")` is 40."},
-     {t:"Use `*` instead of `+`", why:"That would multiply (375), not add. The problem is the type, not the operator."},
-     {t:"Put the values in quotes", why:"They’re already strings; that’s the problem."},
-     {t:"Use `toFixed(2)` on the result of the sum", why:"Rounding a joined string doesn’t turn it into a sum."}
+     {t:"Convert each value with `Number(…)`", ok:true, why:"Typed values arrive as strings, and `+` joins strings, so Mei has to convert them before she adds. `Number(\"15\") + Number(\"25\")` is 40."},
+     {t:"Use `*` instead of `+`", why:"With `*` she’d multiply and get 375. The operator is fine, but the values have the wrong type."},
+     {t:"Put the values in quotes", why:"The values are already strings, and that causes the problem."},
+     {t:"Use `toFixed(2)` on the result of the sum", why:"By then, the two strings are already joined. Rounding the result doesn’t turn it into a sum."}
    ]},
    {id:"t2u4-q56", lesson:"t2u4-l8", level:1, q:"What does `console.log(2 + 3 * 4);` show?", options:[
-     {t:"14", ok:true, why:"Multiplication comes before addition: 3 × 4 = 12, then 2 + 12 = 14."},
-     {t:"20", why:"That adds first: (2 + 3) × 4. Without parentheses, `*` happens first."},
-     {t:"24", why:"That multiplies everything: 2 × 3 × 4. The first operator is `+`."},
+     {t:"14", ok:true, why:"JavaScript multiplies before it adds: 3 × 4 = 12, and then 2 + 12 = 14."},
+     {t:"20", why:"You added first: (2 + 3) × 4. Without parentheses, `*` happens first."},
+     {t:"24", why:"You multiplied everything: 2 × 3 × 4. The first operator is a `+`."},
      {t:"`2 + 3 * 4`", why:"There are no quotes, so JavaScript calculates the answer."}
    ]},
    {id:"t2u4-q57", lesson:"t2u4-l8", level:2, q:"Ana’s script shows a price with `(9.5).toFixed(2)`. What does she get?", options:[
-     {t:"The string `\"9.50\"`", ok:true, why:"`toFixed(2)` rounds to two decimal places and gives back a string, ready for display."},
-     {t:"The number 9.5", why:"`toFixed` always gives back a string, and it adds the second decimal place: `\"9.50\"`."},
-     {t:"The number 10", why:"`toFixed(2)` keeps two decimal places. `toFixed(0)` would give `\"10\"`."},
-     {t:"An error, because 9.5 has only one decimal place", why:"`toFixed` adds zeros when it needs to: `\"9.50\"`."}
+     {t:"The string `\"9.50\"`", ok:true, why:"`toFixed(2)` rounds to two decimal places and gives back a string that’s ready to show."},
+     {t:"The number 9.5", why:"`toFixed` always gives back a string, and here it also adds the second decimal place: `\"9.50\"`."},
+     {t:"The number 10", why:"`toFixed(2)` keeps two decimal places. You’d get `\"10\"` with `toFixed(0)`."},
+     {t:"An error, because 9.5 has only one decimal place", why:"`toFixed` adds zeros when it needs to, so you get `\"9.50\"`."}
    ]},
    {id:"t2u4-q58", lesson:"t2u4-l8", level:2, q:"What is `Number(\"7\") + 3`?", options:[
-     {t:"10", ok:true, why:"`Number(\"7\")` converts the string to the number 7, so `+` adds: 10."},
-     {t:"`\"73\"`", why:"That is `\"7\" + 3` without `Number`. After converting, both sides are numbers."},
-     {t:"NaN", why:"`\"7\"` is a clean number in text form, so it converts without trouble."},
-     {t:"`\"10\"`", why:"The result of adding two numbers is a number, not a string."}
+     {t:"10", ok:true, why:"`Number(\"7\")` turns the string into the number 7, so `+` adds and you get 10."},
+     {t:"`\"73\"`", why:"You’d get this from `\"7\" + 3`, without `Number`. Here both sides are numbers after converting."},
+     {t:"NaN", why:"JavaScript can turn the text `\"7\"` into a number without any trouble, so you don’t get NaN."},
+     {t:"`\"10\"`", why:"When you add two numbers, you get a number, not a string."}
    ]},
    {id:"t2u4-q59", lesson:"t2u4-l8", level:2, q:"What is `\"8\" - 2`?", options:[
-     {t:"6", ok:true, why:"`-` only works on numbers, so the string `\"8\"` is converted to 8 first. 8 − 2 = 6."},
-     {t:"`\"82\"`", why:"Only `+` joins strings. `-` converts to numbers."},
-     {t:"`\"6\"`", why:"The result of `-` is always a number, not a string."},
-     {t:"NaN", why:"`\"8\"` converts cleanly to a number, so the result is a real number."}
+     {t:"6", ok:true, why:"`-` only works with numbers, so JavaScript turns the string `\"8\"` into 8 first. Then 8 − 2 = 6."},
+     {t:"`\"82\"`", why:"Only `+` joins strings. With `-`, JavaScript turns them into numbers."},
+     {t:"`\"6\"`", why:"With `-`, the result is always a number, never a string."},
+     {t:"NaN", why:"JavaScript can turn `\"8\"` into a number, so you get a real number as the result."}
    ]},
    {id:"t2u4-q60", lesson:"t2u4-l8", level:3, q:"A sports club has 20 balls and puts them in bags of 6. Kenji writes `20 % 6` to find how many balls are left over. What does it give?", options:[
-     {t:"2", ok:true, why:"6 goes into 20 three times (18), with 2 left over. `%` gives that remainder."},
-     {t:"3", why:"3 is the number of full bags. `%` gives what is left over, not how many times it fits."},
-     {t:"3.3333333333333335", why:"That is `20 / 6`. `%` gives the remainder instead."},
-     {t:"0.2", why:"`%` has nothing to do with percent here. It is the remainder operator."}
+     {t:"2", ok:true, why:"6 fits into 20 three times (18), and 2 are left over. `%` gives you that remainder."},
+     {t:"3", why:"You found the number of full bags. `%` tells you what’s left over, not how many times 6 fits."},
+     {t:"3.3333333333333335", why:"You’d get this from `20 / 6`. `%` gives you the remainder instead."},
+     {t:"0.2", why:"This `%` has nothing to do with percent. It’s the remainder operator."}
    ]},
    /* ---- Lesson 6 · Decisions ---- */
    {id:"t2u4-q16", lesson:"t2u4-l3", level:2, q:"What does `0.1 + 0.2 === 0.3` give?", options:[
-     {t:"`false`: the sum is 0.30000000000000004", ok:true, why:"Most decimals can’t be stored exactly in binary, so 0.1 + 0.2 is very slightly off. Round for display, or compare with a small tolerance."},
-     {t:"`true`, because that’s just basic arithmetic", why:"In exact math it would be true, but computer numbers store decimals approximately."},
-     {t:"An error", why:"The comparison works fine; it just gives a surprising result."},
-     {t:"`NaN`", why:"All three are real numbers, so nothing is NaN. The comparison gives a boolean."}
+     {t:"`false`: the sum is 0.30000000000000004", ok:true, why:"Computers can’t store most decimals exactly in binary, so 0.1 + 0.2 is very slightly off. Round the number before you show it, or allow a small tolerance when you compare."},
+     {t:"`true`, because that’s just basic arithmetic", why:"On paper you’d be right, but computers store decimals only approximately."},
+     {t:"An error", why:"The comparison works without an error. It just gives a surprising result."},
+     {t:"`NaN`", why:"All three are real numbers, so you don’t get NaN. A comparison gives you a boolean."}
    ]},
    {id:"t2u4-q19", lesson:"t2u4-l3", level:1, q:"Why is `===` usually preferred over `==`?", options:[
-     {t:"`===` doesn’t convert types before comparing", ok:true, why:"That means there are no hidden conversions. `==` converts values first with rules that surprise people (`\"\" == 0` is true). `===` needs the same type and value."},
-     {t:"`===` is faster to type", why:"It’s one character longer. The reason is predictability."},
-     {t:"`==` doesn’t work in modern browsers", why:"It still works; it’s just easy to misread."},
-     {t:"`===` assigns a value and compares it at the same time", why:"Comparison operators never assign. Assignment is a single `=`."}
+     {t:"`===` doesn’t convert types before comparing", ok:true, why:"With `==`, JavaScript converts the values first, and its rules surprise people (`\"\" == 0` is true). With `===`, both the type and the value have to match."},
+     {t:"`===` is faster to type", why:"`===` is one character longer. People prefer it because they can predict the result."},
+     {t:"`==` doesn’t work in modern browsers", why:"`==` still works in modern browsers, but it’s easy to misread."},
+     {t:"`===` assigns a value and compares it at the same time", why:"A comparison never assigns a value. You assign with a single `=`."}
    ]},
    {id:"t2u4-q22", lesson:"t2u4-l3", level:3, q:"A café gives a discount when `total > 50 || isMember`. Which customer does **not** get it?", options:[
-     {t:"Total 30, not a member", ok:true, why:"Both sides are false (30 isn’t over 50, and isMember is false), so `||` gives false."},
-     {t:"Total 60, not a member", why:"`total > 50` is true, and `||` only needs one true side."},
-     {t:"Total 30, a member", why:"`isMember` is true, which is enough for `||`."},
-     {t:"Total 50, a member", why:"50 > 50 is false, but `isMember` is true, so the discount applies."}
+     {t:"Total 30, not a member", ok:true, why:"30 isn’t over 50, and this customer isn’t a member. Both sides are false, so `||` gives false."},
+     {t:"Total 60, not a member", why:"60 is over 50, so `total > 50` is true, and `||` only needs one true side."},
+     {t:"Total 30, a member", why:"`isMember` is true for this customer, and one true side is enough for `||`."},
+     {t:"Total 50, a member", why:"50 > 50 is false, but `isMember` is true, so this customer gets the discount."}
    ]},
    {id:"t2u4-q24", lesson:"t2u4-l3", level:1, q:"Which value is **truthy** (counts as true in an `if`)?", options:[
-     {t:"`\"0\"`", ok:true, why:"Any non-empty string is truthy, even one containing a zero."},
-     {t:"`0`", why:"The number 0 is falsy."},
-     {t:"`\"\"`", why:"The empty string is falsy."},
-     {t:"`null`", why:"`null` is falsy, as are `undefined` and `NaN`."}
+     {t:"`\"0\"`", ok:true, why:"Every string that isn’t empty is truthy, even one with just a zero in it."},
+     {t:"`0`", why:"The number 0 is falsy, so it counts as false."},
+     {t:"`\"\"`", why:"This string is empty, and an empty string is falsy."},
+     {t:"`null`", why:"`null` is falsy, and so are `undefined` and `NaN`."}
    ]},
    {id:"t2u4-q61", lesson:"t2u4-l3", level:2, q:"What does this log?\n\n`const stock = 0;`\n`if (stock > 0) {`\n`  console.log(\"In stock\");`\n`} else {`\n`  console.log(\"Sold out\");`\n`}`", options:[
      {t:"Sold out", ok:true, why:"`0 > 0` is false, so the `else` block runs."},
-     {t:"In stock", why:"0 isn’t greater than 0, so the `if` block is skipped."},
-     {t:"Both lines", why:"`if … else` runs exactly one of its two blocks."},
-     {t:"Nothing", why:"With an `else`, one block always runs. Here it is the `else` block."}
+     {t:"In stock", why:"0 isn’t greater than 0, so JavaScript skips the `if` block."},
+     {t:"Both lines", why:"In an `if … else`, only one of the two blocks runs."},
+     {t:"Nothing", why:"When there’s an `else`, one of the two blocks always runs. Here it’s the `else` block."}
    ]},
    {id:"t2u4-q62", lesson:"t2u4-l3", level:3, q:"A park lets people volunteer when `age >= 16 && age <= 80`. Who can **not** volunteer?", options:[
-     {t:"Someone aged 15", ok:true, why:"`15 >= 16` is false, and `&&` needs both sides to be true."},
-     {t:"Someone aged 16", why:"`16 >= 16` is true (`>=` includes equal), and `16 <= 80` is true."},
-     {t:"Someone aged 80", why:"`80 >= 16` is true, and `80 <= 80` is true (`<=` includes equal)."},
-     {t:"Someone aged 45", why:"Both comparisons are true for 45."}
+     {t:"Someone aged 15", ok:true, why:"`15 >= 16` is false, and with `&&` both sides have to be true."},
+     {t:"Someone aged 16", why:"`16 >= 16` is true, because `>=` includes the number itself, and `16 <= 80` is true too."},
+     {t:"Someone aged 80", why:"`80 >= 16` is true, and so is `80 <= 80`, because `<=` includes the number itself."},
+     {t:"Someone aged 45", why:"45 is between 16 and 80, so both comparisons are true."}
    ]},
    /* ---- Lesson 7 · Lists and loops ---- */
    {id:"t2u4-q17", lesson:"t2u4-l9", level:3, q:"Dmitri writes `const total = 0;` and later, in a loop, `total = total + price;`. The Console shows `TypeError: Assignment to constant variable.` What should he change?", options:[
-     {t:"Declare it with `let total = 0;`", ok:true, why:"Its value is reassigned, and `const` names can’t be pointed at a new value. A running total changes, so it needs `let`."},
-     {t:"Use `==` instead of `=`", why:"`==` compares; it doesn’t store anything. He needs assignment, which requires `let`."},
-     {t:"Put the 0 in quotes", why:"That would make it a string and cause joining instead of adding. The error is about `const`."},
-     {t:"Move the `const` inside the loop instead", why:"It would still be a `const`, so the same error appears. And a total created inside the loop would restart at 0 on every round, so it could never build up."}
+     {t:"Declare it with `let total = 0;`", ok:true, why:"The code gives `total` a new value in every round, and you can’t do that with a `const`. A running total changes, so it needs `let`."},
+     {t:"Use `==` instead of `=`", why:"`==` compares two values and doesn’t store anything. Dmitri wants to assign a value, and for that he needs `let`."},
+     {t:"Put the 0 in quotes", why:"In quotes, the 0 would be a string, so `+` would join text instead of adding. The error is about the `const`."},
+     {t:"Move the `const` inside the loop instead", why:"It would still be a `const`, so he’d get the same error. The total would also start at 0 again in every round, so it could never grow."}
    ]},
    {id:"t2u4-q20", lesson:"t2u4-l9", level:2, q:"`const fruits = [\"fig\", \"kiwi\", \"lime\"];` What is `fruits[fruits.length - 1]`?", options:[
-     {t:"`\"lime\"`", ok:true, why:"`length` is 3, so this is `fruits[2]`, the last item (indexes are 0, 1, 2)."},
-     {t:"`\"kiwi\"`", why:"That’s index 1. `length - 1` is 2."},
-     {t:"`undefined`", why:"That’s what `fruits[3]` (or `fruits[fruits.length]`) gives. Subtracting 1 gives the last real item."},
-     {t:"`3`", why:"3 is the length; the expression uses it to find the last item."}
+     {t:"`\"lime\"`", ok:true, why:"`length` is 3, so this means `fruits[2]`. The indexes are 0, 1 and 2, so you get the last item."},
+     {t:"`\"kiwi\"`", why:"`\"kiwi\"` has index 1, but `length - 1` is 2."},
+     {t:"`undefined`", why:"You’d get `undefined` from `fruits[3]` (or `fruits[fruits.length]`). When you subtract 1, you get the last real item."},
+     {t:"`3`", why:"The length is 3, and the expression uses it to find the last item."}
    ]},
    {id:"t2u4-q21", lesson:"t2u4-l9", level:2, q:"`const list = [\"tea\", \"rice\"];` then `list.push(\"oil\");`. What is `list.length` now, and did the `const` cause an error?", options:[
-     {t:"3, and no error", ok:true, why:"`const` stops reassigning the name, not changing the array’s contents. `push` adds to the same array. Only `list = [...]` (pointing the name elsewhere) would be an error."},
-     {t:"2, because `const` arrays can’t grow", why:"`const` doesn’t freeze contents. The array now has three items."},
-     {t:"An error: Assignment to constant variable", why:"That error is for `list = …`. `push` changes the array without reassigning the name."},
-     {t:"3, but only if `list` was declared with `let`", why:"`let` or `const` makes no difference to `push`."}
+     {t:"3, and no error", ok:true, why:"`const` stops you from reassigning the name, but the contents of the array can change. `push` adds to the same array. You’d only get an error from `list = [...]`, because then the name would point to something else."},
+     {t:"2, because `const` arrays can’t grow", why:"`const` doesn’t freeze the contents. After the `push`, the array has three items."},
+     {t:"An error: Assignment to constant variable", why:"You’d get this error from `list = …`. `push` changes the array without reassigning the name."},
+     {t:"3, but only if `list` was declared with `let`", why:"`push` works the same way with `let` and with `const`."}
    ]},
    {id:"t2u4-q23", lesson:"t2u4-l9", level:2, q:"How many times does the body of `for (let i = 0; i < 5; i++) { … }` run?", options:[
-     {t:"5", ok:true, why:"i takes the values 0, 1, 2, 3 and 4. When i reaches 5, `i < 5` is false and the loop ends."},
-     {t:"4", why:"Starting at 0 adds a round: 0 to 4 is five values."},
-     {t:"6", why:"That would need `i <= 5`. With `<`, 5 itself is excluded."},
-     {t:"It never stops", why:"`i++` raises i each round, so `i < 5` eventually becomes false."}
+     {t:"5", ok:true, why:"i is 0, 1, 2, 3 and then 4. When i reaches 5, `i < 5` is false and the loop ends."},
+     {t:"4", why:"The loop starts at 0, so there’s one more round than you may expect. From 0 to 4 there are five values."},
+     {t:"6", why:"You’d get 6 rounds with `i <= 5`. With `<`, the 5 isn’t included."},
+     {t:"It never stops", why:"`i++` adds 1 to i in every round, so at some point `i < 5` is false."}
    ]},
    {id:"t2u4-q25", lesson:"t2u4-l9", level:3, q:"Priya’s loop is `for (let i = 0; i <= items.length; i++) { console.log(items[i]); }`. With three items, it logs them and then `undefined`. What’s wrong?", options:[
-     {t:"`<=` makes one round too many; with `<` the last round is the last real index", ok:true, why:"With 3 items the indexes are 0–2. `i <= 3` also runs with i = 3, and `items[3]` is `undefined`. This is an off-by-one error."},
-     {t:"Arrays always end with `undefined`", why:"They don’t; the extra value comes from reading past the end."},
-     {t:"The loop should start at 1", why:"Then it would skip the first item (index 0) and still read past the end."},
-     {t:"`console.log` can’t print the last item", why:"It prints whatever it’s given; here it was given `items[3]`, which doesn’t exist."}
+     {t:"`<=` makes one round too many; with `<` the last round is the last real index", ok:true, why:"With 3 items, the indexes are 0–2. `i <= 3` also lets the loop run with i = 3, and `items[3]` is `undefined`. This is called an off-by-one error."},
+     {t:"Arrays always end with `undefined`", why:"Arrays don’t end with `undefined`. The extra value appears because the loop reads past the end."},
+     {t:"The loop should start at 1", why:"If the loop started at 1, it would skip the first item (index 0), and it would still read past the end."},
+     {t:"`console.log` can’t print the last item", why:"`console.log` prints whatever you give it. Here it got `items[3]`, and that doesn’t exist."}
    ]},
    {id:"t2u4-q26", lesson:"t2u4-l9", level:2, q:"What does this log?\n\n`let n = 1;`\n`let steps = 0;`\n`while (n < 20) {`\n`  n = n * 3;`\n`  steps = steps + 1;`\n`}`\n`console.log(steps);`", options:[
-     {t:"3", ok:true, why:"n goes 1 → 3 → 9 → 27. After the third round n is 27, which isn’t below 20, so the loop stops with steps = 3."},
-     {t:"2", why:"After two rounds n is 9, still below 20, so a third round runs."},
-     {t:"20", why:"20 is the limit for n, not the number of rounds."},
-     {t:"It never stops", why:"n triples every round, so it soon passes 20."}
+     {t:"3", ok:true, why:"n goes from 1 to 3, then 9, then 27. After the third round, 27 isn’t below 20, so the loop stops and steps is 3."},
+     {t:"2", why:"After two rounds, n is 9. That’s still below 20, so there’s a third round."},
+     {t:"20", why:"20 is the limit for n. The code logs how many rounds there were."},
+     {t:"It never stops", why:"n becomes three times as big in every round, so it soon passes 20."}
    ]},
    {id:"t2u4-q27", lesson:"t2u4-l9", level:3, q:"Tomás runs a page with a new `while` loop and the tab freezes. What’s the most likely cause?", options:[
-     {t:"Nothing inside the loop changes the condition, so it never becomes false", ok:true, why:"An infinite loop keeps the browser busy, so it can’t redraw the page. Check the line that should move toward the end, such as `count = count + 1`."},
-     {t:"The computer is too slow for loops", why:"Loops of thousands of rounds take milliseconds. A freeze means the loop doesn’t end."},
-     {t:"`while` loops aren’t supported in browsers", why:"They’re a standard part of JavaScript."},
-     {t:"The loop has too few rounds", why:"Too few rounds would end quickly, not freeze."}
+     {t:"Nothing inside the loop changes the condition, so it never becomes false", ok:true, why:"An infinite loop keeps the browser so busy that it can’t redraw the page. Tomás should check the line that moves the loop toward its end, such as `count = count + 1`."},
+     {t:"The computer is too slow for loops", why:"A loop with thousands of rounds takes only milliseconds. If the tab freezes, the loop doesn’t end."},
+     {t:"`while` loops aren’t supported in browsers", why:"`while` loops are a standard part of JavaScript, so browsers support them."},
+     {t:"The loop has too few rounds", why:"A loop with too few rounds would end quickly, so the tab wouldn’t freeze."}
    ]},
    /* ---- Lesson 8 · Functions ---- */
    {id:"t2u4-q28", lesson:"t2u4-l4", level:1, q:"In `function greet(person) { … }` and the call `greet(\"Amara\")`, which is the parameter and which is the argument?", options:[
-     {t:"`person` is the parameter; `\"Amara\"` is the argument", ok:true, why:"Parameters are the placeholder names in the definition. Arguments are the actual values passed in a call."},
-     {t:"`\"Amara\"` is the parameter; `person` is the argument", why:"It’s the other way round: the definition has parameters, the call has arguments."},
-     {t:"Both are parameters", why:"Only the name in the definition is a parameter."},
-     {t:"`greet` is the parameter", why:"`greet` is the function’s name."}
+     {t:"`person` is the parameter; `\"Amara\"` is the argument", ok:true, why:"Parameters are the placeholder names in the definition. Arguments are the real values that you pass when you call the function."},
+     {t:"`\"Amara\"` is the parameter; `person` is the argument", why:"You have them the other way round. The parameters are in the definition, and the arguments are in the call."},
+     {t:"Both are parameters", why:"Only `person` is a parameter, because it’s the name in the definition."},
+     {t:"`greet` is the parameter", why:"`greet` is the name of the function."}
    ]},
    {id:"t2u4-q29", lesson:"t2u4-l4", level:2, q:"`function area(w, h) { return w * h; }` What is `area(3, 5) + 1`?", options:[
-     {t:"16", ok:true, why:"The call returns 15, and then 1 is added."},
-     {t:"15", why:"That’s the return value before the `+ 1` outside the function."},
-     {t:"18", why:"That would be 3 × (5 + 1). The function returns 15 first, then 1 is added."},
-     {t:"`undefined`", why:"The function has `return`, so it gives back 15."}
+     {t:"16", ok:true, why:"The call gives back 15, and then JavaScript adds 1."},
+     {t:"15", why:"The function returns 15, but you still have to add the 1 that’s outside it."},
+     {t:"18", why:"You worked out 3 × (5 + 1). The function returns 15 first, and then 1 is added."},
+     {t:"`undefined`", why:"The function has a `return`, so it gives back 15."}
    ]},
    {id:"t2u4-q30", lesson:"t2u4-l4", level:3, q:"Kenji writes `function isAdult(age) { if (age >= 18) { return true; } }`. What does `isAdult(15)` give?", options:[
-     {t:"`undefined`, because no `return` runs for 15", ok:true, why:"The only `return` is inside the `if`. For 15 the `if` is skipped and the function ends without returning, which gives `undefined`. Add `return false;` after the `if`."},
-     {t:"`false`", why:"A function doesn’t return `false` automatically; it returns `undefined` when no `return` runs."},
+     {t:"`undefined`, because no `return` runs for 15", ok:true, why:"The only `return` is inside the `if`. For 15, JavaScript skips the `if`, and the function ends without returning anything, so you get `undefined`. Kenji can add `return false;` after the `if`."},
+     {t:"`false`", why:"A function doesn’t return `false` by itself. If no `return` runs, you get `undefined`."},
      {t:"`true`", why:"15 >= 18 is false, so the `return true` line never runs."},
-     {t:"A ReferenceError", why:"Nothing undefined is referenced. The function simply finishes without returning a value."}
+     {t:"A ReferenceError", why:"The code doesn’t use any unknown names, so there’s no ReferenceError. The function just ends without returning a value."}
    ]},
    {id:"t2u4-q31", lesson:"t2u4-l4", level:2, q:"`const square = (n) => n * n;` What is `square(4)`?", options:[
-     {t:"16", ok:true, why:"An arrow function without braces returns its expression automatically: 4 × 4."},
-     {t:"8", why:"That’s 4 + 4 or 4 × 2. The function multiplies n by itself."},
-     {t:"`undefined`", why:"Without braces, the arrow function returns its expression. `undefined` happens with braces and no `return`."},
-     {t:"An error, because arrow functions can’t be stored in `const`", why:"Storing a function in a `const` is normal; it’s called like any function."}
+     {t:"16", ok:true, why:"An arrow function without braces returns its expression automatically, and here that’s 4 × 4."},
+     {t:"8", why:"You worked out 4 + 4 or 4 × 2. The function multiplies n by itself."},
+     {t:"`undefined`", why:"This arrow function has no braces, so it returns its expression. You’d get `undefined` if it had braces but no `return`."},
+     {t:"An error, because arrow functions can’t be stored in `const`", why:"It’s normal to store a function in a `const`, and you call it like any other function."}
    ]},
    {id:"t2u4-q32", lesson:"t2u4-l4", level:3, q:"Lucía writes this (earlier in her script, `hour` is set to 9):\n\n`if (hour < 12) { const greeting = \"Good morning\"; }`\n`console.log(greeting);`\n\nWhat happens?", options:[
-     {t:"A ReferenceError", ok:true, why:"`greeting` only exists inside the `if` block. `const` and `let` are block-scoped: they disappear at the closing brace. Declare the variable before the `if` (with `let`) and assign it inside."},
-     {t:"It logs Good morning", why:"That’s what the older `var` would do, because `var` ignores blocks. `const` was created inside the braces and isn’t visible after them."},
-     {t:"It logs `undefined`", why:"A `const` used outside its block doesn’t give `undefined`; the name simply doesn’t exist there, which is a ReferenceError."},
-     {t:"A SyntaxError", why:"The grammar is fine; the name simply isn’t in scope where it’s used."}
+     {t:"A ReferenceError", ok:true, why:"`const` and `let` only exist inside their block, so `greeting` is gone after the closing brace. Lucía can declare it with `let` before the `if` and assign the value inside."},
+     {t:"It logs Good morning", why:"You’d see the greeting with the older `var`, because `var` ignores blocks. A `const` that’s created inside the braces isn’t visible after them."},
+     {t:"It logs `undefined`", why:"Outside its block, a `const` isn’t `undefined`. The name doesn’t exist there at all, so you get a ReferenceError."},
+     {t:"A SyntaxError", why:"The grammar is fine. JavaScript just doesn’t know the name `greeting` at the place where it’s used."}
    ]},
    {id:"t2u4-q36", lesson:"t2u4-l4", level:2, q:"`function greet() { return \"Hi!\"; }` What does `const x = greet;` (no parentheses) store in `x`?", options:[
-     {t:"The function itself; it hasn’t run", ok:true, why:"Without parentheses you refer to the function as a value. `x()` would now call it. This is how functions are passed to `addEventListener`."},
-     {t:"The string \"Hi!\"", why:"That needs a call: `greet()`. Without parentheses, nothing runs."},
-     {t:"`undefined`", why:"`greet` exists, so `x` gets the function."},
-     {t:"An error", why:"Referring to a function without calling it is allowed and common."}
+     {t:"The function itself; it hasn’t run", ok:true, why:"Without parentheses, `greet` means the function itself, and you could now call it with `x()`. You pass functions to `addEventListener` in the same way."},
+     {t:"The string \"Hi!\"", why:"To get the string, you’d have to call the function with `greet()`. Without parentheses, it doesn’t run."},
+     {t:"`undefined`", why:"`greet` exists, so `x` gets the function and isn’t `undefined`."},
+     {t:"An error", why:"You’re allowed to use the name of a function without calling it, and people often do."}
    ]},
    /* ---- Lesson 9 · Objects ---- */
    {id:"t2u4-q33", lesson:"t2u4-l10", level:1, q:"What is a method?", options:[
-     {t:"A function stored in an object’s property", ok:true, why:"It’s called with a dot and parentheses, for example `\"hi\".toUpperCase()` or `list.push(4)`."},
-     {t:"Any variable that is declared with `const`", why:"That’s just a constant variable; it may or may not hold a function."},
-     {t:"A comment that explains a function", why:"Comments are ignored by JavaScript; a method is runnable code."},
-     {t:"The value a function returns", why:"That’s a return value."}
+     {t:"A function stored in an object’s property", ok:true, why:"You call a method with a dot and parentheses, for example `\"hi\".toUpperCase()` or `list.push(4)`."},
+     {t:"Any variable that is declared with `const`", why:"With `const`, you just get a constant variable. It may hold a function, but it doesn’t have to."},
+     {t:"A comment that explains a function", why:"JavaScript ignores comments, but a method is code that can run."},
+     {t:"The value a function returns", why:"The value that a function gives back is called its return value."}
    ]},
    {id:"t2u4-q34", lesson:"t2u4-l10", level:2, q:"`const event = { name: \"Quiz night\", seats: 40 };` What is `event.seats - 5`?", options:[
-     {t:"35", ok:true, why:"`event.seats` reads the property (40), then 5 is subtracted."},
-     {t:"`\"Quiz night\"`", why:"That’s `event.name`. The expression reads `seats`."},
-     {t:"`NaN`", why:"`seats` holds a number, so the subtraction works."},
-     {t:"`undefined`", why:"`seats` exists on the object. A misspelled name such as `event.seat` would give `undefined`."}
+     {t:"35", ok:true, why:"`event.seats` gives you 40, and then 5 is subtracted."},
+     {t:"`\"Quiz night\"`", why:"You’d get this from `event.name`, but the expression reads `seats`."},
+     {t:"`NaN`", why:"`seats` holds a number, so JavaScript can subtract from it."},
+     {t:"`undefined`", why:"The object does have a property called `seats`. You’d get `undefined` for a misspelled name such as `event.seat`."}
    ]},
    {id:"t2u4-q35", lesson:"t2u4-l10", level:3, q:"A library loop counts loans with `if (loan.days > 14) { late++; }`. The loans have `days` of 7, 21, 15 and 14. What is `late` at the end (starting from 0)?", options:[
-     {t:"2", ok:true, why:"Only 21 and 15 are greater than 14. 14 itself isn’t greater than 14, and 7 isn’t either."},
-     {t:"3", why:"That counts the 14, but `>` excludes it. `>=` would include it."},
-     {t:"4", why:"7 and 14 fail the test, so not every loan is counted."},
-     {t:"57", why:"That adds up the days. The loop adds 1 per matching loan, not the days themselves."}
+     {t:"2", ok:true, why:"Only 21 and 15 are greater than 14. The 7 is smaller, and 14 isn’t greater than itself."},
+     {t:"3", why:"You counted the 14 too, but `>` leaves it out. `>=` would include it."},
+     {t:"4", why:"You counted every loan, but 7 and 14 don’t pass the test."},
+     {t:"57", why:"You added up the days. The loop only adds 1 for each loan that passes the test."}
    ]},
    {id:"t2u4-q63", lesson:"t2u4-l10", level:1, q:"`const book = { title: \"Atlas\", pages: 120 };` Which expression gives the same value as `book.title`?", options:[
-     {t:"`book[\"title\"]`", ok:true, why:"Bracket notation, with the property name as a string, reads the same property."},
-     {t:"`book[title]`", why:"Without quotes, `title` would be read as a variable name, and there is no variable called `title`."},
-     {t:"`book.title()`", why:"The parentheses would try to call `title` as a method, but it is a string, not a function."},
-     {t:"`book[0]`", why:"Objects don’t number their properties. Index numbers are for arrays."}
+     {t:"`book[\"title\"]`", ok:true, why:"If you write the name of the property as a string in brackets, you read the same property."},
+     {t:"`book[title]`", why:"Without quotes, JavaScript takes `title` for the name of a variable, and there isn’t one called `title`."},
+     {t:"`book.title()`", why:"The parentheses would try to call `title` as a method. But it’s a string, so you can’t call it."},
+     {t:"`book[0]`", why:"The properties of an object don’t have numbers. You use index numbers with arrays."}
    ]},
    {id:"t2u4-q64", lesson:"t2u4-l10", level:3, q:"Priya’s page shows `Seats left: undefined`. Her object is `{ name: \"Quiz night\", seats: 40 }`, and her template uses `${event.seat}`. Why?", options:[
-     {t:"The property is spelled `seats`, so `event.seat` doesn’t exist", ok:true, why:"Reading a property that doesn’t exist gives `undefined` without an error. Fix the spelling: `event.seats`."},
-     {t:"Template literals can’t read properties", why:"They can: `${event.seats}` works. The name is misspelled."},
-     {t:"Numbers can’t be stored in objects", why:"Any value can be stored in a property, numbers included."},
-     {t:"The object needs `let` instead of `const`", why:"`const` doesn’t stop you reading properties. The missing `s` is the problem."}
+     {t:"The property is spelled `seats`, so `event.seat` doesn’t exist", ok:true, why:"If you read a property that doesn’t exist, you get `undefined` and no error. Priya should correct the spelling to `event.seats`."},
+     {t:"Template literals can’t read properties", why:"Template literals can read properties, so `${event.seats}` would work. The name is misspelled here."},
+     {t:"Numbers can’t be stored in objects", why:"You can store any value in a property, numbers too."},
+     {t:"The object needs `let` instead of `const`", why:"You can read the properties of a `const` object. Look at the spelling instead: an `s` is missing."}
    ]},
    {id:"t2u4-q65", lesson:"t2u4-l10", level:2, q:"`const lamp = { on: false, switchOn: function () { this.on = true; } };` Which line turns the lamp on?", options:[
-     {t:"`lamp.switchOn();`", ok:true, why:"The parentheses call the method, and inside it `this` is `lamp`, so `lamp.on` becomes true."},
-     {t:"`lamp.switchOn;`", why:"Without parentheses, this only refers to the function. Nothing runs."},
-     {t:"`switchOn();`", why:"`switchOn` is a property of `lamp`, not a variable of its own. Call it with `lamp.` in front."},
-     {t:"`lamp.on();`", why:"`on` holds a boolean, not a function, so it can’t be called."}
+     {t:"`lamp.switchOn();`", ok:true, why:"The parentheses call the method. Inside it, `this` means `lamp`, so `lamp.on` becomes true."},
+     {t:"`lamp.switchOn;`", why:"Without parentheses, this line only names the function. It doesn’t run it."},
+     {t:"`switchOn();`", why:"`switchOn` belongs to `lamp` and isn’t a variable of its own. Put `lamp.` in front to call it."},
+     {t:"`lamp.on();`", why:"`on` holds a boolean, not a function, so you can’t call it."}
    ]},
    /* ---- Lesson 10 · Finding and changing the page ---- */
    {id:"t2u4-q03", lesson:"t2u4-l5", level:2, q:"Which line, placed in the `<head>`, loads `app.js` so that it can safely find elements in the `<body>`?", options:[
-     {t:"`<script src=\"app.js\" defer><\/script>`", ok:true, why:"`defer` downloads the file while the HTML is read and runs it after the whole page has been read."},
-     {t:"`<script src=\"app.js\"><\/script>`", why:"Without `defer`, the script runs as soon as the browser meets it in the head, before the body exists, so `querySelector` finds nothing."},
-     {t:"`<script href=\"app.js\" defer><\/script>`", why:"Scripts use `src`, not `href` (that’s for links and stylesheets). This loads nothing."},
-     {t:"`<script defer>` with the code from `app.js` pasted inside", why:"`defer` has no effect on inline scripts: they run immediately, before the body exists."}
+     {t:"`<script src=\"app.js\" defer><\/script>`", ok:true, why:"With `defer`, the browser downloads the file while it reads the HTML, and it runs the script after it has read the whole page."},
+     {t:"`<script src=\"app.js\"><\/script>`", why:"Without `defer`, the script runs as soon as the browser meets it in the head. The body doesn’t exist yet, so `querySelector` finds nothing."},
+     {t:"`<script href=\"app.js\" defer><\/script>`", why:"A script needs `src`. You use `href` for links and stylesheets, so this line doesn’t load anything."},
+     {t:"`<script defer>` with the code from `app.js` pasted inside", why:"`defer` has no effect when the code is written inside the script element. The code runs right away, before the body exists."}
    ]},
    {id:"t2u4-q37", lesson:"t2u4-l5", level:1, q:"What is the DOM?", options:[
-     {t:"The browser’s live tree of objects for the page", ok:true, why:"The browser builds it from the HTML, and JavaScript can read and change it; changes show on screen immediately."},
-     {t:"The HTML file exactly as it was downloaded from the server", why:"That’s the source. The DOM starts from it but changes as scripts run."},
-     {t:"A JavaScript library you have to install", why:"Every browser provides the DOM; no installation needed."},
-     {t:"The page’s CSS file", why:"CSS decides how the page looks. The DOM is the tree of the page’s elements, built from the HTML."}
+     {t:"The browser’s live tree of objects for the page", ok:true, why:"The browser builds the DOM from the HTML. JavaScript can read it and change it, and you see the changes on the screen immediately."},
+     {t:"The HTML file exactly as it was downloaded from the server", why:"The downloaded file is called the source. The DOM starts from it, but it changes when scripts run."},
+     {t:"A JavaScript library you have to install", why:"You don’t have to install the DOM, because every browser provides it."},
+     {t:"The page’s CSS file", why:"CSS decides how the page looks. The DOM is the tree of the elements on the page, and the browser builds it from the HTML."}
    ]},
    {id:"t2u4-q38", lesson:"t2u4-l5", level:2, q:"No element on the page has `id=\"menu\"`. What does `document.querySelector(\"#menu\")` give back?", options:[
-     {t:"`null`", ok:true, why:"`querySelector` returns `null` when nothing matches, and using it next causes a TypeError."},
-     {t:"`undefined`", why:"DOM methods use `null` for “no element found”."},
-     {t:"An empty element", why:"Nothing is created; you get `null`."},
-     {t:"It throws an error immediately", why:"The search itself succeeds and returns `null`. The error comes when you try to use that `null`."}
+     {t:"`null`", ok:true, why:"`querySelector` gives back `null` when nothing matches. If you then try to use it, you get a TypeError."},
+     {t:"`undefined`", why:"When DOM methods find no element, they give back `null`, not `undefined`."},
+     {t:"An empty element", why:"The browser doesn’t create an element for you. You get `null`."},
+     {t:"It throws an error immediately", why:"The search works and gives back `null`. You only get an error when you try to use that `null`."}
    ]},
    {id:"t2u4-q39", lesson:"t2u4-l5", level:3, q:"A recipe site shows visitors’ comments with `box.innerHTML = comment;`. A reviewer warns it’s unsafe. What’s the risk, and the fix?", options:[
-     {t:"Code in a comment could run (XSS); use `textContent`", ok:true, why:"A comment containing HTML with event-handler code could run in every reader’s browser: cross-site scripting (XSS). `innerHTML` parses text as HTML, so attackers can plant code. `textContent` shows any text literally and never runs it."},
-     {t:"Quotes in a comment could break the page’s CSS; remove all quotes", why:"Quotes in text don’t affect CSS. The real risk is that HTML in a comment becomes real elements, which can run code."},
-     {t:"`innerHTML` is slow; use `console.log` instead", why:"`console.log` only writes to the Console, so readers would see nothing. The real issue is security."},
-     {t:"There’s no risk at all as long as the site uses HTTPS", why:"HTTPS protects data in transit; it doesn’t stop the page itself running planted code."}
+     {t:"Code in a comment could run (XSS); use `textContent`", ok:true, why:"`innerHTML` reads text as HTML. An attacker could put HTML with an event handler in a comment, and the code could run in every reader’s browser. This is called cross-site scripting (XSS). `textContent` shows any text as it is and never runs it."},
+     {t:"Quotes in a comment could break the page’s CSS; remove all quotes", why:"Quotes in a comment don’t affect the CSS. The danger is that HTML in a comment becomes real elements, and those can run code."},
+     {t:"`innerHTML` is slow; use `console.log` instead", why:"`console.log` only writes to the Console, so readers wouldn’t see the comments at all. The reviewer is worried about security, not speed."},
+     {t:"There’s no risk at all as long as the site uses HTTPS", why:"HTTPS protects data on its way to the reader. It doesn’t stop the page from running code that someone planted."}
    ]},
    {id:"t2u4-q40", lesson:"t2u4-l5", level:2, q:"Which line adds the class `open` if it’s missing and removes it if it’s there?", options:[
-     {t:"`panel.classList.toggle(\"open\");`", ok:true, why:"`toggle` switches the class each time it runs."},
-     {t:"`panel.classList.add(\"open\");`", why:"`add` only ever adds; a second click wouldn’t remove it."},
-     {t:"`panel.classList.toggle(\".open\");`", why:"Class names in `classList` have no dot. This would toggle a class literally named “.open”."},
-     {t:"`panel.classList.contains(\"open\");`", why:"`contains` only asks whether the class is there; it changes nothing."}
+     {t:"`panel.classList.toggle(\"open\");`", ok:true, why:"Each time it runs, `toggle` adds the class if it’s missing and removes it if it’s there."},
+     {t:"`panel.classList.add(\"open\");`", why:"`add` can only add the class. A second click wouldn’t remove it."},
+     {t:"`panel.classList.toggle(\".open\");`", why:"With `classList`, you write class names without a dot. This line would toggle a class that’s really called “.open”."},
+     {t:"`panel.classList.contains(\"open\");`", why:"`contains` only checks whether the class is there. It doesn’t change anything."}
    ]},
    {id:"t2u4-q66", lesson:"t2u4-l5", level:2, q:"A page has `<p id=\"total\">Total: 0</p>`. Which line changes its text to `Total: 12`?", options:[
-     {t:"`document.querySelector(\"#total\").textContent = \"Total: 12\";`", ok:true, why:"`#total` finds the element whose id is total, and setting `textContent` replaces its text."},
-     {t:"`document.querySelector(\"total\").textContent = \"Total: 12\";`", why:"Without `#`, the selector looks for an element called `<total>`. There isn’t one, so it gives back `null`."},
-     {t:"`document.querySelector(\"#total\") = \"Total: 12\";`", why:"This tries to replace the element itself, which isn’t allowed. Change its `textContent`."},
-     {t:"`console.log(\"Total: 12\");`", why:"That writes to the Console, which visitors never see. The page doesn’t change."}
+     {t:"`document.querySelector(\"#total\").textContent = \"Total: 12\";`", ok:true, why:"`#total` finds the element with the id total. When you set its `textContent`, you replace its text."},
+     {t:"`document.querySelector(\"total\").textContent = \"Total: 12\";`", why:"Without the `#`, the selector looks for an element called `<total>`. The page doesn’t have one, so you get `null`."},
+     {t:"`document.querySelector(\"#total\") = \"Total: 12\";`", why:"This line tries to replace the element itself, and you’re not allowed to do that. Change its `textContent` instead."},
+     {t:"`console.log(\"Total: 12\");`", why:"This writes to the Console, where visitors never look. The page doesn’t change."}
    ]},
    /* ---- Lesson 11 · Clicks and typing ---- */
    {id:"t2u4-q41", lesson:"t2u4-l11", level:3, q:"Fatima’s order page always shows “Total: 0”, whatever quantity she types. Her script starts with `const qty = Number(qtyBox.value);`, and the click listener shows `Total: ${qty * 4}`. Why?", options:[
-     {t:"The box was read once, when the page loaded and was still empty", ok:true, why:"An empty box gives `\"\"`, and `Number(\"\")` is 0. Read `qtyBox.value` inside the listener, so you get what is there at the moment of the click."},
-     {t:"`Number(…)` can’t convert typed digits", why:"It can: `Number(\"3\")` is 3. The problem is when the box was read."},
-     {t:"`const` variables are reset to 0 after each click", why:"A `const` keeps its value. That is the problem: it keeps the 0 from page load."},
-     {t:"She needs `innerHTML` instead of `value`", why:"An input’s typed text is in `value`. The timing is the problem, not the property."}
+     {t:"The box was read once, when the page loaded and was still empty", ok:true, why:"An empty box gives you `\"\"`, and `Number(\"\")` is 0. If Fatima reads `qtyBox.value` inside the listener, she gets the number that’s there at the moment of the click."},
+     {t:"`Number(…)` can’t convert typed digits", why:"`Number(…)` can convert typed digits, so `Number(\"3\")` is 3. The code just read the box at the wrong time."},
+     {t:"`const` variables are reset to 0 after each click", why:"A `const` keeps its value, and here that causes the trouble. It still holds the 0 from when the page loaded."},
+     {t:"She needs `innerHTML` instead of `value`", why:"You read the text in an input with `value`, so the property is right. The code reads it at the wrong time."}
    ]},
    {id:"t2u4-q42", lesson:"t2u4-l11", level:2, q:"Which line makes `save` run on every click of `saveBtn`?", options:[
-     {t:"`saveBtn.addEventListener(\"click\", save);`", ok:true, why:"The function is passed by its name, without parentheses, so the browser keeps it and calls it on each click."},
-     {t:"`saveBtn.addEventListener(\"click\", save());`", why:"The parentheses run `save` once, at once, and hand its result (usually `undefined`) to the listener."},
-     {t:"`saveBtn.addEventListener(\"onclick\", save);`", why:"The event’s name is `\"click\"`. `onclick` is the old HTML attribute, so this listener never runs."},
-     {t:"`saveBtn.addEventListener(save, \"click\");`", why:"The event name comes first, then the function."}
+     {t:"`saveBtn.addEventListener(\"click\", save);`", ok:true, why:"You pass the function by its name, without parentheses. The browser keeps it and calls it on each click."},
+     {t:"`saveBtn.addEventListener(\"click\", save());`", why:"The parentheses run `save` once, right away. The listener only gets its result (usually `undefined`)."},
+     {t:"`saveBtn.addEventListener(\"onclick\", save);`", why:"The event is called `\"click\"`. `onclick` is the old HTML attribute, so this listener never runs."},
+     {t:"`saveBtn.addEventListener(save, \"click\");`", why:"The two are in the wrong order. The name of the event comes first, then the function."}
    ]},
    {id:"t2u4-q43", lesson:"t2u4-l11", level:1, q:"Why should something people click be a `<button>` rather than a `<div>` with a click listener?", options:[
-     {t:"Buttons work with keyboards and screen readers", ok:true, why:"Buttons can be focused with Tab, activated with Enter or Space, and are announced as buttons. A `<div>` needs extra code for all of that."},
-     {t:"Divs can’t have event listeners for clicks or taps", why:"They can, but they lack built-in keyboard and screen-reader support."},
-     {t:"Buttons load faster", why:"Speed isn’t the difference; accessibility is."},
-     {t:"`<div>` elements are invalid HTML", why:"Divs are valid; they’re just not interactive controls."}
+     {t:"Buttons work with keyboards and screen readers", ok:true, why:"You can reach a button with Tab and press it with Enter or Space, and screen readers announce it as a button. A `<div>` needs extra code for all of that."},
+     {t:"Divs can’t have event listeners for clicks or taps", why:"A div can have a click listener, but it doesn’t come with support for keyboards and screen readers."},
+     {t:"Buttons load faster", why:"Speed isn’t the reason. Buttons are easier to use for people with keyboards and screen readers."},
+     {t:"`<div>` elements are invalid HTML", why:"A `<div>` is valid HTML. It just isn’t made for clicking."}
    ]},
    {id:"t2u4-q44", lesson:"t2u4-l11", level:3, q:"Hana removes the empty-bill check from the bill splitter and clicks with the bill box empty (2 people, 10% tip). What appears?", options:[
-     {t:"“Each person pays 0.00”, because `Number(\"\")` is 0", ok:true, why:"An empty box gives `\"\"`, and `Number(\"\")` is 0, so the math works on 0. That’s why the code checks for an empty box before converting."},
-     {t:"“Each person pays NaN”", why:"NaN comes from text that isn’t a number, such as \"abc\". The empty string converts to 0."},
-     {t:"A TypeError in the Console", why:"Nothing is `null`; every value is a number, so no error appears. That’s what makes this bug quiet."},
-     {t:"Nothing at all", why:"The listener still runs and sets `textContent` to a message with 0.00."}
+     {t:"“Each person pays 0.00”, because `Number(\"\")` is 0", ok:true, why:"An empty box gives you `\"\"`, and `Number(\"\")` is 0, so the code calculates with 0. To prevent this, the original code checks for an empty box before it converts."},
+     {t:"“Each person pays NaN”", why:"You’d get NaN from text that isn’t a number, such as \"abc\". The empty string turns into 0."},
+     {t:"A TypeError in the Console", why:"Every value is a number and none of them is `null`, so you don’t see an error. This makes the bug easy to miss."},
+     {t:"Nothing at all", why:"The listener still runs, and it sets `textContent` to a message with 0.00."}
    ]},
    {id:"t2u4-q45", lesson:"t2u4-l11", level:2, q:"A greeting shows “Hi, [object HTMLInputElement]!”. What did the code most likely forget?", options:[
-     {t:"`.value`, to get the text typed into the input", ok:true, why:"The code put the input element itself into the string. `nameBox.value` gives its contents."},
-     {t:"`defer` on the script element", why:"Without `defer` you’d get a null error, not the element’s description."},
-     {t:"Backticks around the template", why:"The template clearly worked: it filled in something. It was given the wrong thing."},
-     {t:"`Number(…)` around the name", why:"Names are text; converting to a number would give NaN."}
+     {t:"`.value`, to get the text typed into the input", ok:true, why:"The code put the input element itself into the greeting. To get the text that someone typed, use `nameBox.value`."},
+     {t:"`defer` on the script element", why:"Without `defer`, you’d get an error about null. You wouldn’t see a description of the element."},
+     {t:"Backticks around the template", why:"The template did fill something in, so the backticks are there. It just got the wrong thing."},
+     {t:"`Number(…)` around the name", why:"A name is text. If you turned it into a number, you’d get NaN."}
    ]},
    {id:"t2u4-q67", lesson:"t2u4-l11", level:1, q:"Which line runs `addOne` every time the button `plus` is clicked?", options:[
-     {t:"`plus.addEventListener(\"click\", addOne);`", ok:true, why:"The event name `\"click\"` comes first, then the function itself, without parentheses."},
+     {t:"`plus.addEventListener(\"click\", addOne);`", ok:true, why:"First comes the name of the event, `\"click\"`, and then the function itself, without parentheses."},
      {t:"`plus.addEventListener(\"onclick\", addOne);`", why:"The event is called `\"click\"`. `onclick` is the name of an old HTML attribute, so this listener never runs."},
-     {t:"`plus.addEventListener(\"click\", addOne());`", why:"The parentheses call `addOne` once, at once, and pass its result instead of the function."},
-     {t:"`plus.addEventListener(addOne, \"click\");`", why:"The order matters: the event name first, then the function."}
+     {t:"`plus.addEventListener(\"click\", addOne());`", why:"The parentheses call `addOne` once, right away, so the listener gets its result instead of the function."},
+     {t:"`plus.addEventListener(addOne, \"click\");`", why:"The order matters here. The name of the event comes first, then the function."}
    ]}
   ]
 });

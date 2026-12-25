@@ -140,55 +140,55 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u14-l1-x1", after:2, type:"order", q:"Put the four phases of the Double Diamond in order.", items:[
-      {t:"Discover", why:"First you open out and learn about the problem and the people."},
-      {t:"Define", why:"Then you narrow down and write the real problem."},
-      {t:"Develop", why:"Then you open out again, and make and test several solutions."},
-      {t:"Deliver", why:"Last, you narrow down again and finish the one that works."}
+      {t:"Discover", why:"You start by opening out. You learn about the problem and the people who have it."},
+      {t:"Define", why:"Next, you narrow down what you learned and write down the real problem."},
+      {t:"Develop", why:"Now you open out again. You make several solutions and test them."},
+      {t:"Deliver", why:"At the end, you narrow down again and finish the solution that works."}
     ]},
     {id:"d1u14-l1-x2", after:3, type:"mcq", q:"Which sentence is a problem statement, not a solution in disguise?", options:[
-      {t:"Older visitors need to find the restrooms quickly, because the signs are high and small", ok:true, why:"It names who, what they need and why, and leaves the solution open."},
-      {t:"The museum needs bigger, brighter restroom signs on every floor, by next month", why:"That is already a solution. Maybe a map or a floor line would work better."},
-      {t:"We should make the restroom signs yellow", why:"A color is a solution, chosen before the problem is understood."},
-      {t:"Restroom signs are a problem in the museum", why:"It doesn’t say who has the problem, what they need or why."}
+      {t:"Older visitors need to find the restrooms quickly, because the signs are high and small", ok:true, why:"The sentence says who has the need, what they need and why. You’re still free to find any solution."},
+      {t:"The museum needs bigger, brighter restroom signs on every floor, by next month", why:"This sentence has already chosen a solution. Maybe a map or a line on the floor would work better."},
+      {t:"We should make the restroom signs yellow", why:"Yellow is already a solution, and nobody has explained the problem yet."},
+      {t:"Restroom signs are a problem in the museum", why:"The sentence doesn’t say who has the problem, what they need or why."}
     ]},
     {id:"d1u14-l1-x3", after:6, type:"match", q:"Match each principle of the Framework for Innovation to what it asks.", pairs:[
-      ["Put people first","Start by understanding the people who use the service","People come before the solution."],
-      ["Communicate visually and inclusively","Help everyone share an understanding of the problem","It means pictures and plain words that everyone can follow."],
-      ["Collaborate and co-create","Work together and get ideas from others","Design is not a solo job."],
-      ["Iterate, iterate, iterate","Find mistakes early, in many small rounds","Each round makes the ideas more trustworthy."]
+      ["Put people first","Start by understanding the people who use the service","You learn about the people first and look for a solution after that."],
+      ["Communicate visually and inclusively","Help everyone share an understanding of the problem","Pictures and plain words help everyone understand the problem in the same way."],
+      ["Collaborate and co-create","Work together and get ideas from others","Design isn’t a job for one person alone, so you ask others for their ideas."],
+      ["Iterate, iterate, iterate","Find mistakes early, in many small rounds","You can trust your ideas a little more after each round."]
     ]},
     {id:"d1u14-l1-x4", after:6, type:"mcq", q:"What did the Design Council’s 2019 Framework for Innovation add to the Double Diamond?", options:[
-      {t:"Principles, methods, engagement and leadership around the diamonds", ok:true, why:"The diamonds stay in the middle, inside a bigger picture."},
-      {t:"A third diamond for marketing", why:"There is no third diamond."},
-      {t:"A rule that each phase must take one week", why:"The framework sets no times."},
-      {t:"It replaced the four phases with the five d.school modes", why:"The four phases stay. The five modes come from Stanford’s d.school."}
+      {t:"Principles, methods, engagement and leadership around the diamonds", ok:true, why:"The two diamonds are still in the middle, and the framework adds a bigger picture around them."},
+      {t:"A third diamond for marketing", why:"The framework still has two diamonds. It doesn’t add a third one."},
+      {t:"A rule that each phase must take one week", why:"The framework doesn’t say how long a phase should take."},
+      {t:"It replaced the four phases with the five d.school modes", why:"The four phases are still there. The five modes come from Stanford’s d.school."}
     ]},
     {id:"d1u14-l1-x5", after:9, type:"sort", q:"Which diamond does each d.school mode belong to most?", buckets:["First diamond: the problem","Second diamond: the solution"], items:[
-      {t:"Empathize", b:0, why:"Learning about people is Discover."},
-      {t:"Define", b:0, why:"Stating the need is the narrow end of the first diamond."},
-      {t:"Ideate", b:1, why:"Ideating makes many ideas, and the second diamond opens out."},
-      {t:"Prototype", b:1, why:"Building possible solutions is Develop."},
-      {t:"Test", b:1, why:"Testing solutions with people is Develop and Deliver."}
+      {t:"Empathize", b:0, why:"When you empathize, you learn about people, and you do the same in Discover."},
+      {t:"Define", b:0, why:"You state the need when the first diamond narrows to one problem."},
+      {t:"Ideate", b:1, why:"When you ideate, you come up with many ideas, so you’re opening out the second diamond."},
+      {t:"Prototype", b:1, why:"A prototype is a possible solution, and you build those in Develop."},
+      {t:"Test", b:1, why:"You test solutions with people in both Develop and Deliver."}
     ]},
     {id:"d1u14-l1-x6", after:10, type:"mcq", q:"Which criticism of design thinking did Natasha Jen make in her 2017 talk?", options:[
-      {t:"It is sold as a sticky-note recipe that leaves out critique", ok:true, why:"She argued that the “crit”, open critique of real work, matters more than sticky notes."},
-      {t:"It is too expensive for small companies", why:"Cost was not her main point."},
-      {t:"It should only be used by trained architects and engineers", why:"She did not say that."},
-      {t:"It was invented in 2017, so it is still too new and untested to trust", why:"The phrase is much older than 2017."}
+      {t:"It is sold as a sticky-note recipe that leaves out critique", ok:true, why:"Jen said that open critique of real work, the “crit”, matters more than sticky notes."},
+      {t:"It is too expensive for small companies", why:"Jen’s main point wasn’t about the cost."},
+      {t:"It should only be used by trained architects and engineers", why:"Jen didn’t say that only architects and engineers should use it."},
+      {t:"It was invented in 2017, so it is still too new and untested to trust", why:"Design thinking wasn’t new in 2017. The phrase is much older."}
     ]},
     {id:"d1u14-l1-x7", after:10, type:"mcq", q:"Don Norman called design thinking “a useful myth”. What did he mean?", options:[
-      {t:"Creative people everywhere work this way, but the label helps business value design", ok:true, why:"It is a myth because this way of working isn’t special to designers, and useful because the label opened doors in business."},
-      {t:"Design thinking is a lie and should be banned", why:"He called it useful, not harmful."},
-      {t:"Only designers can think creatively", why:"His point was the opposite."},
-      {t:"Myths are useful in advertising and storytelling, so designers should invent more of them", why:"He wasn’t recommending myths in general."}
+      {t:"Creative people everywhere work this way, but the label helps business value design", ok:true, why:"Norman called it a myth because other creative people work this way too. He called it useful because the label opened doors for designers in business."},
+      {t:"Design thinking is a lie and should be banned", why:"Norman didn’t want to ban it. He called the myth useful."},
+      {t:"Only designers can think creatively", why:"Norman meant the opposite. He said that creative people everywhere work this way."},
+      {t:"Myths are useful in advertising and storytelling, so designers should invent more of them", why:"Norman was talking about design thinking, not about myths in general."}
     ]},
     {id:"d1u14-l1-x8", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 150"><text x="8" y="16" font-weight="bold">A</text><path class="d-lup" d="M10 60 L50 30 L90 60 L50 90 Z" stroke-width="1.5"/><path class="d-sage" d="M90 60 L130 30 L170 60 L130 90 Z" stroke-width="1.5"/><path class="d-ink" d="M10 120 H160" stroke-width="2"/><text class="s" x="85" y="140" text-anchor="middle">one pass, left to right</text><text x="178" y="16" font-weight="bold">B</text><path class="d-lup" d="M180 60 L220 30 L260 60 L220 90 Z" stroke-width="1.5"/><path class="d-sage" d="M260 60 L300 30 L338 60 L300 90 Z" stroke-width="1.5"/><path class="d-ink" d="M300 96 C290 130 230 130 222 96" stroke-width="2" stroke-dasharray="4 3"/><text class="s" x="260" y="140" text-anchor="middle">with a loop back</text></svg>', alt:"Two Double Diamond drawings. A has a straight line under it, labeled one pass, left to right. B has a dashed arrow from the second diamond back to the first, labeled with a loop back.", q:"Which drawing shows how real projects use the Double Diamond?", options:[
-      {t:"A", why:"The Design Council says the process is not linear."},
-      {t:"B", ok:true, why:"A test in the second diamond often sends you back to the problem."}
+      {t:"A", why:"A shows a straight line, but the Design Council says that the process isn’t linear."},
+      {t:"B", ok:true, why:"When you test a solution in the second diamond, you often find out that you have to go back to the problem."}
     ]},
     {id:"d1u14-l1-x9", after:12, type:"mcq", fig:'<svg viewBox="0 0 340 150"><text x="8" y="16" font-weight="bold">A</text><rect class="d-lup" x="8" y="26" width="70" height="30" rx="6" stroke-width="1.5"/><text class="s" x="43" y="46" text-anchor="middle">staff guess</text><rect class="d-gold" x="88" y="26" width="70" height="30" rx="6" stroke-width="1.5"/><text class="s" x="123" y="46" text-anchor="middle">ideas</text><rect class="d-rose" x="48" y="66" width="70" height="30" rx="6" stroke-width="1.5"/><text class="s" x="83" y="86" text-anchor="middle">boss votes</text><text x="178" y="16" font-weight="bold">B</text><rect class="d-sage" x="178" y="26" width="70" height="30" rx="6" stroke-width="1.5"/><text class="s" x="213" y="46" text-anchor="middle">meet users</text><rect class="d-gold" x="258" y="26" width="74" height="30" rx="6" stroke-width="1.5"/><text class="s" x="295" y="46" text-anchor="middle">ideas</text><rect class="d-sage" x="218" y="66" width="80" height="30" rx="6" stroke-width="1.5"/><text class="s" x="258" y="86" text-anchor="middle">users test</text><path class="d-ink" d="M218 110 C190 140 300 140 258 100" stroke-width="1.5" stroke-dasharray="4 3"/><text class="s" x="258" y="144" text-anchor="middle">loop again</text></svg>', alt:"Two workshop plans. A: staff guess, ideas, boss votes. B: meet users, ideas, users test, with a dashed arrow labeled loop again.", q:"Which workshop plan answers the fair criticisms of design thinking better?", options:[
-      {t:"A", why:"Staff guess, and a vote by the boss is not evidence."},
-      {t:"B", ok:true, why:"Real users take part, the test gives evidence, and the plan loops back."}
+      {t:"A", why:"In A, the staff only guess what users need. The boss’s vote doesn’t show whether an idea works."},
+      {t:"B", ok:true, why:"In B, real users take part and the test gives evidence. The team can also go back and change things."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -285,46 +285,46 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u14-l2-x1", after:0, type:"sort", q:"Which kind of research is each activity?", buckets:["Desk research","Field observation","Talking to people"], items:[
-      {t:"Reading last year’s poster and the client’s website", b:0, why:"You use what already exists, from your desk."},
-      {t:"Standing at the bus stop and noting how long people wait", b:1, why:"You watch in the real place."},
-      {t:"Asking three parents whether they would bring children", b:2, why:"You ask people from the audience."},
-      {t:"Checking the opening hours in the city’s events list", b:0, why:"You check facts in sources that already exist."},
-      {t:"Counting how many notices are on the library board", b:1, why:"You look at the place itself."}
+      {t:"Reading last year’s poster and the client’s website", b:0, why:"You can read the poster and the website at your desk, because they already exist."},
+      {t:"Standing at the bus stop and noting how long people wait", b:1, why:"You go to the real place and watch what people do."},
+      {t:"Asking three parents whether they would bring children", b:2, why:"You ask people from your audience and listen to their answers."},
+      {t:"Checking the opening hours in the city’s events list", b:0, why:"The events list already exists, so you can check the facts from your desk."},
+      {t:"Counting how many notices are on the library board", b:1, why:"You go to the library and look at the board yourself."}
     ]},
     {id:"d1u14-l2-x2", after:1, type:"mcq", q:"Which is an insight, not only an observation?", options:[
-      {t:"People pass in two steps, so the message must read in one glance", ok:true, why:"It says what was seen, why it matters and what it suggests."},
-      {t:"The board is next to the main door, on the left as you come in from the street", why:"That is an observation with no meaning attached yet."},
-      {t:"There are twelve notices on the board", why:"A count is an observation."},
-      {t:"I like the library", why:"That is a feeling, not research."}
+      {t:"People pass in two steps, so the message must read in one glance", ok:true, why:"The sentence says what someone saw, why it matters and what the design should do about it."},
+      {t:"The board is next to the main door, on the left as you come in from the street", why:"The sentence tells you where the board is, but it doesn’t say why that matters."},
+      {t:"There are twelve notices on the board", why:"Someone counted the notices, so this is an observation. It doesn’t say what the number means."},
+      {t:"I like the library", why:"The sentence tells you about a feeling. It isn’t a research result."}
     ]},
     {id:"d1u14-l2-x3", after:4, type:"mcq", q:"In a comparative audit, all five posters put the dates in small text at the bottom. What does that show?", options:[
-      {t:"A convention, which you can follow or break on purpose", ok:true, why:"An audit shows what people expect, so your choice is deliberate."},
-      {t:"A rule you must follow", why:"Conventions are common, not required."},
-      {t:"That dates don’t matter", why:"Small doesn’t mean unimportant to readers."},
-      {t:"That you should copy the best of the five posters as closely as you can", why:"An audit is for learning, not copying."}
+      {t:"A convention, which you can follow or break on purpose", ok:true, why:"The audit shows you what people expect. Then you can decide on purpose whether to do the same."},
+      {t:"A rule you must follow", why:"Many posters follow this convention, but nobody has to."},
+      {t:"That dates don’t matter", why:"The dates are small, but they can still be important to readers."},
+      {t:"That you should copy the best of the five posters as closely as you can", why:"You do an audit to learn from other designs, not to copy them."}
     ]},
     {id:"d1u14-l2-x9", after:4, type:"mcq", fig:'<svg viewBox="0 0 340 120"><g stroke-width="1.5"><rect class="d-panel" x="6" y="10" width="60" height="100"/><rect class="d-gold" x="12" y="16" width="48" height="56"/><rect class="d-softf" x="12" y="96" width="30" height="4"/><rect class="d-panel" x="74" y="10" width="60" height="100"/><rect class="d-lup" x="80" y="16" width="48" height="56"/><rect class="d-softf" x="80" y="96" width="30" height="4"/><rect class="d-panel" x="142" y="10" width="60" height="100"/><rect class="d-rose" x="148" y="16" width="48" height="56"/><rect class="d-softf" x="148" y="96" width="30" height="4"/><rect class="d-panel" x="210" y="10" width="60" height="100"/><rect class="d-sage" x="216" y="16" width="48" height="56"/><rect class="d-softf" x="216" y="96" width="30" height="4"/><rect class="d-panel" x="278" y="10" width="58" height="100"/><rect class="d-gold" x="284" y="16" width="46" height="56"/><rect class="d-softf" x="284" y="96" width="30" height="4"/></g></svg>', alt:"Five gallery posters in a row. Each has a large colored picture filling the top half and one short thin line of text near the bottom.", q:"An audit of five gallery posters looks like this. What does it show?", options:[
-      {t:"A convention: a big artwork on top, the details small at the bottom", ok:true, why:"All five do it, so people expect it. You can follow it or break it on purpose."},
-      {t:"That posters must have a picture on top", why:"A convention is common, not required."},
-      {t:"That the details don’t matter to visitors", why:"Small doesn’t mean unimportant to readers."},
-      {t:"That one of the five is clearly the best and should be copied for Ama’s poster", why:"An audit is for learning, not copying."}
+      {t:"A convention: a big artwork on top, the details small at the bottom", ok:true, why:"All five posters do this, so people expect it. You can follow the convention or break it on purpose."},
+      {t:"That posters must have a picture on top", why:"It’s common to put a picture on top, but you don’t have to."},
+      {t:"That the details don’t matter to visitors", why:"The details are small, but they can still be important to visitors."},
+      {t:"That one of the five is clearly the best and should be copied for Ama’s poster", why:"An audit helps Ama learn from the posters. She shouldn’t copy one."}
     ]},
     {id:"d1u14-l2-x10", after:7, type:"mcq", q:"Which question is best for a quick talk with a neighbor about the open studios?", options:[
-      {t:"“What would make you stop and read a notice about an art event?”", ok:true, why:"It is open: people answer in their own words, and it doesn’t push them."},
-      {t:"“Wouldn’t a big photo of a painting make you stop?”", why:"It is leading: polite people will say yes."},
-      {t:"“Do you like art?”", why:"A yes or no answer tells you very little."},
-      {t:"“Can I have your phone number, so I can send you the poster when it’s finished?”", why:"You don’t need personal details for this research."}
+      {t:"“What would make you stop and read a notice about an art event?”", ok:true, why:"The question is open. People can answer in their own words, and it doesn’t push them toward an answer."},
+      {t:"“Wouldn’t a big photo of a painting make you stop?”", why:"This question is leading, because polite people will just say yes."},
+      {t:"“Do you like art?”", why:"People can only say yes or no, so you don’t learn much."},
+      {t:"“Can I have your phone number, so I can send you the poster when it’s finished?”", why:"You don’t need anyone’s phone number for this research, so don’t ask for it."}
     ]},
     {id:"d1u14-l2-x11", after:7, type:"sort", q:"Is each question open, or leading?", buckets:["Open","Leading"], items:[
-      {t:"What do you usually do on Saturday mornings?", b:0, why:"People answer in their own words."},
-      {t:"Don’t you agree the old poster was confusing?", b:1, why:"It asks people to agree."},
-      {t:"What did you think the event was, at first?", b:0, why:"It doesn’t suggest an answer."},
-      {t:"Wouldn’t a bright color make you feel more welcome?", b:1, why:"It suggests the answer it wants."},
-      {t:"How do you usually hear about local events?", b:0, why:"It is open, and the answers show where the poster should hang."}
+      {t:"What do you usually do on Saturday mornings?", b:0, why:"People can answer this question in their own words."},
+      {t:"Don’t you agree the old poster was confusing?", b:1, why:"The words “Don’t you agree” push people to say yes."},
+      {t:"What did you think the event was, at first?", b:0, why:"The question doesn’t suggest any answer, so people say what they really thought."},
+      {t:"Wouldn’t a bright color make you feel more welcome?", b:1, why:"The question already suggests that a bright color is welcoming."},
+      {t:"How do you usually hear about local events?", b:0, why:"People can answer freely, and their answers show you where to hang the poster."}
     ]},
     {id:"d1u14-l2-x12", after:9, type:"mcq", fig:'<svg viewBox="0 0 340 170"><text x="8" y="16" font-weight="bold">B</text><rect class="d-panel" x="8" y="24" width="150" height="140" stroke-width="1.5"/><rect class="d-softf" x="16" y="34" width="134" height="5"/><rect class="d-softf" x="16" y="44" width="128" height="5"/><rect class="d-softf" x="16" y="54" width="134" height="5"/><rect class="d-softf" x="16" y="64" width="120" height="5"/><rect class="d-softf" x="16" y="74" width="134" height="5"/><rect class="d-softf" x="16" y="84" width="130" height="5"/><rect class="d-softf" x="16" y="94" width="134" height="5"/><rect class="d-softf" x="16" y="104" width="110" height="5"/><rect class="d-softf" x="16" y="114" width="134" height="5"/><rect class="d-softf" x="16" y="124" width="126" height="5"/><rect class="d-softf" x="16" y="134" width="118" height="5"/><text x="178" y="16" font-weight="bold">A</text><rect class="d-panel" x="178" y="24" width="154" height="140" stroke-width="1.5"/><rect class="d-inkf" x="186" y="32" width="110" height="10"/><rect class="d-gold" x="186" y="50" width="138" height="30" stroke-width="1"/><rect class="d-softf" x="192" y="57" width="80" height="4"/><rect class="d-inkf" x="192" y="67" width="112" height="7"/><rect class="d-gold" x="186" y="88" width="138" height="30" stroke-width="1"/><rect class="d-softf" x="192" y="95" width="80" height="4"/><rect class="d-inkf" x="192" y="105" width="112" height="7"/><rect class="d-gold" x="186" y="126" width="138" height="30" stroke-width="1"/><rect class="d-softf" x="192" y="133" width="80" height="4"/><rect class="d-inkf" x="192" y="143" width="112" height="7"/></svg>', alt:"Two research summaries. B is one long block of even gray lines. A has a dark heading and three highlighted boxes, each with a thin line and a bold line under it.", q:"Which research summary will help you more while you design?", options:[
-      {t:"A", ok:true, why:"The insights are in bold, one per box, so you can find them at a glance."},
-      {t:"B", why:"Everything looks the same, so the useful findings are hidden."}
+      {t:"A", ok:true, why:"Each box has one insight in bold, so you can find it at a glance."},
+      {t:"B", why:"In B, everything looks the same, so it’s hard to find the useful parts."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -411,49 +411,49 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u14-l2-x4", after:0, type:"mcq", q:"What is a moodboard mainly for?", options:[
-      {t:"Agreeing on the feeling and direction early", ok:true, why:"It answers “What should this feel like?”"},
-      {t:"Showing the exact final layout", why:"That is a comp or a mockup, not a moodboard."},
-      {t:"Storing every image you like", why:"A board full of everything gives no direction."},
-      {t:"Choosing which artwork to copy into the design", why:"References are for feeling, not copying."}
+      {t:"Agreeing on the feeling and direction early", ok:true, why:"A moodboard helps everyone agree on what the design should feel like."},
+      {t:"Showing the exact final layout", why:"A moodboard doesn’t show a layout. You’d use a comp or a mockup for that."},
+      {t:"Storing every image you like", why:"If you put everything you like on one board, nobody can see a direction."},
+      {t:"Choosing which artwork to copy into the design", why:"The images on a moodboard show a feeling. You don’t copy them into the design."}
     ]},
     {id:"d1u14-l2-x5", after:1, type:"mcq", fig:'<svg viewBox="0 0 340 150"><text x="8" y="16" font-weight="bold">A</text><rect class="d-panel" x="8" y="24" width="150" height="120" rx="6" stroke-width="1.5"/><rect class="d-sage" x="16" y="32" width="60" height="44" stroke-width="1"/><rect class="d-lup" x="82" y="32" width="68" height="44" stroke-width="1"/><rect class="d-sage" x="16" y="84" width="22" height="22" stroke-width="1"/><rect class="d-lup" x="42" y="84" width="22" height="22" stroke-width="1"/><rect class="d-panel" x="68" y="84" width="22" height="22" stroke-width="1"/><text class="s" x="16" y="132">calm · clean · trust</text><text x="178" y="16" font-weight="bold">B</text><rect class="d-panel" x="178" y="24" width="154" height="120" rx="6" stroke-width="1.5"/><circle class="d-rose" cx="204" cy="52" r="18" stroke-width="1"/><rect class="d-gold" x="230" y="32" width="40" height="40" stroke-width="1" transform="rotate(12 250 52)"/><path class="d-lup" d="M282 34 L320 70 L282 70 Z" stroke-width="1"/><rect class="d-rose" x="186" y="84" width="22" height="22" stroke-width="1"/><rect class="d-gold" x="212" y="84" width="22" height="22" stroke-width="1"/><rect class="d-inkf" x="238" y="84" width="22" height="22"/><text class="s" x="186" y="132">loud · wild · party</text></svg>', alt:"Two moodboards. A has calm rectangles in green and blue, three soft swatches and the words calm, clean, trust. B has a tilted square, a circle and a triangle in rose and gold, bright swatches and the words loud, wild, party.", q:"The brief is a flyer for a new dental clinic that wants nervous patients to feel safe. Which board fits better?", options:[
-      {t:"A", ok:true, why:"Calm shapes, soft colors and the words calm, clean, trust match nervous patients."},
-      {t:"B", why:"Loud, wild and party could make nervous patients more anxious."}
+      {t:"A", ok:true, why:"The calm shapes, the soft colors and the words “calm”, “clean” and “trust” can help nervous patients feel safe."},
+      {t:"B", why:"B feels loud, wild and like a party, and that could make nervous patients more anxious."}
     ]},
     {id:"d1u14-l2-x6", after:1, type:"mcq", q:"Why make two or three moodboards instead of one?", options:[
-      {t:"So the client or team can choose between clear directions", ok:true, why:"One board only allows yes or no."},
-      {t:"Because a client must approve exactly three boards before work can start", why:"There is no such rule; boards are a tool for choosing."},
-      {t:"So you can combine every board into the final design, and nobody is disappointed", why:"Mixing every direction usually gives no direction."},
-      {t:"Because one board can only hold a few images", why:"The number of images isn’t the reason."}
+      {t:"So the client or team can choose between clear directions", ok:true, why:"If you show only one board, the client can only say yes or no."},
+      {t:"Because a client must approve exactly three boards before work can start", why:"There’s no such rule. You make several boards so that people can choose."},
+      {t:"So you can combine every board into the final design, and nobody is disappointed", why:"If you mix all the boards, the design usually ends up without a direction."},
+      {t:"Because one board can only hold a few images", why:"The number of images on a board isn’t the reason."}
     ]},
     {id:"d1u14-l2-x7", after:4, type:"mcq", q:"Hana’s moodboard uses a photographer’s photo found on the web. The client loves it. What should she do?", options:[
-      {t:"Keep it as a reference, and use licensed images or her own in the final", ok:true, why:"The photo belongs to its maker; the license decides any reuse."},
-      {t:"Put it in the final poster, since it was on a public website", why:"Public doesn’t mean free to use."},
-      {t:"Trace it closely, so it counts as her own drawing", why:"A close copy can still break the maker’s rights."},
-      {t:"Remove the photographer’s name from the board", why:"Credit should stay with the source."}
+      {t:"Keep it as a reference, and use licensed images or her own in the final", ok:true, why:"The photo belongs to the photographer, and the license says whether Hana can use it again."},
+      {t:"Put it in the final poster, since it was on a public website", why:"Anyone can see the photo on the website, but that doesn’t make it free to use."},
+      {t:"Trace it closely, so it counts as her own drawing", why:"Even if Hana traces it, a close copy can still break the photographer’s rights."},
+      {t:"Remove the photographer’s name from the board", why:"Hana should leave the credit with the photo, so everyone knows whose it is."}
     ]},
     {id:"d1u14-l2-x8", after:1, type:"match", q:"Match each tool to what it shows.", pairs:[
-      ["Moodboard","A collected feeling: images, colors, type, words","It collects references, not your own design yet."],
-      ["Style tile","Your own interface pieces in one style, without a full page","It shows buttons, headings and colors that you made."],
-      ["Comparative audit","How similar designs handle the same job","It shows conventions and gaps."]
+      ["Moodboard","A collected feeling: images, colors, type, words","A moodboard collects images and words from other places. It doesn’t show your own design yet."],
+      ["Style tile","Your own interface pieces in one style, without a full page","On a style tile, you show buttons, headings and colors that you made yourself."],
+      ["Comparative audit","How similar designs handle the same job","When you compare similar designs, you see their conventions and what is still missing."]
     ]},
     {id:"d1u14-l11-x1", after:4, type:"mcq", q:"Tomás wants a pattern from another culture’s sacred cloth on his moodboard. What should he do first?", options:[
-      {t:"Learn what it means and who uses it, and leave it out if borrowing it isn’t right", ok:true, why:"Respectful borrowing starts with knowing what a pattern means to the people who use it."},
-      {t:"Use it, because moodboards are private", why:"A board shapes the final design, so the question comes back later."},
-      {t:"Change its colors so nobody recognizes it", why:"Hiding where it comes from doesn’t make the borrowing respectful."},
-      {t:"Add it, and credit “traditional pattern” in small text under the image on the final poster", why:"A vague credit doesn’t answer what it means or whether it is right to use."}
+      {t:"Learn what it means and who uses it, and leave it out if borrowing it isn’t right", ok:true, why:"Tomás can only borrow the pattern with respect if he knows what it means to the people who use it."},
+      {t:"Use it, because moodboards are private", why:"The moodboard shapes the final design, so Tomás would have to answer the same question later."},
+      {t:"Change its colors so nobody recognizes it", why:"New colors only hide where the pattern comes from. The borrowing still isn’t respectful."},
+      {t:"Add it, and credit “traditional pattern” in small text under the image on the final poster", why:"A vague credit doesn’t tell anyone what the pattern means or whether Tomás should use it."}
     ]},
     {id:"d1u14-l11-x2", after:6, type:"mcq", fig:'<svg viewBox="0 0 340 150"><text x="8" y="16" font-weight="bold">A</text><rect class="d-panel" x="8" y="24" width="150" height="120" rx="6" stroke-width="1.5"/><rect class="d-gold" x="16" y="32" width="64" height="48" stroke-width="1"/><rect class="d-rose" x="86" y="32" width="64" height="48" stroke-width="1"/><rect class="d-gold" x="16" y="88" width="20" height="20" stroke-width="1"/><rect class="d-rose" x="40" y="88" width="20" height="20" stroke-width="1"/><rect class="d-panel" x="64" y="88" width="20" height="20" stroke-width="1"/><text class="s" x="16" y="132">warm · handmade · open</text><text x="178" y="16" font-weight="bold">B</text><rect class="d-panel" x="178" y="24" width="154" height="120" rx="6" stroke-width="1.5"/><rect class="d-lup" x="186" y="32" width="40" height="30" stroke-width="1"/><circle class="d-rose" cx="250" cy="47" r="15" stroke-width="1"/><rect class="d-sage" x="272" y="32" width="52" height="30" stroke-width="1"/><path class="d-gold" d="M186 110 L206 72 L226 110 Z" stroke-width="1"/><rect class="d-inkf" x="232" y="74" width="30" height="36"/><rect class="d-gold" x="268" y="74" width="56" height="20" stroke-width="1" transform="rotate(-8 296 84)"/><rect class="d-lup" x="186" y="118" width="14" height="14" stroke-width="1"/><rect class="d-rose" x="204" y="118" width="14" height="14" stroke-width="1"/><rect class="d-sage" x="222" y="118" width="14" height="14" stroke-width="1"/><rect class="d-gold" x="240" y="118" width="14" height="14" stroke-width="1"/><rect class="d-inkf" x="258" y="118" width="14" height="14" stroke-width="1"/><rect class="d-panel" x="276" y="118" width="14" height="14" stroke-width="1"/><rect class="d-rose" x="294" y="118" width="14" height="14" stroke-width="1"/><rect class="d-sage" x="312" y="118" width="14" height="14" stroke-width="1"/></svg>', alt:"Two moodboards. A has two warm images, three soft swatches and the words warm, handmade, open. B has six mixed shapes in many colors, a row of eight swatches and no words.", q:"Which moodboard gives a clear direction?", options:[
-      {t:"A", ok:true, why:"It has a few related images and colors, and three words that name the feeling."},
-      {t:"B", why:"It has many colors, mixed images and no words, so a client can’t tell what it should feel like."}
+      {t:"A", ok:true, why:"The images and colors in A go together, and three words name the feeling."},
+      {t:"B", why:"B has many colors, mixed images and no words, so a client can’t tell what the design should feel like."}
     ]},
     {id:"d1u14-l11-x3", after:2, type:"sort", q:"Does each item belong on a moodboard?", buckets:["Belongs","Doesn’t belong"], items:[
-      {t:"Three feeling words", b:0, why:"They name the direction."},
-      {t:"Three to six color swatches", b:0, why:"Colors carry much of the feeling."},
-      {t:"Every word of the final poster, in its final place", b:1, why:"That is a layout, not a moodboard."},
-      {t:"One or two typeface samples", b:0, why:"Type sets the tone too."},
-      {t:"A sentence linking the board to the brief", b:0, why:"It explains why this direction fits."},
-      {t:"The client’s budget and deadlines", b:1, why:"Those belong in the project summary."}
+      {t:"Three feeling words", b:0, why:"The three words tell everyone which direction you mean."},
+      {t:"Three to six color swatches", b:0, why:"Colors do a lot to create a feeling, so they belong on the board."},
+      {t:"Every word of the final poster, in its final place", b:1, why:"If every word is in its final place, you’ve made a layout and not a moodboard."},
+      {t:"One or two typeface samples", b:0, why:"Letters create a feeling too, so one or two samples are useful."},
+      {t:"A sentence linking the board to the brief", b:0, why:"The sentence explains why this direction fits the brief."},
+      {t:"The client’s budget and deadlines", b:1, why:"The budget and the deadlines belong in the project summary."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -565,56 +565,56 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u14-l3-x1", after:0, type:"sort", q:"Is each activity divergent or convergent thinking?", buckets:["Divergent","Convergent"], items:[
-      {t:"Sketching eight different poster ideas", b:0, why:"It makes many different answers to one question."},
-      {t:"Scoring ideas against the brief", b:1, why:"Scoring means comparing and choosing."},
-      {t:"Listing 30 possible headlines", b:0, why:"It puts quantity first, with no judging."},
-      {t:"Combining the best two ideas into one", b:1, why:"It narrows the ideas toward one answer."},
-      {t:"Asking “What else could lead the poster?”", b:0, why:"It opens up new options."}
+      {t:"Sketching eight different poster ideas", b:0, why:"You answer one question in many different ways, so your thinking opens out."},
+      {t:"Scoring ideas against the brief", b:1, why:"When you score ideas, you compare them so that you can choose."},
+      {t:"Listing 30 possible headlines", b:0, why:"You want as many headlines as possible, and you don’t judge them yet."},
+      {t:"Combining the best two ideas into one", b:1, why:"You had two ideas and now you have one, so you’re getting closer to one answer."},
+      {t:"Asking “What else could lead the poster?”", b:0, why:"The question helps you find new options."}
     ]},
     {id:"d1u14-l3-x2", after:1, type:"mcq", q:"What did Jansson and Smith’s 1991 study show about design fixation?", options:[
-      {t:"Students copied features of an example design, even flawed features", ok:true, why:"An example can trap ideas without the designer noticing."},
-      {t:"Examples always improve students’ designs", why:"The study showed the opposite risk."},
-      {t:"Students who saw no example made no designs", why:"Both groups designed; the example changed what they made."},
-      {t:"Fixation only affects beginners who have not yet studied engineering", why:"The participants were engineering students."}
+      {t:"Students copied features of an example design, even flawed features", ok:true, why:"An example can limit your ideas even if you don’t notice it."},
+      {t:"Examples always improve students’ designs", why:"The study showed that an example can also have a bad effect."},
+      {t:"Students who saw no example made no designs", why:"Both groups made designs. The example only changed what the designs looked like."},
+      {t:"Fixation only affects beginners who have not yet studied engineering", why:"The students in the study were studying engineering, and they were still affected."}
     ]},
     {id:"d1u14-l3-x3", after:2, type:"mcq", q:"Diehl and Stroebe (1987) compared brainstorming groups with the same number of people working alone. What did they find?", options:[
-      {t:"People working alone, with ideas pooled later, produced more", ok:true, why:"A main reason was production blocking: only one person can speak at a time."},
-      {t:"Groups always produced twice as many ideas", why:"The groups produced fewer."},
-      {t:"There was no difference at all", why:"There was a clear difference."},
-      {t:"Groups produced more ideas only when someone wrote them down", why:"That wasn’t the finding."}
+      {t:"People working alone, with ideas pooled later, produced more", ok:true, why:"In a group, only one person can speak at a time. This is called production blocking, and it was one of the main reasons."},
+      {t:"Groups always produced twice as many ideas", why:"Groups didn’t produce twice as many ideas. They produced fewer."},
+      {t:"There was no difference at all", why:"The study did find a clear difference."},
+      {t:"Groups produced more ideas only when someone wrote them down", why:"The study didn’t find this."}
     ]},
     {id:"d1u14-l3-x4", after:3, type:"mcq", fig:'<svg viewBox="0 0 340 150"><text x="6" y="16" font-weight="bold">A</text><g><rect class="d-panel" x="6" y="24" width="48" height="56" stroke-width="1.5"/><rect class="d-inkf" x="12" y="30" width="36" height="8"/><rect class="d-softf" x="12" y="66" width="30" height="4"/><rect class="d-panel" x="58" y="24" width="48" height="56" stroke-width="1.5"/><rect class="d-inkf" x="64" y="34" width="36" height="8"/><rect class="d-softf" x="64" y="66" width="30" height="4"/><rect class="d-panel" x="110" y="24" width="48" height="56" stroke-width="1.5"/><rect class="d-inkf" x="116" y="38" width="36" height="8"/><rect class="d-softf" x="116" y="66" width="30" height="4"/></g><text x="178" y="16" font-weight="bold">B</text><rect class="d-panel" x="178" y="24" width="48" height="56" stroke-width="1.5"/><rect class="d-inkf" x="184" y="30" width="36" height="8"/><rect class="d-softf" x="184" y="66" width="30" height="4"/><rect class="d-panel" x="230" y="24" width="48" height="56" stroke-width="1.5"/><path class="d-ink" d="M240 32 V74 M240 32 L266 42 L240 52" stroke-width="2.5"/><rect class="d-panel" x="282" y="24" width="48" height="56" stroke-width="1.5"/><rect class="d-soft" x="282" y="24" width="24" height="56" stroke-width="1.5"/><rect class="d-softf" x="310" y="34" width="16" height="4"/><rect class="d-softf" x="310" y="44" width="16" height="4"/><text class="s" x="82" y="100" text-anchor="middle">title moves down</text><text class="s" x="82" y="114" text-anchor="middle">a little each time</text><text class="s" x="254" y="100" text-anchor="middle">type, symbol,</text><text class="s" x="254" y="114" text-anchor="middle">photo leads</text></svg>', alt:"Two sets of three thumbnails. In set A, all three have a dark title bar and a small text line; only the title moves down a little each time. In set B, one has a title bar, one is a big flag shape, and one has a tall photo on the left with text on the right.", q:"Which set shows real divergent thinking?", options:[
-      {t:"A", why:"These are versions of one idea, not different ideas."},
-      {t:"B", ok:true, why:"Each thumbnail changes what leads: type, symbol, photo."}
+      {t:"A", why:"All the sketches in A are versions of the same idea."},
+      {t:"B", ok:true, why:"In B, a different thing leads each sketch: the type, a symbol or a photo."}
     ]},
     {id:"d1u14-l3-x5", after:6, type:"mcq", q:"In Dow and colleagues’ 2010 study, what was different for the “parallel” group?", options:[
-      {t:"They made three prototypes before getting feedback on all three", ok:true, why:"The serial group got feedback after each single prototype."},
-      {t:"They had twice as much time", why:"Both groups had the same time."},
-      {t:"They got more feedback", why:"Both groups got the same amount of feedback."},
-      {t:"They were professional designers with many years of practice in advertising", why:"None of the participants were professional designers."}
+      {t:"They made three prototypes before getting feedback on all three", ok:true, why:"The other group worked in series. They got feedback after every single prototype."},
+      {t:"They had twice as much time", why:"Both groups had the same amount of time."},
+      {t:"They got more feedback", why:"Both groups got the same amount of feedback. It came at different times."},
+      {t:"They were professional designers with many years of practice in advertising", why:"None of the people in the study were professional designers."}
     ]},
     {id:"d1u14-l3-x6", after:7, type:"order", q:"Put these steps for choosing between ideas in a sensible order.", items:[
-      {t:"Take criteria from the brief and problem statement", why:"Decide how to judge before judging."},
-      {t:"Score every idea against the criteria", why:"Now you compare the ideas fairly."},
-      {t:"Keep the top two or three and look for combinations", why:"You narrow the field, but not to one idea yet."},
-      {t:"Build the strongest direction properly", why:"Only now do you invest real time."}
+      {t:"Take criteria from the brief and problem statement", why:"Decide how you’ll judge the ideas before you start judging."},
+      {t:"Score every idea against the criteria", why:"With the same criteria for every idea, you can compare them fairly."},
+      {t:"Keep the top two or three and look for combinations", why:"You have fewer ideas now, but it’s too early to choose only one."},
+      {t:"Build the strongest direction properly", why:"You put real time into one direction only when you know it’s the strongest."}
     ]},
     {id:"d1u14-l3-x7", after:7, type:"mcq", q:"A team uses dot voting, one person at a time, in front of everyone. What is the main risk?", options:[
-      {t:"People copy dots already placed, so early votes decide", ok:true, why:"To avoid this, vote silently and at the same time, against criteria."},
-      {t:"The idea with the most dots must then be built exactly as drawn", why:"Votes guide a choice; they don’t fix the design."},
-      {t:"Nobody can vote for more than one idea", why:"Dot voting usually gives several dots each."},
-      {t:"Dot voting is too slow for real teams with deadlines", why:"It is fast; that is why teams use it."}
+      {t:"People copy dots already placed, so early votes decide", ok:true, why:"It’s fairer if everyone votes silently, at the same time and with criteria."},
+      {t:"The idea with the most dots must then be built exactly as drawn", why:"The votes help the team choose, but the design can still change."},
+      {t:"Nobody can vote for more than one idea", why:"In most dot votes, each person gets several dots."},
+      {t:"Dot voting is too slow for real teams with deadlines", why:"Teams use dot voting because it’s fast."}
     ]},
     {id:"d1u14-l3-x8", after:3, type:"mcq", q:"Which change makes a new idea, not just a new version?", options:[
-      {t:"Letting a big photo lead instead of the headline", ok:true, why:"It changes what leads: a big change."},
-      {t:"Moving the headline 5 mm higher", why:"That is a small adjustment of the same idea."},
-      {t:"Making the date one size bigger", why:"This makes a version, not a new direction."},
-      {t:"Changing the blue to a slightly darker shade of the same blue", why:"That is too small to count as a different idea."}
+      {t:"Letting a big photo lead instead of the headline", ok:true, why:"The photo now leads the design, so this is a big change."},
+      {t:"Moving the headline 5 mm higher", why:"It’s still the same idea. You’ve only moved the headline a little."},
+      {t:"Making the date one size bigger", why:"With a bigger date, you have a new version of the same idea."},
+      {t:"Changing the blue to a slightly darker shade of the same blue", why:"A slightly darker blue is too small a change. It’s still the same idea."}
     ]},
     {id:"d1u14-l3-x9", after:7, type:"mcq", fig:'<svg viewBox="0 0 340 130"><rect class="d-panel" x="6" y="6" width="328" height="118" rx="6" stroke-width="1.5"/><text class="s" x="14" y="28" font-weight="bold">Idea</text><text class="s" x="90" y="28" font-weight="bold">Stops</text><text class="s" x="160" y="28" font-weight="bold">Free</text><text class="s" x="226" y="28" font-weight="bold">Friendly</text><text class="s" x="290" y="28" font-weight="bold">Total</text><path class="d-soft" d="M6 36 H334" stroke-width="1"/><text class="s" x="14" y="58">A flag</text><text class="s" x="100" y="58">3</text><text class="s" x="168" y="58">1</text><text class="s" x="240" y="58">2</text><text class="s" x="300" y="58">6</text><text class="s" x="14" y="84">B words</text><text class="s" x="100" y="84">2</text><text class="s" x="168" y="84">3</text><text class="s" x="240" y="84">3</text><text class="s" x="300" y="84">8</text><text class="s" x="14" y="110">C photo</text><text class="s" x="100" y="110">2</text><text class="s" x="168" y="110">1</text><text class="s" x="240" y="110">2</text><text class="s" x="300" y="110">5</text></svg>', alt:"A scoring table. Idea A, flag: stops 3, free 1, friendly 2, total 6. Idea B, words: 2, 3, 3, total 8. Idea C, photo: 2, 1, 2, total 5.", q:"The designer likes idea A best. Based on this scoring against the brief, which idea should lead?", options:[
-      {t:"A", why:"It stops people best, but it scores low on saying free and welcome."},
-      {t:"B", ok:true, why:"It scores highest on the criteria from the brief. A’s flag could still be combined with it."},
-      {t:"C", why:"It has the lowest total."}
+      {t:"A", why:"A stops people best, but it scores low on showing that the event is free and that everyone is welcome."},
+      {t:"B", ok:true, why:"B has the highest score on the criteria from the brief. You could still combine it with the flag from A."},
+      {t:"C", why:"C has the lowest total of the three."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -743,56 +743,56 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u14-l4-x1", after:1, type:"mcq", q:"Which comment is kind, specific and helpful?", options:[
-      {t:"“The phone number is lighter than the rest, and I missed it. Could it be as dark as the address?”", ok:true, why:"It names a part, explains the effect and suggests a change."},
-      {t:"“Great job!”", why:"It is kind, but not specific or helpful."},
-      {t:"“The text is wrong.”", why:"It is not specific: which text, and wrong how?"},
-      {t:"“Honestly, a child could have made this. It is so simple and plain that I don’t know where to start.”", why:"It isn’t kind, and it gives the designer nothing to act on."}
+      {t:"“The phone number is lighter than the rest, and I missed it. Could it be as dark as the address?”", ok:true, why:"The comment names one part, explains what happened to the reader and suggests a change."},
+      {t:"“Great job!”", why:"The comment is kind, but the designer doesn’t learn what works or what to change."},
+      {t:"“The text is wrong.”", why:"The designer can’t tell which text is meant or what’s wrong with it."},
+      {t:"“Honestly, a child could have made this. It is so simple and plain that I don’t know where to start.”", why:"The comment isn’t kind, and the designer doesn’t learn what to change."}
     ]},
     {id:"d1u14-l4-x2", after:2, type:"order", q:"Put Connor and Irizarry’s critique questions in order.", items:[
-      {t:"What is the objective?", why:"Start with what the design is for."},
-      {t:"Which elements relate to it?", why:"Then find the parts that matter."},
-      {t:"Are they effective?", why:"You judge those parts against the objective."},
-      {t:"Why, or why not?", why:"Give the reason, so the designer can act."}
+      {t:"What is the objective?", why:"You first need to know what the design is for."},
+      {t:"Which elements relate to it?", why:"Next, find the parts of the design that matter for the objective."},
+      {t:"Are they effective?", why:"Now you can judge whether those parts help to reach the objective."},
+      {t:"Why, or why not?", why:"If you give the reason, the designer knows what to work on."}
     ]},
     {id:"d1u14-l4-x3", after:6, type:"order", q:"Put the four steps of the Critical Response Process in order.", items:[
-      {t:"Statements of meaning", why:"Responders first say what stood out."},
-      {t:"Artist as questioner", why:"Then the artist asks what they want to know."},
-      {t:"Neutral questions", why:"Then responders ask questions without opinions."},
-      {t:"Permissioned opinions", why:"Opinions come last, and only if the artist agrees."}
+      {t:"Statements of meaning", why:"First, the responders say what stood out for them."},
+      {t:"Artist as questioner", why:"Next, the artist asks the questions that matter to them."},
+      {t:"Neutral questions", why:"Now it’s the responders’ turn to ask, but they keep their opinions out of the questions."},
+      {t:"Permissioned opinions", why:"Opinions come last, and people only give them if the artist agrees."}
     ]},
     {id:"d1u14-l4-x4", after:7, type:"sort", q:"Is each question neutral, or does it hide an opinion?", buckets:["Neutral","Hides an opinion"], items:[
-      {t:"“What do you want people to do after reading it?”", b:0, why:"It asks for the designer’s goal."},
-      {t:"“Why is the logo so tiny?”", b:1, why:"“So tiny” is a judgment."},
-      {t:"“How did you choose the typeface?”", b:0, why:"It asks about the thinking, not for a change."},
-      {t:"“Don’t you think it needs more color?”", b:1, why:"“Don’t you think” pushes an opinion."},
-      {t:"“Where will the poster hang?”", b:0, why:"It is a factual question with no judgment."},
-      {t:"“Isn’t the photo too dark?”", b:1, why:"“Too” makes it an opinion."}
+      {t:"“What do you want people to do after reading it?”", b:0, why:"The question asks about the designer’s goal and doesn’t judge anything."},
+      {t:"“Why is the logo so tiny?”", b:1, why:"The words “so tiny” already say that the logo is too small."},
+      {t:"“How did you choose the typeface?”", b:0, why:"The question asks how the designer decided. It doesn’t ask for a change."},
+      {t:"“Don’t you think it needs more color?”", b:1, why:"The words “Don’t you think” push the designer to agree with an opinion."},
+      {t:"“Where will the poster hang?”", b:0, why:"The question asks for a fact and doesn’t judge anything."},
+      {t:"“Isn’t the photo too dark?”", b:1, why:"The word “too” shows that this is an opinion."}
     ]},
     {id:"d1u14-l4-x5", after:6, type:"mcq", q:"In the Critical Response Process, how does a responder give an opinion?", options:[
-      {t:"They ask first, “I have an opinion about the photo. Do you want to hear it?”", ok:true, why:"The artist can say yes or no."},
-      {t:"They say it at the very start, so it is out of the way", why:"Opinions come last in the process."},
-      {t:"They write it on a card and give it only to the facilitator, who decides whether to read it out", why:"Opinions are spoken, with permission."},
-      {t:"They never give opinions", why:"Opinions are allowed in step 4, with permission."}
+      {t:"They ask first, “I have an opinion about the photo. Do you want to hear it?”", ok:true, why:"The responder asks first, so the artist can say yes or no."},
+      {t:"They say it at the very start, so it is out of the way", why:"Opinions come last in this process, not first."},
+      {t:"They write it on a card and give it only to the facilitator, who decides whether to read it out", why:"Responders say their opinions out loud, but they ask for permission first."},
+      {t:"They never give opinions", why:"Responders can give opinions in step 4 if the artist agrees."}
     ]},
     {id:"d1u14-l4-x6", after:10, type:"match", q:"Match each situation to a fitting critique format.", pairs:[
-      ["Thirty people, ten minutes, several languages","Silent critique with written notes","Everyone can respond at once, in writing."],
-      ["Two beginners want a quick check","I like, I wish, What if","This format is simple and fast."],
-      ["A designer wants control over a sensitive piece","Critical Response Process","The artist leads, and opinions need permission."],
-      ["A meeting where two people always talk most","Round robin","Everyone speaks in turn."]
+      ["Thirty people, ten minutes, several languages","Silent critique with written notes","In a silent critique, all thirty people can write at the same time, and nobody has to speak."],
+      ["Two beginners want a quick check","I like, I wish, What if","“I like, I wish, What if” is a simple format, and it doesn’t take long."],
+      ["A designer wants control over a sensitive piece","Critical Response Process","In this process, the artist leads, and people need permission to give an opinion."],
+      ["A meeting where two people always talk most","Round robin","In a round robin, everyone speaks in turn, so two people can’t take over."]
     ]},
     {id:"d1u14-l4-x7", after:11, type:"mcq", q:"What rule makes Pixar’s Braintrust critique safe, as Ed Catmull describes it?", options:[
-      {t:"Its notes are suggestions; the director decides", ok:true, why:"The rule is “notes, not orders”: the director makes the decisions."},
-      {t:"Only the company’s owners may speak", why:"It is a group of directors and writers."},
-      {t:"Nobody may say anything negative", why:"The notes are frank."},
-      {t:"The film must be finished and approved before anyone gives any critique", why:"It critiques work in progress."}
+      {t:"Its notes are suggestions; the director decides", ok:true, why:"Catmull calls this “notes, not orders”. The director makes the decisions."},
+      {t:"Only the company’s owners may speak", why:"The Braintrust is a group of directors and writers."},
+      {t:"Nobody may say anything negative", why:"People are open about problems in the Braintrust, so their notes can be negative."},
+      {t:"The film must be finished and approved before anyone gives any critique", why:"The Braintrust looks at films while they’re still being made."}
     ]},
     {id:"d1u14-l4-x8", after:4, type:"mcq", fig:'<svg viewBox="0 0 340 120"><text x="8" y="18" font-weight="bold">A</text><rect class="d-gold" x="8" y="26" width="154" height="86" rx="6" stroke-width="1.5"/><text class="s" x="18" y="52">“Too busy. Simplify.”</text><text x="178" y="18" font-weight="bold">B</text><rect class="d-gold" x="178" y="26" width="154" height="86" rx="6" stroke-width="1.5"/><text class="s" x="188" y="48">“Five fonts, and the</text><text class="s" x="188" y="66">date is in the third.</text><text class="s" x="188" y="84">I found it last. Could</text><text class="s" x="188" y="102">fewer fonts help?”</text></svg>', alt:"Two sticky notes. A says: Too busy. Simplify. B says: Five fonts, and the date is in the third. I found it last. Could fewer fonts help?", q:"Two sticky notes from a silent critique. Which is more useful to the designer?", options:[
-      {t:"A", why:"It is an order without a reason or a part to point to."},
-      {t:"B", ok:true, why:"It names what it saw, the effect on the reader and a possible change."}
+      {t:"A", why:"Note A gives an order. It doesn’t say which part is meant or why it should change."},
+      {t:"B", ok:true, why:"Note B says what the person saw, how it affected them and what the designer could change."}
     ]},
     {id:"d1u14-l4-x9", after:7, type:"mcq", fig:'<svg viewBox="0 0 340 110"><text x="8" y="16" font-weight="bold">A</text><rect class="d-gold" x="8" y="24" width="154" height="78" rx="6" stroke-width="1.5"/><text class="s" x="18" y="52">“Why is the logo</text><text class="s" x="18" y="70">so tiny?”</text><text x="178" y="16" font-weight="bold">B</text><rect class="d-gold" x="178" y="24" width="154" height="78" rx="6" stroke-width="1.5"/><text class="s" x="188" y="52">“How did you decide</text><text class="s" x="188" y="70">the logo’s size?”</text></svg>', alt:"Two sticky notes. A says: Why is the logo so tiny? B says: How did you decide the logo’s size?", q:"In step 3 of the Critical Response Process, which note is a neutral question?", options:[
-      {t:"A", why:"“So tiny” hides an opinion."},
-      {t:"B", ok:true, why:"It asks about the designer’s thinking without judging."}
+      {t:"A", why:"The words “so tiny” hide an opinion."},
+      {t:"B", ok:true, why:"Note B asks what the designer was thinking, and it doesn’t judge."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -907,49 +907,49 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u14-l5-x1", after:1, type:"mcq", q:"A visitor says, “Use a bigger font for everything.” What is the best first response?", options:[
-      {t:"“What was hard to read, and from where?”", ok:true, why:"It looks for the problem behind the prescription."},
-      {t:"Make everything bigger", why:"If everything is bigger, the hierarchy may disappear."},
-      {t:"“The sizes follow a type scale, so they are correct.”", why:"Defending stops you learning what went wrong."},
-      {t:"Ignore it, because visitors aren’t designers and don’t understand type", why:"Visitors are the people the design is for."}
+      {t:"“What was hard to read, and from where?”", ok:true, why:"The visitor has suggested a solution. With this question, you find out what the problem is."},
+      {t:"Make everything bigger", why:"If you make everything bigger, people may not see anymore what’s most important."},
+      {t:"“The sizes follow a type scale, so they are correct.”", why:"If you defend your design, you won’t learn what went wrong for the visitor."},
+      {t:"Ignore it, because visitors aren’t designers and don’t understand type", why:"Visitors don’t have to be designers. The design is made for them."}
     ]},
     {id:"d1u14-l5-x2", after:1, type:"match", q:"Match each prescription to the problem it might hide.", pairs:[
-      ["“Make the logo bigger.”","People can’t tell who the event is from","It is a visibility problem, not an order about size."],
-      ["“Add a map.”","People don’t know how to get there","The problem is finding the place, not a map as such."],
-      ["“Use brighter colors.”","It feels too quiet for the event","It is about a feeling, not an order about color."]
+      ["“Make the logo bigger.”","People can’t tell who the event is from","The client may only want people to see who runs the event. A bigger logo is one way to do that."],
+      ["“Add a map.”","People don’t know how to get there","People have trouble finding the place. A map could help, but other solutions could too."],
+      ["“Use brighter colors.”","It feels too quiet for the event","The person is talking about a feeling. Brighter colors are only one way to change it."]
     ]},
     {id:"d1u14-l5-x3", after:4, type:"mcq", q:"You have three rough pencil sketches. What feedback should you ask for?", options:[
-      {t:"Which idea makes people want to come, and what they read first", ok:true, why:"At the sketch stage, ask about the idea and the main message."},
-      {t:"Whether the colors are right", why:"Sketches have no final colors yet."},
-      {t:"Whether the spelling is correct", why:"Spelling comes near the end."},
-      {t:"Whether the spacing between every pair of lines is exactly right, down to the point", why:"It is too early for fine details."}
+      {t:"Which idea makes people want to come, and what they read first", ok:true, why:"With sketches, ask about the idea and the main message. You can still change both easily."},
+      {t:"Whether the colors are right", why:"Pencil sketches don’t show the final colors yet."},
+      {t:"Whether the spelling is correct", why:"You check the spelling near the end, when the text is final."},
+      {t:"Whether the spacing between every pair of lines is exactly right, down to the point", why:"It’s too early for details like spacing, because the whole layout may still change."}
     ]},
     {id:"d1u14-l5-x4", after:5, type:"sort", q:"Choose a decision for each comment on Ama’s poster.", buckets:["Act","Test","Park","Decline"], items:[
-      {t:"Three neighbors ask whether it costs money", b:0, why:"It is a pattern, and it matches the problem statement."},
-      {t:"An artist wants a photo of her own work on it", b:1, why:"It might help or hurt; try it with the audience."},
-      {t:"“A list of all the artists would be great on the website”", b:2, why:"It is a good idea, but it is for another piece."},
-      {t:"“I just don’t like orange”", b:3, why:"It is one person’s taste, and it goes against the chosen direction."}
+      {t:"Three neighbors ask whether it costs money", b:0, why:"Three people asked the same thing, so it’s a pattern. It also fits the problem statement."},
+      {t:"An artist wants a photo of her own work on it", b:1, why:"The photo might help, or it might make things worse. Try it with the audience and see."},
+      {t:"“A list of all the artists would be great on the website”", b:2, why:"It’s a good idea for the website, but it isn’t part of the poster."},
+      {t:"“I just don’t like orange”", b:3, why:"The comment is about one person’s taste, and it goes against the direction you’ve chosen."}
     ]},
     {id:"d1u14-l5-x5", after:6, type:"mcq", q:"An art critic says the poster is “too simple”. Two neighbors say it is “clear and friendly”. The brief targets neighbors who don’t usually come. What should you do?", options:[
-      {t:"Give the neighbors’ comments more weight, because they are the audience", ok:true, why:"The brief decides whose experience matters most."},
-      {t:"Follow the critic, because people who write about art professionally know best", why:"The critic is not the audience here."},
-      {t:"Mix both: make half of it complex", why:"Mixing to please everyone usually weakens the design."},
-      {t:"Ignore both and choose yourself", why:"The feedback is useful evidence; use it."}
+      {t:"Give the neighbors’ comments more weight, because they are the audience", ok:true, why:"The brief says that the poster is for these neighbors, so their experience matters most."},
+      {t:"Follow the critic, because people who write about art professionally know best", why:"The critic knows a lot about art, but the poster isn’t for critics."},
+      {t:"Mix both: make half of it complex", why:"A design usually gets weaker when you try to please everyone."},
+      {t:"Ignore both and choose yourself", why:"The feedback gives you useful evidence, so don’t ignore it."}
     ]},
     {id:"d1u14-l5-x6", after:9, type:"mcq", q:"What does “closing the loop” mean with feedback?", options:[
-      {t:"Telling people what you did with their feedback", ok:true, why:"It shows respect and makes people give feedback again."},
-      {t:"Not accepting any more feedback", why:"That is ending the conversation, not closing the loop."},
-      {t:"Going round the design loop once more", why:"That is iteration, a different idea."},
-      {t:"Deleting the comments you didn’t use, so the log stays short", why:"Declined comments deserve a short reason, not deletion."}
+      {t:"Telling people what you did with their feedback", ok:true, why:"People feel respected when they hear what you did, and they’ll be happy to help again."},
+      {t:"Not accepting any more feedback", why:"If you stop accepting feedback, you end the conversation. Closing the loop is something else."},
+      {t:"Going round the design loop once more", why:"Going around the design loop again is called iteration."},
+      {t:"Deleting the comments you didn’t use, so the log stays short", why:"If you don’t use a comment, keep it and write down a short reason."}
     ]},
     {id:"d1u14-l5-x7", after:6, type:"mcq", fig:'<svg viewBox="0 0 340 130"><text x="8" y="18" font-weight="bold">A</text><rect class="d-panel" x="8" y="26" width="150" height="98" stroke-width="1.5"/><rect class="d-rose" x="16" y="34" width="60" height="30" stroke-width="1"/><rect class="d-gold" x="82" y="34" width="68" height="30" stroke-width="1"/><rect class="d-sage" x="16" y="70" width="40" height="46" stroke-width="1"/><rect class="d-lup" x="62" y="70" width="88" height="20" stroke-width="1"/><rect class="d-inkf" x="62" y="96" width="88" height="20"/><text x="178" y="18" font-weight="bold">B</text><rect class="d-panel" x="178" y="26" width="154" height="98" stroke-width="1.5"/><rect class="d-inkf" x="188" y="38" width="120" height="18"/><rect class="d-softf" x="188" y="64" width="80" height="6"/><rect class="d-softf" x="188" y="76" width="90" height="6"/><rect class="d-gold" x="188" y="96" width="60" height="18" rx="9" stroke-width="1"/></svg>', alt:"Two poster drafts. A is crowded with five blocks of different colors and sizes, all competing. B has one dark title bar, two small lines of text and one yellow button shape.", q:"A designer added every suggestion from ten people to version B and got version A. What went wrong?", options:[
-      {t:"Trying to please everyone removed the hierarchy", ok:true, why:"Mixing every suggestion usually gives no clear message."},
-      {t:"Nothing: more feedback always improves a design", why:"Feedback needs decisions, not just addition."}
+      {t:"Trying to please everyone removed the hierarchy", ok:true, why:"If you add every suggestion, the poster usually has no clear message anymore."},
+      {t:"Nothing: more feedback always improves a design", why:"More feedback only helps if you decide which parts of it to use."}
     ]},
     {id:"d1u14-l5-x8", after:5, type:"mcq", fig:'<svg viewBox="0 0 340 110"><rect class="d-panel" x="4" y="4" width="332" height="100" rx="6" stroke-width="1.5"/><text class="s" x="12" y="24" font-weight="bold">Who</text><text class="s" x="70" y="24" font-weight="bold">Said</text><text class="s" x="200" y="24" font-weight="bold">Problem</text><path class="d-soft" d="M4 32 H336" stroke-width="1"/><text class="s" x="12" y="56">Ravi</text><text class="s" x="70" y="56">“Where is it?”</text><text class="s" x="200" y="56">?</text><text class="s" x="12" y="88">Tomás</text><text class="s" x="70" y="88">“Add a map!”</text><text class="s" x="200" y="88">?</text></svg>', alt:"A feedback log with two rows. Ravi said: Where is it? Tomás said: Add a map! The problem column is empty for both.", q:"What do these two comments tell you, taken together?", options:[
-      {t:"Two people point to one problem: the place is hard to find", ok:true, why:"They suggest different solutions for the same problem, which is a strong signal."},
-      {t:"You must add a map, because someone asked for one", why:"A map is one possible solution, maybe not the best on A4."},
-      {t:"They disagree, so ignore both", why:"They agree on the problem."},
-      {t:"Nothing, because neither person is a designer or knows the brief", why:"The audience’s problems are evidence."}
+      {t:"Two people point to one problem: the place is hard to find", ok:true, why:"The two people suggest different solutions, but they had the same problem. That’s a strong signal."},
+      {t:"You must add a map, because someone asked for one", why:"A map is one possible solution, but it may not be the best one on an A4 poster."},
+      {t:"They disagree, so ignore both", why:"They suggest different things, but they agree on the problem."},
+      {t:"Nothing, because neither person is a designer or knows the brief", why:"They don’t have to be designers. If the audience has a problem, that’s evidence."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1071,57 +1071,57 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u14-l6-x1", after:1, type:"match", q:"Match each question to its group.", pairs:[
-      ["“What should be different after this?”","Goal","It asks what the design must achieve."],
-      ["“Who must notice it?”","Audience","It asks who the design is for."],
-      ["“What sizes and formats do you need?”","Deliverables","It asks what exactly you hand over."],
-      ["“Who gives the final yes?”","Decisions","It asks who approves."]
+      ["“What should be different after this?”","Goal","The question asks what the design should achieve."],
+      ["“Who must notice it?”","Audience","The question asks who the design is for."],
+      ["“What sizes and formats do you need?”","Deliverables","The question asks what you’ll hand over at the end."],
+      ["“Who gives the final yes?”","Decisions","The question asks who approves the design."]
     ]},
     {id:"d1u14-l6-x2", after:4, type:"mcq", q:"Rafael asked for one flyer. Now he also wants a banner, a sticker and “a quick video”. What is this called, and what is a good response?", options:[
-      {t:"Scope creep; say what the extras would add in time and cost, and let him choose", ok:true, why:"It is friendly and clear, and the client decides with full information."},
-      {t:"Scope creep; refuse all extra work", why:"Extras can be fine if they are agreed."},
-      {t:"A revision round; do everything for free", why:"New items are not changes to the agreed flyer."},
-      {t:"Normal; clients always get extra items included in the first price, as a sign of good service", why:"Only what was agreed is included."}
+      {t:"Scope creep; say what the extras would add in time and cost, and let him choose", ok:true, why:"You stay friendly and clear, and Rafael can decide because he knows the time and the cost."},
+      {t:"Scope creep; refuse all extra work", why:"Extra work can be fine if you both agree on it."},
+      {t:"A revision round; do everything for free", why:"In a revision round, you change the flyer you agreed on. A banner, a sticker and a video are new items."},
+      {t:"Normal; clients always get extra items included in the first price, as a sign of good service", why:"The price only includes what you agreed on."}
     ]},
     {id:"d1u14-l6-x3", after:4, type:"sort", q:"Leila’s agreed scope is one A4 poster and one square post, with two revision rounds. Is each request inside or outside the scope?", buckets:["Inside","Outside"], items:[
-      {t:"Changing the poster headline in round one", b:0, why:"It is a change to an agreed deliverable, within the agreed rounds."},
-      {t:"A website banner", b:1, why:"It is a new deliverable."},
-      {t:"Moving the date on the post in round two", b:0, why:"It is a change inside the second round."},
-      {t:"A third round of changes", b:1, why:"Two rounds were agreed."},
-      {t:"Printing 200 posters", b:1, why:"Printing was listed as not included."}
+      {t:"Changing the poster headline in round one", b:0, why:"The poster is part of the agreement, and this is one of the agreed rounds."},
+      {t:"A website banner", b:1, why:"The banner is a new deliverable that nobody agreed on."},
+      {t:"Moving the date on the post in round two", b:0, why:"The post is part of the agreement, and this is the second of the two rounds."},
+      {t:"A third round of changes", b:1, why:"Leila agreed on two rounds, so a third one is extra."},
+      {t:"Printing 200 posters", b:1, why:"The agreement says that printing isn’t included."}
     ]},
     {id:"d1u14-l6-x4", after:5, type:"mcq", q:"What is spec work?", options:[
-      {t:"Doing full design work for free in the hope of being chosen or paid later", ok:true, why:"Many design “contests” are examples of spec work."},
-      {t:"Writing the technical specifications for a print job: paper, size, colors and quantity", why:"That is a spec sheet, not spec work."},
-      {t:"Any work for a charity", why:"Choosing to help a cause, with an agreed scope, is different."},
-      {t:"Work paid by the hour instead of by the project", why:"That is an hourly rate."}
+      {t:"Doing full design work for free in the hope of being chosen or paid later", ok:true, why:"Many design “contests” ask for spec work like this."},
+      {t:"Writing the technical specifications for a print job: paper, size, colors and quantity", why:"A document with paper, size, colors and quantity is a spec sheet. Spec work is something else."},
+      {t:"Any work for a charity", why:"You can choose to help a charity with an agreed scope. That isn’t spec work."},
+      {t:"Work paid by the hour instead of by the project", why:"If you’re paid by the hour, you have an hourly rate."}
     ]},
     {id:"d1u14-l6-x5", after:5, type:"mcq", q:"Which statement about pricing is accurate?", options:[
-      {t:"An estimate is a best guess; a quote is usually a fixed price for a fixed scope", ok:true, why:"Make clear which one you are giving."},
-      {t:"Every country has one official price for a poster", why:"Prices vary widely."},
-      {t:"A project fee protects you even if the scope is unclear", why:"An unclear scope lets the work grow without the fee growing."},
-      {t:"Designers should never ask for any part of the fee before starting, because it looks untrustworthy", why:"Many designers ask for part of the fee first."}
+      {t:"An estimate is a best guess; a quote is usually a fixed price for a fixed scope", ok:true, why:"Always tell the client whether you’re giving them an estimate or a quote."},
+      {t:"Every country has one official price for a poster", why:"No country has one official price. Prices for a poster vary widely."},
+      {t:"A project fee protects you even if the scope is unclear", why:"If the scope is unclear, the work can grow while your fee stays the same."},
+      {t:"Designers should never ask for any part of the fee before starting, because it looks untrustworthy", why:"Many designers ask for part of the fee before they start."}
     ]},
     {id:"d1u14-l6-x6", after:6, type:"mcq", q:"In an agreement, what is the difference between a license and a transfer of copyright?", options:[
-      {t:"A license gives permission to use the work; a transfer moves the ownership", ok:true, why:"They are very different, and laws differ by country."},
-      {t:"There is no difference", why:"They give the client very different rights."},
-      {t:"A license is only for photos", why:"Licenses apply to all kinds of creative work."},
-      {t:"A transfer only lasts one year, and after that the copyright returns to you", why:"That is not how a transfer works."}
+      {t:"A license gives permission to use the work; a transfer moves the ownership", ok:true, why:"Permission and ownership are very different things, and the laws differ by country."},
+      {t:"There is no difference", why:"There is a difference, because each one gives the client very different rights."},
+      {t:"A license is only for photos", why:"You can license all kinds of creative work, not only photos."},
+      {t:"A transfer only lasts one year, and after that the copyright returns to you", why:"A transfer doesn’t end after a year. It moves the ownership to someone else."}
     ]},
     {id:"d1u14-l6-x7", after:7, type:"mcq", q:"Grace wants her catering menu in English and Swahili. What is the safest approach?", options:[
-      {t:"Ask a fluent Swahili speaker to write or check the Swahili text", ok:true, why:"Machine translation alone can make embarrassing mistakes."},
-      {t:"Use a translation app and send it straight to print", why:"No fluent check means errors may print."},
-      {t:"Only use English, since it is easier", why:"Grace asked for both languages for her audience."},
-      {t:"Write the Swahili yourself from a phrasebook to save time and money", why:"A phrasebook is not enough for a menu people rely on."}
+      {t:"Ask a fluent Swahili speaker to write or check the Swahili text", ok:true, why:"Machine translation alone can make embarrassing mistakes, and a fluent speaker will notice them."},
+      {t:"Use a translation app and send it straight to print", why:"If nobody fluent checks the text, the mistakes may end up in print."},
+      {t:"Only use English, since it is easier", why:"Grace asked for both languages because her audience needs them."},
+      {t:"Write the Swahili yourself from a phrasebook to save time and money", why:"People rely on a menu, and a phrasebook isn’t enough to get it right."}
     ]},
     {id:"d1u14-l6-x8", after:11, type:"mcq", fig:'<svg viewBox="0 0 340 170"><text x="8" y="16" font-weight="bold">B</text><rect class="d-panel" x="8" y="24" width="150" height="140" stroke-width="1.5"/><rect class="d-softf" x="16" y="34" width="134" height="5"/><rect class="d-softf" x="16" y="44" width="128" height="5"/><rect class="d-softf" x="16" y="54" width="134" height="5"/><rect class="d-softf" x="16" y="64" width="120" height="5"/><rect class="d-softf" x="16" y="74" width="134" height="5"/><rect class="d-softf" x="16" y="84" width="130" height="5"/><rect class="d-softf" x="16" y="94" width="134" height="5"/><rect class="d-softf" x="16" y="104" width="110" height="5"/><rect class="d-softf" x="16" y="114" width="134" height="5"/><rect class="d-softf" x="16" y="124" width="126" height="5"/><text x="178" y="16" font-weight="bold">A</text><rect class="d-panel" x="178" y="24" width="154" height="140" stroke-width="1.5"/><rect class="d-inkf" x="186" y="32" width="110" height="10"/><rect class="d-inkf" x="186" y="54" width="40" height="6"/><rect class="d-softf" x="186" y="64" width="60" height="4"/><rect class="d-softf" x="186" y="72" width="54" height="4"/><rect class="d-inkf" x="186" y="88" width="40" height="6"/><rect class="d-softf" x="186" y="98" width="60" height="4"/><rect class="d-inkf" x="262" y="54" width="40" height="6"/><rect class="d-gold" x="262" y="64" width="62" height="10" stroke-width="1"/><rect class="d-gold" x="262" y="78" width="62" height="10" stroke-width="1"/><rect class="d-gold" x="262" y="92" width="62" height="10" stroke-width="1"/><rect class="d-inkf" x="186" y="118" width="40" height="6"/><rect class="d-softf" x="186" y="128" width="60" height="4"/></svg>', alt:"Two project summaries. B is one long block of even gray lines. A has a dark title, short bold headings with one or two short lines each, and on the right three highlighted date boxes.", q:"Which project summary will a busy client read and check more easily?", options:[
-      {t:"A", ok:true, why:"Headings, short lines and highlighted dates make it easy to scan."},
-      {t:"B", why:"One long block hides the dates and decisions."}
+      {t:"A", ok:true, why:"The headings, short lines and highlighted dates help the client find things quickly."},
+      {t:"B", why:"In one long block of text, it’s hard to find the dates and decisions."}
     ]},
     {id:"d1u14-l6-x9", after:4, type:"mcq", fig:'<svg viewBox="0 0 340 150"><rect class="d-sage" x="10" y="10" width="190" height="130" rx="10" stroke-width="2"/><text x="105" y="34" text-anchor="middle" font-weight="bold">Agreed scope</text><text class="s" x="24" y="62">A4 poster</text><text class="s" x="24" y="84">Square post</text><text class="s" x="24" y="106">2 revision rounds</text><rect class="d-rose" x="230" y="56" width="100" height="40" rx="8" stroke-width="1.5"/><text class="s" x="280" y="81" text-anchor="middle">Window banner</text></svg>', alt:"A box labeled Agreed scope, with A4 poster, Square post and 2 revision rounds inside. Outside the box is a separate label: Window banner.", q:"Leila now asks for the window banner. What is the best reply?", options:[
-      {t:"“Happy to. It isn’t in what we agreed, so here is the extra time and cost.”", ok:true, why:"It is friendly and clear, and the client chooses."},
-      {t:"Make it quietly, without saying anything", why:"Unnoticed extra work is how scope creep grows."},
-      {t:"“No, that is not my job.”", why:"Extras can be fine if they are agreed."},
-      {t:"Count it as the second revision round", why:"A new item is not a change to an agreed one."}
+      {t:"“Happy to. It isn’t in what we agreed, so here is the extra time and cost.”", ok:true, why:"The reply is friendly and clear, and Leila can choose."},
+      {t:"Make it quietly, without saying anything", why:"If you do extra work and don’t mention it, Leila will expect more of it. This is how scope creep grows."},
+      {t:"“No, that is not my job.”", why:"You don’t have to say no. Extra work can be fine if you both agree on it."},
+      {t:"Count it as the second revision round", why:"The banner is a new item. A revision round is for changes to something you’ve agreed on."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1245,50 +1245,50 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u14-l7-x1", after:1, type:"order", q:"Put the five steps of a design presentation in order.", items:[
-      {t:"Goal and audience", why:"Everyone judges against the same thing."},
-      {t:"What we learned", why:"Research explains the choices that follow."},
-      {t:"The idea, in one sentence", why:"You give a short summary before the details."},
-      {t:"Walk through the design", why:"You walk through it in the order people will see it."},
-      {t:"What I need from you", why:"End with a clear request."}
+      {t:"Goal and audience", why:"When everyone knows the goal, they all judge the design by the same thing."},
+      {t:"What we learned", why:"Your research helps people understand the choices you show them next."},
+      {t:"The idea, in one sentence", why:"One sentence sums up the idea before you go into the details."},
+      {t:"Walk through the design", why:"Show the parts in the order in which people will see them."},
+      {t:"What I need from you", why:"At the end, tell people clearly what you need from them."}
     ]},
     {id:"d1u14-l7-x2", after:4, type:"sort", q:"Is each sentence a design rationale or only an adjective?", buckets:["Rationale","Only an adjective"], items:[
-      {t:"“The date is bold because people must find it in two seconds.”", b:0, why:"It names a choice, a reason and the audience."},
-      {t:"“It’s clean and modern.”", b:1, why:"These are opinions, with no reason."},
-      {t:"“I used green because the bookstore’s sign is green, so people connect them.”", b:0, why:"It links the choice to what the audience will recognize."},
-      {t:"“The layout is fun.”", b:1, why:"It is an adjective, not a reason."},
-      {t:"“The photo shows families because families are the audience.”", b:0, why:"It links the choice to the audience."}
+      {t:"“The date is bold because people must find it in two seconds.”", b:0, why:"The sentence gives the choice (bold), the reason and what the audience needs."},
+      {t:"“It’s clean and modern.”", b:1, why:"“Clean” and “modern” are opinions, and the sentence doesn’t give a reason."},
+      {t:"“I used green because the bookstore’s sign is green, so people connect them.”", b:0, why:"The sentence links the green to something people already know: the bookstore’s sign."},
+      {t:"“The layout is fun.”", b:1, why:"“Fun” is only an adjective. It doesn’t explain any choice."},
+      {t:"“The photo shows families because families are the audience.”", b:0, why:"The sentence explains the choice of photo with the audience."}
     ]},
     {id:"d1u14-l7-x3", after:3, type:"mcq", q:"Which rule about presenting options is good advice?", options:[
-      {t:"Present only options you would be happy to deliver", ok:true, why:"Clients often choose a weak option added to fill space."},
-      {t:"Always present exactly ten options", why:"Too many options make it hard to decide."},
-      {t:"Never say which option you recommend", why:"Your recommendation, with reasons, helps the client decide."},
-      {t:"Make the options nearly identical so the choice feels easy", why:"Real options should differ in a big way."}
+      {t:"Present only options you would be happy to deliver", ok:true, why:"If you add a weak option just to have more, the client may choose it."},
+      {t:"Always present exactly ten options", why:"With ten options, it’s hard for anyone to decide."},
+      {t:"Never say which option you recommend", why:"Your recommendation helps the client decide, especially if you give reasons."},
+      {t:"Make the options nearly identical so the choice feels easy", why:"The options should differ in a big way, so that the client has a real choice."}
     ]},
     {id:"d1u14-l7-x4", after:7, type:"mcq", q:"During your presentation, the client says, “I don’t like the green.” What is the best response?", options:[
-      {t:"Ask what the green suggests, link it to the goal, offer a test", ok:true, why:"Treat it as feedback: find the problem, explain, offer a way to decide."},
-      {t:"Explain color theory until they agree", why:"Arguing makes people defensive."},
-      {t:"Change it immediately to their favorite color", why:"First find the problem behind the comment."},
-      {t:"Ignore the comment and continue with the next slide", why:"The client’s concern needs an answer."}
+      {t:"Ask what the green suggests, link it to the goal, offer a test", ok:true, why:"The comment is feedback, so find out what the problem is, explain your reason and offer a way to decide."},
+      {t:"Explain color theory until they agree", why:"If you argue with clients, they start to defend themselves."},
+      {t:"Change it immediately to their favorite color", why:"Before you change anything, find out what the client doesn’t like about the green."},
+      {t:"Ignore the comment and continue with the next slide", why:"The client has told you about a concern, so you should answer it."}
     ]},
     {id:"d1u14-l7-x5", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 150"><text x="8" y="16" font-weight="bold">B</text><rect class="d-panel" x="8" y="24" width="150" height="120" stroke-width="1.5"/><rect class="d-gold" x="48" y="36" width="70" height="96" stroke-width="1.5"/><rect class="d-inkf" x="56" y="46" width="54" height="10"/><text x="178" y="16" font-weight="bold">A</text><rect class="d-lup" x="178" y="24" width="154" height="120" stroke-width="1.5"/><rect class="d-soft" x="186" y="40" width="70" height="90" stroke-width="1"/><rect class="d-softf" x="194" y="48" width="54" height="8"/><rect class="d-softf" x="194" y="62" width="40" height="8"/><rect class="d-gold" x="264" y="56" width="34" height="46" stroke-width="1.5"/><rect class="d-inkf" x="268" y="62" width="26" height="5"/><rect class="d-soft" x="304" y="44" width="22" height="70" stroke-width="1"/><path class="d-ink" d="M178 132 H332" stroke-width="1.5"/></svg>', alt:"B: a poster alone on a plain white background, filling the space. A: the same poster, small, on a wall between other notices and next to a door, with the floor line below.", q:"Which picture better shows a client how the poster will work in real life?", options:[
-      {t:"A", ok:true, why:"It shows the poster at its real size, among other notices, as people will meet it."},
-      {t:"B", why:"Alone and large, it looks stronger than it will on a busy wall."}
+      {t:"A", ok:true, why:"A shows the poster at its real size and among other notices, as people will see it."},
+      {t:"B", why:"In B, the poster is large and alone, so it looks stronger than it will on a busy wall."}
     ]},
     {id:"d1u14-l7-x6", after:7, type:"mcq", q:"Why describe the design out loud while you present it?", options:[
-      {t:"Some people can’t see the screen well or are only listening", ok:true, why:"Visual description helps everyone follow."},
-      {t:"To fill time in a short meeting", why:"It is for access and clarity, not filler."},
-      {t:"Because clients can’t understand pictures", why:"It is about access, not ability."},
-      {t:"So you don’t need to show the design at all, which saves time", why:"Description adds to the picture; it doesn’t replace it."}
+      {t:"Some people can’t see the screen well or are only listening", ok:true, why:"When you describe what’s on the screen, everyone can follow you."},
+      {t:"To fill time in a short meeting", why:"You don’t describe the design to fill time. You do it so that everyone can follow."},
+      {t:"Because clients can’t understand pictures", why:"Clients can understand pictures. But some people can’t see the screen well."},
+      {t:"So you don’t need to show the design at all, which saves time", why:"You still need to show the design. Your description adds to the picture."}
     ]},
     {id:"d1u14-l7-x7", after:8, type:"mcq", q:"You can’t meet the client, so you send a written walkthrough. How should it end?", options:[
-      {t:"With a clear question and a date, such as “Please choose A or B by Friday.”", ok:true, why:"Without a request and a date, nothing gets decided."},
-      {t:"With “Let me know what you think!”", why:"It is too open; it invites taste comments without a decision."},
-      {t:"With a list of every typeface you tried", why:"That doesn’t help the client decide."},
-      {t:"With an apology for not meeting in person, and an offer to meet whenever they are free", why:"A clear request is more useful."}
+      {t:"With a clear question and a date, such as “Please choose A or B by Friday.”", ok:true, why:"If you ask a clear question and give a date, the client knows what to decide and when."},
+      {t:"With “Let me know what you think!”", why:"This sentence is too open. The client may tell you about their taste and not decide anything."},
+      {t:"With a list of every typeface you tried", why:"A list of typefaces doesn’t help the client decide."},
+      {t:"With an apology for not meeting in person, and an offer to meet whenever they are free", why:"An apology is polite, but a clear request helps you more."}
     ]},
     {id:"d1u14-l7-x8", after:3, type:"mcq", fig:'<svg viewBox="0 0 340 130"><text x="8" y="16" font-weight="bold">B</text><g stroke-width="1"><rect class="d-panel" x="8" y="24" width="26" height="36"/><rect class="d-panel" x="38" y="24" width="26" height="36"/><rect class="d-panel" x="68" y="24" width="26" height="36"/><rect class="d-panel" x="98" y="24" width="26" height="36"/><rect class="d-panel" x="128" y="24" width="26" height="36"/><rect class="d-panel" x="8" y="66" width="26" height="36"/><rect class="d-panel" x="38" y="66" width="26" height="36"/><rect class="d-panel" x="68" y="66" width="26" height="36"/><rect class="d-panel" x="98" y="66" width="26" height="36"/><rect class="d-panel" x="128" y="66" width="26" height="36"/></g><text x="178" y="16" font-weight="bold">A</text><rect class="d-gold" x="190" y="24" width="56" height="78" stroke-width="2"/><rect class="d-lup" x="262" y="24" width="56" height="78" stroke-width="1.5"/><text class="s" x="218" y="120" text-anchor="middle">recommended</text></svg>', alt:"B shows ten small poster options in two rows. A shows two clearly different options, one labeled recommended.", q:"Which presentation follows the advice in this lesson?", options:[
-      {t:"A", ok:true, why:"It shows a few real options, with a clear recommendation."},
-      {t:"B", why:"Ten options make it hard to decide and suggest you didn’t choose."}
+      {t:"A", ok:true, why:"A shows a few real options and says clearly which one the designer recommends."},
+      {t:"B", why:"It’s hard to decide between ten options, and it looks as if the designer couldn’t choose."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1419,55 +1419,55 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u14-l8-x1", after:1, type:"mcq", q:"Which file name follows the pattern from this lesson?", options:[
-      {t:"bookstore_poster_v04_2027-05-02.png", ok:true, why:"It has the project, the item, a version with a leading zero and an ISO date."},
-      {t:"poster final NEW.png", why:"“Final” and “new” say nothing about order."},
-      {t:"bookstore_poster_v4_05-02-27_final_ok.png", why:"It has no leading zero, and the date is in a local order that doesn’t sort."},
-      {t:"2.png", why:"It has no project, item or date."}
+      {t:"bookstore_poster_v04_2027-05-02.png", ok:true, why:"The name has the project, the item, a version with a leading zero and an ISO date."},
+      {t:"poster final NEW.png", why:"The words “final” and “NEW” don’t tell you which file came first."},
+      {t:"bookstore_poster_v4_05-02-27_final_ok.png", why:"The version has no leading zero, and the date is in a local order that doesn’t sort correctly."},
+      {t:"2.png", why:"The name doesn’t tell you the project, the item or the date."}
     ]},
     {id:"d1u14-l8-x2", after:1, type:"order", q:"Put these file names in the order a computer sorts them by name.", items:[
-      {t:"flyer_v01_2027-03-03.png", why:"v01 comes first."},
-      {t:"flyer_v02_2027-03-05.png", why:"Version v02 comes next."},
-      {t:"flyer_v09_2027-03-20.png", why:"v09 comes before v10, because of the leading zero."},
-      {t:"flyer_v10_2027-04-01.png", why:"v10 sorts last."}
+      {t:"flyer_v01_2027-03-03.png", why:"The computer compares the names from left to right, and v01 is the lowest version number."},
+      {t:"flyer_v02_2027-03-05.png", why:"v02 comes right after v01."},
+      {t:"flyer_v09_2027-03-20.png", why:"v09 comes before v10 because it has a leading zero."},
+      {t:"flyer_v10_2027-04-01.png", why:"v10 has the highest version number, so it’s last."}
     ]},
     {id:"d1u14-l8-x3", after:1, type:"mcq", q:"Why use dates in the form YYYY-MM-DD in file names?", options:[
-      {t:"They sort correctly by name and mean the same in every country", ok:true, why:"It is the international standard ISO 8601."},
-      {t:"They are shorter than other date forms", why:"They are about the same length."},
-      {t:"Computers can’t read other date forms", why:"Computers can store them; they just don’t sort well by name."},
-      {t:"It is required by law in most countries for all business documents", why:"It is a standard, not a law."}
+      {t:"They sort correctly by name and mean the same in every country", ok:true, why:"This form of the date is the international standard ISO 8601."},
+      {t:"They are shorter than other date forms", why:"The other forms are about as long as this one."},
+      {t:"Computers can’t read other date forms", why:"Computers can read other dates too, but the files don’t sort well by name."},
+      {t:"It is required by law in most countries for all business documents", why:"ISO 8601 is a standard. No law requires it."}
     ]},
     {id:"d1u14-l8-x4", after:4, type:"mcq", q:"Why make one main change per version when you can?", options:[
-      {t:"So when you compare, you know which change helped or hurt", ok:true, why:"Several changes at once hide each other’s effects."},
-      {t:"Because most design apps only allow one change between two saves of a file", why:"Apps allow any number of changes."},
-      {t:"Because clients pay per version", why:"This is about learning what works."},
-      {t:"So the version list is as long as possible", why:"Long lists aren’t the goal."}
+      {t:"So when you compare, you know which change helped or hurt", ok:true, why:"If you make several changes at once, you can’t tell what each one did."},
+      {t:"Because most design apps only allow one change between two saves of a file", why:"Design apps let you make as many changes as you like."},
+      {t:"Because clients pay per version", why:"The number of versions isn’t about payment. You want to learn what works."},
+      {t:"So the version list is as long as possible", why:"You don’t need a long list. You need versions that you can compare."}
     ]},
     {id:"d1u14-l8-x5", after:6, type:"mcq", q:"How many versions does the Design Lab keep for each task?", options:[
-      {t:"The 10 latest, plus the one marked ★ Best", ok:true, why:"So mark your best and export the versions that matter."},
-      {t:"Every version forever, on every device", why:"Versions stay on this device, and only the 10 latest plus the best."},
-      {t:"Only one", why:"It keeps up to 10, plus the best."},
-      {t:"As many as you like, but only after you sign in with an account", why:"The lab has no accounts; work stays on the device."}
+      {t:"The 10 latest, plus the one marked ★ Best", ok:true, why:"Mark your best version and export the ones that matter, so you don’t lose them."},
+      {t:"Every version forever, on every device", why:"Your versions stay on this device. The lab keeps only the 10 latest and the best one."},
+      {t:"Only one", why:"The lab keeps more than one: up to 10, plus the best."},
+      {t:"As many as you like, but only after you sign in with an account", why:"The lab has no accounts. Your work stays on your device."}
     ]},
     {id:"d1u14-l8-x6", after:5, type:"mcq", q:"A designer’s laptop is stolen. Her app kept a full version history of her work. What is the problem?", options:[
-      {t:"Version history isn’t a backup: it was on the same laptop", ok:true, why:"Keep important work in a second place too."},
-      {t:"There is no problem; version history is always stored online", why:"Some version history is stored online and some isn’t, so don’t assume."},
-      {t:"Version history only keeps text files, not images", why:"Many design apps keep image versions."},
-      {t:"She should have named the files with “final”", why:"Names don’t protect against loss."}
+      {t:"Version history isn’t a backup: it was on the same laptop", ok:true, why:"The history was stolen together with the laptop. Always keep important work in a second place too."},
+      {t:"There is no problem; version history is always stored online", why:"Some apps store the version history online and some don’t, so check first."},
+      {t:"Version history only keeps text files, not images", why:"Many design apps keep versions of images too."},
+      {t:"She should have named the files with “final”", why:"A better file name doesn’t help when the laptop is gone."}
     ]},
     {id:"d1u14-l8-x7", after:7, type:"sort", q:"Is each habit good or risky when several people work on one design?", buckets:["Good","Risky"], items:[
-      {t:"Keeping one working file in one shared place", b:0, why:"It gives a single source of truth."},
-      {t:"Emailing working files back and forth", b:1, why:"Copies drift apart."},
-      {t:"Saying who is editing now", b:0, why:"It stops people overwriting each other’s work."},
-      {t:"Sending a PNG to people who only need to look", b:0, why:"They see it without touching the working file."},
-      {t:"Two people editing the same file at the same time without telling each other", b:1, why:"One can overwrite the other."}
+      {t:"Keeping one working file in one shared place", b:0, why:"Everyone opens the same file, so everyone knows which one is right."},
+      {t:"Emailing working files back and forth", b:1, why:"Everyone ends up with a different copy, and nobody knows which one is right."},
+      {t:"Saying who is editing now", b:0, why:"If you know that someone is editing, you won’t overwrite their work."},
+      {t:"Sending a PNG to people who only need to look", b:0, why:"People can look at the PNG, and nobody can change the working file by accident."},
+      {t:"Two people editing the same file at the same time without telling each other", b:1, why:"One person may save over the other person’s changes."}
     ]},
     {id:"d1u14-l8-x8", after:3, type:"mcq", fig:'<svg viewBox="0 0 340 120"><text x="8" y="16" font-weight="bold">A</text><rect class="d-panel" x="8" y="24" width="150" height="90" rx="6" stroke-width="1.5"/><text class="s" x="16" y="46">menu_v01_2027-06-01</text><text class="s" x="16" y="68">menu_v02_2027-06-03</text><text class="s" x="16" y="90">menu_v03_2027-06-08</text><text x="178" y="16" font-weight="bold">B</text><rect class="d-panel" x="178" y="24" width="154" height="90" rx="6" stroke-width="1.5"/><text class="s" x="186" y="46">menu NEW</text><text class="s" x="186" y="68">menu (Grace edits)</text><text class="s" x="186" y="90">menu final ok</text></svg>', alt:"Two folders. A has menu_v01_2027-06-01, menu_v02_2027-06-03 and menu_v03_2027-06-08. B has menu NEW, menu (Grace edits) and menu final ok.", q:"In which folder can a new teammate find the latest menu without asking?", options:[
-      {t:"A", ok:true, why:"Version numbers and ISO dates show the order at once."},
-      {t:"B", why:"“NEW”, “edits” and “final ok” don’t show which came last."}
+      {t:"A", ok:true, why:"The version numbers and ISO dates in A show the order right away."},
+      {t:"B", why:"The words “NEW”, “edits” and “final ok” don’t show which file came last."}
     ]},
     {id:"d1u14-l8-x9", after:4, type:"mcq", fig:'<svg viewBox="0 0 340 120"><text x="8" y="16" font-weight="bold">A</text><rect class="d-panel" x="8" y="24" width="150" height="88" rx="6" stroke-width="1.5"/><text class="s" x="16" y="48">v03: changed stuff</text><text class="s" x="16" y="70">v04: more changes</text><text class="s" x="16" y="92">v05: fixed</text><text x="178" y="16" font-weight="bold">B</text><rect class="d-panel" x="178" y="24" width="154" height="88" rx="6" stroke-width="1.5"/><text class="s" x="186" y="48">v03: date larger;</text><text class="s" x="186" y="62">Ama couldn’t find it</text><text class="s" x="186" y="84">v04: map link; two</text><text class="s" x="186" y="98">neighbors asked</text></svg>', alt:"Two changelogs. A says: v03 changed stuff, v04 more changes, v05 fixed. B says: v03 date larger, Ama couldn’t find it; v04 map link, two neighbors asked.", q:"Which changelog will help you most in six months?", options:[
-      {t:"A", why:"It says nothing about what changed or why."},
-      {t:"B", ok:true, why:"Each line says what changed and why."}
+      {t:"A", why:"A doesn’t say what changed or why."},
+      {t:"B", ok:true, why:"In B, each line says what changed and why."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1589,62 +1589,62 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u14-l9-x1", after:0, type:"mcq", q:"What is the main difference between a usability test and co-design?", options:[
-      {t:"In co-design, people help decide what is made; in a test, they try what the designer made", ok:true, why:"Co-design shares decisions; testing checks a result."},
-      {t:"Co-design uses more people", why:"Group size isn’t the difference."},
-      {t:"A test is always online; co-design is always in person", why:"Both can be in person or online."},
-      {t:"There is no difference; they are two names for the same activity, used by different companies", why:"They give people very different roles."}
+      {t:"In co-design, people help decide what is made; in a test, they try what the designer made", ok:true, why:"In co-design, people share the decisions. In a test, you check something that’s already made."},
+      {t:"Co-design uses more people", why:"The size of the group doesn’t make the difference."},
+      {t:"A test is always online; co-design is always in person", why:"You can do both online or in person."},
+      {t:"There is no difference; they are two names for the same activity, used by different companies", why:"They aren’t the same, because people have very different roles in them."}
     ]},
     {id:"d1u14-l9-x2", after:1, type:"mcq", q:"In the UTOPIA project, why did graphic workers and researchers use cardboard and wooden mock-ups?", options:[
-      {t:"The real computer tools didn’t exist yet, and mock-ups let workers try future tools", ok:true, why:"Low-tech mock-ups make a future tool something people can handle and discuss."},
-      {t:"The unions wanted to keep computers out of newspapers", why:"They wanted a say in the new tools, not to block them."},
-      {t:"Workers were not allowed to touch the real computers", why:"The real tools didn’t exist yet."},
-      {t:"To make the final product out of cardboard and sell it to newspapers across Scandinavia", why:"The mock-ups were for designing, not selling."}
+      {t:"The real computer tools didn’t exist yet, and mock-ups let workers try future tools", ok:true, why:"Workers could hold a simple mock-up in their hands and talk about it, even before the real tool existed."},
+      {t:"The unions wanted to keep computers out of newspapers", why:"The unions didn’t want to stop the new tools. They wanted workers to have a say in them."},
+      {t:"Workers were not allowed to touch the real computers", why:"Nobody could touch the real tools, because they didn’t exist yet."},
+      {t:"To make the final product out of cardboard and sell it to newspapers across Scandinavia", why:"The mock-ups were for trying out ideas. Nobody wanted to sell them."}
     ]},
     {id:"d1u14-l9-x3", after:4, type:"order", q:"Put the rungs of the simple participation ladder in order, from least say to most say.", items:[
-      {t:"Inform", why:"People are only told."},
-      {t:"Consult", why:"People give opinions."},
-      {t:"Involve", why:"People help test ideas."},
-      {t:"Co-design", why:"People create together with designers."},
-      {t:"Community-led", why:"The community leads; designers help."}
+      {t:"Inform", why:"People only hear about the decisions, so they have the least say."},
+      {t:"Consult", why:"People can give their opinion, but someone else decides."},
+      {t:"Involve", why:"People help to test ideas."},
+      {t:"Co-design", why:"People and designers create the design together."},
+      {t:"Community-led", why:"The community leads the project, and designers help."}
     ]},
     {id:"d1u14-l9-x4", after:7, type:"mcq", q:"Which consent statement is best for a co-design session?", options:[
-      {t:"“We’ll use your ideas for the poster. We won’t photograph faces or note names unless you want credit. You can stop at any time.”", ok:true, why:"It says what happens to their input, protects privacy and gives the right to stop."},
-      {t:"“By coming in, you agree to everything.”", why:"Consent must be informed and voluntary."},
-      {t:"“Please give us your full name, home address, age and phone number for our records before we start the session.”", why:"Don’t collect data you don’t need."},
-      {t:"“We may use your photo in our advertising.”", why:"That needs a clear, separate yes."}
+      {t:"“We’ll use your ideas for the poster. We won’t photograph faces or note names unless you want credit. You can stop at any time.”", ok:true, why:"The statement says what will happen with people’s ideas, protects their privacy and tells them that they can stop."},
+      {t:"“By coming in, you agree to everything.”", why:"People can only consent if they know what they’re agreeing to and are free to say no."},
+      {t:"“Please give us your full name, home address, age and phone number for our records before we start the session.”", why:"You don’t need all of this for the session. Only ask for data that you need."},
+      {t:"“We may use your photo in our advertising.”", why:"Advertising is a different use, so you need a clear, separate yes for it."}
     ]},
     {id:"d1u14-l9-x5", after:8, type:"mcq", q:"A project invites one wheelchair user to one meeting, then says the design was “co-designed with disabled people”. What is this?", options:[
-      {t:"Tokenism", ok:true, why:"One invited person without real say is used to claim inclusion."},
-      {t:"Community-led design", why:"The community didn’t lead anything."},
-      {t:"A usability test", why:"Nothing was tested."},
-      {t:"Good practice, because at least one disabled person was asked", why:"Claiming co-design from one meeting misleads."}
+      {t:"Tokenism", ok:true, why:"The project uses one person, who had no real say, to look inclusive."},
+      {t:"Community-led design", why:"In community-led design, the community leads. Here it didn’t lead anything."},
+      {t:"A usability test", why:"The meeting didn’t test anything, so it wasn’t a usability test."},
+      {t:"Good practice, because at least one disabled person was asked", why:"It’s misleading to call it co-design after one meeting with one person."}
     ]},
     {id:"d1u14-l9-x6", after:7, type:"match", q:"Match each session activity to what it helps you learn.", pairs:[
-      ["Choosing moodboard cards that feel welcoming","The feeling people want","Pictures show feelings that are hard to say."],
-      ["Ranking and rewriting headlines","The words people really use","You learn their language, not yours."],
-      ["Sketching “the poster I would stop for”","What people expect to see first","You learn their hierarchy: what they look for first."]
+      ["Choosing moodboard cards that feel welcoming","The feeling people want","People can point to a picture even when it’s hard to put the feeling into words."],
+      ["Ranking and rewriting headlines","The words people really use","You hear the words that people would use themselves."],
+      ["Sketching “the poster I would stop for”","What people expect to see first","The sketches show you what people look for first on a poster."]
     ]},
     {id:"d1u14-l9-x7", after:8, type:"mcq", q:"In a session, a facilitator asks, “Don’t you think the yellow one is friendlier?” What is wrong?", options:[
-      {t:"It leads people toward the facilitator’s own idea", ok:true, why:"Use neutral questions to hear their ideas."},
-      {t:"Nothing; it is a useful question", why:"“Don’t you think” pushes an opinion."},
-      {t:"It asks about color, which a co-design session shouldn’t discuss", why:"Color can be discussed; the problem is the leading question."},
-      {t:"Facilitators should never ask any questions during a session", why:"They should ask open, neutral ones."}
+      {t:"It leads people toward the facilitator’s own idea", ok:true, why:"With neutral questions, the facilitator would hear people’s own ideas."},
+      {t:"Nothing; it is a useful question", why:"The words “Don’t you think” push people toward one answer."},
+      {t:"It asks about color, which a co-design session shouldn’t discuss", why:"People can talk about color in a session. The problem is that the question is leading."},
+      {t:"Facilitators should never ask any questions during a session", why:"Facilitators should ask questions, but the questions should be open and neutral."}
     ]},
     {id:"d1u14-l9-x8", after:3, type:"mcq", q:"Where did James Charlton say he first heard “Nothing about us without us”?", options:[
-      {t:"From South African disability activists", ok:true, why:"He wrote this in his 1998 book of that title."},
-      {t:"From a design textbook", why:"It came from the disability rights movement."},
-      {t:"From a company’s advertising", why:"It is a rights slogan, not an ad."},
-      {t:"From the UTOPIA project in Sweden and Denmark during the 1980s", why:"UTOPIA is part of participatory design history, not the slogan’s source."}
+      {t:"From South African disability activists", ok:true, why:"Charlton wrote this in his 1998 book, which has the same title."},
+      {t:"From a design textbook", why:"The slogan comes from the disability rights movement, not from design teaching."},
+      {t:"From a company’s advertising", why:"No company invented this slogan. It’s about rights."},
+      {t:"From the UTOPIA project in Sweden and Denmark during the 1980s", why:"UTOPIA is an important project in participatory design, but the slogan doesn’t come from it."}
     ]},
     {id:"d1u14-l9-x9", after:4, type:"mcq", fig:'<svg viewBox="0 0 340 130"><path class="d-ink" d="M40 124 V6 M100 124 V6" stroke-width="2"/><path class="d-ink" d="M40 104 H100 M40 80 H100 M40 56 H100 M40 32 H100 M40 10 H100" stroke-width="2"/><text class="s" x="110" y="108">Inform</text><text class="s" x="110" y="84">Consult</text><text class="s" x="110" y="60">Involve</text><text class="s" x="110" y="36">Co-design</text><text class="s" x="110" y="14">Community-led</text><rect class="d-gold" x="200" y="40" width="134" height="56" rx="8" stroke-width="1.5"/><text class="s" x="210" y="62">Visitors vote on</text><text class="s" x="210" y="80">three finished posters</text></svg>', alt:"A five-rung ladder: Inform, Consult, Involve, Co-design, Community-led. Beside it a note: Visitors vote on three finished posters.", q:"Where does the project in the note belong on the ladder?", options:[
-      {t:"Consult", ok:true, why:"People give opinions on options someone else made."},
-      {t:"Co-design", why:"Voting on finished options doesn’t share the making."},
-      {t:"Inform", why:"People do give an opinion, so it is more than informing."},
-      {t:"Community-led", why:"The visitors lead nothing."}
+      {t:"Consult", ok:true, why:"People give their opinion on options that someone else has made."},
+      {t:"Co-design", why:"People vote on finished options here. In co-design, they’d help to make them."},
+      {t:"Inform", why:"People do give an opinion, so they have more of a say than if they were only informed."},
+      {t:"Community-led", why:"The visitors don’t lead anything in this project."}
     ]},
     {id:"d1u14-l9-x10", after:7, type:"mcq", fig:'<svg viewBox="0 0 340 130"><text x="8" y="16" font-weight="bold">A</text><rect class="d-panel" x="8" y="24" width="150" height="100" rx="6" stroke-width="1.5"/><text class="s" x="16" y="46">Help design our poster!</text><text class="s" x="16" y="66">Bring photo ID.</text><text class="s" x="16" y="86">Full name, address,</text><text class="s" x="16" y="104">phone and age needed.</text><text x="178" y="16" font-weight="bold">B</text><rect class="d-panel" x="178" y="24" width="154" height="100" rx="6" stroke-width="1.5"/><text class="s" x="186" y="46">Help design our poster!</text><text class="s" x="186" y="66">45 min, Sat 10 a.m.</text><text class="s" x="186" y="86">Tea, cake, step-free.</text><text class="s" x="186" y="104">First name only.</text></svg>', alt:"Two invitations. A: Help design our poster! Bring photo ID. Full name, address, phone and age needed. B: Help design our poster! 45 min, Sat 10 a.m. Tea, cake, step-free. First name only.", q:"Which invitation follows this lesson’s advice?", options:[
-      {t:"A", why:"It asks for personal data the session doesn’t need."},
-      {t:"B", ok:true, why:"It says how long, offers thanks and access, and asks for very little personal data."}
+      {t:"A", why:"A asks for personal data that the session doesn’t need."},
+      {t:"B", ok:true, why:"B says how long the session takes, offers thanks and access, and asks for very little personal data."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1746,50 +1746,50 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u14-l10-x1", after:1, type:"order", q:"Put the parts of a short critique session in order.", items:[
-      {t:"The designer shows the poster and reads its goal", why:"Everyone needs the goal first."},
-      {t:"Statements of meaning", why:"People say what stood out, without judging."},
-      {t:"The designer’s own questions", why:"The designer steers toward what they need."},
-      {t:"Neutral questions", why:"Responders ask, without opinions."},
-      {t:"Permissioned opinions", why:"Opinions come last, and only when the designer says yes."},
-      {t:"Thanks, and what happens next", why:"Close the session, and later close the loop."}
+      {t:"The designer shows the poster and reads its goal", why:"People can only give useful comments if they know the goal."},
+      {t:"Statements of meaning", why:"People say what stood out for them, and they don’t judge yet."},
+      {t:"The designer’s own questions", why:"The designer asks about the things they need to know."},
+      {t:"Neutral questions", why:"The responders ask questions without opinions in them."},
+      {t:"Permissioned opinions", why:"Opinions come last, and only if the designer says yes."},
+      {t:"Thanks, and what happens next", why:"Thank everyone at the end. Later, tell them what you did with their feedback."}
     ]},
     {id:"d1u14-l10-x2", after:2, type:"mcq", q:"Why shouldn’t the designer facilitate their own critique?", options:[
-      {t:"It is hard to steer fairly while hearing comments on your own work", ok:true, why:"A separate facilitator lets the designer listen."},
-      {t:"Designers aren’t allowed to speak in a critique", why:"The designer speaks, especially in step 2."},
-      {t:"Facilitating takes special training and a certificate", why:"Anyone can facilitate with a simple script."},
-      {t:"The facilitator decides what to change in the design afterward", why:"The designer decides."}
+      {t:"It is hard to steer fairly while hearing comments on your own work", ok:true, why:"If someone else leads the session, the designer can listen."},
+      {t:"Designers aren’t allowed to speak in a critique", why:"Designers can speak in a critique. In step 2, for example, they ask their own questions."},
+      {t:"Facilitating takes special training and a certificate", why:"Anyone can do it with a simple script. You don’t need a certificate."},
+      {t:"The facilitator decides what to change in the design afterward", why:"The facilitator only leads the session. The designer decides what to change."}
     ]},
     {id:"d1u14-l10-x3", after:7, type:"mcq", q:"In step 1, a responder says, “The date should be bigger.” What should the facilitator do?", options:[
-      {t:"Kindly ask them to keep it for step 4, or turn it into a question for now", ok:true, why:"Each step has its own kind of comment."},
-      {t:"Ask the designer to change it immediately", why:"Changes come after the critique."},
-      {t:"End the session early", why:"A small redirect is enough."},
-      {t:"Ignore it and let everyone add their opinions freely, in any order they like", why:"Then the format stops working."}
+      {t:"Kindly ask them to keep it for step 4, or turn it into a question for now", ok:true, why:"In step 1, people only say what stood out. Opinions have to wait until step 4."},
+      {t:"Ask the designer to change it immediately", why:"The designer makes changes after the critique, not during it."},
+      {t:"End the session early", why:"You don’t need to stop. A few friendly words are enough to get back to the steps."},
+      {t:"Ignore it and let everyone add their opinions freely, in any order they like", why:"The steps don’t work anymore if everyone gives opinions at any time."}
     ]},
     {id:"d1u14-l10-x4", after:8, type:"sort", q:"Which methods help with a self-critique, and which don’t?", buckets:["Helps","Doesn’t help much"], items:[
-      {t:"Waiting a night before looking again", b:0, why:"Fresh eyes see more."},
-      {t:"Looking at it at real size from two meters", b:0, why:"You see it the way people will see it."},
-      {t:"Asking yourself “Do I like it?”", b:1, why:"It asks about taste, not the brief."},
-      {t:"Looking at a mirrored or gray version", b:0, why:"New views show balance and hierarchy problems."},
-      {t:"Zooming in to 400% to perfect one letter first", b:1, why:"It puts details before the big picture."},
-      {t:"Sending one person three specific questions", b:0, why:"It gives you one outside view."}
+      {t:"Waiting a night before looking again", b:0, why:"After a night, you see things that you missed before."},
+      {t:"Looking at it at real size from two meters", b:0, why:"You see the poster the way other people will see it."},
+      {t:"Asking yourself “Do I like it?”", b:1, why:"The question is about your taste. It doesn’t tell you if the design meets the brief."},
+      {t:"Looking at a mirrored or gray version", b:0, why:"A mirrored or gray version helps you see problems with balance and hierarchy."},
+      {t:"Zooming in to 400% to perfect one letter first", b:1, why:"One letter is a small detail. Look at the whole design first."},
+      {t:"Sending one person three specific questions", b:0, why:"You get at least one view from outside."}
     ]},
     {id:"d1u14-l10-x5", after:9, type:"mcq", q:"Your feedback log has nine comments. How many should you act on in this round?", options:[
-      {t:"A few, up to about three, chosen against the brief", ok:true, why:"Then you can see what each change did."},
-      {t:"All nine at once", why:"Too many changes hide each other’s effects."},
-      {t:"None; critique is only for learning", why:"Critique should lead to a better version."},
-      {t:"Only the ones from the most senior person in the room", why:"Choose by the brief and patterns, not rank."}
+      {t:"A few, up to about three, chosen against the brief", ok:true, why:"If you only make a few changes, you can see what each one did."},
+      {t:"All nine at once", why:"If you change nine things at once, you can’t see what each change did."},
+      {t:"None; critique is only for learning", why:"You do learn from a critique, but it should also lead to a better version."},
+      {t:"Only the ones from the most senior person in the room", why:"It doesn’t matter how senior someone is. Use the brief and look for comments that come up more than once."}
     ]},
     {id:"d1u14-l10-x7", after:4, type:"mcq", q:"Which of these is the most useful question for step 2, “artist as questioner”?", options:[
-      {t:"“From two meters away, can you read the dates?”", ok:true, why:"It is specific, linked to the goal, and easy to answer."},
-      {t:"“Is it good?”", why:"It is too vague to answer usefully."},
-      {t:"“Do you like my poster?”", why:"It invites taste, not information."},
-      {t:"“Don’t you agree that the yellow strip works really well here?”", why:"It hides an opinion and asks for agreement."}
+      {t:"“From two meters away, can you read the dates?”", ok:true, why:"The question is specific, it fits the goal, and people can answer it easily."},
+      {t:"“Is it good?”", why:"The question is too vague, so you won’t get a useful answer."},
+      {t:"“Do you like my poster?”", why:"People will tell you about their taste, and you won’t learn much from that."},
+      {t:"“Don’t you agree that the yellow strip works really well here?”", why:"The question hides your own opinion and asks people to agree."}
     ]},
     {id:"d1u14-l10-x8", after:8, type:"mcq", fig:'<svg viewBox="0 0 340 160"><text x="8" y="16" font-weight="bold">Color</text><rect class="d-panel" x="30" y="24" width="100" height="130" stroke-width="1.5"/><rect class="d-rose" x="40" y="34" width="80" height="16" stroke-width="0"/><rect class="d-sage" x="40" y="58" width="80" height="50" stroke-width="0"/><rect class="d-softf" x="40" y="118" width="60" height="6"/><text x="190" y="16" font-weight="bold">Gray</text><rect class="d-panel" x="210" y="24" width="100" height="130" stroke-width="1.5"/><rect class="d-softf" x="220" y="34" width="80" height="16" opacity="0.5"/><rect class="d-softf" x="220" y="58" width="80" height="50" opacity="0.5"/><rect class="d-softf" x="220" y="118" width="60" height="6"/></svg>', alt:"A poster in color with a rose title bar and a green picture, and the same poster in gray, where the title bar and the picture become the same light gray and blend together.", q:"A self-critique shows the poster in gray, as here. What problem does it reveal?", options:[
-      {t:"The title and the picture have the same lightness, so the title doesn’t stand out", ok:true, why:"Hue alone made the title different. Value contrast is missing."},
-      {t:"The poster has too many colors", why:"The gray check is about lightness, not the number of colors."},
-      {t:"Gray posters are always weaker, so the check is not useful", why:"The check shows whether hierarchy survives without hue."},
-      {t:"Nothing; the gray version is not what people will see", why:"Many people see color differently, and the check shows hierarchy."}
+      {t:"The title and the picture have the same lightness, so the title doesn’t stand out", ok:true, why:"Only the hue made the title stand out. The poster also needs a difference in lightness."},
+      {t:"The poster has too many colors", why:"The gray version shows lightness. It doesn’t tell you if there are too many colors."},
+      {t:"Gray posters are always weaker, so the check is not useful", why:"The check is useful because it shows whether people can still see what’s most important without hue."},
+      {t:"Nothing; the gray version is not what people will see", why:"Many people see color differently, and the gray version also shows you the hierarchy."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1877,45 +1877,45 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u14-l12-x1", after:0, type:"order", q:"Put the final round in a sensible order.", items:[
-      {t:"Choose up to three “act” changes from the log", why:"You choose a few changes, using the brief."},
-      {t:"Fix the mistakes, such as a wrong date, and save a version", why:"Mistakes matter most."},
-      {t:"Fix the hierarchy, and save a version", why:"Hierarchy decides what people see first, second and third."},
-      {t:"Adjust the details, and save a version", why:"Details come last, because hierarchy changes move them."},
-      {t:"Do the final checks before print", why:"You check the words, contrast, fit and real size, and try a fresh viewer."}
+      {t:"Choose up to three “act” changes from the log", why:"Start with a few changes and use the brief to choose them."},
+      {t:"Fix the mistakes, such as a wrong date, and save a version", why:"Fix mistakes first, because a wrong date does the most harm."},
+      {t:"Fix the hierarchy, and save a version", why:"Now you work on the hierarchy: what people see first, second and third."},
+      {t:"Adjust the details, and save a version", why:"Details come after the hierarchy, because they often move when the hierarchy changes."},
+      {t:"Do the final checks before print", why:"Before you print, check the words, contrast, fit and real size, and show it to someone new."}
     ]},
     {id:"d1u14-l12-x2", after:0, type:"mcq", q:"Your log has three “act” changes: a wrong date, a symbol that is a little too big, and a headline people see third instead of first. Which comes first?", options:[
-      {t:"The wrong date", ok:true, why:"Mistakes come first: a wrong date can send people on the wrong day."},
-      {t:"The headline", why:"Hierarchy comes second, after mistakes."},
-      {t:"The symbol", why:"A detail comes last."},
-      {t:"All three together, in one version, to save time", why:"Then you can’t see what each change did."}
+      {t:"The wrong date", ok:true, why:"With a wrong date, people may come on the wrong day, so fix mistakes first."},
+      {t:"The headline", why:"The hierarchy is important, but mistakes come first."},
+      {t:"The symbol", why:"The symbol is a detail, so it can wait until the end."},
+      {t:"All three together, in one version, to save time", why:"If you change all three at once, you can’t see what each change did."}
     ]},
     {id:"d1u14-l12-x3", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 150"><text x="8" y="16" font-weight="bold">A</text><rect class="d-panel" x="8" y="24" width="150" height="120" rx="6" stroke-width="1.5"/><text class="s" x="18" y="50">Final</text><text class="s" x="18" y="74">Final 2</text><text class="s" x="18" y="98">Final new</text><text class="s" x="18" y="122">USE THIS one</text><text x="178" y="16" font-weight="bold">B</text><rect class="d-panel" x="178" y="24" width="154" height="120" rx="6" stroke-width="1.5"/><text class="s" x="188" y="50">Act 1 dates</text><text class="s" x="188" y="74">Act 2 map</text><text class="s" x="188" y="98">Act 3 access</text><text class="s" x="188" y="122">Final</text></svg>', alt:"Two lists of saved versions. A: Final, Final 2, Final new, USE THIS one. B: Act 1 dates, Act 2 map, Act 3 access, Final.", q:"Which list of saved versions will help you more if a change goes wrong?", options:[
-      {t:"A", why:"The names don’t say what changed, so you must open each one to find out."},
-      {t:"B", ok:true, why:"Each name says what changed, so you know which version to open again."}
+      {t:"A", why:"The names in A don’t say what changed, so you’d have to open every file."},
+      {t:"B", ok:true, why:"The names in B say what changed, so you know which version to open."}
     ]},
     {id:"d1u14-l12-x4", after:3, type:"sort", q:"Which of these belong in the final check before print?", buckets:["Do it now","Not at this stage"], items:[
-      {t:"Read every line aloud", b:0, why:"It catches missing and wrong words."},
-      {t:"Check each date against a calendar", b:0, why:"A wrong date is the costliest mistake."},
-      {t:"Try a new typeface for the headline", b:1, why:"A new idea needs its own round of feedback."},
-      {t:"Look at it printed at A4 from two meters", b:0, why:"You see it the way people will see it."},
-      {t:"Add a new idea a friend mentioned yesterday", b:1, why:"Save it for the next round."},
-      {t:"Check that every symbol shows ✓ for contrast", b:0, why:"Symbols need 3 : 1."}
+      {t:"Read every line aloud", b:0, why:"When you read aloud, you notice missing and wrong words."},
+      {t:"Check each date against a calendar", b:0, why:"No mistake costs more than a wrong date."},
+      {t:"Try a new typeface for the headline", b:1, why:"A new typeface is a new idea, so it needs its own round of feedback."},
+      {t:"Look at it printed at A4 from two meters", b:0, why:"You see the poster the way people will see it on the wall."},
+      {t:"Add a new idea a friend mentioned yesterday", b:1, why:"It’s too late for new ideas. Keep this one for the next round."},
+      {t:"Check that every symbol shows ✓ for contrast", b:0, why:"Symbols need a contrast of 3 : 1."}
     ]},
     {id:"d1u14-l12-x5", after:3, type:"mcq", q:"The poster says “Saturday, October 10”, but the event starts on Saturday, October 9. Which check would catch this?", options:[
-      {t:"Checking each date against a calendar", ok:true, why:"The day and the date must match the real event."},
-      {t:"The Squint test", why:"It checks hierarchy, not facts."},
-      {t:"The contrast check", why:"It checks colors, not dates."},
-      {t:"Asking a friend whether they like the colors of the poster", why:"Taste won’t find a wrong date."}
+      {t:"Checking each date against a calendar", ok:true, why:"On a calendar, you’d see that the day and the date don’t go together. Both must match the real event."},
+      {t:"The Squint test", why:"The squint test shows you the hierarchy. It doesn’t check facts."},
+      {t:"The contrast check", why:"The contrast check looks at colors, not at dates."},
+      {t:"Asking a friend whether they like the colors of the poster", why:"Your friend can tell you about the colors but may never notice the wrong date."}
     ]},
     {id:"d1u14-l10-x6", after:5, type:"mcq", fig:'<svg viewBox="0 0 340 170"><text x="8" y="16" font-weight="bold">B</text><rect class="d-panel" x="20" y="24" width="110" height="140" stroke-width="1.5"/><rect class="d-gold" x="28" y="32" width="94" height="80" stroke-width="1"/><rect class="d-softf" x="28" y="120" width="70" height="6"/><rect class="d-softf" x="28" y="132" width="60" height="5"/><rect class="d-softf" x="28" y="142" width="80" height="4"/><rect class="d-softf" x="28" y="150" width="50" height="4"/><text x="178" y="16" font-weight="bold">A</text><rect class="d-panel" x="196" y="24" width="110" height="140" stroke-width="1.5"/><rect class="d-inkf" x="204" y="32" width="90" height="12"/><rect class="d-inkf" x="204" y="48" width="70" height="12"/><rect class="d-gold" x="204" y="68" width="94" height="44" stroke-width="1"/><rect class="d-softf" x="204" y="118" width="80" height="5"/><rect class="d-gold" x="196" y="134" width="110" height="30" stroke-width="0"/><rect class="d-inkf" x="204" y="142" width="70" height="7"/></svg>', alt:"Two posters. B has a big yellow picture at the top and four thin gray text lines below, all similar. A has a bold two-line headline at the top, a smaller picture, a text line, and a yellow strip at the bottom with dark bold text.", q:"Which poster better meets the rubric “the event name is the first thing people see, and the dates are easy to find”?", options:[
-      {t:"A", ok:true, why:"A bold headline leads, and the dates are in a strong strip."},
-      {t:"B", why:"The picture leads and the text lines look alike, so the dates are hard to find."}
+      {t:"A", ok:true, why:"In A, people see the bold headline first, and the dates stand out in a strong strip."},
+      {t:"B", why:"In B, people see the picture first. The lines of text look alike, so the dates are hard to find."}
     ]},
     {id:"d1u14-l12-x6", after:8, type:"mcq", q:"Which reflection sentence will help you most on your next project?", options:[
-      {t:"“Next time I will talk to five people from the audience before I sketch anything.”", ok:true, why:"It names a change you can actually make."},
-      {t:"“The poster is much better now.”", why:"True, perhaps, but it doesn’t say what to do differently."},
-      {t:"“I like the yellow.”", why:"It is taste, not a lesson for next time."},
-      {t:"“The process took a long time, so next time I will skip the critique and the co-design session.”", why:"Those steps changed the poster most."}
+      {t:"“Next time I will talk to five people from the audience before I sketch anything.”", ok:true, why:"The sentence names something you can really do differently."},
+      {t:"“The poster is much better now.”", why:"The poster may be better, but the sentence doesn’t say what to do next time."},
+      {t:"“I like the yellow.”", why:"The sentence is about your taste. You can’t use it on your next project."},
+      {t:"“The process took a long time, so next time I will skip the critique and the co-design session.”", why:"The critique and the co-design session changed the poster most, so don’t skip them."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1928,76 +1928,76 @@ ICA.addUnit({
   ],
   cpBank:[
    {id:"d1u14-cp01", lesson:"d1u14-l1", level:2, q:"A city asks for “a new app for parking”. In the Double Diamond, what should happen before anyone designs an app?", options:[
-     {t:"Discover and Define: learn why parking is a problem and write a problem statement", ok:true, why:"The first diamond finds the right problem before the second finds a solution."},
-     {t:"Deliver: build the app quickly so people can try it", why:"That skips the problem space."},
-     {t:"Develop: sketch twenty app screens", why:"An app is already a solution; the problem isn’t defined yet."},
-     {t:"Nothing: the request is the problem, so the designer can start with the app screens right away", why:"The request names a solution, not a problem."}
+     {t:"Discover and Define: learn why parking is a problem and write a problem statement", ok:true, why:"You use the first diamond to find the right problem. Then you look for a solution in the second one."},
+     {t:"Deliver: build the app quickly so people can try it", why:"You’d build something before you know what the problem is."},
+     {t:"Develop: sketch twenty app screens", why:"App screens are already a solution, but nobody has defined the problem yet."},
+     {t:"Nothing: the request is the problem, so the designer can start with the app screens right away", why:"The city has named a solution. Nobody knows yet what the problem is."}
    ]},
    {id:"d1u14-cp02", lesson:"d1u14-l11", level:2, q:"Which is the most useful moodboard set to show a client early on?", options:[
-     {t:"Two or three clearly different boards, each linked to the brief", ok:true, why:"Each board has three feeling words linked to the brief, so the client can choose a direction."},
-     {t:"One board with every image the designer likes", why:"It gives no clear direction."},
-     {t:"The finished poster", why:"That is too much work before the direction is agreed."},
-     {t:"Three boards that look almost the same", why:"The client can’t really choose."}
+     {t:"Two or three clearly different boards, each linked to the brief", ok:true, why:"If each board has three feeling words linked to the brief, the client can choose a direction."},
+     {t:"One board with every image the designer likes", why:"A board with everything on it doesn’t show a clear direction."},
+     {t:"The finished poster", why:"A finished poster takes a lot of work, and you haven’t agreed on a direction yet."},
+     {t:"Three boards that look almost the same", why:"If the boards look almost the same, the client has no real choice."}
    ]},
    {id:"d1u14-cp03", lesson:"d1u14-l3", level:2, q:"Which set of three poster ideas shows divergent thinking?", options:[
-     {t:"A type-only idea, a big-symbol idea and a tall-photo idea", ok:true, why:"Each idea changes what leads."},
-     {t:"One title bar moved a little lower each time", why:"Small moves of one idea are versions, not new ideas."},
-     {t:"The same layout in three shades of blue", why:"Color shades of one idea are versions."},
-     {t:"The same poster at three sizes, A5, A4 and A3, for different bulletin boards in the area", why:"Sizes of one design are not new ideas."}
+     {t:"A type-only idea, a big-symbol idea and a tall-photo idea", ok:true, why:"A different thing leads each idea: the type, a symbol or a photo."},
+     {t:"One title bar moved a little lower each time", why:"When you only move a bar a little, you get versions of one idea."},
+     {t:"The same layout in three shades of blue", why:"Three shades of blue give you three versions of the same idea."},
+     {t:"The same poster at three sizes, A5, A4 and A3, for different bulletin boards in the area", why:"You’d have one design in three sizes, not three ideas."}
    ]},
    {id:"d1u14-cp04", lesson:"d1u14-l4", level:2, q:"Which comment follows the order objective, elements, effective, why?", options:[
-     {t:"“The goal is to read from the road. The name is small and pale, so drivers can’t read it. Could it be darker?”", ok:true, why:"It names the goal, the element, whether it works, and why."},
-     {t:"“I don’t like it.”", why:"It is taste, with no link to the goal."},
-     {t:"“Make the name darker.”", why:"It is an order without the goal or the reason."},
-     {t:"“It’s nice, but it could be better somehow, maybe with more of something.”", why:"It is not specific."}
+     {t:"“The goal is to read from the road. The name is small and pale, so drivers can’t read it. Could it be darker?”", ok:true, why:"The comment names the goal and the element, says that it doesn’t work, and explains why."},
+     {t:"“I don’t like it.”", why:"The comment is about taste, and it doesn’t mention the goal."},
+     {t:"“Make the name darker.”", why:"The comment is an order. It doesn’t mention the goal or give a reason."},
+     {t:"“It’s nice, but it could be better somehow, maybe with more of something.”", why:"The comment is too vague, so the designer doesn’t know what to change."}
    ]},
    {id:"d1u14-cp05", lesson:"d1u14-l5", level:2, q:"A client says, “Make the photo bigger.” You ask why, and they say, “People don’t see that we sell bikes.” What is the problem to solve?", options:[
-     {t:"People can’t tell what the store sells", ok:true, why:"A bigger photo is one solution; a clearer headline might be another."},
-     {t:"The photo is too small", why:"That was the prescription, not the problem."},
-     {t:"The client doesn’t like the layout", why:"They named a specific problem."},
-     {t:"The photo should be replaced by a different, more expensive one from a stock site", why:"Nothing suggests the photo is wrong."}
+     {t:"People can’t tell what the store sells", ok:true, why:"A bigger photo is one solution. A clearer headline might work too."},
+     {t:"The photo is too small", why:"The client’s first suggestion was about the photo. Their answer to your question shows the real problem."},
+     {t:"The client doesn’t like the layout", why:"The client didn’t talk about the layout. They named a specific problem."},
+     {t:"The photo should be replaced by a different, more expensive one from a stock site", why:"The client didn’t say that it’s the wrong photo."}
    ]},
    {id:"d1u14-cp06", lesson:"d1u14-l6", level:2, q:"What is the most useful thing to do right after a first conversation with a client?", options:[
-     {t:"Write down what you agreed, and ask them to confirm it", ok:true, why:"A written summary of the brief, scope, schedule and revision rounds prevents most later arguments."},
-     {t:"Start designing immediately", why:"Without a confirmed brief, you may design the wrong thing."},
-     {t:"Send an invoice for the full fee", why:"First agree what you will do."},
-     {t:"Wait until they call you again to ask whether you have started on the work", why:"Clarity early is your job."}
+     {t:"Write down what you agreed, and ask them to confirm it", ok:true, why:"If you both confirm the brief, scope, schedule and revision rounds in writing, you avoid most arguments later."},
+     {t:"Start designing immediately", why:"If nobody has confirmed the brief, you may design the wrong thing."},
+     {t:"Send an invoice for the full fee", why:"First you both have to agree on what you’ll do."},
+     {t:"Wait until they call you again to ask whether you have started on the work", why:"It’s your job to make things clear early, so don’t wait for the client."}
    ]},
    {id:"d1u14-cp07", lesson:"d1u14-l7", level:2, q:"Which sentence is a design rationale?", options:[
-     {t:"“The date is bold because people must find it in two seconds.”", ok:true, why:"It has a choice, a “because” and the audience’s need."},
-     {t:"“It looks clean and modern.”", why:"These are adjectives, not reasons."},
-     {t:"“I just felt it.”", why:"It gives no reason linked to the goal."},
-     {t:"“This is the style that most designers are using on social media at the moment.”", why:"A trend is not a reason linked to this goal."}
+     {t:"“The date is bold because people must find it in two seconds.”", ok:true, why:"The sentence gives a choice, a “because” and what the audience needs."},
+     {t:"“It looks clean and modern.”", why:"“Clean” and “modern” are adjectives. They don’t give a reason."},
+     {t:"“I just felt it.”", why:"A feeling doesn’t explain how the choice helps with the goal."},
+     {t:"“This is the style that most designers are using on social media at the moment.”", why:"It may be a trend, but that doesn’t explain why it suits this goal."}
    ]},
    {id:"d1u14-cp08", lesson:"d1u14-l8", level:2, q:"A folder sorted by name shows sign_v1.png, sign_v10.png, sign_v2.png. What fixes the order?", options:[
-     {t:"Leading zeros: sign_v01, sign_v02 … sign_v10", ok:true, why:"With the zero, v10 sorts after v02."},
-     {t:"Adding “final” to the newest file", why:"“Final” doesn’t fix the sort order."},
-     {t:"Writing the version as a word: sign_version_two", why:"Words sort alphabetically, not by number."},
-     {t:"Renaming the newest one “sign_NEW” so that it is easy to find at the top of the list", why:"Then nobody can tell the order of the others."}
+     {t:"Leading zeros: sign_v01, sign_v02 … sign_v10", ok:true, why:"With the leading zero, v02 comes before v10."},
+     {t:"Adding “final” to the newest file", why:"The other files would still be in the wrong order."},
+     {t:"Writing the version as a word: sign_version_two", why:"Words are sorted by the alphabet, so the numbers would be out of order."},
+     {t:"Renaming the newest one “sign_NEW” so that it is easy to find at the top of the list", why:"You’d find the newest file, but nobody could tell the order of the others."}
    ]},
    {id:"d1u14-cp09", lesson:"d1u14-l9", level:2, q:"Which project is co-design, not consulting?", options:[
-     {t:"Patients and a designer meet three times and write and test the clinic signs together", ok:true, why:"People share the making and the decisions."},
-     {t:"Patients vote on three finished sign designs", why:"Voting on finished options is consulting."},
-     {t:"The clinic posts the new signs online", why:"That is informing."},
-     {t:"A survey asks patients whether they like the color green, and the results go to the board", why:"A survey is consulting."}
+     {t:"Patients and a designer meet three times and write and test the clinic signs together", ok:true, why:"The patients and the designer make the signs together and decide together."},
+     {t:"Patients vote on three finished sign designs", why:"The patients only vote on finished designs, so they’re being consulted."},
+     {t:"The clinic posts the new signs online", why:"The clinic only tells people about the signs, so it’s informing them."},
+     {t:"A survey asks patients whether they like the color green, and the results go to the board", why:"The patients only give an opinion in a survey, so they’re being consulted."}
    ]},
    {id:"d1u14-cp10", lesson:"d1u14-l10", level:2, q:"You work alone and want to critique your poster. Which plan is strongest?", options:[
-     {t:"Wait a night, view it at real size, use the four steps in writing, and ask one person three questions", ok:true, why:"It gives fresh eyes, a format and one outside view."},
-     {t:"Look at it again right away and decide whether you like it", why:"You know it too well, and taste isn’t the test."},
-     {t:"Zoom in to perfect the details", why:"Details come after the big picture."},
-     {t:"Post it online and count the likes", why:"Likes don’t tell you whether it meets the brief."}
+     {t:"Wait a night, view it at real size, use the four steps in writing, and ask one person three questions", ok:true, why:"You come back with fresh eyes, you have a method, and you get one view from outside."},
+     {t:"Look at it again right away and decide whether you like it", why:"You’ve just finished it, so you know it too well. And your taste doesn’t show if it meets the brief."},
+     {t:"Zoom in to perfect the details", why:"Look at the whole poster first. Details come later."},
+     {t:"Post it online and count the likes", why:"Likes don’t tell you whether the poster meets the brief."}
    ]},
    {id:"d1u14-cp11", lesson:"d1u14-l2", level:2, q:"You have one afternoon of research for a café poster. Which plan is strongest?", options:[
-     {t:"Watch the café for 20 minutes, ask five customers an open question, and audit five similar posters", ok:true, why:"It covers the place, the people and similar designs in one afternoon."},
-     {t:"Read about color psychology all afternoon", why:"General reading doesn’t tell you about this café."},
-     {t:"Ask the owner what customers think, and skip the customers", why:"Second-hand opinions can be wrong."},
-     {t:"Find the most famous poster online and follow its layout closely", why:"That is copying, not research."}
+     {t:"Watch the café for 20 minutes, ask five customers an open question, and audit five similar posters", ok:true, why:"In one afternoon, you learn about the place, the people and similar designs."},
+     {t:"Read about color psychology all afternoon", why:"Reading about color in general doesn’t tell you anything about this café."},
+     {t:"Ask the owner what customers think, and skip the customers", why:"The owner may be wrong about what customers think, so ask the customers too."},
+     {t:"Find the most famous poster online and follow its layout closely", why:"If you follow someone else’s layout, you’re copying. You won’t learn about the café."}
    ]},
    {id:"d1u14-cp12", lesson:"d1u14-l12", level:2, q:"You are about to print the final poster. Which check is most likely to catch a costly mistake?", options:[
-     {t:"Read every line aloud and check each date and address", ok:true, why:"Wrong facts cost the most."},
-     {t:"Change the headline font one more time", why:"That is a new idea, not a check."},
-     {t:"Make the flag bigger", why:"That is a detail, not a check."},
-     {t:"Add a last comment from a friend, without saving a version first", why:"New changes now bring new risks."}
+     {t:"Read every line aloud and check each date and address", ok:true, why:"If a date or an address is wrong, you may have to print everything again."},
+     {t:"Change the headline font one more time", why:"A new font is a new idea. It doesn’t help you find mistakes."},
+     {t:"Make the flag bigger", why:"The size of the flag is a detail, and changing it won’t show you any mistakes."},
+     {t:"Add a last comment from a friend, without saving a version first", why:"Every new change can bring new mistakes, and you couldn’t go back to a saved version."}
    ]}
   ],
   codex:[
@@ -2278,447 +2278,447 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"d1u14-q01", lesson:"d1u14-l1", level:1, q:"What are the four phases of the Double Diamond?", options:[
-     {t:"Discover, Define, Develop, Deliver", ok:true, why:"There are two diamonds: the problem, then the solution."},
-     {t:"Empathize, Define, Ideate, Prototype", why:"Those are four of the d.school’s five modes."},
-     {t:"Research, Sketch, Make, Test", why:"That is Unit 1’s simpler loop, minus Revise."},
-     {t:"Plan, Do, Check, Act, as used in quality management in factories", why:"That is a different cycle from quality management."}
+     {t:"Discover, Define, Develop, Deliver", ok:true, why:"You find the problem in the first diamond and the solution in the second."},
+     {t:"Empathize, Define, Ideate, Prototype", why:"These are four of the five modes from Stanford’s d.school."},
+     {t:"Research, Sketch, Make, Test", why:"These are the steps of the simpler loop from Unit 1, without Revise."},
+     {t:"Plan, Do, Check, Act, as used in quality management in factories", why:"Plan, Do, Check, Act is a different cycle. It comes from quality management."}
    ]},
    {id:"d1u14-q02", lesson:"d1u14-l1", level:2, q:"Sione is asked to “make a new website for the swimming pool”. Following the first diamond, what should he do first?", options:[
-     {t:"Find out why people struggle now, then write a problem statement", ok:true, why:"Discover and Define come before any solution."},
-     {t:"Choose the website’s colors", why:"That is a solution detail, far too early."},
-     {t:"Build a website quickly and launch it, then see what happens with the visitors over the summer", why:"That skips the problem space."},
-     {t:"Copy another pool’s website", why:"That assumes the problem is the same."}
+     {t:"Find out why people struggle now, then write a problem statement", ok:true, why:"Sione needs to discover and define the problem before he thinks about a solution."},
+     {t:"Choose the website’s colors", why:"Colors are a detail of the solution, so it’s far too early to choose them."},
+     {t:"Build a website quickly and launch it, then see what happens with the visitors over the summer", why:"If Sione starts to build now, he skips the whole first diamond."},
+     {t:"Copy another pool’s website", why:"The other pool may have a different problem, so its website may not help here."}
    ]},
    {id:"d1u14-q03", lesson:"d1u14-l1", level:1, q:"Which is one of the four principles of the Design Council’s Framework for Innovation?", options:[
-     {t:"Put people first", ok:true, why:"The others are communicate visually and inclusively, collaborate and co-create, and iterate."},
-     {t:"Always deliver within one week", why:"The framework sets no time rule."},
-     {t:"Let the most senior person decide every question that comes up in the project", why:"The framework stresses collaboration."},
-     {t:"Avoid prototypes", why:"It asks for iteration and early testing."}
+     {t:"Put people first", ok:true, why:"The other three principles are to communicate visually and inclusively, to collaborate and co-create, and to iterate."},
+     {t:"Always deliver within one week", why:"The framework doesn’t say how long a project should take."},
+     {t:"Let the most senior person decide every question that comes up in the project", why:"The framework asks people to work together. It doesn’t put one person in charge of everything."},
+     {t:"Avoid prototypes", why:"The framework wants you to iterate and test early, so prototypes help."}
    ]},
    {id:"d1u14-q04", lesson:"d1u14-l1", level:2, q:"Which criticism of design thinking is fair, according to this lesson?", options:[
-     {t:"A short workshop can leave the people affected without any real say", ok:true, why:"Empathy from outside is not the same as sharing power."},
-     {t:"Design thinking was invented by one company in 2017 and has never been used anywhere else since", why:"The ideas and the name are much older."},
-     {t:"Prototypes are always a waste of time", why:"Quick prototypes are one of its useful parts."},
-     {t:"Meeting users is never useful", why:"Meeting users is one of its strengths."}
+     {t:"A short workshop can leave the people affected without any real say", ok:true, why:"You can feel empathy for people and still not let them decide anything."},
+     {t:"Design thinking was invented by one company in 2017 and has never been used anywhere else since", why:"The ideas and the name are much older than 2017."},
+     {t:"Prototypes are always a waste of time", why:"Quick prototypes are one of the useful parts of design thinking."},
+     {t:"Meeting users is never useful", why:"Meeting users is one of the strengths of design thinking."}
    ]},
    {id:"d1u14-q05", lesson:"d1u14-l1", level:1, q:"Herbert Simon wrote in 1969 that “everyone designs who devises courses of action aimed at changing existing situations into preferred ones”. What does this tell us about design thinking?", options:[
-     {t:"Its ideas are older than the name, and they reach far beyond posters and products", ok:true, why:"Simon saw design as any planned change for the better, decades before the phrase became famous."},
-     {t:"It was invented by Stanford’s d.school", why:"The d.school made the phrase famous in the 2000s; the ideas are older."},
-     {t:"Only trained designers can do it", why:"Simon’s point was that everyone who plans a change designs."},
-     {t:"It is mainly about how things look, such as color, type and the shape of a logo", why:"Simon was talking about changing situations, not decoration."}
+     {t:"Its ideas are older than the name, and they reach far beyond posters and products", ok:true, why:"For Simon, any planned change for the better was design. He wrote this decades before the phrase became famous."},
+     {t:"It was invented by Stanford’s d.school", why:"The d.school made the phrase famous in the 2000s, but the ideas are older."},
+     {t:"Only trained designers can do it", why:"Simon said that everyone who plans a change designs."},
+     {t:"It is mainly about how things look, such as color, type and the shape of a logo", why:"Simon was talking about changing situations. He didn’t mean how things look."}
    ]},
    {id:"d1u14-q06", lesson:"d1u14-l1", level:3, q:"After testing, Amara learns that people misread her clinic sign because they don’t know the clinic’s new name. What does this show about the process?", options:[
-     {t:"She should loop back to Define, because the problem is wider than the sign", ok:true, why:"A test in the second diamond can send you back to the problem."},
-     {t:"She failed and must start a new project", why:"Looping back is normal, not failure."},
-     {t:"She should ignore it, since the Deliver phase has already started and the plan says to keep going forward", why:"The model isn’t a straight line."},
-     {t:"Tests are not useful", why:"The test found something important."}
+     {t:"She should loop back to Define, because the problem is wider than the sign", ok:true, why:"Amara was in the second diamond, and her test showed her that she has to go back to the problem."},
+     {t:"She failed and must start a new project", why:"Designers often have to go back a step, so Amara hasn’t failed."},
+     {t:"She should ignore it, since the Deliver phase has already started and the plan says to keep going forward", why:"The Double Diamond isn’t a straight line. Amara can go back whenever she learns something new."},
+     {t:"Tests are not useful", why:"The test was useful, because it showed Amara something important."}
    ]},
    /* ---- Lesson 2 ---- */
    {id:"d1u14-q07", lesson:"d1u14-l11", level:1, q:"What does a moodboard show?", options:[
-     {t:"The feeling and direction of a design", ok:true, why:"It uses images, colors, type and words, before the design is made."},
-     {t:"The exact final layout, with every block in its final position and size", why:"That is a comp or mockup."},
-     {t:"The project budget", why:"A moodboard is visual."},
-     {t:"Only photographs", why:"It also has colors, type and words."}
+     {t:"The feeling and direction of a design", ok:true, why:"A moodboard uses images, colors, type and words, and you make it before the design."},
+     {t:"The exact final layout, with every block in its final position and size", why:"For the exact layout, you’d make a comp or a mockup."},
+     {t:"The project budget", why:"A moodboard shows how the design should feel. It has nothing to do with money."},
+     {t:"Only photographs", why:"A moodboard can have photos, but it also has colors, type and words."}
    ]},
    {id:"d1u14-q08", lesson:"d1u14-l2", level:2, q:"Fatima notices that the library bulletin board is crowded with small white notices. What is a useful insight?", options:[
-     {t:"A white notice will disappear here, so strong color or a big shape could help", ok:true, why:"It joins the observation to what it means and what to try."},
-     {t:"The board has many notices", why:"That is only the observation."},
-     {t:"Libraries are boring places that most people never visit anymore", why:"That is an opinion, not research."},
-     {t:"She should put her notice somewhere else", why:"Maybe, but the insight should first say what the place means for the design."}
+     {t:"A white notice will disappear here, so strong color or a big shape could help", ok:true, why:"Fatima says what she saw, what it means for her notice and what she could try."},
+     {t:"The board has many notices", why:"The sentence says what is there, but it doesn’t say what that means."},
+     {t:"Libraries are boring places that most people never visit anymore", why:"The sentence is an opinion about libraries. Nobody found it out by research."},
+     {t:"She should put her notice somewhere else", why:"Another place might be better. But the insight should first say what this board means for the design."}
    ]},
    {id:"d1u14-q09", lesson:"d1u14-l2", level:1, q:"What is a comparative audit?", options:[
-     {t:"Comparing similar designs with the same questions", ok:true, why:"It shows conventions and gaps."},
-     {t:"Checking a client’s accounts and receipts at the end of the financial year", why:"That is a financial audit."},
-     {t:"Testing a design with users", why:"That is a usability test."},
-     {t:"Copying the best design you find", why:"An audit is for learning, not copying."}
+     {t:"Comparing similar designs with the same questions", ok:true, why:"When you compare designs with the same questions, you see their conventions and what is missing."},
+     {t:"Checking a client’s accounts and receipts at the end of the financial year", why:"Checking the accounts is a financial audit."},
+     {t:"Testing a design with users", why:"If you test a design with users, you’re doing a usability test."},
+     {t:"Copying the best design you find", why:"You do an audit to learn from other designs, not to copy them."}
    ]},
    {id:"d1u14-q10", lesson:"d1u14-l11", level:2, q:"Kenji makes one moodboard with every image he likes. The client can’t say what she wants. What would help?", options:[
-     {t:"Two or three boards, each a clear direction with three feeling words", ok:true, why:"Clear, different directions make choosing possible."},
-     {t:"A bigger board with even more images", why:"More images make the direction even less clear."},
-     {t:"Skipping moodboards and making the final design straight away", why:"Then a disagreement costs much more time."},
-     {t:"Asking her to bring her own moodboard, made at home with images from magazines", why:"Choosing a direction is part of the designer’s job."}
+     {t:"Two or three boards, each a clear direction with three feeling words", ok:true, why:"If the directions are clear and different, it’s much easier for the client to choose."},
+     {t:"A bigger board with even more images", why:"With even more images, the direction would be even less clear."},
+     {t:"Skipping moodboards and making the final design straight away", why:"If the client doesn’t like the final design, you lose much more time."},
+     {t:"Asking her to bring her own moodboard, made at home with images from magazines", why:"It’s part of Kenji’s job to suggest a direction."}
    ]},
    {id:"d1u14-q11", lesson:"d1u14-l11", level:2, q:"Why put moodboards away while you sketch?", options:[
-     {t:"So you don’t copy a strong reference by accident", ok:true, why:"A strong example can pull your ideas toward it without you noticing. Lesson 4 explains why."},
-     {t:"Because moodboards are against the rules in most design schools and studios", why:"They are widely used."},
-     {t:"Because the client owns them", why:"Ownership isn’t the reason."},
-     {t:"So you forget the feeling you chose", why:"Keep the feeling; avoid copying details."}
+     {t:"So you don’t copy a strong reference by accident", ok:true, why:"A strong example can pull your ideas toward it, and you may not notice. Lesson 4 explains why."},
+     {t:"Because moodboards are against the rules in most design schools and studios", why:"Moodboards aren’t against the rules. Many designers use them."},
+     {t:"Because the client owns them", why:"It doesn’t matter for this who owns the moodboard."},
+     {t:"So you forget the feeling you chose", why:"You should keep the feeling in mind. You just don’t want to copy the details."}
    ]},
    {id:"d1u14-q12", lesson:"d1u14-l11", level:3, q:"Priya’s moodboard includes an AI-generated image of “local artists at work”. The client wants it on the final poster as a photo of the real artists. What is the right step?", options:[
-     {t:"Use real photos of the artists, taken with their permission, or label the image clearly as AI", ok:true, why:"An AI image must not be shown as real people."},
-     {t:"Use it, because nobody can tell the difference", why:"Showing invented people as real ones misleads the audience."},
-     {t:"Use it, but crop it so the faces can’t be seen", why:"It is still presented as the real artists."},
-     {t:"Ask an AI tool to make it look even more like a real photo, so it fits better with the rest of the poster", why:"That makes the problem worse."}
+     {t:"Use real photos of the artists, taken with their permission, or label the image clearly as AI", ok:true, why:"The people in an AI image aren’t real, so you can’t show them as the real artists."},
+     {t:"Use it, because nobody can tell the difference", why:"The people in the image are invented. If you show them as real artists, you mislead the audience."},
+     {t:"Use it, but crop it so the faces can’t be seen", why:"Even without faces, people would still think that they’re looking at the real artists."},
+     {t:"Ask an AI tool to make it look even more like a real photo, so it fits better with the rest of the poster", why:"The more real the image looks, the more it misleads people."}
    ]},
    /* ---- Lesson 2: research (new items) ---- */
    {id:"d1u14-q61", lesson:"d1u14-l2", level:1, q:"What is field observation?", options:[
-     {t:"Going to the place and watching what happens there", ok:true, why:"You see the real wall, light and people."},
-     {t:"Reading reviews of the place online", why:"That is desk research."},
-     {t:"Collecting five similar posters", why:"That is a comparative audit."},
-     {t:"Asking a manager in a meeting at the office what customers usually think", why:"That is second-hand; you don’t see the place yourself."}
+     {t:"Going to the place and watching what happens there", ok:true, why:"You see the real wall, the real light and the real people."},
+     {t:"Reading reviews of the place online", why:"Reading reviews online is desk research, because you don’t go to the place."},
+     {t:"Collecting five similar posters", why:"When you collect and compare posters, you’re doing a comparative audit."},
+     {t:"Asking a manager in a meeting at the office what customers usually think", why:"The manager only tells you what customers may think. In field observation, you see the place yourself."}
    ]},
    {id:"d1u14-q62", lesson:"d1u14-l2", level:2, q:"Which question is open, not leading?", options:[
-     {t:"“What would make you stop and read a notice here?”", ok:true, why:"People answer in their own words."},
-     {t:"“Wouldn’t a yellow poster stand out?”", why:"It suggests the answer."},
-     {t:"“You’d come if it was free, right?”", why:"It asks people to agree."},
-     {t:"“Don’t you think the old poster was too small and hard to read?”", why:"It hides an opinion."}
+     {t:"“What would make you stop and read a notice here?”", ok:true, why:"People can answer this question in their own words."},
+     {t:"“Wouldn’t a yellow poster stand out?”", why:"The question already tells people that yellow is a good idea."},
+     {t:"“You’d come if it was free, right?”", why:"The word “right?” asks people to agree with you."},
+     {t:"“Don’t you think the old poster was too small and hard to read?”", why:"The question hides an opinion: that the old poster was bad."}
    ]},
    {id:"d1u14-q63", lesson:"d1u14-l2", level:2, q:"Malik asks five people about a gym flyer and writes “people are confused”. What would make his notes more useful?", options:[
-     {t:"Writing what each person said, in their own words", ok:true, why:"Their words show what the confusion is."},
-     {t:"Asking fifty people instead", why:"More answers don’t help if they aren’t written down well."},
-     {t:"Adding his own opinion of the flyer", why:"His opinion isn’t research."},
-     {t:"Writing down their names and phone numbers so he can check with them later", why:"He needs what people said, not who they are."}
+     {t:"Writing what each person said, in their own words", ok:true, why:"When Malik reads people’s own words, he can see what confused them."},
+     {t:"Asking fifty people instead", why:"Fifty answers won’t help more than five if Malik doesn’t write down what people say."},
+     {t:"Adding his own opinion of the flyer", why:"Malik’s opinion doesn’t tell him what other people found confusing."},
+     {t:"Writing down their names and phone numbers so he can check with them later", why:"Malik needs to know what people said. He doesn’t need their names or numbers."}
    ]},
    {id:"d1u14-q64", lesson:"d1u14-l2", level:3, q:"Your audit shows that all eight festival posters use a big photo on top and small dates at the bottom. Your research says people often miss the dates. What should you do?", options:[
-     {t:"Consider breaking the convention on purpose, for example with large dates", ok:true, why:"The audit shows the convention; your research shows why to break it."},
-     {t:"Follow the convention, because everyone does it", why:"A convention is common, not required."},
-     {t:"Copy the best of the eight posters", why:"An audit is for learning, not copying."},
-     {t:"Leave the dates off and add a website, since people can look them up online", why:"People miss dates already; hiding them makes it worse."}
+     {t:"Consider breaking the convention on purpose, for example with large dates", ok:true, why:"The audit shows you what’s common, and your research gives you a good reason to do something else."},
+     {t:"Follow the convention, because everyone does it", why:"The other posters do it this way, but you don’t have to."},
+     {t:"Copy the best of the eight posters", why:"An audit helps you learn from the posters. You shouldn’t copy one."},
+     {t:"Leave the dates off and add a website, since people can look them up online", why:"People already miss the dates. If they aren’t on the poster, even more people will miss them."}
    ]},
    /* ---- Lesson 3: moodboards (new items) ---- */
    {id:"d1u14-q65", lesson:"d1u14-l11", level:1, q:"What is a style tile?", options:[
-     {t:"Your own interface pieces, such as buttons, headings and colors, in one style, without a full page", ok:true, why:"It shows your design pieces, not collected references."},
-     {t:"A collection of photos by other designers", why:"That is closer to a moodboard."},
-     {t:"A finished web page", why:"A style tile has no full page."},
+     {t:"Your own interface pieces, such as buttons, headings and colors, in one style, without a full page", ok:true, why:"A style tile shows pieces that you designed. It isn’t a collection of other people’s images."},
+     {t:"A collection of photos by other designers", why:"A collection of photos by others is closer to a moodboard."},
+     {t:"A finished web page", why:"A style tile only shows single pieces, not a full page."},
      {t:"A pattern of floor tiles used in interior design for kitchens and bathrooms", why:"In web design, a style tile shows interface pieces such as buttons, headings and colors in one style."}
    ]},
    {id:"d1u14-q66", lesson:"d1u14-l11", level:2, q:"Two moodboards for a bakery flyer look almost the same: the same colors and the same type. What is the problem?", options:[
-     {t:"The client can’t really choose a direction", ok:true, why:"Boards are for choosing, so they must differ."},
-     {t:"Two boards are too many", why:"Two or three is normal."},
-     {t:"Moodboards must never share a color", why:"Sharing one color is fine; sharing everything is the problem."},
-     {t:"They should have been made in a paid design app, not on paper", why:"The tool doesn’t matter."}
+     {t:"The client can’t really choose a direction", ok:true, why:"The client should be able to choose, so the boards have to be different."},
+     {t:"Two boards are too many", why:"It’s normal to show two or three boards."},
+     {t:"Moodboards must never share a color", why:"The boards may share a color. The problem is that they share everything."},
+     {t:"They should have been made in a paid design app, not on paper", why:"You can make a moodboard on paper or in any app."}
    ]},
    /* ---- Lesson 3 ---- */
    {id:"d1u14-q13", lesson:"d1u14-l3", level:1, q:"What is divergent thinking?", options:[
-     {t:"Making many different answers to one question", ok:true, why:"It aims for quantity and variety, without judging yet."},
-     {t:"Choosing the best answer from a list of options using clear criteria", why:"That is convergent thinking."},
-     {t:"Moving away from the brief on purpose", why:"It means producing many different answers, not leaving the brief."},
-     {t:"Following one idea to the end", why:"That is the opposite."}
+     {t:"Making many different answers to one question", ok:true, why:"You want many different ideas, and you don’t judge them yet."},
+     {t:"Choosing the best answer from a list of options using clear criteria", why:"If you choose the best answer from a list, you’re thinking convergently."},
+     {t:"Moving away from the brief on purpose", why:"You still work on the brief, but you look for many different answers to it."},
+     {t:"Following one idea to the end", why:"If you follow only one idea, you don’t get many different answers."}
    ]},
    {id:"d1u14-q14", lesson:"d1u14-l3", level:2, q:"A team brainstorms out loud. Two people talk most and others forget their ideas while waiting. Which change does the research support?", options:[
-     {t:"Write ideas alone first, then share", ok:true, why:"Brainwriting avoids production blocking and gives everyone a voice."},
-     {t:"Make the group bigger", why:"More people means more waiting."},
-     {t:"Let the most senior person speak first so everyone knows which direction is wanted", why:"That narrows ideas early."},
-     {t:"Stop making ideas and pick the first one", why:"That skips divergence."}
+     {t:"Write ideas alone first, then share", ok:true, why:"This is called brainwriting. Nobody has to wait for their turn, so there’s no production blocking and everyone has a voice."},
+     {t:"Make the group bigger", why:"In a bigger group, people have to wait even longer for their turn."},
+     {t:"Let the most senior person speak first so everyone knows which direction is wanted", why:"If the senior person speaks first, the others will probably think in the same direction."},
+     {t:"Stop making ideas and pick the first one", why:"The team would choose before it has enough different ideas."}
    ]},
    {id:"d1u14-q15", lesson:"d1u14-l3", level:1, q:"What is design fixation?", options:[
-     {t:"Getting stuck on one idea or example without noticing", ok:true, why:"Jansson and Smith (1991) showed students copying an example’s features."},
-     {t:"Fixing mistakes in a design", why:"Design fixation means getting stuck on a first idea or an example, so new ideas copy its features."},
-     {t:"Keeping a design the same size on every device, so that it never changes", why:"That is about layout."},
-     {t:"Choosing a final idea", why:"That is convergence."}
+     {t:"Getting stuck on one idea or example without noticing", ok:true, why:"In a study by Jansson and Smith (1991), students copied features of an example they had seen."},
+     {t:"Fixing mistakes in a design", why:"“Fixation” has nothing to do with fixing things. It means getting stuck on a first idea or an example, so new ideas copy its features."},
+     {t:"Keeping a design the same size on every device, so that it never changes", why:"The size on different devices is a question of layout."},
+     {t:"Choosing a final idea", why:"When you choose a final idea, you’re converging."}
    ]},
    {id:"d1u14-q16", lesson:"d1u14-l3", level:2, q:"Which set of three ideas shows the most real variety?", options:[
-     {t:"A type-only poster, a big-photo poster and a big-symbol poster", ok:true, why:"Each changes what leads."},
-     {t:"The same poster in three slightly different blues", why:"These are versions of one idea."},
-     {t:"The same poster with the title 2 mm, 4 mm and 6 mm higher", why:"These are small moves, not new ideas."},
-     {t:"The same poster printed on three different kinds of paper from the store", why:"That is a production choice, not variety in ideas."}
+     {t:"A type-only poster, a big-photo poster and a big-symbol poster", ok:true, why:"A different thing leads each poster: type, a photo or a symbol."},
+     {t:"The same poster in three slightly different blues", why:"Three similar blues give you three versions of one idea."},
+     {t:"The same poster with the title 2 mm, 4 mm and 6 mm higher", why:"If the title moves a few millimeters, it’s still the same idea."},
+     {t:"The same poster printed on three different kinds of paper from the store", why:"The paper matters when you print, but the idea on it stays the same."}
    ]},
    {id:"d1u14-q17", lesson:"d1u14-l3", level:2, q:"In Dow and colleagues’ study, which group made better final ads?", options:[
-     {t:"The group that made three prototypes before feedback on all three", ok:true, why:"Their ads got more clicks and higher expert ratings."},
-     {t:"The group that got feedback after each single prototype", why:"That serial group did less well."},
-     {t:"Both groups made exactly the same results in every measure the researchers used", why:"There were clear differences."},
-     {t:"The group with more time", why:"Both had the same time."}
+     {t:"The group that made three prototypes before feedback on all three", ok:true, why:"Their ads got more clicks, and experts rated them higher."},
+     {t:"The group that got feedback after each single prototype", why:"This was the serial group, and its ads did less well."},
+     {t:"Both groups made exactly the same results in every measure the researchers used", why:"The study found clear differences between the groups."},
+     {t:"The group with more time", why:"Both groups had the same amount of time."}
    ]},
    {id:"d1u14-q18", lesson:"d1u14-l3", level:3, q:"Tomás has eight sketches. He likes number 5 best, but number 2 scores highest against the brief. What should he do?", options:[
-     {t:"Lead with number 2, and see whether part of 5 can be combined with it", ok:true, why:"Criteria from the brief decide; combinations keep good parts."},
-     {t:"Choose 5, because his taste matters most", why:"The brief, not taste, decides."},
-     {t:"Start again with eight new sketches", why:"He already has a strong option."},
-     {t:"Ask friends to vote one by one, out loud, and go with whatever gets the most votes", why:"Open votes copy each other and ignore the criteria."}
+     {t:"Lead with number 2, and see whether part of 5 can be combined with it", ok:true, why:"The criteria from the brief decide which idea leads, and Tomás can still use the good parts of number 5."},
+     {t:"Choose 5, because his taste matters most", why:"Tomás should choose by the brief, not by his own taste."},
+     {t:"Start again with eight new sketches", why:"Tomás already has a strong sketch, so he doesn’t need to start again."},
+     {t:"Ask friends to vote one by one, out loud, and go with whatever gets the most votes", why:"When people vote out loud, they copy each other, and they don’t think about the criteria."}
    ]},
    /* ---- Lesson 4 ---- */
    {id:"d1u14-q19", lesson:"d1u14-l4", level:1, q:"What are Ron Berger’s three tests for critique?", options:[
-     {t:"Kind, specific, helpful", ok:true, why:"Critique should be about the work, point to a part, and be useful for the next draft."},
-     {t:"Short, fast, final", why:"His tests are kind, specific and helpful, not short, fast and final."},
-     {t:"Positive, negative, positive", why:"That is the feedback sandwich."},
-     {t:"Describe, analyze, judge, which you learned in the first unit", why:"That is Unit 1’s critique order."}
+     {t:"Kind, specific, helpful", ok:true, why:"A good critique is about the work, points to one part of it and helps with the next draft."},
+     {t:"Short, fast, final", why:"Berger’s tests aren’t about speed. A critique can take time."},
+     {t:"Positive, negative, positive", why:"Positive, negative, positive is called the feedback sandwich."},
+     {t:"Describe, analyze, judge, which you learned in the first unit", why:"Describe, analyze, judge is the order you learned in Unit 1."}
    ]},
    {id:"d1u14-q20", lesson:"d1u14-l4", level:2, q:"In a Critical Response session, a responder asks, “Isn’t the photo too dark?” during step 3. What is the problem?", options:[
-     {t:"It is an opinion hidden in a question; step 3 needs neutral questions", ok:true, why:"A neutral version: “What did you want the photo to show?”"},
-     {t:"Questions aren’t allowed in step 3", why:"Step 3 is for questions."},
-     {t:"Photos can’t be discussed", why:"Anything in the work can be discussed."},
-     {t:"Only the facilitator may ask questions", why:"Responders ask in step 3."}
+     {t:"It is an opinion hidden in a question; step 3 needs neutral questions", ok:true, why:"The question tells the artist that the photo is too dark. A neutral question would be “What did you want the photo to show?”"},
+     {t:"Questions aren’t allowed in step 3", why:"Responders are supposed to ask questions in step 3."},
+     {t:"Photos can’t be discussed", why:"People can talk about anything in the work, and that includes photos."},
+     {t:"Only the facilitator may ask questions", why:"In step 3, the responders ask the questions."}
    ]},
    {id:"d1u14-q21", lesson:"d1u14-l4", level:1, q:"Who created the Critical Response Process, and when?", options:[
-     {t:"Liz Lerman, in 1990", ok:true, why:"Lerman is a choreographer, and the process is now used in many fields."},
-     {t:"Ed Catmull, in 2014", why:"He wrote about Pixar’s Braintrust."},
-     {t:"The UK Design Council, in 2004", why:"It created the Double Diamond."},
+     {t:"Liz Lerman, in 1990", ok:true, why:"Liz Lerman is a choreographer, and people in many fields use her process today."},
+     {t:"Ed Catmull, in 2014", why:"Catmull wrote about Pixar’s Braintrust."},
+     {t:"The UK Design Council, in 2004", why:"The Design Council created the Double Diamond."},
      {t:"Edmund Feldman, the art educator whose stages you used in the first unit", why:"Feldman’s stages are a different method."}
    ]},
    {id:"d1u14-q22", lesson:"d1u14-l4", level:2, q:"Thirty people from five countries must critique a design in ten minutes. Which format fits best?", options:[
-     {t:"Silent critique with written notes", ok:true, why:"Everyone can respond at once, in writing, at their own pace."},
-     {t:"A round robin where each person speaks for one minute", why:"Thirty minutes would be needed."},
-     {t:"An open discussion", why:"A few voices would dominate."},
-     {t:"A full Critical Response Process with every responder speaking in each of the four steps", why:"That is too long for thirty people in ten minutes."}
+     {t:"Silent critique with written notes", ok:true, why:"Everyone can write at the same time and at their own pace."},
+     {t:"A round robin where each person speaks for one minute", why:"With thirty people, this would take thirty minutes, and you only have ten."},
+     {t:"An open discussion", why:"In an open discussion, a few people would do most of the talking."},
+     {t:"A full Critical Response Process with every responder speaking in each of the four steps", why:"With thirty people, this process takes much longer than ten minutes."}
    ]},
    {id:"d1u14-q23", lesson:"d1u14-l4", level:2, q:"What is the difference between a critique and an approval meeting?", options:[
-     {t:"A critique improves work in progress; an approval meeting decides yes or no", ok:true, why:"Mixing them makes people defensive."},
-     {t:"There is no difference between them", why:"They have different goals."},
-     {t:"A critique only happens after the design is printed", why:"It is for work in progress."},
-     {t:"An approval meeting is always longer and needs more people than a critique", why:"Length isn’t the difference."}
+     {t:"A critique improves work in progress; an approval meeting decides yes or no", ok:true, why:"If you mix the two, people start to defend their work."},
+     {t:"There is no difference between them", why:"There is a difference, because the two meetings have different goals."},
+     {t:"A critique only happens after the design is printed", why:"You have a critique while the design isn’t finished yet."},
+     {t:"An approval meeting is always longer and needs more people than a critique", why:"The two meetings don’t differ in how long they take."}
    ]},
    {id:"d1u14-q24", lesson:"d1u14-l4", level:3, q:"In Mei’s team, the boss always speaks first in critiques and everyone agrees. What would help most?", options:[
-     {t:"Let newer people speak first, or collect silent written notes first", ok:true, why:"It reduces the effect of power on the answers."},
-     {t:"Cancel critiques", why:"Critique is still valuable."},
-     {t:"Ask the boss to speak for longer", why:"That makes the problem worse."},
-     {t:"Let only the boss give opinions, since everyone agrees with the boss anyway in the end", why:"Then the team loses everyone else’s view."}
+     {t:"Let newer people speak first, or collect silent written notes first", ok:true, why:"People say more of what they really think if they haven’t heard the boss yet."},
+     {t:"Cancel critiques", why:"The team can still learn a lot from critiques, so don’t cancel them."},
+     {t:"Ask the boss to speak for longer", why:"People would hear even more of the boss’s opinion before they speak."},
+     {t:"Let only the boss give opinions, since everyone agrees with the boss anyway in the end", why:"The team would never hear what everyone else thinks."}
    ]},
    /* ---- Lesson 5 ---- */
    {id:"d1u14-q25", lesson:"d1u14-l5", level:1, q:"What does a feedback log record for each comment?", options:[
-     {t:"Who, what they said, the problem, a decision and a reason", ok:true, why:"It turns comments into decisions."},
-     {t:"Only the comments you agree with", why:"Log all of them, including those you decline."},
-     {t:"The time each person spoke, to the second, and how loudly", why:"That is not useful for decisions."},
-     {t:"Only the client’s comments", why:"Audience comments matter too."}
+     {t:"Who, what they said, the problem, a decision and a reason", ok:true, why:"A log like this helps you make a decision about every comment."},
+     {t:"Only the comments you agree with", why:"Write down all the comments, even the ones you decline."},
+     {t:"The time each person spoke, to the second, and how loudly", why:"The time and the volume don’t help you decide anything."},
+     {t:"Only the client’s comments", why:"Comments from the audience matter too, not only the client’s."}
    ]},
    {id:"d1u14-q26", lesson:"d1u14-l5", level:2, q:"Lucía’s client says, “Use red.” What should Lucía ask first?", options:[
-     {t:"“What feeling or problem are you noticing?”", ok:true, why:"It finds the problem behind the prescription."},
-     {t:"“Which red?”", why:"That accepts the solution before understanding it."},
-     {t:"“Why do you always want red in every single project we do together?”", why:"It sounds defensive, and it doesn’t find the problem."},
-     {t:"Nothing; change it now", why:"First understand the problem."}
+     {t:"“What feeling or problem are you noticing?”", ok:true, why:"“Use red” is a solution. With this question, Lucía finds out what the problem is."},
+     {t:"“Which red?”", why:"With this question, Lucía would accept the solution before she understands the problem."},
+     {t:"“Why do you always want red in every single project we do together?”", why:"The question sounds annoyed, and Lucía won’t find out what the problem is."},
+     {t:"Nothing; change it now", why:"Lucía should understand the problem before she changes anything."}
    ]},
    {id:"d1u14-q27", lesson:"d1u14-l5", level:2, q:"Three people from the audience independently say they couldn’t find the date. What does this mean?", options:[
-     {t:"A pattern: strong evidence of a real problem", ok:true, why:"Several people with the same problem outweigh one person’s taste."},
-     {t:"Three people have the same taste", why:"Finding information isn’t taste."},
-     {t:"Nothing, because they aren’t designers and don’t understand how a poster works", why:"The audience is who the design is for."},
-     {t:"The date should be removed", why:"The date is needed; it must be easier to find."}
+     {t:"A pattern: strong evidence of a real problem", ok:true, why:"Three people had the same problem on their own. That tells you much more than one person’s taste."},
+     {t:"Three people have the same taste", why:"They couldn’t find a fact that they needed, and that has nothing to do with taste."},
+     {t:"Nothing, because they aren’t designers and don’t understand how a poster works", why:"They don’t have to be designers. The poster is made for people like them."},
+     {t:"The date should be removed", why:"People need the date, so make it easier to find."}
    ]},
    {id:"d1u14-q28", lesson:"d1u14-l5", level:1, q:"Which is a good way to ask for feedback on rough sketches?", options:[
-     {t:"“Which idea makes you want to come? Please ignore the colors.”", ok:true, why:"It is specific, and right for the stage."},
-     {t:"“What do you think?”", why:"It is too open, so you’ll get comments about taste."},
-     {t:"“Is the spelling right?”", why:"It is too early to check spelling."},
-     {t:"“Do you like it?”", why:"It invites taste, not information."}
+     {t:"“Which idea makes you want to come? Please ignore the colors.”", ok:true, why:"The question is specific, and it fits rough sketches."},
+     {t:"“What do you think?”", why:"The question is too open, so most people will just talk about their taste."},
+     {t:"“Is the spelling right?”", why:"Rough sketches don’t have final text yet, so it’s too early to check the spelling."},
+     {t:"“Do you like it?”", why:"People will only tell you about their taste, and that doesn’t help you much."}
    ]},
    {id:"d1u14-q29", lesson:"d1u14-l5", level:2, q:"Your friend Dario wants purple “because I love purple”. The client chose a different direction. What should you do?", options:[
-     {t:"Decline politely, with a short reason, and thank him", ok:true, why:"It is one person’s taste against the agreed direction."},
-     {t:"Change everything to purple", why:"Taste is not evidence."},
-     {t:"Ignore him without a word", why:"Closing the loop politely keeps the relationship."},
-     {t:"Add a little purple somewhere so he is happy, even though it does not fit the chosen colors", why:"Mixing to please everyone weakens the design."}
+     {t:"Decline politely, with a short reason, and thank him", ok:true, why:"Dario is one person with one taste, and the client has already chosen a direction."},
+     {t:"Change everything to purple", why:"Dario’s taste isn’t evidence that purple would work better."},
+     {t:"Ignore him without a word", why:"A polite answer closes the loop and keeps your friendship in good shape."},
+     {t:"Add a little purple somewhere so he is happy, even though it does not fit the chosen colors", why:"A design gets weaker when you add things to make everyone happy."}
    ]},
    {id:"d1u14-q30", lesson:"d1u14-l5", level:3, q:"A client asks for a change you think works against their own goal. What is the best approach?", options:[
-     {t:"Explain the risk, then respect their decision or offer to test both", ok:true, why:"The client owns the goals; you own how the design reaches them."},
-     {t:"Refuse to make any change", why:"That damages trust."},
-     {t:"Make the change silently and say nothing about the risk, because the client is always right", why:"The client needs your expert view to decide."},
-     {t:"Make a different change without telling them", why:"That breaks trust."}
+     {t:"Explain the risk, then respect their decision or offer to test both", ok:true, why:"The client decides on the goals. You know how the design can reach them, so explain the risk."},
+     {t:"Refuse to make any change", why:"If you refuse everything, the client will stop trusting you."},
+     {t:"Make the change silently and say nothing about the risk, because the client is always right", why:"The client can only decide well if you share what you know as an expert."},
+     {t:"Make a different change without telling them", why:"If the client finds out, they won’t trust you anymore."}
    ]},
    /* ---- Lesson 6 ---- */
    {id:"d1u14-q31", lesson:"d1u14-l6", level:1, q:"What is scope creep?", options:[
-     {t:"A project growing beyond what was agreed, one small request at a time", ok:true, why:"Each extra looks small; together they can double the work."},
-     {t:"A design that is too small", why:"Scope creep means a project slowly growing beyond what was agreed, through small extra requests."},
-     {t:"Agreeing on the scope", why:"That prevents scope creep."},
-     {t:"A change the client asks for inside an agreed revision round", why:"That is part of the agreed scope."}
+     {t:"A project growing beyond what was agreed, one small request at a time", ok:true, why:"Each extra request looks small, but together they can double the work."},
+     {t:"A design that is too small", why:"Scope creep has nothing to do with the size of the design. It means that a project slowly grows beyond what was agreed, through small extra requests."},
+     {t:"Agreeing on the scope", why:"If you agree on the scope, you help to prevent scope creep."},
+     {t:"A change the client asks for inside an agreed revision round", why:"A change in an agreed round is part of the scope."}
    ]},
    {id:"d1u14-q32", lesson:"d1u14-l6", level:2, q:"Grace asks for “something nice for the catering business”. What should come first?", options:[
-     {t:"A first conversation with questions about goal, audience, deliverables and constraints", ok:true, why:"A vague request needs a clear brief."},
-     {t:"Three finished logos", why:"Design before the goal is clear risks the wrong work."},
-     {t:"An invoice", why:"First agree what you will do."},
-     {t:"A long questionnaire with fifty questions sent by email before you have even spoken", why:"A conversation works better at the start."}
+     {t:"A first conversation with questions about goal, audience, deliverables and constraints", ok:true, why:"“Something nice” is vague, so you need a conversation to get to a clear brief."},
+     {t:"Three finished logos", why:"If you design before the goal is clear, you may make the wrong thing."},
+     {t:"An invoice", why:"First you both have to agree on what you’ll do."},
+     {t:"A long questionnaire with fifty questions sent by email before you have even spoken", why:"At the start, a conversation works better than a long list of questions."}
    ]},
    {id:"d1u14-q33", lesson:"d1u14-l6", level:1, q:"What is a revision round?", options:[
-     {t:"One agreed round of client feedback and design changes", ok:true, why:"Agreements often include a number, such as two."},
-     {t:"A new project", why:"It is part of the agreed project."},
-     {t:"A new deliverable added to the project", why:"That is outside the scope, not a revision."},
-     {t:"A meeting where the client checks the invoice line by line", why:"A revision round is one agreed round of client feedback and design changes."}
+     {t:"One agreed round of client feedback and design changes", ok:true, why:"Agreements often say how many rounds there are, for example two."},
+     {t:"A new project", why:"A revision round belongs to the project you’ve agreed on."},
+     {t:"A new deliverable added to the project", why:"A new deliverable is outside the scope, so it isn’t a revision."},
+     {t:"A meeting where the client checks the invoice line by line", why:"A revision round isn’t about the invoice. It’s one agreed round of client feedback and design changes."}
    ]},
    {id:"d1u14-q34", lesson:"d1u14-l6", level:2, q:"A website runs a “logo contest”: designers send finished logos, and only the winner is paid. What is this an example of?", options:[
-     {t:"Spec work", ok:true, why:"Designers do full work for free, in the hope of being chosen."},
-     {t:"A project fee", why:"Only one designer is paid at all."},
-     {t:"A kill fee", why:"That pays for work done when a project is canceled."},
-     {t:"A revision round", why:"A revision round is an agreed set of changes after the client chooses an idea."}
+     {t:"Spec work", ok:true, why:"The designers do all the work for free and hope to be chosen."},
+     {t:"A project fee", why:"With a project fee, the designer is paid for the project. Here most designers get nothing."},
+     {t:"A kill fee", why:"A kill fee pays for work that’s already done when a project is canceled."},
+     {t:"A revision round", why:"A revision round is an agreed set of changes after the client has chosen an idea."}
    ]},
    {id:"d1u14-q35", lesson:"d1u14-l6", level:2, q:"Which statement about agreements is accurate?", options:[
-     {t:"A license gives permission to use work; a transfer moves the copyright", ok:true, why:"These are very different, and laws vary by country."},
+     {t:"A license gives permission to use work; a transfer moves the copyright", ok:true, why:"The two are very different, and the laws vary by country."},
      {t:"Agreements only matter for large companies", why:"A clear written summary helps in small jobs too."},
-     {t:"Every country uses the same contract", why:"Laws and customs vary."},
-     {t:"Once you send the files, the client always owns the copyright, whatever the agreement says", why:"It depends on the agreement and the law."}
+     {t:"Every country uses the same contract", why:"Laws and customs differ from country to country."},
+     {t:"Once you send the files, the client always owns the copyright, whatever the agreement says", why:"It depends on the agreement and on the law."}
    ]},
    {id:"d1u14-q36", lesson:"d1u14-l6", level:3, q:"Tavita’s group wants a pattern from their culture on a poster. What should the designer do?", options:[
-     {t:"Ask what the pattern means and who may use it, and get the group’s agreement", ok:true, why:"Respectful borrowing starts with asking."},
-     {t:"Find a similar pattern online and use it", why:"That skips meaning and permission."},
-     {t:"Invent a new pattern that looks similar", why:"It may still misuse meaning."},
-     {t:"Avoid any culture-specific design, because it is always too risky to use in a poster", why:"The group asked for it; ask and agree."}
+     {t:"Ask what the pattern means and who may use it, and get the group’s agreement", ok:true, why:"If the designer wants to use the pattern with respect, the first step is to ask."},
+     {t:"Find a similar pattern online and use it", why:"The designer wouldn’t know what the pattern means or whether they may use it."},
+     {t:"Invent a new pattern that looks similar", why:"A pattern that looks similar may still use the meaning in the wrong way."},
+     {t:"Avoid any culture-specific design, because it is always too risky to use in a poster", why:"The group asked for the pattern, so the designer doesn’t have to avoid it. They should ask and agree on it together."}
    ]},
    /* ---- Lesson 7 ---- */
    {id:"d1u14-q37", lesson:"d1u14-l7", level:1, q:"Where should a design presentation start?", options:[
-     {t:"With the goal and audience you agreed", ok:true, why:"Then everyone judges against the same thing."},
-     {t:"With the typefaces", why:"That invites taste comments."},
-     {t:"With your personal story as a designer and how you first started", why:"Your personal story is not the focus of a design presentation."},
-     {t:"With the price", why:"The goal comes first."}
+     {t:"With the goal and audience you agreed", ok:true, why:"When everyone knows the goal, they all judge the design by the same thing."},
+     {t:"With the typefaces", why:"If you start with typefaces, people will tell you about their taste."},
+     {t:"With your personal story as a designer and how you first started", why:"The presentation is about the design, not about you."},
+     {t:"With the price", why:"Before you talk about the price, people need to know the goal."}
    ]},
    {id:"d1u14-q38", lesson:"d1u14-l7", level:2, q:"Which is a design rationale for a large, bold date?", options:[
-     {t:"“People passing must find the date in two seconds.”", ok:true, why:"It links the choice to the audience’s need."},
-     {t:"“It looks good.”", why:"That is taste, not a reason."},
-     {t:"“Bold is popular right now with many well-known designers.”", why:"That is a trend, not a link to the goal."},
-     {t:"“I always make dates bold.”", why:"That is a habit, not a reason."}
+     {t:"“People passing must find the date in two seconds.”", ok:true, why:"The sentence explains the bold date with something the audience needs."},
+     {t:"“It looks good.”", why:"“It looks good” is a matter of taste. It doesn’t give a reason."},
+     {t:"“Bold is popular right now with many well-known designers.”", why:"The sentence talks about a trend. It doesn’t say how a bold date helps with the goal."},
+     {t:"“I always make dates bold.”", why:"The sentence is about a habit. It doesn’t explain why this date should be bold."}
    ]},
    {id:"d1u14-q39", lesson:"d1u14-l7", level:2, q:"Dmitri is presenting three options. One is weak and he added it “to make the others look better”. What is the risk?", options:[
-     {t:"The client may choose the weak one", ok:true, why:"Present only options you would deliver."},
-     {t:"None; weak options help", why:"Clients often pick them."},
-     {t:"Three options is too few for any client to choose from", why:"Two or three real options is fine."},
-     {t:"Clients never look at the third option", why:"Clients look at every option you show."}
+     {t:"The client may choose the weak one", ok:true, why:"Dmitri should only show options that he’d be happy to deliver."},
+     {t:"None; weak options help", why:"Weak options can hurt you, because clients often choose them."},
+     {t:"Three options is too few for any client to choose from", why:"Two or three real options are enough."},
+     {t:"Clients never look at the third option", why:"Clients look at every option you show them."}
    ]},
    {id:"d1u14-q40", lesson:"d1u14-l7", level:1, q:"What is a presentation board?", options:[
-     {t:"One page with the brief, the design and the main reasons", ok:true, why:"It works without the designer present."},
-     {t:"A style tile with buttons and headings", why:"A style tile shows interface pieces, not a design with its reasons."},
-     {t:"A moodboard", why:"A moodboard shows references before the design."},
-     {t:"A large printed copy of the design without any text or explanation around it", why:"The reasons are part of it."}
+     {t:"One page with the brief, the design and the main reasons", ok:true, why:"People can understand the board even if the designer isn’t there."},
+     {t:"A style tile with buttons and headings", why:"A style tile shows interface pieces. It doesn’t show a design with the reasons for it."},
+     {t:"A moodboard", why:"A moodboard comes before the design and shows references."},
+     {t:"A large printed copy of the design without any text or explanation around it", why:"A presentation board also needs text that gives the reasons."}
    ]},
    {id:"d1u14-q41", lesson:"d1u14-l7", level:2, q:"In a meeting, the client says, “I don’t like the font.” What is the best first response?", options:[
-     {t:"“What does it make you think of?”", ok:true, why:"Find the problem behind the comment."},
-     {t:"“It’s the correct font.”", why:"Defending stops the conversation."},
-     {t:"Change it on the spot, choosing whatever font the client happens to mention first", why:"First understand the problem."},
-     {t:"Move on without answering", why:"The concern needs an answer."}
+     {t:"“What does it make you think of?”", ok:true, why:"With this question, you find out what the problem is."},
+     {t:"“It’s the correct font.”", why:"If you defend the font, the conversation is over before you’ve learned anything."},
+     {t:"Change it on the spot, choosing whatever font the client happens to mention first", why:"First find out what bothers the client about the font."},
+     {t:"Move on without answering", why:"The client has told you about a concern, so you should answer it."}
    ]},
    {id:"d1u14-q42", lesson:"d1u14-l7", level:3, q:"Hana can’t meet her client and sends a written walkthrough. Which ending will get a decision?", options:[
-     {t:"“Please choose A or B by Friday, May 7.”", ok:true, why:"It makes a clear request and gives a date."},
-     {t:"“Thoughts?”", why:"It is too open: it asks no clear question and gives no date."},
-     {t:"“I hope you like it!”", why:"There is no request or date in it."},
-     {t:"“Let me know if you have any feedback at all, whenever you have time.”", why:"It asks for no decision and gives no date."}
+     {t:"“Please choose A or B by Friday, May 7.”", ok:true, why:"Hana tells the client what to decide and gives a date."},
+     {t:"“Thoughts?”", why:"“Thoughts?” is too open. Hana doesn’t ask a clear question or give a date."},
+     {t:"“I hope you like it!”", why:"Hana sounds friendly, but she doesn’t ask for anything or give a date."},
+     {t:"“Let me know if you have any feedback at all, whenever you have time.”", why:"Hana doesn’t ask for a decision, and she doesn’t give a date."}
    ]},
    /* ---- Lesson 8 ---- */
    {id:"d1u14-q43", lesson:"d1u14-l8", level:1, q:"Which date format sorts correctly in file names?", options:[
-     {t:"2027-09-21", ok:true, why:"This is ISO 8601: year, month, day."},
-     {t:"21-09-2027", why:"It sorts by day first."},
-     {t:"09-21-2027", why:"It sorts by month first, before the year."},
-     {t:"Sept 21, 2027, written out with the month name", why:"Month names don’t sort in order."}
+     {t:"2027-09-21", ok:true, why:"The ISO 8601 format goes from the year to the month to the day, so the names sort correctly."},
+     {t:"21-09-2027", why:"With the day first, all the files from the 21st of any month end up together."},
+     {t:"09-21-2027", why:"With the month first, files from different years get mixed up."},
+     {t:"Sept 21, 2027, written out with the month name", why:"The names of the months would be sorted by the alphabet, so April would come before January."}
    ]},
    {id:"d1u14-q44", lesson:"d1u14-l8", level:2, q:"Ana makes six changes in one version, and the design gets worse. What would have helped?", options:[
-     {t:"One main change per version, so she could see which change hurt", ok:true, why:"Then comparing versions shows each change’s effect."},
-     {t:"Naming the file “final”", why:"Names don’t show which change hurt."},
-     {t:"Saving less often", why:"She needs more meaningful versions, not fewer."},
-     {t:"Deleting all the earlier versions so that the folder is tidier and easier to read", why:"Then she can’t go back."}
+     {t:"One main change per version, so she could see which change hurt", ok:true, why:"Ana could then compare the versions and see what each change did."},
+     {t:"Naming the file “final”", why:"A file name like “final” doesn’t show which change made the design worse."},
+     {t:"Saving less often", why:"Ana needs more versions with a clear change, not fewer."},
+     {t:"Deleting all the earlier versions so that the folder is tidier and easier to read", why:"If Ana deletes the earlier versions, she can’t go back to a better one."}
    ]},
    {id:"d1u14-q45", lesson:"d1u14-l8", level:1, q:"What is a changelog?", options:[
-     {t:"A list of versions with what changed and why", ok:true, why:"The why is what you forget later."},
-     {t:"The list of comments from a critique", why:"That is a feedback log."},
-     {t:"An app’s automatic backup that is stored safely in the cloud", why:"A changelog is written by you."},
-     {t:"The list of files in a folder", why:"It records changes and reasons."}
+     {t:"A list of versions with what changed and why", ok:true, why:"Write down the reasons too, because you’ll forget those first."},
+     {t:"The list of comments from a critique", why:"The comments from a critique go into a feedback log."},
+     {t:"An app’s automatic backup that is stored safely in the cloud", why:"An app can make a backup for you, but you write a changelog yourself."},
+     {t:"The list of files in a folder", why:"A list of files doesn’t tell you what changed or why."}
    ]},
    {id:"d1u14-q46", lesson:"d1u14-l8", level:2, q:"In the Design Lab, Oluwaseun has made 14 versions of one task. What happens to the oldest?", options:[
-     {t:"The lab keeps the 10 latest plus the ★ best, so older ones are removed", ok:true, why:"Mark your best and export what matters."},
-     {t:"All 14 are kept forever", why:"The lab keeps 10 latest plus the best."},
-     {t:"They move to another device", why:"Versions stay on this device."},
-     {t:"They are sent to the teacher for checking and kept in an online account", why:"Work stays on the device."}
+     {t:"The lab keeps the 10 latest plus the ★ best, so older ones are removed", ok:true, why:"Oluwaseun should mark the best version and export the ones that matter."},
+     {t:"All 14 are kept forever", why:"The lab only keeps the 10 latest versions and the best one."},
+     {t:"They move to another device", why:"The versions stay on this device."},
+     {t:"They are sent to the teacher for checking and kept in an online account", why:"The work stays on the device, and the lab doesn’t send it to anyone."}
    ]},
    {id:"d1u14-q47", lesson:"d1u14-l8", level:2, q:"Why is version history not the same as a backup?", options:[
-     {t:"It is often stored with the original, so both can be lost together", ok:true, why:"Keep a second copy elsewhere."},
-     {t:"Version history only keeps one version", why:"It usually keeps many."},
-     {t:"Backups can’t store images", why:"Backups can store any kind of file."},
-     {t:"They are the same thing, so it doesn’t matter which one you use for important work", why:"They protect against different things."}
+     {t:"It is often stored with the original, so both can be lost together", ok:true, why:"Keep a second copy in another place."},
+     {t:"Version history only keeps one version", why:"Version history usually keeps many versions."},
+     {t:"Backups can’t store images", why:"You can back up any kind of file, including images."},
+     {t:"They are the same thing, so it doesn’t matter which one you use for important work", why:"The two protect you against different things, so you need both."}
    ]},
    {id:"d1u14-q48", lesson:"d1u14-l8", level:3, q:"Three teammates email the same menu file back and forth with their changes. Two changes get lost. What would prevent this?", options:[
-     {t:"One shared working file as the source of truth, and saying who is editing", ok:true, why:"Copies by email drift apart."},
-     {t:"Emailing more often", why:"It makes more copies and more confusion."},
-     {t:"Adding “final” to the file name", why:"Names don’t merge changes."},
-     {t:"Each person keeping their own version and choosing the best one at the very end", why:"Changes would still be lost."}
+     {t:"One shared working file as the source of truth, and saying who is editing", ok:true, why:"With email, everyone gets a different copy, and changes get lost."},
+     {t:"Emailing more often", why:"More emails mean more copies, and that makes it even more confusing."},
+     {t:"Adding “final” to the file name", why:"A new name doesn’t bring the changes together in one file."},
+     {t:"Each person keeping their own version and choosing the best one at the very end", why:"If they choose one version at the end, the changes in the others are still lost."}
    ]},
    /* ---- Lesson 9 ---- */
    {id:"d1u14-q49", lesson:"d1u14-l9", level:1, q:"Where did participatory design begin?", options:[
-     {t:"In Scandinavia in the 1970s, in work with trade unions", ok:true, why:"Workers were to have a say in the tools that changed their jobs."},
-     {t:"At a design school in the United States in the 2010s", why:"It is much older."},
-     {t:"In advertising agencies", why:"It grew from workplace democracy."},
-     {t:"In the Bauhaus school in Germany during the 1920s", why:"The Bauhaus was not the origin of participatory design."}
+     {t:"In Scandinavia in the 1970s, in work with trade unions", ok:true, why:"The new tools changed people’s jobs, and workers were supposed to have a say in them."},
+     {t:"At a design school in the United States in the 2010s", why:"Participatory design is much older than the 2010s."},
+     {t:"In advertising agencies", why:"Participatory design came from the idea of democracy at work, not from advertising."},
+     {t:"In the Bauhaus school in Germany during the 1920s", why:"The Bauhaus was an important school, but participatory design didn’t start there."}
    ]},
    {id:"d1u14-q50", lesson:"d1u14-l9", level:2, q:"A council shows residents three finished park signs and asks them to vote. It calls this “co-design”. Is that accurate?", options:[
-     {t:"No: voting on finished options is consulting", ok:true, why:"Co-design shares the making and the decisions."},
-     {t:"Yes: any public involvement is co-design", why:"The ladder has different levels."},
-     {t:"Yes, if more than 100 people vote", why:"Numbers don’t change the level."},
-     {t:"No: it is community-led design, because the residents had the final say in the vote", why:"The council made the options and decides."}
+     {t:"No: voting on finished options is consulting", ok:true, why:"In co-design, the residents would help to make the signs and share the decisions."},
+     {t:"Yes: any public involvement is co-design", why:"The ladder has several levels, and co-design is only one of them."},
+     {t:"Yes, if more than 100 people vote", why:"The number of people doesn’t change the level on the ladder."},
+     {t:"No: it is community-led design, because the residents had the final say in the vote", why:"The council made the options and still decides, so the community isn’t leading."}
    ]},
    {id:"d1u14-q51", lesson:"d1u14-l9", level:1, q:"What is lived experience?", options:[
-     {t:"Knowledge from living with a situation yourself", ok:true, why:"It does not come from studying it."},
-     {t:"Years of work as a designer", why:"That is professional experience."},
-     {t:"Knowledge collected in a survey of many people", why:"That is research data, not living with the situation."},
-     {t:"Experience gained from reading many books and research papers on a topic", why:"That is studied knowledge."}
+     {t:"Knowledge from living with a situation yourself", ok:true, why:"You only get this knowledge if you live with the situation. You can’t get it by studying."},
+     {t:"Years of work as a designer", why:"Years of work give you professional experience."},
+     {t:"Knowledge collected in a survey of many people", why:"A survey gives you research data. The people who read it haven’t lived with the situation."},
+     {t:"Experience gained from reading many books and research papers on a topic", why:"Books and papers give you knowledge from study."}
    ]},
    {id:"d1u14-q52", lesson:"d1u14-l9", level:2, q:"In the UTOPIA project, what did researchers and graphic workers use to try future tools?", options:[
-     {t:"Cardboard and wooden mock-ups, and paper menus", ok:true, why:"Low-tech mock-ups made future tools something to handle."},
-     {t:"Early touch-screen tablets", why:"The real tools didn’t exist yet, so they used low-tech mock-ups."},
-     {t:"Finished computers bought from a large company and installed in the newspaper", why:"The tools didn’t exist yet."},
-     {t:"Surveys only", why:"They built and handled mock-ups."}
+     {t:"Cardboard and wooden mock-ups, and paper menus", ok:true, why:"The workers could hold a simple mock-up in their hands, so they could try tools that didn’t exist yet."},
+     {t:"Early touch-screen tablets", why:"The real tools didn’t exist yet, so they had to use something much simpler."},
+     {t:"Finished computers bought from a large company and installed in the newspaper", why:"Nobody could buy the tools, because they didn’t exist yet."},
+     {t:"Surveys only", why:"They didn’t only ask questions. They built things that people could hold."}
    ]},
    {id:"d1u14-q53", lesson:"d1u14-l9", level:2, q:"Which is a fair participant incentive for a 45-minute session?", options:[
-     {t:"Something people value, agreed in advance, such as a voucher, food or a fee", ok:true, why:"People give time; thank them properly."},
-     {t:"Nothing; people should be happy to help", why:"Taking without giving is a risk to avoid."},
-     {t:"A promise that their ideas will definitely be used, whatever the client decides later", why:"That over-promises."},
-     {t:"Their name printed on the poster without asking", why:"Credit needs consent."}
+     {t:"Something people value, agreed in advance, such as a voucher, food or a fee", ok:true, why:"People give you their time, so thank them properly."},
+     {t:"Nothing; people should be happy to help", why:"If you only take and don’t give anything back, people may feel used."},
+     {t:"A promise that their ideas will definitely be used, whatever the client decides later", why:"You can’t promise this, because the client may decide something else."},
+     {t:"Their name printed on the poster without asking", why:"Some people don’t want their name on a poster, so ask them first."}
    ]},
    {id:"d1u14-q54", lesson:"d1u14-l9", level:3, q:"Oluwaseun invites the same two community members to every project as “the community voice”. What is the risk?", options:[
-     {t:"Tokenism and tiring the same people, while other voices are missed", ok:true, why:"Invite more widely and share real decisions."},
-     {t:"No risk; they know the process", why:"Two people can’t speak for a whole community."},
-     {t:"The sessions will be too short", why:"Length isn’t the issue."},
-     {t:"They will become professional designers and stop being part of the community at all", why:"That is not the main risk."}
+     {t:"Tokenism and tiring the same people, while other voices are missed", ok:true, why:"Oluwaseun should invite more people and let them share in real decisions."},
+     {t:"No risk; they know the process", why:"They do know the process, but two people can’t speak for a whole community."},
+     {t:"The sessions will be too short", why:"The length of the sessions isn’t the problem."},
+     {t:"They will become professional designers and stop being part of the community at all", why:"This isn’t the main risk of always inviting the same two people."}
    ]},
    /* ---- Lesson 10 ---- */
    {id:"d1u14-q55", lesson:"d1u14-l10", level:1, q:"What does a critique facilitator do?", options:[
      {t:"Keeps time and keeps each step to its kind of comment", ok:true, why:"The facilitator also helps people ask neutral questions."},
-     {t:"Decides what the designer must change", why:"The designer decides."},
-     {t:"Presents the design", why:"The designer presents, and the facilitator runs the session."},
-     {t:"Gives the most opinions, because the facilitator usually knows the most about design", why:"The facilitator steers, not judges."}
+     {t:"Decides what the designer must change", why:"The designer decides what to change, not the facilitator."},
+     {t:"Presents the design", why:"The designer presents the work, and the facilitator runs the session."},
+     {t:"Gives the most opinions, because the facilitator usually knows the most about design", why:"The facilitator leads the group through the steps and doesn’t judge the design."}
    ]},
    {id:"d1u14-q56", lesson:"d1u14-l10", level:2, q:"Ji-woo works alone and has just finished a poster. Which first step gives the freshest eyes?", options:[
-     {t:"Wait a night before critiquing it", ok:true, why:"Time lets you see it more like a stranger."},
-     {t:"Critique it immediately", why:"You still know it too well."},
-     {t:"Zoom in to 400%", why:"That puts details before the big picture."},
-     {t:"Ask a friend right away whether they like it", why:"A quick “like” says little about the brief, and you still know the poster too well."}
+     {t:"Wait a night before critiquing it", ok:true, why:"After some time, Ji-woo can see the poster more like a stranger does."},
+     {t:"Critique it immediately", why:"Right after finishing, Ji-woo still knows the poster too well."},
+     {t:"Zoom in to 400%", why:"At 400%, Ji-woo only sees details. It’s better to look at the whole poster first."},
+     {t:"Ask a friend right away whether they like it", why:"If the friend says “I like it”, Ji-woo doesn’t learn much about the brief. And Ji-woo still knows the poster too well."}
    ]},
    {id:"d1u14-q57", lesson:"d1u14-l10", level:1, q:"What is a time-box in a critique?", options:[
-     {t:"A fixed number of minutes for one step", ok:true, why:"It keeps the session on time and fair."},
-     {t:"A box for collecting written notes", why:"A time-box is a fixed amount of time for each step, not a box for notes."},
-     {t:"A timer that stops the designer from speaking at all during the whole session", why:"The designer speaks in some steps."},
-     {t:"The total length of the project", why:"It is for one step."}
+     {t:"A fixed number of minutes for one step", ok:true, why:"A time-box keeps the session on time and makes it fair."},
+     {t:"A box for collecting written notes", why:"You can’t put notes into a time-box. It’s a fixed amount of time for each step."},
+     {t:"A timer that stops the designer from speaking at all during the whole session", why:"The designer does speak in some of the steps."},
+     {t:"The total length of the project", why:"A time-box is for one step, not for the whole project."}
    ]},
    {id:"d1u14-q58", lesson:"d1u14-l10", level:2, q:"Why mirror a design or look at it in gray during a self-critique?", options:[
-     {t:"New views make balance and hierarchy problems easier to see", ok:true, why:"They help you see like a stranger."},
-     {t:"Because the final will be printed in gray and mirrored", why:"It won’t; it is a checking trick."},
-     {t:"To make the colors brighter", why:"That is not the purpose: it helps you see the design with fresh eyes."},
-     {t:"Because these are rules in every design school’s critique guide around the world", why:"They are tools, not rules."}
+     {t:"New views make balance and hierarchy problems easier to see", ok:true, why:"When the design looks unfamiliar, you see it more like a stranger does."},
+     {t:"Because the final will be printed in gray and mirrored", why:"Nobody will print it like this. You only do it to check the design."},
+     {t:"To make the colors brighter", why:"Gray takes the colors away. You do this to see the design with fresh eyes."},
+     {t:"Because these are rules in every design school’s critique guide around the world", why:"You can use these tools if they help you. They aren’t rules."}
    ]},
    {id:"d1u14-q59", lesson:"d1u14-l10", level:2, q:"In step 1, a responder says, “The title should be blue.” What should the facilitator say?", options:[
-     {t:"“Hold that for step 4, or can you make it a question for now?”", ok:true, why:"Each step has its own kind of comment."},
-     {t:"“Good idea, let’s change it.”", why:"The designer decides, after the critique."},
-     {t:"“Let’s vote now on whether the title should be blue.”", why:"A vote skips the steps, and the designer decides."},
-     {t:"Nothing at all; any comment is welcome in any step, and the format is only a suggestion", why:"Then the format stops working."}
+     {t:"“Hold that for step 4, or can you make it a question for now?”", ok:true, why:"In step 1, people only say what stood out. Opinions have to wait until step 4."},
+     {t:"“Good idea, let’s change it.”", why:"The designer decides about changes, and only after the critique."},
+     {t:"“Let’s vote now on whether the title should be blue.”", why:"A vote would skip the steps, and it’s the designer who decides."},
+     {t:"Nothing at all; any comment is welcome in any step, and the format is only a suggestion", why:"If any comment is allowed at any time, the steps don’t help anymore."}
    ]},
    {id:"d1u14-q60", lesson:"d1u14-l12", level:3, q:"After the critique, Rafael has twelve comments. Which plan is best?", options:[
-     {t:"Log all twelve, choose up to three “act” changes, and save a version after each", ok:true, why:"A few changes per round keep the effect of each one visible."},
-     {t:"Act on all twelve at once", why:"Effects would hide each other."},
-     {t:"Act only on comments from his friends", why:"Choose by the brief and patterns."},
-     {t:"Ignore them all and keep the design exactly as it was before the critique took place", why:"Then the critique was wasted."}
+     {t:"Log all twelve, choose up to three “act” changes, and save a version after each", ok:true, why:"If Rafael makes only a few changes per round, he can see what each one does."},
+     {t:"Act on all twelve at once", why:"With twelve changes at once, Rafael can’t see what each one did."},
+     {t:"Act only on comments from his friends", why:"Rafael should choose by the brief and look for comments that come up more than once."},
+     {t:"Ignore them all and keep the design exactly as it was before the critique took place", why:"If nothing changes, the critique was a waste of everyone’s time."}
    ]},
    {id:"d1u14-q67", lesson:"d1u14-l10", level:2, q:"What belongs on a one-page critique sheet?", options:[
-     {t:"The goal, the steps with their minutes, the designer’s questions and the ground rules", ok:true, why:"It holds everything the group needs to stay on track."},
-     {t:"Every comment from the last critique", why:"That belongs in the feedback log."},
-     {t:"The designer’s answers to every possible criticism, prepared in advance so nobody can argue", why:"A critique is for listening, not defending."},
-     {t:"Only the poster, with no words", why:"The group then has no steps or questions to follow."}
+     {t:"The goal, the steps with their minutes, the designer’s questions and the ground rules", ok:true, why:"With this sheet, the group knows what to do and doesn’t lose track."},
+     {t:"Every comment from the last critique", why:"Comments from the last critique belong in the feedback log."},
+     {t:"The designer’s answers to every possible criticism, prepared in advance so nobody can argue", why:"In a critique, the designer should listen and not defend the work."},
+     {t:"Only the poster, with no words", why:"The group wouldn’t know the steps or the designer’s questions."}
    ]},
    {id:"d1u14-q68", lesson:"d1u14-l12", level:1, q:"In the final round, how many changes go into one saved version?", options:[
-     {t:"One main change, with a name that says what changed", ok:true, why:"Then you can see what each change did."},
-     {t:"All of them", why:"Then the changes hide each other."},
-     {t:"As many as you can make in an hour", why:"Time isn’t the rule; one change is."},
-     {t:"None: save only the very last version, so the list of saved versions stays short and tidy", why:"Then you can’t go back if a change goes wrong."}
+     {t:"One main change, with a name that says what changed", ok:true, why:"With one change per version, you can see what each change did."},
+     {t:"All of them", why:"With all the changes in one version, you can’t see what each one did."},
+     {t:"As many as you can make in an hour", why:"The time you need doesn’t matter. It matters how many changes you put into one version."},
+     {t:"None: save only the very last version, so the list of saved versions stays short and tidy", why:"If a change goes wrong, you can’t go back to an earlier version."}
    ]},
    {id:"d1u14-q69", lesson:"d1u14-l12", level:2, q:"Your log has three “act” changes: a wrong website address, a headline people see last, and a symbol that is a little too large. In which order should you make them?", options:[
-     {t:"Website address, then headline, then symbol", ok:true, why:"The order is mistakes, then hierarchy, then details."},
-     {t:"Symbol, then headline, then website address", why:"Details come last, not first."},
-     {t:"Headline, then symbol, then website address", why:"The mistake should come first."},
-     {t:"All at once in one version, so the comparison with the start shows everything together", why:"Then you can’t see what each change did."}
+     {t:"Website address, then headline, then symbol", ok:true, why:"Fix mistakes first, then the hierarchy, then the details."},
+     {t:"Symbol, then headline, then website address", why:"The symbol is a detail, so it should come last."},
+     {t:"Headline, then symbol, then website address", why:"The wrong address is a mistake, and mistakes come first."},
+     {t:"All at once in one version, so the comparison with the start shows everything together", why:"If you change all three at once, you can’t see what each change did."}
    ]},
    {id:"d1u14-q70", lesson:"d1u14-l12", level:2, q:"Why not add a new idea at the final stage?", options:[
-     {t:"It hasn’t had any feedback, so it may bring new problems", ok:true, why:"Save it for the next round."},
-     {t:"New ideas are never good", why:"Many are good, but they need testing."},
-     {t:"The lab doesn’t allow changes after ★ best", why:"It does; the reason is the missing feedback."},
-     {t:"Because clients always reject anything they didn’t see at the first meeting", why:"That isn’t a rule."}
+     {t:"It hasn’t had any feedback, so it may bring new problems", ok:true, why:"Nobody has given feedback on the idea yet. Save it for the next round."},
+     {t:"New ideas are never good", why:"Many new ideas are good, but you have to test them first."},
+     {t:"The lab doesn’t allow changes after ★ best", why:"The lab does allow changes. The problem is that nobody has given feedback on the new idea."},
+     {t:"Because clients always reject anything they didn’t see at the first meeting", why:"Clients don’t always do that."}
    ]},
    {id:"d1u14-q71", lesson:"d1u14-l12", level:1, q:"What does a five-second test show?", options:[
-     {t:"What a fresh viewer notices and remembers first", ok:true, why:"It checks the hierarchy with a real person."},
-     {t:"Whether all text passes contrast", why:"The lab’s contrast check does that."},
-     {t:"Whether the dates are correct", why:"Proofreading does that."},
-     {t:"How long it takes to print the poster at a copy shop", why:"It isn’t about printing."}
+     {t:"What a fresh viewer notices and remembers first", ok:true, why:"You check the hierarchy with someone who sees the design for the first time."},
+     {t:"Whether all text passes contrast", why:"For this, you use the contrast check in the lab."},
+     {t:"Whether the dates are correct", why:"For this, you have to proofread the poster."},
+     {t:"How long it takes to print the poster at a copy shop", why:"The test is about what people see. It has nothing to do with printing."}
    ]},
    {id:"d1u14-q72", lesson:"d1u14-l12", level:3, q:"Your final poster meets every rubric point, but in a five-second test a neighbor remembers only the photo. What is the best next step?", options:[
-     {t:"Log it as a “test” item, try a version where the headline leads, and test again", ok:true, why:"One person’s result is worth testing, not ignoring."},
-     {t:"Ignore it, since the rubric is met", why:"The rubric doesn’t replace real viewers."},
-     {t:"Remove the photo and all the color", why:"That is too big a change from one comment."},
-     {t:"Ask the neighbor to look again for longer, until they notice the headline", why:"People passing a poster won’t look longer."}
+     {t:"Log it as a “test” item, try a version where the headline leads, and test again", ok:true, why:"Only one person said this, but it’s worth a test."},
+     {t:"Ignore it, since the rubric is met", why:"The rubric is useful, but it can’t replace real viewers."},
+     {t:"Remove the photo and all the color", why:"One comment isn’t enough reason for such a big change."},
+     {t:"Ask the neighbor to look again for longer, until they notice the headline", why:"People who walk past a poster won’t look at it for longer."}
    ]}
   ]
 });

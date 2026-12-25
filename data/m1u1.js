@@ -979,15 +979,15 @@ ICA.addUnit({
       {
        "t": "Sound A",
        "ok": true,
-       "why": "All the hits are the same distance apart, so your foot knows when the next one comes."
+       "why": "All the hits in Sound A are the same distance apart, so your foot knows when the next one comes."
       },
       {
        "t": "Sound B",
-       "why": "The hits come sometimes early, sometimes late. You can’t guess the next one."
+       "why": "In Sound B, some hits come early and some come late, so you can’t guess the next one."
       },
       {
        "t": "Both of them",
-       "why": "Try to nod along with Sound B. The gaps keep changing."
+       "why": "Try to nod along with Sound B. You’ll notice that the gaps keep changing."
       },
       {
        "t": "Neither of them",
@@ -1039,7 +1039,7 @@ ICA.addUnit({
       ],
       "done": "You played a melody."
      },
-     "why": "Notes that come one after another make a melody, even when there are only three."
+     "why": "If notes come one after another, they make a melody, even when there are only three."
     },
     {
      "id": "m1u1-l1-x3",
@@ -1095,16 +1095,16 @@ ICA.addUnit({
      "options": [
       {
        "t": "Sound A",
-       "why": "Four notes, one after another. That’s a little melody."
+       "why": "Sound A has four notes, and they come one after another. That makes a little melody."
       },
       {
        "t": "Sound B",
        "ok": true,
-       "why": "Three notes sound together, twice. That’s harmony."
+       "why": "Three notes sound together, and then you hear them together again. Notes at the same time make harmony."
       },
       {
        "t": "Both of them",
-       "why": "In Sound A, each note waits for its turn."
+       "why": "In Sound A, each note waits for its turn, so there’s no harmony."
       },
       {
        "t": "Neither of them",
@@ -1121,7 +1121,7 @@ ICA.addUnit({
       [
        "Beat",
        "Where does my foot tap?",
-       "The beat is the steady pulse."
+       "Your foot taps to the beat, which is the steady pulse of the music."
       ],
       [
        "Melody",
@@ -1131,12 +1131,12 @@ ICA.addUnit({
       [
        "Harmony",
        "Which notes sound together?",
-       "Harmony is notes at the same time."
+       "Harmony means that several notes sound at the same time."
       ],
       [
        "Sound color",
        "What kind of voice or instrument is it?",
-       "The same note has another color on another instrument."
+       "If you play the same note on another instrument, it has a different color."
       ]
      ]
     },
@@ -1172,16 +1172,16 @@ ICA.addUnit({
      "options": [
       {
        "t": "The note",
-       "why": "It’s the same note. Hum it with A, and your hum still fits B."
+       "why": "The note is the same. Hum it with A, and your hum still fits B."
       },
       {
        "t": "The sound color",
        "ok": true,
-       "why": "One is metallic like a gong, the other smooth like a flute. The note is the same."
+       "why": "Sound A is metallic like a gong, and Sound B is smooth like a flute. The note is the same."
       },
       {
        "t": "The beat",
-       "why": "There’s only one note in each, so there’s no beat to feel yet."
+       "why": "There’s only one note in each sound, so there’s no beat to feel yet."
       },
       {
        "t": "The melody",
@@ -1204,12 +1204,12 @@ ICA.addUnit({
       {
        "t": "Everybody on the bus was nodding at the same speed.",
        "b": 0,
-       "why": "Nodding together means that they found the same pulse."
+       "why": "If people nod together, they’ve found the same pulse."
       },
       {
        "t": "I hummed the tune all afternoon.",
        "b": 1,
-       "why": "What you can hum is the melody."
+       "why": "When you hum a tune, you’re humming the melody."
       },
       {
        "t": "My sister sang other notes under mine, at the same time.",
@@ -1219,17 +1219,17 @@ ICA.addUnit({
       {
        "t": "Her voice is rough and warm, like an old radio.",
        "b": 3,
-       "why": "Rough and warm describe what kind of sound it is."
+       "why": "“Rough” and “warm” describe what kind of sound a voice has."
       },
       {
        "t": "The clapping stayed as even as footsteps.",
        "b": 0,
-       "why": "Even, like footsteps: that’s a beat."
+       "why": "The clapping was even, like footsteps, so the people were keeping a beat."
       },
       {
        "t": "It’s the same song, but on a violin it sounds silkier.",
        "b": 3,
-       "why": "Same notes, another instrument: another color."
+       "why": "The notes are the same, but another instrument gives them another color."
       }
      ]
     },
@@ -1896,22 +1896,22 @@ ICA.addUnit({
       [
        "Melody",
        "The line that you’d hum",
-       "It’s the layer in front."
+       "The melody is the layer in front, so you notice it first."
       ],
       [
        "Sparkle",
        "Three notes of harmony, one by one, very fast",
-       "It’s a broken chord."
+       "When you play the notes of a chord one by one, it’s called a broken chord."
       ],
       [
        "Bass",
        "The lowest notes, bouncing",
-       "It’s the floor under the tune."
+       "The bass is like a floor under the tune."
       ],
       [
        "Drums",
        "Thump, hiss and snap",
-       "They mark the beat."
+       "The drums mark the beat."
       ]
      ]
     },
@@ -2466,20 +2466,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "The melody",
-       "why": "The smooth line on top is still there."
+       "why": "You can still hear the smooth line on top in Sound B."
       },
       {
        "t": "The bass",
-       "why": "The low bouncing notes are still there."
+       "why": "You can still hear the low bouncing notes in Sound B."
       },
       {
        "t": "The drums",
        "ok": true,
-       "why": "The thump, the hiss and the snap are gone."
+       "why": "The thump, the hiss and the snap are gone in Sound B."
       },
       {
        "t": "Nothing is missing",
-       "why": "Listen for the thump in A. Then look for it in B."
+       "why": "Listen for the thump in A. Then try to find it in B."
       }
      ]
     },
@@ -2986,20 +2986,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "The melody",
-       "why": "You can still hum along with it in B."
+       "why": "You can still hum along with the melody in Sound B."
       },
       {
        "t": "The bass",
        "ok": true,
-       "why": "The low bouncing notes are gone, so the tune floats a little."
+       "why": "The low bouncing notes are gone, so the tune sounds as if it’s floating a little."
       },
       {
        "t": "The drums",
-       "why": "The thump and the snap are still there."
+       "why": "You can still hear the thump and the snap in Sound B."
       },
       {
        "t": "Nothing is missing",
-       "why": "Listen to the lowest notes in A. They aren’t in B."
+       "why": "Listen to the lowest notes in A. You won’t find them in B."
       }
      ]
     },
@@ -3011,15 +3011,15 @@ ICA.addUnit({
      "answer": 16,
      "tol": 0,
      "unit": "thumps",
-     "why": "Two thumps in each group, and 8 groups: 2 × 8 = 16.",
+     "why": "There are two thumps in each group and 8 groups, so 2 × 8 = 16.",
      "wrongs": [
       {
        "v": 32,
-       "why": "That’s the number of beats: 4 × 8. Only half of them have a thump."
+       "why": "You counted all the beats: 4 × 8. Only half of them have a thump."
       },
       {
        "v": 8,
-       "why": "That would be one thump in each group. There are two, on beats 1 and 3."
+       "why": "You counted one thump in each group. There are two, on beats 1 and 3."
       }
      ],
      "hint2": "First count the thumps in one group of four."
@@ -3095,7 +3095,7 @@ ICA.addUnit({
       ],
       "done": "That’s a broken chord."
      },
-     "why": "These three notes belong to one chord. Played one by one, they’re a broken chord. The theme does the same, only much faster and higher."
+     "why": "These three notes belong to one chord. When you play them one by one, they’re a broken chord. The Academy’s theme does the same, but much faster and higher."
     },
     {
      "id": "m1u1-l2-x6",
@@ -3105,19 +3105,19 @@ ICA.addUnit({
      "items": [
       {
        "t": "Find the lowest sound and stay with it",
-       "why": "The bottom is a good place to start, because few sounds are down there."
+       "why": "There are few sounds at the bottom, so it’s a good place to start."
       },
       {
        "t": "Move to the top and follow the melody",
-       "why": "After the floor, the front layer stands out clearly."
+       "why": "Once you’ve heard the floor of the song, the layer in front stands out clearly."
       },
       {
        "t": "Search the middle for what’s left",
-       "why": "You know the bottom and the top now, so you know what to ignore."
+       "why": "You already know the bottom and the top, so you know what to ignore."
       },
       {
        "t": "Listen for what marks the beat",
-       "why": "The clock ties all the layers together."
+       "why": "All the layers follow the same clock, so this ties them together."
       }
      ]
     },
@@ -3131,19 +3131,19 @@ ICA.addUnit({
       {
        "t": "The melody is the part that you’d hum.",
        "flag": false,
-       "why": "That’s the layer in front."
+       "why": "The melody is the layer in front, and people usually hum it."
       },
       " ",
       {
        "t": "The sparkle is one long note.",
        "flag": true,
-       "why": "It’s made of very many tiny notes, four for every beat."
+       "why": "The sparkle is made of very many tiny notes. There are four for every beat."
       },
       " ",
       {
        "t": "The bass plays the lowest notes.",
        "flag": false,
-       "why": "It’s the floor of the tune."
+       "why": "The bass plays the lowest notes, like a floor under the tune."
       },
       " ",
       {
@@ -3155,7 +3155,7 @@ ICA.addUnit({
       {
        "t": "All four layers follow the same clock.",
        "flag": false,
-       "why": "That’s why they fit together."
+       "why": "The layers fit together because they share one clock."
       }
      ]
     }
@@ -3974,7 +3974,7 @@ ICA.addUnit({
       ],
       "done": "Down, up, down."
      },
-     "why": "On a piano, left is low and right is high. The keys are flat, so “high” is only about the sound."
+     "why": "The low notes are on the left side of a piano, and the high notes are on the right. The keys are all flat, so “high” is only about the sound."
     },
     {
      "id": "m1u1-l3-x2",
@@ -4017,11 +4017,11 @@ ICA.addUnit({
       },
       {
        "t": "The length",
-       "why": "Both notes last the same time."
+       "why": "Both notes last for the same time."
       },
       {
        "t": "The sound color",
-       "why": "Both have the same smooth, flute-like color."
+       "why": "Both notes have the same smooth, flute-like color."
       }
      ]
     },
@@ -4057,12 +4057,12 @@ ICA.addUnit({
      "options": [
       {
        "t": "The pitch",
-       "why": "Hum both. Your voice stays in the same place."
+       "why": "Hum both notes. Your voice stays in the same place."
       },
       {
        "t": "The loudness",
        "ok": true,
-       "why": "It’s the same note, but the second one is much softer."
+       "why": "You hear the same note twice, but the second one is much softer."
       },
       {
        "t": "The length",
@@ -4070,7 +4070,7 @@ ICA.addUnit({
       },
       {
        "t": "The sound color",
-       "why": "Both sound like the same piano."
+       "why": "Both notes sound like the same piano."
       }
      ]
     },
@@ -4088,17 +4088,17 @@ ICA.addUnit({
       {
        "t": "“That note is too high for my voice.”",
        "b": 0,
-       "why": "High and low are about pitch."
+       "why": "“High” and “low” are words about pitch."
       },
       {
        "t": "“Turn it down, the baby’s asleep!”",
        "b": 1,
-       "why": "Here, “down” means softer."
+       "why": "“Down” means softer here, so the speaker is talking about loudness."
       },
       {
        "t": "“Hold the last word until I drop my hand.”",
        "b": 2,
-       "why": "Holding a note makes it longer."
+       "why": "If the singers hold a note, it gets longer."
       },
       {
        "t": "“Can you whisper that line?”",
@@ -4108,12 +4108,12 @@ ICA.addUnit({
       {
        "t": "“Sing it lower. I’m a bass.”",
        "b": 0,
-       "why": "Lower notes suit a low voice."
+       "why": "A bass has a low voice, so this singer needs lower notes."
       },
       {
        "t": "“Cut that note short.”",
        "b": 2,
-       "why": "Short and long are about time."
+       "why": "“Short” tells you how much time the note should take."
       }
      ]
     },
@@ -4126,7 +4126,7 @@ ICA.addUnit({
       [
        "Pitch",
        "How high or low",
-       "It depends on how fast the air shakes."
+       "The pitch depends on how fast the air shakes."
       ],
       [
        "Dynamics",
@@ -4136,7 +4136,7 @@ ICA.addUnit({
       [
        "Length",
        "How long it lasts",
-       "Long and short sounds make rhythm."
+       "Long and short sounds together make rhythm."
       ],
       [
        "Sound color",
@@ -4183,15 +4183,15 @@ ICA.addUnit({
       {
        "t": "short, short, long, short",
        "ok": true,
-       "why": "Two quick notes, then one that you can lean on, then a quick one."
+       "why": "You hear two quick notes, then one that you can lean on, and then another quick one."
       },
       {
        "t": "long, short, short, short",
-       "why": "The first note is already a quick one."
+       "why": "The first note you hear is already a quick one."
       },
       {
        "t": "short, long, short, short",
-       "why": "There are two quick notes before the long one."
+       "why": "You hear two quick notes before the long one."
       },
       {
        "t": "long, long, short, long",
@@ -4209,31 +4209,31 @@ ICA.addUnit({
       {
        "t": "A whistle can be high and soft at the same time.",
        "flag": false,
-       "why": "High is pitch, soft is loudness. Any mixture is possible."
+       "why": "“High” is about pitch and “soft” is about loudness, so you can mix them any way you like."
       },
       " ",
       {
        "t": "When you press a piano key harder, the note gets higher.",
        "flag": true,
-       "why": "It gets louder. The pitch belongs to the key."
+       "why": "If you press harder, the note gets louder. Its pitch belongs to the key."
       },
       " ",
       {
        "t": "A singer can keep a note strong until the breath runs out.",
        "flag": false,
-       "why": "Breath keeps feeding the sound. A plucked string can only fade."
+       "why": "The singer’s breath keeps feeding the sound. The sound of a plucked string can only fade."
       },
       " ",
       {
        "t": "The letter *f* in sheet music means “fast”.",
        "flag": true,
-       "why": "It means *forte*: loud."
+       "why": "The *f* stands for *forte*, which means loud."
       },
       " ",
       {
        "t": "A low note can be very quiet.",
        "flag": false,
-       "why": "Yes. Press the lowest piano key gently."
+       "why": "You can try it on a piano. Press the lowest key gently."
       }
      ]
     }
@@ -5257,7 +5257,7 @@ ICA.addUnit({
      "tap": "M:4/4\nL:1/4\nK:C clef=perc stafflines=1\nB B B B|B B B B||",
      "scoreAlt": "Two groups of four marks. Each mark is one tap.",
      "bpm": 80,
-     "why": "Every gap between the marks is the same size. That evenness is what makes a beat."
+     "why": "All the gaps between the marks are the same size. The hits are even, so they make a beat."
     },
     {
      "id": "m1u1-l4-x2",
@@ -5347,16 +5347,16 @@ ICA.addUnit({
      "options": [
       {
        "t": "Sound A",
-       "why": "The hits come closer and closer together. The beat speeds up."
+       "why": "The hits come closer and closer together, so the beat speeds up."
       },
       {
        "t": "Sound B",
        "ok": true,
-       "why": "Every gap is the same."
+       "why": "In Sound B, every gap is the same size."
       },
       {
        "t": "Both of them",
-       "why": "Walk along with Sound A. You’d end up running."
+       "why": "Try to walk along with Sound A. You’d end up running."
       },
       {
        "t": "Neither of them",
@@ -5372,15 +5372,15 @@ ICA.addUnit({
      "answer": 8,
      "tol": 0,
      "unit": "taps",
-     "why": "Six beats for the short notes, and two for the long one: 6 + 2 = 8.",
+     "why": "You tap six times for the short notes and twice for the long one: 6 + 2 = 8.",
      "wrongs": [
       {
        "v": 7,
-       "why": "That’s the number of notes. The long note needs two taps, because the beat goes on under it."
+       "why": "You counted the notes. The long note needs two taps, because the beat goes on under it."
       },
       {
        "v": 14,
-       "why": "That would be two beats for every note. Only the last one lasts that long."
+       "why": "You counted two beats for every note. Only the last one lasts that long."
       }
      ],
      "hint2": "Count the beats, not the notes."
@@ -5459,7 +5459,7 @@ ICA.addUnit({
       {
        "t": "In threes",
        "ok": true,
-       "why": "One low hit, then two claps: ONE, two, three."
+       "why": "You hear one low hit and then two claps, so you can count ONE, two, three."
       },
       {
        "t": "In twos",
@@ -5467,11 +5467,11 @@ ICA.addUnit({
       },
       {
        "t": "In fours",
-       "why": "Count from one low hit to the next: one, two, three. Then the next low hit comes."
+       "why": "Count from one low hit to the next. After “three,” the next low hit is already there."
       },
       {
        "t": "In fives",
-       "why": "The low hit comes back sooner than that, after two claps."
+       "why": "The low hit comes back after only two claps, so the group is shorter than five."
       }
      ]
     },
@@ -5483,7 +5483,7 @@ ICA.addUnit({
      "tap": "M:3/4\nL:1/4\nK:C clef=perc stafflines=1\nB B B|B B B|B B B||",
      "scoreAlt": "Three groups of three marks. Each mark is one tap.",
      "bpm": 92,
-     "why": "ONE, two, three: this is the group size of a waltz. The pad can’t measure how heavy your taps are, but your body can."
+     "why": "You can count ONE, two, three, as in a waltz. The pad can’t measure how heavy your taps are, but you can feel it in your body."
     },
     {
      "id": "m1u1-l4-x6",
@@ -5498,27 +5498,27 @@ ICA.addUnit({
       {
        "t": "It stays even, like footsteps.",
        "b": 0,
-       "why": "Evenness is what makes it a beat."
+       "why": "A beat is always even, and a melody often isn’t."
       },
       {
        "t": "It has long and short notes.",
        "b": 1,
-       "why": "The melody’s pattern mixes lengths."
+       "why": "A melody mixes long and short notes in its own pattern."
       },
       {
        "t": "It goes on while a singer takes a breath.",
        "b": 0,
-       "why": "The melody pauses. The beat doesn’t."
+       "why": "The melody stops for a breath, but the beat keeps going."
       },
       {
        "t": "You clap once for each syllable of the song.",
        "b": 1,
-       "why": "Syllables follow the notes of the tune, not the pulse."
+       "why": "The syllables follow the notes of the tune, so your claps show the melody’s rhythm."
       },
       {
        "t": "A whole crowd can clap it without knowing the song.",
        "b": 0,
-       "why": "You can join a steady pulse at once."
+       "why": "A steady pulse is easy to join, even if you’ve never heard the song."
       }
      ]
     },
@@ -5952,22 +5952,22 @@ ICA.addUnit({
       [
        "Staff notes",
        "Round notes that climb and fall on five lines",
-       "Higher on the page means higher in sound."
+       "If a note is higher on the page, it also sounds higher."
       ],
       [
        "Number notation",
        "Steps counted from a home note",
-       "1 is home, 2 is the next step up."
+       "The number 1 is home, and 2 is the next step up."
       ],
       [
        "Guitar tab",
        "Which string and which fret",
-       "It’s a map for your fingers."
+       "Guitar tab is like a map for your fingers."
       ],
       [
        "By ear",
        "Nothing on paper: you listen and copy",
-       "Memory and listening do the work."
+       "You need your ears and your memory, and nothing on paper."
       ]
      ]
     },
@@ -6013,7 +6013,7 @@ ICA.addUnit({
       ],
       "done": "3, 2, 1: down the steps to home."
      },
-     "why": "The numbers count steps from home. Smaller numbers are lower, so 3 2 1 walks down."
+     "why": "The numbers count the steps from home, and smaller numbers are lower. So 3 2 1 walks down to the home note."
     },
     {
      "id": "m1u1-l5-x3",
@@ -6030,7 +6030,7 @@ ICA.addUnit({
       },
       {
        "t": "Play the note three times",
-       "why": "The number is a place on the string, not a count."
+       "why": "The number shows a place on the string. It doesn’t tell you how often to play the note."
       },
       {
        "t": "Hold the note for three beats",
@@ -6038,7 +6038,7 @@ ICA.addUnit({
       },
       {
        "t": "Sing the third note, counting from home",
-       "why": "That’s what a 3 means in number notation, not in tab."
+       "why": "In number notation, a 3 does mean this, but here you’re looking at a tab."
       }
      ]
     },
@@ -6075,19 +6075,19 @@ ICA.addUnit({
       {
        "t": "1 2 3 1",
        "ok": true,
-       "why": "Up, up, and back down to home."
+       "why": "The tune goes up, up again, and then back down to home."
       },
       {
        "t": "1 1 5 5",
-       "why": "That begins with the same note twice, and then jumps up. Here the second note is already higher."
+       "why": "This line begins with the same note twice and then jumps up. In the tune you heard, the second note is already higher."
       },
       {
        "t": "1 2 3 4",
-       "why": "That goes up all the way. Here the last note falls back."
+       "why": "This line goes up all the way. In the tune you heard, the last note falls back."
       },
       {
        "t": "1 3 2 5",
-       "why": "That goes up, down and up. Here the first three notes only climb."
+       "why": "This line goes up, down and up. In the tune you heard, the first three notes only climb."
       }
      ]
     },
@@ -6105,27 +6105,27 @@ ICA.addUnit({
       {
        "t": "You want one page with the parts for violin, flute and cello, all at once.",
        "b": 0,
-       "why": "Staff notes can stack many parts, with exact lengths."
+       "why": "With staff notes, you can write many parts on one page, with their exact lengths."
       },
       {
        "t": "You play the guitar, and you want to know which string and fret come next.",
        "b": 1,
-       "why": "That’s the exact question that tab answers."
+       "why": "Tab shows you both the string and the fret."
       },
       {
        "t": "Your aunt plays a tune, and you copy her straight away.",
        "b": 2,
-       "why": "You listen and answer. No paper is needed."
+       "why": "You listen and copy, so you don’t need any paper."
       },
       {
        "t": "You want the small slides and delays of an old singer.",
        "b": 2,
-       "why": "Those are hard to write, and listening catches them."
+       "why": "Small slides and delays are hard to write down, but you can hear them."
       },
       {
        "t": "A pianist and a trumpeter who have never met need the same melody, with the exact lengths.",
        "b": 0,
-       "why": "It works for any instrument, and shows the lengths."
+       "why": "Both musicians can read staff notes on their own instruments, and staff notes show the lengths."
       }
      ]
     },
@@ -6139,19 +6139,19 @@ ICA.addUnit({
       {
        "t": "On a staff, notes that are higher on the page sound higher.",
        "flag": false,
-       "why": "That’s the idea of the staff."
+       "why": "This is how a staff works: a higher place on the page means a higher sound."
       },
       " ",
       {
        "t": "In jianpu, a 0 means silence.",
        "flag": false,
-       "why": "0 is a rest: no sound."
+       "why": "The 0 is a rest, so you don’t play or sing anything."
       },
       " ",
       {
        "t": "A plain text tab shows exactly how long each note lasts.",
        "flag": true,
-       "why": "It shows string and fret. For the lengths, you need to know the song."
+       "why": "A tab shows the string and the fret. To know the lengths, you need to know the song."
       },
       " ",
       {
@@ -6163,7 +6163,7 @@ ICA.addUnit({
       {
        "t": "There are ways to read music with your fingers.",
        "flag": false,
-       "why": "Braille music does that."
+       "why": "People can read braille music with their fingers."
       }
      ]
     },
@@ -6250,7 +6250,7 @@ ICA.addUnit({
     {
      "t": "The beat",
      "ok": true,
-     "why": "It’s the pulse of the music, like footsteps."
+     "why": "The beat is the pulse of the music. It’s as steady as footsteps."
     },
     {
      "t": "The melody",
@@ -6258,7 +6258,7 @@ ICA.addUnit({
     },
     {
      "t": "The harmony",
-     "why": "Harmony is notes that sound at the same time."
+     "why": "Harmony means that several notes sound at the same time."
     },
     {
      "t": "The sound color",
@@ -6274,16 +6274,16 @@ ICA.addUnit({
    "options": [
     {
      "t": "The harmony",
-     "why": "That needs several notes at once, and you have one voice."
+     "why": "For harmony, you need several notes at once, and you have only one voice."
     },
     {
      "t": "The melody",
      "ok": true,
-     "why": "It’s the line of notes that stays in your head."
+     "why": "The melody is the line of notes that stays in your head."
     },
     {
      "t": "The beat",
-     "why": "The beat has no high and low notes. Your foot can do it."
+     "why": "The beat has no high and low notes. You can tap it with your foot."
     },
     {
      "t": "The sound color of the band",
@@ -6312,7 +6312,7 @@ ICA.addUnit({
     },
     {
      "t": "The violin always plays harmony",
-     "why": "A violin can play a melody or harmony. That isn’t the reason."
+     "why": "A violin can play a melody or harmony, but the two still sound different when they play just one note."
     }
    ]
   },
@@ -6356,7 +6356,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "One note at a time",
-     "why": "Listen again: each sound is thick, not thin."
+     "why": "Listen again. Each sound is thick, not thin."
     },
     {
      "t": "Only a drum",
@@ -6369,7 +6369,7 @@ ICA.addUnit({
     {
      "t": "Several notes at the same time",
      "ok": true,
-     "why": "Each press has three notes in it. That’s harmony."
+     "why": "Each time, you hear three notes together, and that makes harmony."
     }
    ]
   },
@@ -6382,15 +6382,15 @@ ICA.addUnit({
     {
      "t": "Harmony",
      "ok": true,
-     "why": "One voice gives one note at a time, so nothing sounds together with it."
+     "why": "One voice sings one note at a time, so there’s no other note that sounds with it."
     },
     {
      "t": "A melody",
-     "why": "The sung line is the melody."
+     "why": "The line that the person sings is the melody."
     },
     {
      "t": "A sound color",
-     "why": "Every voice has a color."
+     "why": "Every voice has its own color."
     },
     {
      "t": "Any beat at all",
@@ -6406,16 +6406,16 @@ ICA.addUnit({
    "options": [
     {
      "t": "The beat stopped with the drummer",
-     "why": "The crowd would have lost it, but they clapped evenly."
+     "why": "If the beat had stopped, the crowd couldn’t have clapped so evenly."
     },
     {
      "t": "The beat goes on in people without the drums",
      "ok": true,
-     "why": "They feel the pulse and carry it themselves."
+     "why": "People feel the pulse and can keep it going themselves."
     },
     {
      "t": "The crowd was making the harmony",
-     "why": "Claps have no clear high or low notes to combine."
+     "why": "Claps have no clear high or low notes, so they can’t make harmony."
     },
     {
      "t": "Clapping is always a melody",
@@ -6440,7 +6440,7 @@ ICA.addUnit({
     {
      "t": "The bass",
      "ok": true,
-     "why": "It’s the floor under the other layers."
+     "why": "The bass is like a floor under the other layers."
     },
     {
      "t": "The lyrics",
@@ -6456,7 +6456,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "To carry the tune that you hum",
-     "why": "That’s the job of the melody."
+     "why": "The melody carries the tune."
     },
     {
      "t": "To play three-note chords",
@@ -6464,12 +6464,12 @@ ICA.addUnit({
     },
     {
      "t": "To make the music end",
-     "why": "The theme goes round again after its end."
+     "why": "The theme doesn’t stop when it gets to the end. It goes round again."
     },
     {
      "t": "To mark the beat",
      "ok": true,
-     "why": "They’re the clock that everyone follows."
+     "why": "The drums are like a clock that everyone follows."
     }
    ]
   },
@@ -6482,11 +6482,11 @@ ICA.addUnit({
     {
      "t": "A broken chord",
      "ok": true,
-     "why": "The notes belong together but don’t start together."
+     "why": "The notes belong to one chord, but they don’t start together."
     },
     {
      "t": "A bass line",
-     "why": "A bass line is the lowest layer. It can have any pattern."
+     "why": "A bass line is the lowest layer, and it can have any pattern."
     },
     {
      "t": "A drum pattern",
@@ -6494,7 +6494,7 @@ ICA.addUnit({
     },
     {
      "t": "A second melody by mistake",
-     "why": "It’s done on purpose, to make harmony shimmer."
+     "why": "Musicians do this on purpose, because it makes the harmony shimmer."
     }
    ]
   },
@@ -6687,20 +6687,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The smooth line on top",
-     "why": "That’s the layer that you still hear in B."
+     "why": "You can still hear this line in Sound B."
     },
     {
      "t": "The one with low notes",
      "ok": true,
-     "why": "B keeps only the smooth line on top."
+     "why": "In Sound B, you hear only the smooth line on top."
     },
     {
      "t": "The drums",
-     "why": "There were no drums in A."
+     "why": "There were no drums in Sound A either."
     },
     {
      "t": "None: A and B are the same",
-     "why": "A is fuller, because low notes bounce under the tune."
+     "why": "Sound A is fuller, because low notes bounce under the tune."
     }
    ]
   },
@@ -6712,20 +6712,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Low sounds are always the loudest",
-     "why": "They can be very quiet, above all on small speakers."
+     "why": "Low sounds can be very quiet, above all on small speakers."
     },
     {
      "t": "The lowest sound always has the words",
-     "why": "Singers can be low or high, and the bass often has no words."
+     "why": "The words can be sung by a low or a high voice, and the bass often has no words."
     },
     {
      "t": "Few other sounds are down there",
      "ok": true,
-     "why": "The bottom is less crowded, so one layer is easier to follow."
+     "why": "There are fewer sounds at the bottom, so it’s easier to follow one layer there."
     },
     {
      "t": "The other layers start later than the bass",
-     "why": "Often all the layers start together."
+     "why": "Often, all the layers start together."
     }
    ]
   },
@@ -6737,15 +6737,15 @@ ICA.addUnit({
    "options": [
     {
      "t": "Nothing that you can hear",
-     "why": "Two layers are still playing."
+     "why": "You muted only one layer, so two are still playing."
     },
     {
      "t": "Only the sound color",
-     "why": "Sound color isn’t a layer. Every layer has one."
+     "why": "Sound color isn’t a layer. Every layer has its own."
     },
     {
      "t": "A melody without words",
-     "why": "The melody is the layer that you muted."
+     "why": "You muted the melody, so you can’t hear it anymore."
     },
     {
      "t": "Harmony and beat",
@@ -6763,19 +6763,19 @@ ICA.addUnit({
     {
      "t": "How high or low a sound is",
      "ok": true,
-     "why": "A mosquito has a high pitch, and a truck engine a low one."
+     "why": "A mosquito has a high pitch, and a truck engine has a low one."
     },
     {
      "t": "How strong and loud a sound is",
-     "why": "That’s loudness, or dynamics."
+     "why": "How loud a sound is has another name: loudness, or dynamics."
     },
     {
      "t": "How long a sound lasts",
-     "why": "That’s length."
+     "why": "How long a sound lasts is called its length."
     },
     {
      "t": "Which instrument makes the sound",
-     "why": "That’s sound color."
+     "why": "If you can tell which instrument it is, you’re hearing its sound color."
     }
    ]
   },
@@ -6787,20 +6787,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Use a piano here",
-     "why": "The instrument took its name from the word, but the letter is for any instrument."
+     "why": "The piano got its name from this word, but you can see the letter in the music for any instrument."
     },
     {
      "t": "Play softly",
      "ok": true,
-     "why": "It stands for *piano*, the Italian word for soft."
+     "why": "The letter stands for *piano*, the Italian word for soft."
     },
     {
      "t": "Pause for a moment",
-     "why": "Silence has its own signs."
+     "why": "There are other signs for silence."
     },
     {
      "t": "Make the notes higher",
-     "why": "Dynamics don’t change the pitch."
+     "why": "Letters like this one are about dynamics, and dynamics don’t change the pitch."
     }
    ]
   },
@@ -6812,20 +6812,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The second note is higher",
-     "why": "The pitch belongs to the key, not to the force."
+     "why": "The pitch belongs to the key. It stays the same when you press harder."
     },
     {
      "t": "The second note is lower",
-     "why": "For a lower note, you’d press a key further to the left."
+     "why": "For a lower note, you’d press a key farther to the left."
     },
     {
      "t": "The second note is louder",
      "ok": true,
-     "why": "More force makes a stronger sound."
+     "why": "When you press with more force, you get a stronger sound."
     },
     {
      "t": "Nothing: a key has only one sound",
-     "why": "On a piano, your touch changes the loudness."
+     "why": "On a piano, you can change the loudness with your touch."
     }
    ]
   },
@@ -6861,7 +6861,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "The pitch",
-     "why": "Both notes are at the same height."
+     "why": "Both notes have the same pitch."
     },
     {
      "t": "The loudness",
@@ -6869,12 +6869,12 @@ ICA.addUnit({
     },
     {
      "t": "The sound color",
-     "why": "Both have the same smooth color."
+     "why": "Both notes have the same smooth color."
     },
     {
      "t": "The length",
      "ok": true,
-     "why": "The second note is much longer. It’s just as high and just as loud."
+     "why": "The second note is much longer, but it’s just as high and just as loud."
     }
    ]
   },
@@ -6887,7 +6887,7 @@ ICA.addUnit({
     {
      "t": "Only the pitch",
      "ok": true,
-     "why": "They should sing lower notes at the same loudness."
+     "why": "The men should sing lower notes and stay as soft as before."
     },
     {
      "t": "Only the loudness",
@@ -6895,11 +6895,11 @@ ICA.addUnit({
     },
     {
      "t": "Both pitch and loudness",
-     "why": "The leader wants to keep one of them."
+     "why": "The leader wants to change only one of them and keep the other."
     },
     {
      "t": "The length of every note",
-     "why": "Nothing was said about long or short."
+     "why": "The leader said nothing about long or short notes."
     }
    ]
   },
@@ -6911,20 +6911,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A piano’s notes are too high for that",
-     "why": "Low piano notes fade, too, only more slowly."
+     "why": "Low piano notes fade too, only more slowly."
     },
     {
      "t": "Once a key is pressed, the sound only fades",
      "ok": true,
-     "why": "Nothing adds new energy. A singer’s breath does."
+     "why": "After you press a key, nothing adds new energy to the sound. A singer can keep feeding it with breath."
     },
     {
      "t": "Pianists lift their fingers too early",
-     "why": "Even with the key held down, the sound fades."
+     "why": "The sound fades even if you keep the key down."
     },
     {
      "t": "A piano can only play loud notes",
-     "why": "It can play soft and loud. That’s where its name comes from."
+     "why": "A piano can play both soft and loud notes, and that’s how it got its name."
     }
    ]
   },
@@ -6936,16 +6936,16 @@ ICA.addUnit({
    "options": [
     {
      "t": "It’s loud",
-     "why": "A beat can be silent. You can feel it in your head."
+     "why": "A beat can be silent, and you can still feel it in your head."
     },
     {
      "t": "It’s played on a drum",
-     "why": "Drums often mark it, but a song has a beat without them."
+     "why": "Drums often mark the beat, but a song has one without them too."
     },
     {
      "t": "It’s even",
      "ok": true,
-     "why": "The gaps between the pulses are the same size."
+     "why": "The gaps between the pulses are all the same size."
     },
     {
      "t": "It’s fast",
@@ -6961,7 +6961,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "It starts again from zero",
-     "why": "Then nobody could come back in together."
+     "why": "If the beat started again from zero, nobody could come back in together."
     },
     {
      "t": "It gets faster to fill the gap",
@@ -6969,12 +6969,12 @@ ICA.addUnit({
     },
     {
      "t": "It turns into a melody",
-     "why": "A pulse without notes isn’t a tune."
+     "why": "A melody needs notes, and there are none in the silence."
     },
     {
      "t": "It goes on",
      "ok": true,
-     "why": "Keep counting inside, and you’ll meet the music again."
+     "why": "If you keep counting in your head, you’ll meet the music again at the right moment."
     }
    ]
   },
@@ -6987,15 +6987,15 @@ ICA.addUnit({
     {
      "t": "The rhythm",
      "ok": true,
-     "why": "It’s the melody’s own pattern of long and short."
+     "why": "You’re clapping the melody’s own pattern of long and short notes."
     },
     {
      "t": "The beat",
-     "why": "The beat is even. The notes of a melody often aren’t."
+     "why": "The beat is even, but the notes of a melody often aren’t."
     },
     {
      "t": "The harmony",
-     "why": "Harmony is notes at the same time, with different pitches."
+     "why": "Harmony means different notes at the same time, and you can’t clap that."
     },
     {
      "t": "The sound color",
@@ -7082,11 +7082,11 @@ ICA.addUnit({
     {
      "t": "In fours",
      "ok": true,
-     "why": "One low hit and three claps: ONE, two, three, four."
+     "why": "You hear one low hit and then three claps, so you can count ONE, two, three, four."
     },
     {
      "t": "In twos",
-     "why": "The low hit doesn’t come back that soon."
+     "why": "There are more claps before the low hit comes back."
     },
     {
      "t": "In fives",
@@ -7102,20 +7102,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Only the slower one",
-     "why": "The faster claps fit evenly between the slow ones, so they’re fine, too."
+     "why": "The faster claps are right too, because they fit evenly between the slow ones."
     },
     {
      "t": "Only the faster one",
-     "why": "The slower claps fall on every second fast clap. That fits."
+     "why": "The slower claps are right too. They come with every second fast clap."
     },
     {
      "t": "Both of them",
      "ok": true,
-     "why": "One feels small steps, the other big ones. They share the same pulse."
+     "why": "One friend feels small steps and the other feels big ones, but they share the same pulse."
     },
     {
      "t": "Neither: they should clap the melody",
-     "why": "Clapping the melody is something else. They were finding the beat."
+     "why": "You can clap a melody, but these two were clapping the beat."
     }
    ]
   },
@@ -7127,11 +7127,11 @@ ICA.addUnit({
    "options": [
     {
      "t": "You need to study more theory first",
-     "why": "It isn’t about you. Some music begins without a steady pulse."
+     "why": "You don’t need more theory for this. Some music begins without a steady pulse."
     },
     {
      "t": "The musicians haven’t practiced enough",
-     "why": "Free timing can take great control."
+     "why": "Musicians may need great control to play with free timing."
     },
     {
      "t": "The recording must be playing too slowly",
@@ -7140,7 +7140,7 @@ ICA.addUnit({
     {
      "t": "This part may have no steady beat, on purpose",
      "ok": true,
-     "why": "For example, the slow opening of a raga performance can feel like this."
+     "why": "The slow opening of a raga performance can feel like this, for example."
     }
    ]
   },
@@ -7153,15 +7153,15 @@ ICA.addUnit({
     {
      "t": "A string of the guitar",
      "ok": true,
-     "why": "The number on the line is the fret."
+     "why": "Each line is a string, and the number on it is the fret."
     },
     {
      "t": "A finger of your hand",
-     "why": "Tab shows places on the instrument, and you choose the finger."
+     "why": "Tab shows places on the instrument, and you choose which finger to use."
     },
     {
      "t": "A fret on the neck",
-     "why": "Frets are the numbers, not the lines."
+     "why": "The numbers show the frets, not the lines."
     },
     {
      "t": "A singer in a choir",
@@ -7177,16 +7177,16 @@ ICA.addUnit({
    "options": [
     {
      "t": "One beat of silence",
-     "why": "Silence is written as 0."
+     "why": "In jianpu, you write silence as 0."
     },
     {
      "t": "The home note",
      "ok": true,
-     "why": "The other numbers count the steps up from it."
+     "why": "The number 1 is home, and the other numbers count the steps up from it."
     },
     {
      "t": "The first string",
-     "why": "That sounds like tab, where lines are strings."
+     "why": "You may be thinking of tab, where the lines are strings."
     },
     {
      "t": "The first note of every song",
@@ -7202,20 +7202,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It climbs, then stays",
-     "why": "The repeated number comes first, not last."
+     "why": "The number that’s repeated comes at the beginning, not at the end."
     },
     {
      "t": "It falls all the way",
-     "why": "Bigger numbers are higher."
+     "why": "Bigger numbers are higher, so this tune doesn’t fall."
     },
     {
      "t": "It stays, then climbs",
      "ok": true,
-     "why": "Two times 3, and then two steps up."
+     "why": "You sing 3 two times, and then you go two steps up."
     },
     {
      "t": "It jumps down, then up",
-     "why": "There’s no smaller number after a bigger one."
+     "why": "In this line, a smaller number never follows a bigger one, so nothing goes down."
     }
    ]
   },
@@ -7251,20 +7251,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "1 2 3 1",
-     "why": "That starts by climbing. This tune starts by falling."
+     "why": "This line starts by climbing. The tune you heard starts by falling."
     },
     {
      "t": "5 5 1 1",
-     "why": "That repeats its first note. Here the second note is already lower."
+     "why": "This line repeats its first note. In the tune you heard, the second note is already lower."
     },
     {
      "t": "3 4 5 1",
-     "why": "That climbs first, and then takes a big jump down."
+     "why": "This line climbs first and then takes a big jump down."
     },
     {
      "t": "3 2 1 1",
      "ok": true,
-     "why": "It goes down two steps, and then home comes twice."
+     "why": "The tune goes down two steps, and then you hear home twice."
     }
    ]
   },
@@ -7277,19 +7277,19 @@ ICA.addUnit({
     {
      "t": "Write a lower home note after “1 =”",
      "ok": true,
-     "why": "All the numbers count from home, so they can stay."
+     "why": "All the numbers count from home, so you can leave them as they are."
     },
     {
      "t": "Make every number smaller by one",
-     "why": "That changes the steps, and so the melody."
+     "why": "If you do this, the steps change, and so does the melody."
     },
     {
      "t": "Put a 0 in front of every number",
-     "why": "A 0 is a silence. It doesn’t lower anything."
+     "why": "A 0 is a silence. It doesn’t make anything lower."
     },
     {
      "t": "Copy the whole song as guitar tab",
-     "why": "Tab tells a guitarist where to press. It doesn’t help the voice."
+     "why": "Tab shows a guitarist where to press, but it doesn’t help the voice."
     }
    ]
   },
@@ -7301,12 +7301,12 @@ ICA.addUnit({
    "options": [
     {
      "t": "A first step before real music lessons",
-     "why": "For many great musicians, it’s the whole path, not a first step."
+     "why": "Many great musicians learn this way all their lives, so it isn’t only a first step."
     },
     {
      "t": "A different skill from reading",
      "ok": true,
-     "why": "It trains memory, listening and style."
+     "why": "When you learn by ear, you train your memory, your listening and your style."
     },
     {
      "t": "A way that only works for short tunes",
@@ -7314,7 +7314,7 @@ ICA.addUnit({
     },
     {
      "t": "A sign that the music has no rules",
-     "why": "Music that’s passed on by ear can have strict and detailed rules."
+     "why": "Music can have strict and detailed rules even if people pass it on by ear."
     }
    ]
   }
@@ -7328,7 +7328,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "Harmony",
-     "why": "Harmony is notes that sound together."
+     "why": "Harmony means that several notes sound together."
     },
     {
      "t": "Dynamics",
@@ -7337,7 +7337,7 @@ ICA.addUnit({
     {
      "t": "Timbre",
      "ok": true,
-     "why": "It’s the reason why a flute and a violin sound different on the same note."
+     "why": "A flute and a violin sound different on the same note because each has its own timbre."
     },
     {
      "t": "Melody",
@@ -7353,20 +7353,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "First harmony, then a melody",
-     "why": "It’s the other way round."
+     "why": "You made both, but in the opposite order."
     },
     {
      "t": "A melody both times",
-     "why": "The second time, the notes sounded together."
+     "why": "The second time, all the notes sounded together, so it wasn’t a melody."
     },
     {
      "t": "Two different sound colors",
-     "why": "It was the same piano both times."
+     "why": "You played the same piano both times, so the sound color didn’t change."
     },
     {
      "t": "First a melody, then harmony",
      "ok": true,
-     "why": "One by one is a line. Together is harmony."
+     "why": "If you play the keys one by one, you get a melody. If you play them together, you get harmony."
     }
    ]
   },
@@ -7387,11 +7387,11 @@ ICA.addUnit({
     },
     {
      "t": "There’s no harmony without a piano",
-     "why": "Voices can make harmony, too."
+     "why": "Voices can make harmony too."
     },
     {
      "t": "There’s only sound color",
-     "why": "Voices have a color, and they also sing notes together."
+     "why": "Voices do have a color, but this choir also sings notes together."
     }
    ]
   },
@@ -7403,20 +7403,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The bass line",
-     "why": "You can hum it, but it’s usually in the background."
+     "why": "You can hum the bass line, but it’s usually in the background."
     },
     {
      "t": "The melody",
      "ok": true,
-     "why": "It’s the layer in front."
+     "why": "The melody is the layer in front, so people remember it best."
     },
     {
      "t": "The drum pattern",
-     "why": "It has no line of notes to hum."
+     "why": "Drums have no line of notes that you could hum."
     },
     {
      "t": "The broken chords",
-     "why": "They usually shimmer behind the tune."
+     "why": "Broken chords usually shimmer behind the tune."
     }
    ]
   },
@@ -7428,16 +7428,16 @@ ICA.addUnit({
    "options": [
     {
      "t": "The bass",
-     "why": "The bass has notes that you could sing."
+     "why": "A bass plays notes that you could sing."
     },
     {
      "t": "The harmony",
-     "why": "Harmony needs notes that sound together."
+     "why": "For harmony, you need notes that sound together."
     },
     {
      "t": "The drums",
      "ok": true,
-     "why": "Thumps, hisses and snaps mark the beat."
+     "why": "The drums make these sounds, and they mark the beat."
     },
     {
      "t": "The melody",
@@ -7453,20 +7453,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "High and low",
-     "why": "That’s pitch."
+     "why": "“High” and “low” are about pitch."
     },
     {
      "t": "Long and short",
-     "why": "That’s length."
+     "why": "“Long” and “short” are about length."
     },
     {
      "t": "Early and late",
-     "why": "That’s about time."
+     "why": "“Early” and “late” are about time."
     },
     {
      "t": "Soft and strong",
      "ok": true,
-     "why": "Dynamics are about how strong the sound is."
+     "why": "These words are about dynamics, or how strong a sound is."
     }
    ]
   },
@@ -7503,15 +7503,15 @@ ICA.addUnit({
     {
      "t": "It’s lower",
      "ok": true,
-     "why": "The second note has a lower pitch. The rest stays the same."
+     "why": "The second note has a lower pitch, and everything else stays the same."
     },
     {
      "t": "It’s higher",
-     "why": "Hum both notes: your voice goes down."
+     "why": "Hum both notes. Your voice goes down."
     },
     {
      "t": "It’s much shorter",
-     "why": "Both notes last the same time."
+     "why": "Both notes last for the same time."
     },
     {
      "t": "It’s much louder",
@@ -7527,16 +7527,16 @@ ICA.addUnit({
    "options": [
     {
      "t": "The pitch",
-     "why": "Then the notes would be higher or lower."
+     "why": "If you changed the pitch, the notes would be higher or lower."
     },
     {
      "t": "The volume",
      "ok": true,
-     "why": "Volume is loudness. The pitch stays."
+     "why": "Volume is another word for loudness. If you turn it down, the pitch stays the same."
     },
     {
      "t": "The playing speed",
-     "why": "On many players, that also changes the pitch, and always the length."
+     "why": "If you change the speed, the length always changes, and on many players the pitch does too."
     },
     {
      "t": "The length of the recording",
@@ -7552,7 +7552,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "Once",
-     "why": "That’s one tap for each note, not for each beat."
+     "why": "You’d be tapping once for each note, not for each beat."
     },
     {
      "t": "Not at all",
@@ -7565,7 +7565,7 @@ ICA.addUnit({
     },
     {
      "t": "As often as you like",
-     "why": "The taps should be even: one for each beat."
+     "why": "Your taps should be even, with one for each beat."
     }
    ]
   },
@@ -7585,12 +7585,12 @@ ICA.addUnit({
     },
     {
      "t": "That the beat stops for a moment",
-     "why": "The beat goes on evenly."
+     "why": "The beat goes on evenly and doesn’t stop."
     },
     {
      "t": "Where a new group of beats starts",
      "ok": true,
-     "why": "Here the beats come in groups of three."
+     "why": "Each strong ONE starts a new group, and here the groups have three beats."
     }
    ]
   },
@@ -7603,19 +7603,19 @@ ICA.addUnit({
     {
      "t": "Guitar tab",
      "ok": true,
-     "why": "Lines are strings, and numbers are frets."
+     "why": "The lines are the strings, and the numbers are the frets."
     },
     {
      "t": "Staff notation",
-     "why": "It shows pitch and length for any instrument."
+     "why": "Staff notes show the pitch and the length for any instrument."
     },
     {
      "t": "Jianpu",
-     "why": "Its numbers are steps from a home note."
+     "why": "The numbers in jianpu are steps from a home note."
     },
     {
      "t": "Braille music",
-     "why": "It’s read with the fingertips, and it shows notes and lengths."
+     "why": "Braille music shows notes and lengths, and you read it with your fingertips."
     }
    ]
   },
@@ -7627,20 +7627,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Guitar tab, because it has six lines",
-     "why": "Only players of guitar-like instruments could use it."
+     "why": "Only people who play an instrument like a guitar could use the tab."
     },
     {
      "t": "Staff notes: many parts, any instrument",
      "ok": true,
-     "why": "Each player gets exact pitches and lengths."
+     "why": "Every player gets their own part, with exact pitches and lengths."
     },
     {
      "t": "Learning by ear, because it needs no paper",
-     "why": "It’s wonderful for style, but one day is very short for ten new parts."
+     "why": "Learning by ear is wonderful for style, but one day is very short for ten new parts."
     },
     {
      "t": "None, because music can’t be written down",
-     "why": "Not everything can be, but pitches and lengths can."
+     "why": "You can’t write down everything about music, but you can write pitches and lengths."
     }
    ]
   }

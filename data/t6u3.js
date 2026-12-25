@@ -197,11 +197,11 @@ ICA.addUnit({
           type:"order",
           q:"You open last year’s budget on the file server at work. Put the server’s work in order.",
           items:[
-            {t:"It receives a request from your computer", why:"Until something asks, a server waits."},
-            {t:"It checks that your account may open the folder", why:"The check comes before anything is read."},
-            {t:"It reads the file from its disks", why:"Now it is allowed to find the file."},
-            {t:"It sends the file over the network", why:"This is the answer that you see on your screen."},
-            {t:"It writes one line in the log", why:"The log records what was done, so it comes after the work."}
+            {t:"It receives a request from your computer", why:"A server waits until somebody asks for something, so your request comes first."},
+            {t:"It checks that your account may open the folder", why:"The server checks your permission before it reads anything."},
+            {t:"It reads the file from its disks", why:"Your account may open the folder, so the server can now read the file."},
+            {t:"It sends the file over the network", why:"The server sends its answer, and you see the budget on your screen."},
+            {t:"It writes one line in the log", why:"The log records what the server did, so this line comes after the work."}
           ]
         },
         {
@@ -210,17 +210,17 @@ ICA.addUnit({
           type:"match",
           q:"Match each complaint to the part that probably ran out.",
           pairs:[
-            ["“I can open the file, but I can’t save my changes.”", "Storage", "Reading needs no free space. Saving does."],
+            ["“I can open the file, but I can’t save my changes.”", "Storage", "You don’t need free space to open a file, but you do need it to save one."],
             [
               "“Email is fine, but the training video stops every few seconds.”",
               "Network",
-              "A small message fits through a narrow door. A video doesn’t."
+              "An email is small, so it gets through even when the network is crowded. A video needs much more room."
             ],
-            ["“At 9 a.m. everything crawls. By 10 it’s fine.”", "Processor", "The slowness follows the number of people."],
+            ["“At 9 a.m. everything crawls. By 10 it’s fine.”", "Processor", "The server is slow when many people start work at the same time, and fast again when there’s less to do."],
             [
               "“It gets slower every day, and after a restart it’s fast for a week.”",
               "Memory",
-              "Something keeps memory and never gives it back. A restart empties it."
+              "A program keeps taking memory and never gives it back. A restart empties the memory, so the server is fast again."
             ]
           ]
         },
@@ -232,11 +232,11 @@ ICA.addUnit({
           answer:1800,
           tol:0,
           unit:"requests",
-          why:"65 − 50 = 15 too many each second. Two minutes = 120 seconds. 15 × 120 = **1,800**.",
+          why:"Every second, 65 − 50 = 15 requests too many arrive. Two minutes are 120 seconds, so 15 × 120 = **1,800** requests are waiting.",
           wrongs:[
-            {v:900, tol:0, why:"That is the line after one minute. The rush lasted two."},
+            {v:900, tol:0, why:"You found the number of requests waiting after one minute, but the rush lasted two."},
             {v:30, tol:0, why:"You multiplied by 2 minutes. The extra 15 arrive every second, so use 120 seconds."},
-            {v:7800, tol:0, why:"That is every request that arrived (65 × 120). Most of them were answered."}
+            {v:7800, tol:0, why:"You counted every request that arrived (65 × 120), but the server answered most of them."}
           ],
           hint2:"First find how many extra requests arrive in one second."
         },
@@ -247,16 +247,16 @@ ICA.addUnit({
           q:"An IT support worker reads these log lines. Which need a person soon, and which are normal?",
           buckets:["Normal", "Needs a person"],
           items:[
-            {t:"Backup finished: 0 errors", b:0, why:"This is the line you hope to see every night."},
-            {t:"Disk 1: read errors, 14 today, 3 yesterday", b:1, why:"The number is growing. A disk usually gets worse, not better."},
-            {t:"Access refused: 1 time, folder “Staff records”", b:0, why:"One refusal is probably a wrong click, and the server did its job."},
+            {t:"Backup finished: 0 errors", b:0, why:"The backup finished without errors. You hope to see this line every night."},
+            {t:"Disk 1: read errors, 14 today, 3 yesterday", b:1, why:"The number of errors is growing. A disk with read errors usually gets worse over time."},
+            {t:"Access refused: 1 time, folder “Staff records”", b:0, why:"Somebody probably clicked on the wrong folder once, and the server refused correctly."},
             {
               t:"Access refused: 212 times in 4 minutes, account “front-desk”",
               b:1,
               why:"No person clicks that fast. It could be a broken program or an attack."
             },
-            {t:"Storage 97% full", b:1, why:"Saving will soon fail for everyone."},
-            {t:"First file opened 8:47 a.m.", b:0, why:"The working day has started."}
+            {t:"Storage 97% full", b:1, why:"The storage is nearly full, so soon nobody will be able to save anything."},
+            {t:"First file opened 8:47 a.m.", b:0, why:"Somebody has started work and opened a file, so everything is normal."}
           ]
         },
         {
@@ -267,17 +267,17 @@ ICA.addUnit({
           options:[
             {
               t:"Restart it every Wednesday, before it can freeze",
-              why:"That is more comfortable, but the cause is still there, and it may start to freeze sooner."
+              why:"A planned restart is more comfortable, but the cause is still there, and the server may start to freeze sooner."
             },
             {
               t:"Look at the log and the memory use from Friday to Thursday",
               ok:true,
-              why:"Yes. A problem that returns on schedule leaves a pattern, and the log shows what grows."
+              why:"When a problem returns on schedule, it leaves a pattern. The log and the memory use show what grows during the week."
             },
-            {t:"Buy a server with a faster processor", why:"Nothing here points to the processor. A faster machine may freeze in the same way."},
+            {t:"Buy a server with a faster processor", why:"You don’t know yet that the processor is the problem. A faster server may freeze in the same way."},
             {
               t:"Ask everyone to use the server much less on Wednesdays and Thursdays",
-              why:"Nothing shows that people cause it. The problem may build up all week."
+              why:"You don’t know that people cause the problem. It may build up all week."
             }
           ]
         },
@@ -289,15 +289,15 @@ ICA.addUnit({
           options:[
             {
               t:"The volunteer: a server has to be a special machine in a data center",
-              why:"Many are, but the name describes the job. The first web server was a normal office computer."
+              why:"Many servers are special machines in data centers, but a server is any computer that does this job. The first web server was a normal office computer."
             },
             {
               t:"It is a server, because other computers depend on it for files",
               ok:true,
-              why:"Yes. That also means it needs what a server needs: backups, updates and a label."
+              why:"Twelve people depend on this computer for their files. It needs what every server needs: backups, updates and a label."
             },
-            {t:"It becomes a server only when it is connected to the internet", why:"It answers computers on the local network, and that is enough."},
-            {t:"It would be a server if it had no screen", why:"A missing screen is common. It isn’t what makes a server."}
+            {t:"It becomes a server only when it is connected to the internet", why:"This computer answers other computers on the local network, and that’s enough to make it a server."},
+            {t:"It would be a server if it had no screen", why:"Many servers have no screen, but a computer with a screen can be a server too."}
           ]
         },
         {
@@ -536,11 +536,11 @@ ICA.addUnit({
           type:"order",
           q:"Put the events of July 19, 2022, in order.",
           items:[
-            {t:"An alert says the room is warmer than normal", why:"The first sign came at 11:29 a.m., hours before the worst moment."},
-            {t:"Cooling units switch themselves off", why:"They were working in extreme heat, and they stopped one after another."},
-            {t:"Staff start to shut systems down on purpose", why:"A planned shutdown protects the equipment better than a crash."},
-            {t:"Storage disks begin to fail", why:"Without enough cooling, the heat reached the parts that hold the data."},
-            {t:"The hospitals work with paper", why:"People carried on, more slowly, without the screens."}
+            {t:"An alert says the room is warmer than normal", why:"The first alert came at 11:29 a.m., hours before the worst moment."},
+            {t:"Cooling units switch themselves off", why:"The cooling units were working in extreme heat, and they stopped one after another."},
+            {t:"Staff start to shut systems down on purpose", why:"The staff knew that a planned shutdown protects the equipment better than a crash."},
+            {t:"Storage disks begin to fail", why:"Without enough cooling, the heat reached the disks that hold the data."},
+            {t:"The hospitals work with paper", why:"The systems were down, so people in the hospitals carried on more slowly on paper."}
           ]
         },
         {
@@ -549,17 +549,17 @@ ICA.addUnit({
           type:"match",
           q:"Match each part to its job in a power cut.",
           pairs:[
-            ["UPS", "Gives power at once, for some minutes", "Batteries need no time to start, but they are soon empty."],
-            ["Generator", "Gives power for hours, after a short start", "It burns fuel. It needs the batteries to cover the start."],
+            ["UPS", "Gives power at once, for some minutes", "A UPS has batteries. They need no time to start, but they’re soon empty."],
+            ["Generator", "Gives power for hours, after a short start", "A generator burns fuel, so it can run for hours. It needs the batteries of the UPS until it has started."],
             [
               "A written shutdown order",
               "Protects data if power isn’t coming back",
-              "Without a generator, people need to know what to switch off first."
+              "If there’s no generator, people need to know what to switch off first."
             ],
             [
               "Temperature alarm",
               "Tells a person that the cooling has stopped",
-              "Cooling needs power too, so a room can get hot while the servers still run."
+              "The cooling needs power too, so a room can get hot while the servers are still running on batteries."
             ]
           ]
         },
@@ -571,11 +571,11 @@ ICA.addUnit({
           answer:1.2,
           tol:0.001,
           unit:"",
-          why:"480 ÷ 400 = **1.2**. For each unit of computing, the site spends 0.2 on everything else.",
+          why:"Divide the total by the computers’ part: 480 ÷ 400 = **1.2**. For each unit of computing, the site spends 0.2 on everything else.",
           wrongs:[
-            {v:0.83, tol:0.01, why:"You divided the wrong way. PUE is the total divided by the computers’ part, so it can’t be below 1."},
-            {v:80, tol:0.001, why:"80 units is the amount that didn’t reach the computers. PUE is a ratio."},
-            {v:1.8, tol:0.001, why:"Divide 480 by 400. Don’t add 0.8."}
+            {v:0.83, tol:0.01, why:"You divided the wrong way around. PUE is the total divided by the computers’ part, so it can’t be below 1."},
+            {v:80, tol:0.001, why:"You found the 80 units that didn’t reach the computers. PUE is a ratio, so you need to divide."},
+            {v:1.8, tol:0.001, why:"Divide 480 by 400. You don’t need to add 0.8."}
           ],
           hint2:"Which number is bigger, the total or the computers’ part? The bigger one goes first."
         },
@@ -586,11 +586,11 @@ ICA.addUnit({
           q:"A regional library wants a second place for its servers. The first is in a river valley in the city center. Which places share a risk with the first, and which are really separate?",
           buckets:["Shares a big risk", "Mostly separate"],
           items:[
-            {t:"A room across the street", b:0, why:"The same flood or power cut would reach both."},
-            {t:"A building downriver, on the same power line", b:0, why:"It shares the river and the electricity."},
-            {t:"A partner library on a hill, 200 km away", b:1, why:"It has another river, another power network and other weather."},
-            {t:"The floor above the first room", b:0, why:"It is above a flood, but a fire or a power cut reaches both floors."},
-            {t:"A rented place in another part of the country", b:1, why:"A bad day at home probably won’t reach it."}
+            {t:"A room across the street", b:0, why:"The same flood or power cut would reach both sides of the street."},
+            {t:"A building downriver, on the same power line", b:0, why:"This building is by the same river and gets its electricity from the same line."},
+            {t:"A partner library on a hill, 200 km away", b:1, why:"The partner library has another river, another power network and other weather."},
+            {t:"The floor above the first room", b:0, why:"The upper floor is safer in a flood, but a fire or a power cut would reach both floors."},
+            {t:"A rented place in another part of the country", b:1, why:"A flood or a power cut at the first place probably won’t reach a place that far away."}
           ]
         },
         {
@@ -601,15 +601,15 @@ ICA.addUnit({
           options:[
             {
               t:"Nothing. The UPS will keep the server running until the power returns at 5:00",
-              why:"It lasts 20 minutes. The cut will last three hours."
+              why:"The UPS lasts 20 minutes, but the power will be off for three hours."
             },
-            {t:"Connect the coffee machine and lights to the UPS too", why:"More devices empty the batteries sooner."},
+            {t:"Connect the coffee machine and lights to the UPS too", why:"If you connect more devices, the batteries will be empty sooner."},
             {
               t:"Save the work, tell people, and shut the server down in order",
               ok:true,
-              why:"Yes. The batteries give time for a clean stop, which protects the data."
+              why:"The batteries give the shop enough time to shut the server down cleanly, and this protects the data."
             },
-            {t:"Unplug the UPS to save its batteries for tomorrow", why:"The server would stop at once, in the middle of its work."}
+            {t:"Unplug the UPS to save its batteries for tomorrow", why:"The server would lose its power at once, in the middle of its work."}
           ]
         },
         {
@@ -618,16 +618,16 @@ ICA.addUnit({
           type:"mcq",
           q:"Two companies offer to keep a clinic’s data. A is 30 km away, in the same flood zone. B is 900 km away, in the same country. Patients’ data must stay in the country. What is the strongest reason to choose B for the **backup** copy?",
           options:[
-            {t:"A flood at the clinic is unlikely to reach B", ok:true, why:"Yes. The backup should survive the day that destroys the original."},
+            {t:"A flood at the clinic is unlikely to reach B", ok:true, why:"A backup should survive the disaster that destroys the original. B is far outside the clinic’s flood zone."},
             {
               t:"Data that travels farther is better protected from thieves",
-              why:"Distance doesn’t protect data. Encryption and good access rules do."
+              why:"Distance doesn’t protect data from thieves. Encryption and good access rules do."
             },
             {
               t:"B will answer faster, because long lines have less traffic",
-              why:"Longer distance adds delay. For a nightly backup, that hardly matters."
+              why:"A longer distance adds delay, so B won’t be faster. For a nightly backup, that hardly matters."
             },
-            {t:"The law says that a backup must be at least 500 km away", why:"Nothing in the case says so. The law here is about the country."}
+            {t:"The law says that a backup must be at least 500 km away", why:"The question doesn’t mention a law like this. It only says that the data must stay in the country."}
           ]
         },
         {
@@ -880,7 +880,7 @@ ICA.addUnit({
             {
               t:"Each one chose what fitted its own needs",
               ok:true,
-              why:"Yes. One was growing fast. The other was steady and had an experienced team."
+              why:"Netflix was growing fast. 37signals was steady and had an experienced team, so another choice suited it better."
             },
             {
               t:"The cloud was cheap in 2016 and had become too expensive by 2023",
@@ -888,11 +888,11 @@ ICA.addUnit({
             },
             {
               t:"37signals proved that companies waste money when they rent servers",
-              why:"One company’s own figures can’t prove this for others, which may have no server team."
+              why:"37signals only has its own figures. They can’t prove this for other companies, which may have no server team."
             },
             {
               t:"Netflix would have saved money if it had kept its data center",
-              why:"Nothing in the case shows this. The company says that cloud costs per viewer were lower."
+              why:"The case doesn’t show this. Netflix says that its cloud costs per viewer were lower."
             }
           ]
         },
@@ -903,12 +903,12 @@ ICA.addUnit({
           q:"You rent a server and install your own booking program on it. Whose job is it?",
           buckets:["The provider’s", "Yours"],
           items:[
-            {t:"Replacing a broken power supply", b:0, why:"Hardware is part of the rent."},
-            {t:"Removing the account of someone who has left", b:1, why:"The provider doesn’t know who works for you."},
+            {t:"Replacing a broken power supply", b:0, why:"The power supply is hardware, and the hardware is part of what you rent."},
+            {t:"Removing the account of someone who has left", b:1, why:"The provider doesn’t know who works for you, so you have to remove the account."},
             {t:"Keeping the building cool", b:0, why:"The building, the power and the cooling belong to the provider."},
-            {t:"Checking that a backup of your bookings can be restored", b:1, why:"Your data stays your responsibility."},
-            {t:"Locking the door of the server room", b:0, why:"You may never see that door."},
-            {t:"Updating the booking program that you installed", b:1, why:"You put it there, so you look after it."}
+            {t:"Checking that a backup of your bookings can be restored", b:1, why:"You’re still responsible for your own data, so you need to check that you can get it back."},
+            {t:"Locking the door of the server room", b:0, why:"The server room is in the provider’s building, and you may never see its door."},
+            {t:"Updating the booking program that you installed", b:1, why:"You installed the booking program yourself, so you have to keep it updated."}
           ]
         },
         {
@@ -919,11 +919,11 @@ ICA.addUnit({
           answer:360,
           tol:0,
           unit:"dollars",
-          why:"Buy: 3,000 + 40 × 48 = $4,920. Rent: 110 × 48 = $5,280. Buying is cheaper by **$360**, before staff time.",
+          why:"To buy, the shop pays 3,000 + 40 × 48 = $4,920. To rent, it pays 110 × 48 = $5,280. Buying is cheaper by **$360**, before staff time.",
           wrongs:[
             {v:2280, tol:0, why:"You compared $5,280 with $3,000 and left out the $40 a month for electricity and parts."},
-            {v:480, tol:0, why:"You used 36 months for both. Four years are 48 months."},
-            {v:1320, tol:0, why:"You used 24 months for both. Four years are 48 months."}
+            {v:480, tol:0, why:"You used 36 months for both, but four years are 48 months."},
+            {v:1320, tol:0, why:"You used 24 months for both, but four years are 48 months."}
           ],
           hint2:"Four years are 48 months. Work out the total for each choice first."
         },
@@ -935,11 +935,11 @@ ICA.addUnit({
           options:[
             {
               t:"Nothing, because she doesn’t pay herself by the hour",
-              why:"Her time has a value, even when no money moves. Those hours are lost to customers."
+              why:"The owner’s time has a value, even if she doesn’t pay herself. She loses those hours with her customers."
             },
-            {t:"96 hours of her time now stand against $360", ok:true, why:"Yes. 2 × 48 = 96 hours. That is less than $4 for each hour of her time."},
-            {t:"Buying becomes $96 more expensive", why:"96 is the number of hours. It isn’t an amount of money."},
-            {t:"Renting becomes impossible, because she has no staff", why:"Renting needs less of her time. It suits her better."}
+            {t:"96 hours of her time now stand against $360", ok:true, why:"She spends 2 × 48 = 96 hours on the server and saves $360. That’s less than $4 for each hour of her time."},
+            {t:"Buying becomes $96 more expensive", why:"The 96 is a number of hours, so you can’t read it as dollars."},
+            {t:"Renting becomes impossible, because she has no staff", why:"A rented server needs less of the owner’s time, so it suits her even without staff."}
           ]
         },
         {
@@ -949,11 +949,11 @@ ICA.addUnit({
           q:"Is the need steady or jumpy?",
           buckets:["Steady", "Jumpy"],
           items:[
-            {t:"The door system of an office building", b:0, why:"People come and go every working day."},
-            {t:"A flower shop’s site before Mother’s Day", b:1, why:"One week is far busier than the rest of the year."},
-            {t:"A weather service’s site during a storm", b:1, why:"Visits can jump a hundred times in an hour."},
-            {t:"A clinic’s archive of old letters", b:0, why:"It grows slowly, and nobody is in a hurry."},
-            {t:"A sign-up page for summer camps that opens on March 1", b:1, why:"Almost everyone comes in the first hour."}
+            {t:"The door system of an office building", b:0, why:"People come and go every working day, so the door system always has about the same work."},
+            {t:"A flower shop’s site before Mother’s Day", b:1, why:"The shop’s site is far busier in one week than in the rest of the year."},
+            {t:"A weather service’s site during a storm", b:1, why:"In a storm, the number of visits can jump a hundred times in an hour."},
+            {t:"A clinic’s archive of old letters", b:0, why:"The archive grows slowly, and nobody is in a hurry to open an old letter."},
+            {t:"A sign-up page for summer camps that opens on March 1", b:1, why:"Almost everyone signs up in the first hour, and then it gets much less busy."}
           ]
         },
         {
@@ -965,19 +965,19 @@ ICA.addUnit({
             [
               "“In which format can we download everything?”",
               "Your files come out, but no other program can read them",
-              "An export is useful only if something else can open it."
+              "You can only use exported files if another program can open them."
             ],
             [
               "“What does it cost to move our data out?”",
               "A large fee on the last bill",
-              "Many providers charge for data that leaves. Lesson 7 shows where it appears."
+              "Many providers charge you for data that leaves. Lesson 7 shows where this fee appears."
             ],
             [
               "“Who here knows how it is set up?”",
               "One person leaves, and nobody can change anything",
-              "Knowledge is part of the system. Write it down."
+              "If only one person knows how the system works, you lose that knowledge when they leave. Write it down."
             ],
-            ["“What stays our job?”", "Everyone thinks that the provider makes the backup", "This is the split in the shared responsibility model."]
+            ["“What stays our job?”", "Everyone thinks that the provider makes the backup", "The shared responsibility model says who does what. If you ask early, you’ll know whether you have to make the backup."]
           ]
         },
         {
@@ -1220,11 +1220,11 @@ ICA.addUnit({
           answer:3.6,
           tol:0.05,
           unit:"hours",
-          why:"30 × 24 = 720 hours. 0.5% down: 720 × 0.005 = **3.6 hours**.",
+          why:"A 30-day month has 30 × 24 = 720 hours. The shop can be down for 0.5% of them: 720 × 0.005 = **3.6 hours**.",
           wrongs:[
             {v:36, tol:0.05, why:"You used 5%. Half a percent is 0.005."},
-            {v:43.8, tol:0.1, why:"That is the figure for a whole year (8,760 × 0.005)."},
-            {v:0.5, tol:0.01, why:"0.5 is the percentage. Multiply 720 hours by 0.005."}
+            {v:43.8, tol:0.1, why:"You found the hours for a whole year (8,760 × 0.005). The question asks about one month."},
+            {v:0.5, tol:0.01, why:"You entered the percentage. To get the hours, multiply 720 hours by 0.005."}
           ],
           hint2:"First work out the hours in 30 days. Then take 0.5% of them."
         },
@@ -1234,13 +1234,13 @@ ICA.addUnit({
           type:"match",
           q:"Match each protection to the smallest disaster that it is made for.",
           pairs:[
-            ["A second server in the same room", "One computer breaks", "The room is still there, so the other computer can answer."],
-            ["A server in a second zone", "One building loses its power", "The other zone has its own power."],
-            ["A copy of the data in a second region", "An earthquake hits the whole area", "Only distance helps here."],
+            ["A second server in the same room", "One computer breaks", "The room still has power and network, so the other computer can answer."],
+            ["A server in a second zone", "One building loses its power", "A second zone has its own power, so the server there keeps running."],
+            ["A copy of the data in a second region", "An earthquake hits the whole area", "An earthquake can hit every zone in the area, so the copy needs to be far away."],
             [
               "A backup from last week that can’t be changed",
               "Someone deletes the wrong thing, and every copy follows",
-              "Copies that update at once repeat your mistakes. Lesson 5 explains why."
+              "If your copies update at once, they repeat your mistakes too. Lesson 5 explains why."
             ]
           ]
         },
@@ -1250,10 +1250,10 @@ ICA.addUnit({
           type:"mcq",
           q:"A front desk needs its internet line (99% up) and a booking service (99% up). Both must work. About how often can the desk take bookings?",
           options:[
-            {t:"99.99% of the time, because there are two parts", why:"That would be true if either one could do the job alone. Here you need both."},
-            {t:"99% of the time, like each of the parts", why:"They fail at different times, so the downtimes add up."},
-            {t:"98% of the time, because both must work", ok:true, why:"Yes. 0.99 × 0.99 = 0.98."},
-            {t:"50% of the time, because one of the two may fail", why:"Each one fails only 1% of the time."}
+            {t:"99.99% of the time, because there are two parts", why:"You’d get 99.99% if either part could do the job alone. The front desk needs both."},
+            {t:"99% of the time, like each of the parts", why:"The two parts usually fail at different times, so you have to add their downtimes."},
+            {t:"98% of the time, because both must work", ok:true, why:"Both parts have to work at the same time, so multiply: 0.99 × 0.99 = 0.98."},
+            {t:"50% of the time, because one of the two may fail", why:"Each part fails only 1% of the time, so the desk can take bookings much more often than this."}
           ]
         },
         {
@@ -1263,11 +1263,11 @@ ICA.addUnit({
           q:"Do the two parts fail together, or for different reasons?",
           buckets:["Likely to fail together", "Mostly independent"],
           items:[
-            {t:"Two servers on one extension cord", b:0, why:"One foot can unplug both."},
-            {t:"A cable internet line and a mobile connection", b:1, why:"They use different equipment for most of the way."},
-            {t:"A database and its copy in the next building", b:0, why:"Strasbourg showed what can happen to neighbors."},
-            {t:"Two data centers in two regions with separate power", b:1, why:"One storm or fire is unlikely to reach both."},
-            {t:"Two admins who both keep the only password in the same notebook", b:0, why:"If the notebook is lost, both are locked out."}
+            {t:"Two servers on one extension cord", b:0, why:"If somebody trips over the cord, both servers lose their power."},
+            {t:"A cable internet line and a mobile connection", b:1, why:"The two connections use different equipment for most of the way."},
+            {t:"A database and its copy in the next building", b:0, why:"The fire in Strasbourg showed that a disaster in one building can reach the next one."},
+            {t:"Two data centers in two regions with separate power", b:1, why:"The regions are far apart, so one storm or fire is unlikely to reach both."},
+            {t:"Two admins who both keep the only password in the same notebook", b:0, why:"If the notebook is lost, both admins are locked out."}
           ]
         },
         {
@@ -1278,13 +1278,13 @@ ICA.addUnit({
           options:[
             {
               t:"A normal site, because servers 1 and 2 are in Zone A",
-              why:"They are running, but the only database was in Zone B. They have nothing to read."
+              why:"Servers 1 and 2 are still running, but the only database was in Zone B. They have nothing to read."
             },
-            {t:"An error, because the only database was in Zone B", ok:true, why:"Yes. The servers had spares, but the database didn’t."},
-            {t:"A slower site, because one server of three is gone", why:"The missing server is the smaller problem."},
+            {t:"An error, because the only database was in Zone B", ok:true, why:"There were spare servers in Zone A, but there was no spare database."},
+            {t:"A slower site, because one server of three is gone", why:"The site can manage with one server less. Look at what else was in Zone B."},
             {
               t:"A normal site from Region 2, with no work by anyone",
-              why:"Region 2 has a copy of the data and no servers. Someone has to set them up first."
+              why:"Region 2 has a copy of the data but no servers. Someone has to set them up first."
             }
           ]
         },
@@ -1296,17 +1296,17 @@ ICA.addUnit({
           options:[
             {
               t:"Take the first one, because every region works the same way",
-              why:"Users would wait longer, and the records would leave the continent."
+              why:"Your users would wait longer, and the student records would leave Africa."
             },
-            {t:"Take the first one, and put only the second copy in Africa", why:"The main copy would still be outside Africa."},
+            {t:"Take the first one, and put only the second copy in Africa", why:"The main copy of the records would still be outside Africa, and your contract doesn’t allow that."},
             {
               t:"Choose the cheapest region in the world and tell the students",
-              why:"Telling people doesn’t change the rule about where records must be."
+              why:"The records must stay in Africa. You can’t change this rule by telling the students."
             },
             {
               t:"Look for a region in Africa, and keep the second copy in Africa too",
               ok:true,
-              why:"Yes. It is closer to the users, and both copies follow the rule."
+              why:"A region in Africa is closer to most of your users, and both copies of the records stay where the contract says."
             }
           ]
         },
@@ -1570,17 +1570,17 @@ ICA.addUnit({
           type:"mcq",
           q:"GitLab’s daily backup failed every day. Why did nobody know?",
           options:[
-            {t:"The engineers had decided to switch it off to save money", why:"They believed that it was running."},
+            {t:"The engineers had decided to switch it off to save money", why:"The engineers hadn’t switched it off. They believed that the backup was running."},
             {
               t:"The warning emails were rejected",
               ok:true,
-              why:"Yes. The alarm itself was broken, so silence looked like success. A daily “it worked” message would have shown this."
+              why:"The backup did send warnings, but nobody received them, so everyone thought it was working. A daily “it worked” message would have shown the problem."
             },
             {
               t:"The backup program was new, and nobody had tried to install it",
-              why:"It was installed and it ran. It was the wrong version for the database."
+              why:"The backup program was installed, and it ran. It was the wrong version for the database."
             },
-            {t:"The storage was full, so the newest files replaced the old ones", why:"The storage was empty. No backup had arrived."}
+            {t:"The storage was full, so the newest files replaced the old ones", why:"The backup storage was empty, because no backup had ever arrived."}
           ]
         },
         {
@@ -1591,11 +1591,11 @@ ICA.addUnit({
           answer:7,
           tol:0,
           unit:"hours",
-          why:"The last copy was at 6 a.m. From 6 a.m. to 1 p.m. is **7 hours**.",
+          why:"The last copy before the damage was at 6 a.m. From 6 a.m. to 1 p.m. is **7 hours**.",
           wrongs:[
-            {v:1, tol:0, why:"The 2 p.m. copy hadn’t happened yet. Count back to the last copy."},
-            {v:23, tol:0, why:"That would be the 2 p.m. copy from Sunday. There is a newer one, from 6 a.m. today."},
-            {v:8, tol:0, why:"8 hours is the time between the two copies. The damage came at 1 p.m."}
+            {v:1, tol:0, why:"You counted to the 2 p.m. copy, but it hadn’t happened yet. Count back to the last copy."},
+            {v:23, tol:0, why:"You counted from Sunday’s 2 p.m. copy. There’s a newer one from 6 a.m. today."},
+            {v:8, tol:0, why:"You found the time between the two copies. The damage happened at 1 p.m., before the second one."}
           ],
           hint2:"Find the last copy before the damage."
         },
@@ -1606,14 +1606,14 @@ ICA.addUnit({
           q:"Which copy would save them?",
           buckets:["A live copy is enough", "They need an older backup"],
           items:[
-            {t:"The main server’s power supply burns out", b:0, why:"The data is fine. The other machine can take over."},
-            {t:"A new employee deletes last year’s contracts", b:1, why:"The live copy deleted them too."},
-            {t:"Ransomware locked every file last night", b:1, why:"The live copy now holds locked files."},
-            {t:"A disk in the main server stops", b:0, why:"The copy has the same data, up to the last moment."},
+            {t:"The main server’s power supply burns out", b:0, why:"The data is fine, so the other machine can take over."},
+            {t:"A new employee deletes last year’s contracts", b:1, why:"The live copy repeats every change, so the contracts are gone there too."},
+            {t:"Ransomware locked every file last night", b:1, why:"The live copy repeats every change, so it now has the locked files too."},
+            {t:"A disk in the main server stops", b:0, why:"The live copy has the same data, up to the last moment."},
             {
               t:"An update has put wrong prices in 4,000 records since Tuesday",
               b:1,
-              why:"The live copy has the wrong prices too. They need Monday’s version."
+              why:"The live copy has the wrong prices too, so they need Monday’s version."
             }
           ]
         },
@@ -1623,11 +1623,11 @@ ICA.addUnit({
           type:"order",
           q:"Put the steps of a restore drill in a sensible order.",
           items:[
-            {t:"Decide what counts as success, and in how much time", why:"Without this, any result looks fine afterward."},
-            {t:"Let someone choose files that the tester doesn’t know in advance", why:"A surprise is closer to a real bad day."},
-            {t:"Restore them to a separate computer", why:"Never test by writing over the real files."},
-            {t:"Open the files and check that the content is right", why:"A file that exists can still be empty or old."},
-            {t:"Write down the time, the problems and who will fix them", why:"The list of problems is the useful result."}
+            {t:"Decide what counts as success, and in how much time", why:"If you don’t decide this first, any result will look fine afterward."},
+            {t:"Let someone choose files that the tester doesn’t know in advance", why:"On a real bad day, nobody knows in advance which files will be needed. A surprise makes the test more realistic."},
+            {t:"Restore them to a separate computer", why:"If you write over the real files in a test, you could damage them. Use a separate computer."},
+            {t:"Open the files and check that the content is right", why:"A file can be there and still be empty or old, so you have to open it."},
+            {t:"Write down the time, the problems and who will fix them", why:"The list of problems is the most useful result, because it tells you what to fix."}
           ]
         },
         {
@@ -1636,13 +1636,13 @@ ICA.addUnit({
           type:"mcq",
           q:"In the Friday test, the backup report said “0 errors,” but a folder was missing. What is the best explanation?",
           options:[
-            {t:"The backup program was broken and hid its errors", why:"It did exactly what its settings told it to do."},
-            {t:"The tester restored the files in the wrong way", why:"Four files opened. The folder was never in the backup."},
-            {t:"Someone deleted the folder from the backup in January", why:"Nothing suggests this. The job didn’t have the folder on its list."},
+            {t:"The backup program was broken and hid its errors", why:"The program wasn’t broken. It did what its settings told it to do."},
+            {t:"The tester restored the files in the wrong way", why:"The tester did open four files. The fifth couldn’t come back, because its folder was never in the backup."},
+            {t:"Someone deleted the folder from the backup in January", why:"The folder couldn’t be deleted from the backup, because the job never had it on its list."},
             {
               t:"The new folder wasn’t on the job’s list",
               ok:true,
-              why:"Yes. “0 errors” means that the job was done. It doesn’t say that the job was right."
+              why:"“0 errors” means that the job copied everything on its list. It doesn’t tell you that something is missing from the list."
             }
           ]
         },
@@ -1652,14 +1652,14 @@ ICA.addUnit({
           type:"match",
           q:"Match each wish to the change that helps.",
           pairs:[
-            ["“We can’t lose more than one hour of work.”", "Copy every hour", "How often you copy decides how much you can lose."],
-            ["“We must work again within two hours.”", "Practice the restore, and keep a quick copy close by", "Speed comes from preparation."],
+            ["“We can’t lose more than one hour of work.”", "Copy every hour", "If you copy more often, you lose less work when something goes wrong."],
+            ["“We must work again within two hours.”", "Practice the restore, and keep a quick copy close by", "People can only restore quickly if they’ve practiced and the copy is easy to reach."],
             [
               "“An attacker must not be able to delete it.”",
               "Keep one copy disconnected or locked for 30 days",
-              "A stolen admin password must not reach every copy."
+              "If an attacker steals an admin password, there must be at least one copy that it can’t delete."
             ],
-            ["“A fire must not take everything.”", "Keep one copy in another region", "Distance is the only help against a fire in the building."]
+            ["“A fire must not take everything.”", "Keep one copy in another region", "A fire can destroy everything in the building, so one copy needs to be far away."]
           ]
         },
         {
@@ -1906,9 +1906,9 @@ ICA.addUnit({
           q:"Match the software word to its picture from the port.",
           pairs:[
             ["Image", "The plan that every identical box is packed from", "You can make many running copies from one image."],
-            ["Container", "One closed box with everything inside", "It holds the app and the parts that the app needs."],
-            ["Orchestration", "The office that decides which box goes where", "It starts, stops and moves containers."],
-            ["Database outside the container", "The warehouse where the goods are kept for years", "Boxes come and go. The data has to stay."]
+            ["Container", "One closed box with everything inside", "A container holds the app and the parts that the app needs."],
+            ["Orchestration", "The office that decides which box goes where", "Orchestration software starts, stops and moves containers."],
+            ["Database outside the container", "The warehouse where the goods are kept for years", "Containers are replaced all the time, but the data has to stay. Keep it outside them."]
           ]
         },
         {
@@ -1919,11 +1919,11 @@ ICA.addUnit({
           answer:19,
           tol:0.01,
           unit:"dollars",
-          why:"12,000 × 0.0005 = $6. 25 − 6 = **$19** a month.",
+          why:"The function costs 12,000 × 0.0005 = $6 a month. The server costs $25, so the shop saves 25 − 6 = **$19** a month.",
           wrongs:[
-            {v:6, tol:0.01, why:"That is the cost of the function. The question asks for the saving."},
+            {v:6, tol:0.01, why:"You found the cost of the function. The question asks how much the shop saves."},
             {v:-35, tol:0.01, why:"Check the decimal point: 12,000 × 0.0005 is 6, not 60."},
-            {v:24.4, tol:0.01, why:"You used 1,200 runs. It is 12,000."}
+            {v:24.4, tol:0.01, why:"You calculated with 1,200 runs, but the shop has 12,000."}
           ],
           hint2:"First work out the cost of 12,000 runs."
         },
@@ -1934,11 +1934,11 @@ ICA.addUnit({
           q:"What do you pay when nobody uses it for a month?",
           buckets:["Little or nothing", "The normal price"],
           items:[
-            {t:"A serverless function that resizes photos", b:0, why:"No photos, no runs. You may still pay a little to store the old photos."},
-            {t:"A rented virtual machine that is switched on", b:1, why:"It waits, and you pay for the waiting."},
-            {t:"A subscription to an online calendar", b:1, why:"The fee is monthly, whether you open it or not."},
-            {t:"A server that you bought and keep in the office", b:1, why:"You have already paid for it, and it still uses electricity."},
-            {t:"A “run this when a form arrives” function", b:0, why:"No form arrived, so nothing ran."}
+            {t:"A serverless function that resizes photos", b:0, why:"The function only runs when there’s a new photo. You may still pay a little to store the old photos."},
+            {t:"A rented virtual machine that is switched on", b:1, why:"The machine is on and waiting, and you pay for that time too."},
+            {t:"A subscription to an online calendar", b:1, why:"You pay the monthly fee whether you open the calendar or not."},
+            {t:"A server that you bought and keep in the office", b:1, why:"You’ve already paid for the server, and it still uses electricity."},
+            {t:"A “run this when a form arrives” function", b:0, why:"No form arrived, so the function never ran."}
           ]
         },
         {
@@ -1947,17 +1947,17 @@ ICA.addUnit({
           type:"mcq",
           q:"A team stored customers’ uploaded photos inside a container. One night, the container was replaced after a crash. In the morning, the photos were gone. What went wrong?",
           options:[
-            {t:"Containers are less reliable than normal servers", why:"The replacement worked as designed. The storage plan was the problem."},
+            {t:"Containers are less reliable than normal servers", why:"The container was replaced as planned. The team’s mistake was where they stored the photos."},
             {
               t:"The orchestration program should have repaired the old container",
-              why:"It replaces them on purpose. That is quicker and safer than a repair."
+              why:"Orchestration programs replace containers on purpose. It’s quicker and safer than a repair."
             },
             {
               t:"Containers are made to be thrown away",
               ok:true,
-              why:"Yes. A new container starts from the image, and the photos were never part of it."
+              why:"A new container starts from the image, and the photos were never part of it. The team should have stored them outside the container."
             },
-            {t:"The image was too small to hold all the photos", why:"Size isn’t the reason. Uploaded files don’t belong in an image."}
+            {t:"The image was too small to hold all the photos", why:"The size of the image isn’t the reason. Uploaded files don’t belong in an image."}
           ]
         },
         {
@@ -1966,14 +1966,14 @@ ICA.addUnit({
           type:"mcq",
           q:"A salesperson says, “Our solution is fully cloud-based.” Which question helps you the most?",
           options:[
-            {t:"“Is it a public cloud, and how many countries is it in?”", why:"Interesting, but it doesn’t tell you what stays your job."},
+            {t:"“Is it a public cloud, and how many countries is it in?”", why:"The answer may be interesting, but it doesn’t tell you what stays your job."},
             {
               t:"“Who updates it, and what does it cost when idle?”",
               ok:true,
-              why:"Yes. The answers show what kind of service it is and what work is left for you."
+              why:"The answers show you what kind of service it is and what work is left for you."
             },
-            {t:"“Do other companies in our city use the cloud too?”", why:"Most do. That says nothing about this product."},
-            {t:"“Can you explain the cloud from the beginning?”", why:"You would get a general speech. Ask about this product."}
+            {t:"“Do other companies in our city use the cloud too?”", why:"Most companies use the cloud, so the answer tells you nothing about this product."},
+            {t:"“Can you explain the cloud from the beginning?”", why:"You’d get a general speech about the cloud. Ask about this product."}
           ]
         },
         {
@@ -1983,28 +1983,28 @@ ICA.addUnit({
           q:"A coworker explains a new system to the team. Tap the parts that are **wrong**.",
           ask:"is wrong",
           parts:[
-            {t:"Our new form is serverless,", flag:false, why:"This may well be true. It is a name for a way of paying and running code."},
+            {t:"Our new form is serverless,", flag:false, why:"Your coworker may well be right. “Serverless” is a name for a way of running code and paying for it."},
             " ",
-            {t:"so there are no servers that could fail.", flag:true, why:"There are servers, and they can fail. The provider runs them."},
+            {t:"so there are no servers that could fail.", flag:true, why:"A serverless form still runs on servers, and they can fail. The provider looks after them."},
             " ",
-            {t:"We pay for each run,", flag:false, why:"This is how serverless is usually charged."},
+            {t:"We pay for each run,", flag:false, why:"Providers usually charge for serverless code by the run."},
             " ",
             {
               t:"so it will always cost less than a rented server.",
               flag:true,
-              why:"Only up to a certain number of runs. With constant use, a server can be cheaper."
+              why:"A function costs less only up to a certain number of runs. If it’s used all the time, a server can be cheaper."
             },
             " ",
             {
               t:"The first run in the morning may be a little slow.",
               flag:false,
-              why:"This is true. The provider has to get the code ready after a quiet time."
+              why:"Your coworker is right. After a quiet time, the provider has to get the code ready again."
             },
             " ",
             {
               t:"And because the provider runs it, nobody here has to check who can read the answers.",
               flag:true,
-              why:"Access to your data is still your job, in every kind of cloud service."
+              why:"In every kind of cloud service, you still have to check who can see your data."
             }
           ]
         },
@@ -2267,10 +2267,10 @@ ICA.addUnit({
           answer:28.8,
           tol:0.01,
           unit:"dollars",
-          why:"24 × 30 = 720 hours. 720 × 0.04 = **$28.80**.",
+          why:"The server runs for 24 × 30 = 720 hours. That costs 720 × 0.04 = **$28.80**.",
           wrongs:[
-            {v:1.2, tol:0.01, why:"You counted 30 hours. The server runs 24 hours on each of the 30 days."},
-            {v:0.96, tol:0.01, why:"That is one day (24 × 0.04)."},
+            {v:1.2, tol:0.01, why:"You counted 30 hours, but the server runs 24 hours on each of the 30 days."},
+            {v:0.96, tol:0.01, why:"You found the cost of one day (24 × 0.04)."},
             {v:288, tol:0.01, why:"Check the decimal point: 720 × 0.04 is 28.8."}
           ],
           hint2:"How many hours are there in 30 days?"
@@ -2283,10 +2283,10 @@ ICA.addUnit({
           answer:21.6,
           tol:0.01,
           unit:"dollars",
-          why:"340 − 100 = 240 GB. 240 × 0.09 = **$21.60**.",
+          why:"The museum pays for 340 − 100 = 240 GB. That costs 240 × 0.09 = **$21.60**.",
           wrongs:[
-            {v:30.6, tol:0.01, why:"You forgot the 100 free GB."},
-            {v:9, tol:0.01, why:"That is the price of the 100 GB that are free."},
+            {v:30.6, tol:0.01, why:"You charged for all 340 GB, but the first 100 are free."},
+            {v:9, tol:0.01, why:"You found the price of the first 100 GB, but those are free."},
             {v:216, tol:0.01, why:"Check the decimal point: 240 × 0.09 is 21.6."}
           ],
           hint2:"Take away the free part first."
@@ -2298,12 +2298,12 @@ ICA.addUnit({
           q:"Which of the three usual surprises is it?",
           buckets:["Forgotten and still on", "Kept too long", "Sent out"],
           items:[
-            {t:"A database for a project that ended in March", b:0, why:"Nobody uses it, and it is charged every hour."},
-            {t:"Daily copies of a server from the last three years", b:1, why:"Each copy is small, but there are more than a thousand."},
-            {t:"A 2 GB training film that 600 people download", b:2, why:"2 × 600 = 1,200 GB leave the provider."},
-            {t:"A large server that someone started “just for the weekend”", b:0, why:"Without an end date, a weekend can last a year."},
-            {t:"Log files that nobody has ever deleted", b:1, why:"They grow a little every day."},
-            {t:"Photos in full size on a busy home page", b:2, why:"Every visitor gets every photo, even on a small phone."}
+            {t:"A database for a project that ended in March", b:0, why:"The project is over and nobody uses the database, but it’s still charged every hour."},
+            {t:"Daily copies of a server from the last three years", b:1, why:"Each copy is small, but after three years there are more than a thousand."},
+            {t:"A 2 GB training film that 600 people download", b:2, why:"When 600 people download 2 GB each, 1,200 GB leave the provider."},
+            {t:"A large server that someone started “just for the weekend”", b:0, why:"Nobody set an end date, so the server can stay on for a year."},
+            {t:"Log files that nobody has ever deleted", b:1, why:"The log files grow a little every day, and you pay to store all of them."},
+            {t:"Photos in full size on a busy home page", b:2, why:"Every visitor gets every photo in full size, even on a small phone."}
           ]
         },
         {
@@ -2312,11 +2312,11 @@ ICA.addUnit({
           type:"order",
           q:"You find a server on the bill that nobody recognizes. Put the steps in a safe order.",
           items:[
-            {t:"Look for its name, its start date and the person who created it", why:"This costs nothing and often solves the puzzle."},
-            {t:"Ask the team, with a date by which you need an answer", why:"Someone may know that it runs something important."},
-            {t:"Make a copy of it, in case you are wrong", why:"Now the next steps can be undone."},
-            {t:"Switch it off, but don’t delete it, and wait a week", why:"If something breaks, you can switch it on again."},
-            {t:"Delete it, and write down what you did", why:"The cost ends here. Some costs, such as storage, continue while it is only off."}
+            {t:"Look for its name, its start date and the person who created it", why:"Looking up these details costs nothing, and it often tells you what the server is for."},
+            {t:"Ask the team, with a date by which you need an answer", why:"Somebody on the team may know that the server runs something important."},
+            {t:"Make a copy of it, in case you are wrong", why:"Once you have a copy, you can undo the next steps."},
+            {t:"Switch it off, but don’t delete it, and wait a week", why:"If something stops working during that week, you can switch the server on again."},
+            {t:"Delete it, and write down what you did", why:"You only stop paying completely when you delete the server. Some costs, such as storage, continue while it’s only switched off."}
           ]
         },
         {
@@ -2325,10 +2325,10 @@ ICA.addUnit({
           type:"mcq",
           q:"A community center’s budget alert is set at $120. On September 9, the cost passes that amount, and a message goes out. What happens to the spending?",
           options:[
-            {t:"It stops until someone approves more money", why:"An alert informs people. It isn’t a lock."},
-            {t:"It continues until a person does something about it", ok:true, why:"Yes. That is why the message should go to more than one person."},
-            {t:"It continues, but at a lower price per hour", why:"Prices don’t change because of an alert."},
-            {t:"The provider deletes the most expensive server", why:"Usually nothing is deleted. That could stop something important."}
+            {t:"It stops until someone approves more money", why:"A budget alert tells people about the cost, but it doesn’t stop anything."},
+            {t:"It continues until a person does something about it", ok:true, why:"The alert only sends a message, so somebody has to act. It’s a good idea to send it to more than one person."},
+            {t:"It continues, but at a lower price per hour", why:"An alert doesn’t change any prices."},
+            {t:"The provider deletes the most expensive server", why:"The provider usually doesn’t delete anything, because that could stop something important."}
           ]
         },
         {
@@ -2337,10 +2337,10 @@ ICA.addUnit({
           type:"mcq",
           q:"A sports club’s cloud bill for July is about 3% higher than June’s. Every server and storage line grew by the same small share. Nothing new appears on it. What is the most likely reason?",
           options:[
-            {t:"July has 31 days, and June has 30", ok:true, why:"Yes. One more day is about 3% more. Compare months of the same length."},
-            {t:"Someone has forgotten to stop a test server", why:"Then one line would be new, or much larger."},
-            {t:"The website had many more visitors", why:"This would change the data line, and the servers would cost the same."},
-            {t:"The provider has charged for a month twice", why:"Then the bill would be about 100% higher."}
+            {t:"July has 31 days, and June has 30", ok:true, why:"July has one more day, and that adds about 3%. Compare months of the same length."},
+            {t:"Someone has forgotten to stop a test server", why:"A forgotten test server would appear as a new line, or one line would be much larger."},
+            {t:"The website had many more visitors", why:"More visitors would raise the data line, but the servers would cost the same."},
+            {t:"The provider has charged for a month twice", why:"If a month had been charged twice, the bill would be about 100% higher."}
           ]
         },
         {
@@ -2619,12 +2619,12 @@ ICA.addUnit({
           type:"order",
           q:"Put the events of the October 2025 outage in order.",
           items:[
-            {t:"Two automatic programs collide, and an address becomes empty", why:"This was the first fault, shortly before midnight Pacific time."},
-            {t:"Computers can’t find a database service that is still running", why:"Without the address, a healthy service can’t be reached."},
-            {t:"Other services that depend on it fail too", why:"The fault travels up to apps that people know."},
-            {t:"Engineers restore the address", why:"This was at 2:25 a.m., less than three hours after the start."},
-            {t:"Work that had been waiting overloads another part", why:"The line had grown for hours, and it all arrived together."},
-            {t:"New servers can be started normally again", why:"This was at 1:50 p.m., more than eleven hours after the repair."}
+            {t:"Two automatic programs collide, and an address becomes empty", why:"The outage started with this fault, shortly before midnight Pacific time."},
+            {t:"Computers can’t find a database service that is still running", why:"The database service was healthy, but other computers couldn’t reach it without its address."},
+            {t:"Other services that depend on it fail too", why:"Other services needed the database, so the fault spread to apps that people know."},
+            {t:"Engineers restore the address", why:"The address was back at 2:25 a.m., less than three hours after the start."},
+            {t:"Work that had been waiting overloads another part", why:"Tasks had been piling up for hours, and then they all arrived together."},
+            {t:"New servers can be started normally again", why:"New servers started normally again at 1:50 p.m., more than eleven hours after the address was repaired."}
           ]
         },
         {
@@ -2633,14 +2633,14 @@ ICA.addUnit({
           type:"mcq",
           q:"Nobody in an office can open the travel booking site. News sites open normally. On a phone with mobile data, the booking site fails too. What is the best next step?",
           options:[
-            {t:"Restart the office router, because it is the usual cause", why:"Other sites open, so the router and the line are working."},
-            {t:"Reinstall the browser on every computer in the office", why:"The phone fails too, and it doesn’t use those browsers."},
+            {t:"Restart the office router, because it is the usual cause", why:"Other sites open, so the router and the internet line are working."},
+            {t:"Reinstall the browser on every computer in the office", why:"The site also fails on the phone, and the phone doesn’t use those browsers."},
             {
               t:"Look at the booking company’s status page, and report the problem",
               ok:true,
-              why:"Yes. It fails on two separate roads, so the fault is probably at the other end."
+              why:"The site fails on the office network and on mobile data, so the fault is probably on the booking company’s side."
             },
-            {t:"Change everyone’s password for the booking site", why:"Nothing points to the passwords. This would only add confusion."}
+            {t:"Change everyone’s password for the booking site", why:"The passwords probably aren’t the problem, because the site doesn’t even open. You’d only add confusion."}
           ]
         },
         {
@@ -2650,12 +2650,12 @@ ICA.addUnit({
           q:"When does each action belong?",
           buckets:["Before an outage", "During", "After"],
           items:[
-            {t:"Save the address of each service’s status page", b:0, why:"During an outage, you may not be able to look it up."},
-            {t:"Say when the next update will come", b:1, why:"People wait better when they know this."},
-            {t:"Type the paper bookings into the system, oldest first", b:2, why:"The order avoids giving one place to two people."},
-            {t:"Practice one morning with paper only", b:0, why:"Practice shows what is missing from the plan."},
-            {t:"Write the time on every paper note", b:1, why:"Later, it decides who came first."},
-            {t:"Write down what you would change next time", b:2, why:"Do it while you still remember."}
+            {t:"Save the address of each service’s status page", b:0, why:"You may not be able to look up the address during an outage, so save it early."},
+            {t:"Say when the next update will come", b:1, why:"It’s easier for people to wait when they know when they’ll hear from you again."},
+            {t:"Type the paper bookings into the system, oldest first", b:2, why:"Once the system is back, type in the oldest booking first. Then you won’t give one place to two people."},
+            {t:"Practice one morning with paper only", b:0, why:"When you practice, you find out what’s missing from your plan."},
+            {t:"Write the time on every paper note", b:1, why:"You’ll need the time later to see who came first."},
+            {t:"Write down what you would change next time", b:2, why:"Write it down soon after the outage, while you still remember."}
           ]
         },
         {
@@ -2665,21 +2665,21 @@ ICA.addUnit({
           q:"This update was sent to customers of a gym during an outage. Tap the parts that are **not helpful** for them.",
           ask:"isn’t helpful",
           parts:[
-            {t:"Online booking isn’t working this morning.", flag:false, why:"It says clearly what is wrong."},
+            {t:"Online booking isn’t working this morning.", flag:false, why:"Customers can see right away what isn’t working."},
             " ",
             {
               t:"The root cause is an empty DNS record in our vendor’s region.",
               flag:true,
-              why:"Customers can’t use this. Put it in your internal notes."
+              why:"Customers can’t do anything with this detail. Put it in your internal notes."
             },
             " ",
-            {t:"All classes will take place.", flag:false, why:"This is what people most want to know."},
+            {t:"All classes will take place.", flag:false, why:"Most customers want to know whether their class will take place."},
             " ",
-            {t:"Everything will be back by 10:15.", flag:true, why:"The gym doesn’t control the repair, so it can’t promise this."},
+            {t:"Everything will be back by 10:15.", flag:true, why:"The gym doesn’t control the repair, so it can’t promise a time."},
             " ",
-            {t:"You can book by phone until then.", flag:false, why:"It gives people another way."},
+            {t:"You can book by phone until then.", flag:false, why:"Customers can still book, and they know how."},
             " ",
-            {t:"Our next update will be at 11:00.", flag:false, why:"The gym can keep this promise, whatever happens."}
+            {t:"Our next update will be at 11:00.", flag:false, why:"The gym can keep this promise, whatever happens with the repair."}
           ]
         },
         {
@@ -2690,11 +2690,11 @@ ICA.addUnit({
           answer:47.5,
           tol:0.01,
           unit:"dollars",
-          why:"Storage 200 × 0.025 = 5. Second copy 200 × 0.01 = 2. Server 36. Data out (150 − 100) × 0.09 = 4.50. Total: **$47.50**.",
+          why:"Storage costs 200 × 0.025 = 5, the second copy 200 × 0.01 = 2, the server 36, and data out (150 − 100) × 0.09 = 4.50. The total is **$47.50**.",
           wrongs:[
-            {v:56.5, tol:0.01, why:"You charged for all 150 GB of data out. The first 100 are free."},
-            {v:45.5, tol:0.01, why:"The second copy is missing (200 × 0.01 = 2)."},
-            {v:127.5, tol:0.01, why:"You added two hours of care. Here, a member does it for free."}
+            {v:56.5, tol:0.01, why:"You charged for all 150 GB of data out, but the first 100 are free."},
+            {v:45.5, tol:0.01, why:"You left out the second copy (200 × 0.01 = 2)."},
+            {v:127.5, tol:0.01, why:"You added two hours of care, but a member of the choir does it for free."}
           ],
           hint2:"There are four lines: storage, second copy, server, data out."
         },
@@ -2706,15 +2706,15 @@ ICA.addUnit({
           options:[
             {
               t:"Good, because with two providers nothing can fail any more",
-              why:"Both can fail for shared reasons, and the connection between them can fail too."
+              why:"Two providers can both fail for a shared reason, and the connection between them can fail too."
             },
             {
               t:"First plan a day without the shop, because running two is a lot of work for one person",
               ok:true,
-              why:"Yes. Two setups must be kept equal, tested and updated. A cheap plan helps at once."
+              why:"One person would have to keep two setups equal, tested and updated. A simple plan for a day without the shop is cheap and helps at once."
             },
-            {t:"Good, but use three providers, because two may fail together", why:"This makes the work even larger."},
-            {t:"Don’t plan anything, because large outages are rare", why:"They are rare, but they happen, and a simple plan costs very little."}
+            {t:"Good, but use three providers, because two may fail together", why:"A third provider would mean even more work for one part-time person."},
+            {t:"Don’t plan anything, because large outages are rare", why:"Large outages are rare, but they happen, and a simple plan costs very little."}
           ]
         },
         {
@@ -2794,10 +2794,10 @@ ICA.addUnit({
       level:1,
       q:"A museum has a computer in a closet. It sends the opening hours to six screens in the building. What is that computer?",
       options:[
-        {t:"A server, because the screens ask it for information", ok:true, why:"Yes. It answers six other devices."},
-        {t:"A client, because it is small and in a closet", why:"The client is the one that asks. Here, the screens ask."},
-        {t:"A backup, because it keeps a copy of the hours", why:"It is in daily use. A backup is a separate copy for emergencies."},
-        {t:"A data center, because several screens in the building depend on it", why:"A data center is a building or room made for many servers."}
+        {t:"A server, because the screens ask it for information", ok:true, why:"The six screens ask this computer for the opening hours, and it answers them."},
+        {t:"A client, because it is small and in a closet", why:"The client is the computer that asks. Here, the screens ask."},
+        {t:"A backup, because it keeps a copy of the hours", why:"The computer is in use every day. A backup is a separate copy for emergencies."},
+        {t:"A data center, because several screens in the building depend on it", why:"A data center is a building or room made for many servers. The museum has one computer in a closet."}
       ]
     },
     {
@@ -2806,17 +2806,17 @@ ICA.addUnit({
       level:2,
       q:"A theater’s ticket server has a UPS that lasts 12 minutes. The generator needs 2 minutes to start, but nobody has tested it for four years. What is the biggest weakness?",
       options:[
-        {t:"The UPS is too small, because 12 minutes is less than a full show", why:"The UPS only has to cover the start, and it does that easily."},
+        {t:"The UPS is too small, because 12 minutes is less than a full show", why:"The UPS only has to last until the generator has started, and 12 minutes is plenty for that."},
         {
           t:"The theater has two kinds of backup power, and one would be enough",
-          why:"They do different jobs. One is fast and short, the other slow and long."
+          why:"The theater needs both. The UPS starts at once but doesn’t last long, and the generator starts more slowly but runs for hours."
         },
         {
           t:"Nobody knows if the generator works, and everything after 12 minutes depends on it",
           ok:true,
-          why:"Yes. A layer that isn’t tested is a hope."
+          why:"After 12 minutes the batteries are empty, and then the theater needs the generator. After four years without a test, nobody can be sure that it starts."
         },
-        {t:"The generator needs 2 minutes, so the server will be off for that long", why:"The batteries cover those two minutes."}
+        {t:"The generator needs 2 minutes, so the server will be off for that long", why:"The server stays on, because the batteries cover those two minutes."}
       ]
     },
     {
@@ -2826,9 +2826,9 @@ ICA.addUnit({
       q:"Over three years, a dance studio can buy a server for $1,800 plus $25 a month, or rent one for $70 a month. Leave out staff time. Which statement is right?",
       options:[
         {t:"Buying is cheaper by $1,620", why:"You compared only the two monthly payments over 36 months and left out the $1,800."},
-        {t:"Renting is cheaper by $180", ok:true, why:"Yes. Buying: 1,800 + 25 × 36 = $2,700. Renting: 70 × 36 = $2,520."},
+        {t:"Renting is cheaper by $180", ok:true, why:"To buy, the studio pays 1,800 + 25 × 36 = $2,700. To rent, it pays 70 × 36 = $2,520."},
         {t:"Buying is cheaper by $720", why:"You left the $25 a month out of the cost of buying."},
-        {t:"They cost the same after three years", why:"The totals meet at 40 months (1,800 ÷ 45). Three years are 36."}
+        {t:"They cost the same after three years", why:"The two costs are the same after 40 months (1,800 ÷ 45), but three years are only 36."}
       ]
     },
     {
@@ -2839,14 +2839,14 @@ ICA.addUnit({
       options:[
         {
           t:"Buy 30 and put them all in the same data center, to keep the costs low",
-          why:"Most would be idle, and one power cut would still stop everything."
+          why:"Most of the 30 servers would be idle, and one power cut would still stop everything."
         },
         {
           t:"Buy 30 and split them between two rooms of the office",
-          why:"This is still a large purchase for two days, and both rooms share the building’s power."
+          why:"The owner would still buy a lot of servers for two days, and both rooms share the building’s power."
         },
-        {t:"Keep renting 4, and ask readers to come back after the election", why:"Those two days are when readers need the site most."},
-        {t:"Keep 4 in two separate places, and add more for election days", ok:true, why:"Yes. Rent the peak, and don’t let one building stop you."}
+        {t:"Keep renting 4, and ask readers to come back after the election", why:"Readers need the site most on those two days."},
+        {t:"Keep 4 in two separate places, and add more for election days", ok:true, why:"The site only needs 30 servers for two days, so it’s cheaper to rent the extra ones. With two places, one power cut can’t stop everything."}
       ]
     },
     {
@@ -2855,10 +2855,10 @@ ICA.addUnit({
       level:2,
       q:"A taxi firm’s phone line is “up 99.9%.” About how much downtime does that allow in a 365-day year?",
       options:[
-        {t:"About 53 minutes", why:"That is 99.99%."},
-        {t:"About 9 hours", ok:true, why:"Yes. 8,760 × 0.001 = 8.76 hours."},
-        {t:"About 4 days", why:"That is close to 99%."},
-        {t:"About 36 hours", why:"0.1% of a year is much less. Multiply 8,760 by 0.001."}
+        {t:"About 53 minutes", why:"A line with 99.99% uptime could be down for about 53 minutes a year."},
+        {t:"About 9 hours", ok:true, why:"A year has 8,760 hours, and 0.1% of them is 8,760 × 0.001 = 8.76 hours."},
+        {t:"About 4 days", why:"With about 4 days of downtime a year, the uptime would be close to 99%."},
+        {t:"About 36 hours", why:"You need 0.1% of a year, and that’s much less than 36 hours. Multiply 8,760 by 0.001."}
       ]
     },
     {
@@ -2867,12 +2867,12 @@ ICA.addUnit({
       level:3,
       q:"A bakery chain keeps its orders on a rented server in Zone A. A copy in Zone B updates every second. An employee deletes all of Monday’s orders by accident. What happens in Zone B?",
       options:[
-        {t:"Nothing changes, because it is a separate zone", why:"The copy follows every change, and a deletion is a change."},
-        {t:"Zone B asks a manager to confirm the deletion", why:"Copies between zones don’t ask questions."},
+        {t:"Nothing changes, because it is a separate zone", why:"The copy follows every change in Zone A, and a deletion is a change too."},
+        {t:"Zone B asks a manager to confirm the deletion", why:"Nobody is asked to confirm anything. The copy in Zone B updates automatically."},
         {
           t:"The orders disappear there too, a second later",
           ok:true,
-          why:"Yes. A live copy covers broken machines. Only an older backup covers mistakes."
+          why:"A live copy helps when a machine breaks, but it repeats people’s mistakes. The bakery needs an older backup to get the orders back."
         },
         {t:"Zone B takes over and brings the orders back", why:"Failover starts a second system. It doesn’t undo what people did."}
       ]
@@ -2883,10 +2883,10 @@ ICA.addUnit({
       level:1,
       q:"A pharmacy says, “We can be closed for four hours at most, whatever happens to our computers.” What has it just described?",
       options:[
-        {t:"Its recovery point", why:"That is how much data it can lose."},
-        {t:"Its recovery time", ok:true, why:"Yes. It is the longest wait that the pharmacy can accept."},
-        {t:"Its uptime", why:"Uptime is a share of the whole month or year."},
-        {t:"Its failover", why:"That is the switch to a spare system."}
+        {t:"Its recovery point", why:"The recovery point tells you how much data the pharmacy can lose. It doesn’t tell you how long it can be closed."},
+        {t:"Its recovery time", ok:true, why:"The recovery time is the longest wait that the pharmacy can accept."},
+        {t:"Its uptime", why:"Uptime is the share of a whole month or year when a service works."},
+        {t:"Its failover", why:"Failover means that a spare system takes over."}
       ]
     },
     {
@@ -2895,13 +2895,13 @@ ICA.addUnit({
       level:3,
       q:"An architect’s office copies its drawings every night to a disk in the office and to a server in another region. A test in March restored everything in two hours. In May, a new program starts to save its drawings in a folder called “New Projects.” What is the most important check now?",
       options:[
-        {t:"That the server in the other region is still far enough away", why:"It hasn’t moved. Something else has changed."},
-        {t:"That a restore still takes two hours or less", why:"Useful, but a fast restore of the wrong folders doesn’t help."},
-        {t:"That the disk in the office has a UPS", why:"This protects against a power cut. The new folder is a bigger risk."},
+        {t:"That the server in the other region is still far enough away", why:"The server in the other region hasn’t moved. Think about what has changed since March."},
+        {t:"That a restore still takes two hours or less", why:"This check is useful, but a fast restore doesn’t help if the wrong folders are in the backup."},
+        {t:"That the disk in the office has a UPS", why:"A UPS protects against a power cut. The new folder is a bigger risk."},
         {
           t:"That the backup job includes the new folder",
           ok:true,
-          why:"Yes. A test shows how things were in March. After a change, check what the job copies."
+          why:"The test only shows that the backup was fine in March. After a change like the new folder, check what the job copies."
         }
       ]
     },
@@ -2911,14 +2911,14 @@ ICA.addUnit({
       level:2,
       q:"A tax office’s form is used 300 times a month, except in April, when it is used 90,000 times. Each serverless run costs $0.0004, and a server would cost $30 a month (practice prices). Leave out everything else. What is true?",
       options:[
-        {t:"The server is cheaper in every month of the year", why:"In a quiet month, 300 runs cost 12 cents."},
-        {t:"The function is cheaper in every month of the year", why:"In April, 90,000 × 0.0004 = $36, which is more than $30."},
+        {t:"The server is cheaper in every month of the year", why:"In a quiet month, 300 runs of the function cost only 12 cents."},
+        {t:"The function is cheaper in every month of the year", why:"In April, the function costs 90,000 × 0.0004 = $36, and that’s more than $30."},
         {
           t:"The function is cheaper over the year, although not in April",
           ok:true,
-          why:"Yes. April costs $36, and the other months cost 12 cents each. A server costs $360 a year."
+          why:"The function costs $36 in April and 12 cents in each of the other months. The server costs $360 a year."
         },
-        {t:"Both cost the same over the year", why:"About $37 is far from $360."}
+        {t:"Both cost the same over the year", why:"The function costs about $37 a year, and the server costs $360."}
       ]
     },
     {
@@ -2927,10 +2927,10 @@ ICA.addUnit({
       level:2,
       q:"A cloud bill for a chess club: server 720 hours × $0.03; storage 200 GB × $0.02; data out 150 GB, of which 100 are free, × $0.08. What is the total before tax?",
       options:[
-        {t:"$29.60", ok:true, why:"Yes. 21.60 + 4.00 + 4.00 = 29.60."},
-        {t:"$37.60", why:"You charged for all 150 GB. The first 100 are free."},
-        {t:"$25.60", why:"One of the $4 lines is missing: storage or data out."},
-        {t:"$33.60", why:"21.60 + 4 + 4 is 29.60. Check the data line: only 50 GB are charged."}
+        {t:"$29.60", ok:true, why:"The server costs 21.60, the storage 4.00 and the data 4.00. Together that’s $29.60."},
+        {t:"$37.60", why:"You charged for all 150 GB, but the first 100 are free."},
+        {t:"$25.60", why:"You left out one of the $4 lines, either the storage or the data out."},
+        {t:"$33.60", why:"The sum 21.60 + 4 + 4 is 29.60. Check the data line, because only 50 GB are charged."}
       ]
     },
     {
@@ -2939,9 +2939,9 @@ ICA.addUnit({
       level:1,
       q:"In a cinema, the ticket program fails on both tills. The manager’s phone, on mobile data, opens the program without a problem. Where is the fault?",
       options:[
-        {t:"At the company that makes the ticket program", why:"Then the phone couldn’t open it either."},
-        {t:"In the manager’s account", why:"The manager’s account works on the phone."},
-        {t:"In the cinema’s own network or internet line", ok:true, why:"Yes. The phone takes another road to the same service, and it arrives."},
+        {t:"At the company that makes the ticket program", why:"If the fault were there, the phone couldn’t open the program either."},
+        {t:"In the manager’s account", why:"The manager’s account works on the phone, so there’s no problem with it."},
+        {t:"In the cinema’s own network or internet line", ok:true, why:"The phone uses mobile data to reach the same service, and it works. Only the cinema’s own connection fails."},
         {t:"In the cloud region where the program runs", why:"The phone reaches the same region without a problem."}
       ]
     },
@@ -2953,14 +2953,14 @@ ICA.addUnit({
       options:[
         {
           t:"Change to another provider, because one bad day is enough",
-          why:"Any provider can have a bad day. The pool’s own plan was the weak point."
+          why:"Any provider can have a bad day. The weak point was the pool’s own plan."
         },
-        {t:"Throw the paper away, because the system works again", why:"Those 140 visits aren’t in the system yet."},
-        {t:"Build a second copy of the whole system in another region", why:"Expensive, and the plan would still be out of reach in an outage."},
+        {t:"Throw the paper away, because the system works again", why:"Those 140 visits aren’t in the system yet, so the pool still needs the paper."},
+        {t:"Build a second copy of the whole system in another region", why:"A second copy would be expensive, and the pool still couldn’t open its plan in an outage."},
         {
           t:"Type in the paper notes, then save the plan offline and set a date for a restore test",
           ok:true,
-          why:"Yes. First complete the data. Then repair the two gaps that the day has shown."
+          why:"The pool needs complete data first, so the paper notes go in. Then it can fix the two problems it found: the plan it couldn’t open and the old restore test."
         }
       ]
     }
@@ -3306,11 +3306,11 @@ ICA.addUnit({
       options:[
         {
           t:"It is bigger and more expensive than other computers",
-          why:"Many servers are large, but size isn’t the point. A small desktop can be one."
+          why:"Many servers are large, but they don’t have to be. A small desktop computer can be a server."
         },
-        {t:"Its job is to answer requests from other computers", ok:true, why:"Yes. The name describes the job."},
-        {t:"It is in a data center and has no screen", why:"That is common, but a server can also be under a table in an office."},
-        {t:"It is always connected to the public internet", why:"A file server may answer only computers inside one building."}
+        {t:"Its job is to answer requests from other computers", ok:true, why:"A computer is called a server because of its job: other computers ask, and it answers."},
+        {t:"It is in a data center and has no screen", why:"Many servers are in data centers and have no screen, but a server can also be under a table in an office."},
+        {t:"It is always connected to the public internet", why:"A server doesn’t need the public internet. A file server may only answer computers inside one building."}
       ]
     },
     {
@@ -3319,10 +3319,10 @@ ICA.addUnit({
       level:1,
       q:"What is a server log?",
       options:[
-        {t:"A copy of all the files on the server", why:"That is a backup. A log only records events."},
-        {t:"A list of the people who are allowed to sign in", why:"That is a list of accounts and permissions."},
-        {t:"A list of events, each with a time", ok:true, why:"Yes. It shows what the server did and when."},
-        {t:"A plan of the updates for next month", why:"A log looks back at what happened. It isn’t a schedule."}
+        {t:"A copy of all the files on the server", why:"A copy of all the files is a backup. A log only records events."},
+        {t:"A list of the people who are allowed to sign in", why:"The people who may sign in are on a list of accounts and permissions."},
+        {t:"A list of events, each with a time", ok:true, why:"A log shows what the server did and when."},
+        {t:"A plan of the updates for next month", why:"A log records what has already happened. It isn’t a plan for the future."}
       ]
     },
     {
@@ -3331,10 +3331,10 @@ ICA.addUnit({
       level:2,
       q:"Staff can open and read shared documents, but nobody can save. Which is the most likely cause?",
       options:[
-        {t:"The network cable to the server has been cut", why:"Then nobody could open the documents either."},
-        {t:"The server’s storage is full", ok:true, why:"Yes. Reading needs no free space, but saving does."},
-        {t:"The processor is too slow for so many people", why:"Then opening files would be slow too, and saving would still work in the end."},
-        {t:"The staff have forgotten their passwords", why:"Without signing in, they couldn’t open the documents."}
+        {t:"The network cable to the server has been cut", why:"If the cable were cut, nobody could open the documents either."},
+        {t:"The server’s storage is full", ok:true, why:"You don’t need free space to read a document, but you do need it to save one."},
+        {t:"The processor is too slow for so many people", why:"If the processor were too slow, it would take long to open files too, and saving would still work in the end."},
+        {t:"The staff have forgotten their passwords", why:"Without their passwords, the staff couldn’t open the documents either."}
       ]
     },
     {
@@ -3344,9 +3344,9 @@ ICA.addUnit({
       q:"A server can answer 30 requests a second, and 24 arrive each second. There are 120 requests waiting from an earlier rush. How long until the line is gone?",
       options:[
         {t:"4 seconds, because 120 ÷ 30 = 4", why:"New requests keep arriving while the server works through the line."},
-        {t:"5 seconds, because 120 ÷ 24 = 5", why:"24 is how many arrive. It isn’t how fast the line gets shorter."},
-        {t:"20 seconds, because 120 ÷ 6 = 20", ok:true, why:"Yes. The server answers 30 − 24 = 6 more than arrive each second."},
-        {t:"Never, because requests are still arriving", why:"Fewer arrive than the server can answer, so the line gets shorter."}
+        {t:"5 seconds, because 120 ÷ 24 = 5", why:"You used the 24 requests that arrive each second. The question is how fast the line gets shorter."},
+        {t:"20 seconds, because 120 ÷ 6 = 20", ok:true, why:"Each second, the server answers 30 − 24 = 6 requests more than arrive, so the line gets shorter by 6."},
+        {t:"Never, because requests are still arriving", why:"Fewer requests arrive than the server can answer, so the line gets shorter."}
       ]
     },
     {
@@ -3355,14 +3355,14 @@ ICA.addUnit({
       level:3,
       q:"A clinic’s server is slow every weekday from 8:30 to 9:00 and fast the rest of the time. A manager wants to replace all its disks. What would you say first?",
       options:[
-        {t:"Good idea, because old disks are the usual reason for slowness", why:"A failing disk is slow all day. This pattern follows the clock."},
+        {t:"Good idea, because old disks are the usual reason for slowness", why:"A failing disk would be slow all day. This server is only slow at a certain time."},
         {
           t:"Check what happens at 8:30, because the pattern follows busy times",
           ok:true,
-          why:"Yes. Thirty people signing in at once would explain it, and new disks might change nothing."
+          why:"The server is slow when the working day starts. Thirty people signing in at once would explain it, and then new disks might change nothing."
         },
-        {t:"Move the backup from 1 a.m. to 8:30, when people are there to watch", why:"That would add heavy work at the worst moment."},
-        {t:"Restart the server at 8:25 every day so that it starts fresh", why:"Then it might still be starting when everyone arrives."}
+        {t:"Move the backup from 1 a.m. to 8:30, when people are there to watch", why:"The backup would add heavy work at the busiest time."},
+        {t:"Restart the server at 8:25 every day so that it starts fresh", why:"The server might still be starting when everyone arrives."}
       ]
     },
     {
@@ -3371,16 +3371,16 @@ ICA.addUnit({
       level:3,
       q:"Overnight, the log shows “access refused” 300 times for one volunteer’s account. The volunteer was asleep. What is the best reading of this?",
       options:[
-        {t:"The server is broken, because it refused a real volunteer", why:"Refusing is a normal part of its work. The number is what’s strange."},
+        {t:"The server is broken, because it refused a real volunteer", why:"Servers refuse access every day, so that part is normal. The strange thing is that it happened 300 times."},
         {
           t:"Nothing happened, because every attempt was refused",
-          why:"The refusals worked, but someone or something was trying all night. The next attempt may succeed."
+          why:"The server did refuse every attempt, but someone or something was trying all night. The next attempt may succeed."
         },
-        {t:"The volunteer should be removed from the center", why:"Nothing shows that they did anything. Ask before you judge."},
+        {t:"The volunteer should be removed from the center", why:"The volunteer was asleep and may have done nothing wrong. Ask before you judge."},
         {
           t:"A program or a stranger may be using the account",
           ok:true,
-          why:"Yes. No person tries 300 times by hand. The account needs a check, and perhaps a new password."
+          why:"No person tries 300 times by hand. The account needs a check, and perhaps a new password."
         }
       ]
     },
@@ -3390,10 +3390,10 @@ ICA.addUnit({
       level:1,
       q:"Why does a room full of servers need cooling?",
       options:[
-        {t:"The servers’ screens produce a lot of heat", why:"Most servers have no screen."},
-        {t:"Almost all the electricity they use turns into heat", ok:true, why:"Yes. The heat has to go somewhere, day and night."},
-        {t:"Cold servers can store more data", why:"Temperature doesn’t change how much a disk can hold."},
-        {t:"Cooling keeps dust away from the cables", why:"That isn’t its job. It moves heat outside."}
+        {t:"The servers’ screens produce a lot of heat", why:"Most servers have no screen, so the heat comes from something else."},
+        {t:"Almost all the electricity they use turns into heat", ok:true, why:"Servers use electricity day and night and turn almost all of it into heat. Without cooling, the room would get hotter and hotter."},
+        {t:"Cold servers can store more data", why:"The temperature doesn’t change how much a disk can hold."},
+        {t:"Cooling keeps dust away from the cables", why:"Cooling doesn’t protect the cables from dust. It moves heat outside."}
       ]
     },
     {
@@ -3402,10 +3402,10 @@ ICA.addUnit({
       level:1,
       q:"What is a UPS for?",
       options:[
-        {t:"Running a whole building through a long power cut", why:"Its batteries last minutes. A generator covers hours."},
-        {t:"Making the electricity bill smaller", why:"It uses a little electricity itself."},
-        {t:"Cooling the servers when it is hot outside", why:"It gives power. It doesn’t cool anything."},
-        {t:"Covering the first minutes after the power fails", ok:true, why:"Yes. It gives time to start a generator or to shut down in order."}
+        {t:"Running a whole building through a long power cut", why:"The batteries of a UPS only last for minutes. You need a generator for a cut that lasts hours."},
+        {t:"Making the electricity bill smaller", why:"A UPS doesn’t save electricity. It uses a little itself."},
+        {t:"Cooling the servers when it is hot outside", why:"A UPS gives power. It doesn’t cool anything."},
+        {t:"Covering the first minutes after the power fails", ok:true, why:"The batteries give people enough time to start a generator or to shut everything down in order."}
       ]
     },
     {
@@ -3414,10 +3414,10 @@ ICA.addUnit({
       level:2,
       q:"A UPS stores 600 watt-hours. The equipment connected to it uses 1,200 watts. About how long will it last?",
       options:[
-        {t:"About 30 minutes", ok:true, why:"Yes. 600 ÷ 1,200 = half an hour. In real life, a little less."},
-        {t:"About 2 hours", why:"That is 1,200 ÷ 600. Divide the stored energy by the use."},
-        {t:"About 10 hours", why:"Then the equipment would have to use only 60 watts."},
-        {t:"About 50 minutes", why:"600 ÷ 1,200 is 0.5 of an hour, which is 30 minutes."}
+        {t:"About 30 minutes", ok:true, why:"Divide the stored energy by the use: 600 ÷ 1,200 = half an hour. In real life, it will be a little less."},
+        {t:"About 2 hours", why:"You divided 1,200 by 600. Divide the stored energy by the use."},
+        {t:"About 10 hours", why:"The UPS would only last 10 hours if the equipment used 60 watts."},
+        {t:"About 50 minutes", why:"600 ÷ 1,200 is 0.5 of an hour, and half an hour has 30 minutes."}
       ]
     },
     {
@@ -3426,10 +3426,10 @@ ICA.addUnit({
       level:2,
       q:"A site has a PUE of 1.6. Its computers use 200 units. How much does the whole site use?",
       options:[
-        {t:"125 units, because 200 ÷ 1.6 = 125", why:"The whole site can’t use less than its computers do."},
-        {t:"201.6 units, because PUE is added", why:"PUE is a ratio, so multiply."},
-        {t:"320 units, because 200 × 1.6 = 320", ok:true, why:"Yes. The other 120 go to cooling, losses and lights."},
-        {t:"360 units, because 200 + 160 = 360", why:"1.6 already includes the computers’ own part."}
+        {t:"125 units, because 200 ÷ 1.6 = 125", why:"You divided, but the whole site can’t use less than its computers do."},
+        {t:"201.6 units, because PUE is added", why:"You added the PUE, but it’s a ratio, so multiply."},
+        {t:"320 units, because 200 × 1.6 = 320", ok:true, why:"The computers use 200 of the 320 units. The other 120 go to cooling, losses and lights."},
+        {t:"360 units, because 200 + 160 = 360", why:"You added the computers’ part twice. The 1.6 already includes it."}
       ]
     },
     {
@@ -3440,15 +3440,15 @@ ICA.addUnit({
       options:[
         {
           t:"Wait, because every system still works",
-          why:"The trend is clear. In London, almost three hours passed between the first alert and the peak."
+          why:"The room is getting hotter every hour. In London, almost three hours passed between the first alert and the peak."
         },
         {
           t:"Switch off the least important systems now",
           ok:true,
-          why:"Yes, in a planned order. Fewer running machines make less heat, and the important ones may survive the afternoon."
+          why:"Fewer running machines make less heat. If the school switches off the least important ones in a planned order, the important ones may survive the afternoon."
         },
-        {t:"Restart all the servers so that they cool down", why:"A restart makes them work harder for a while, and the heat stays in the room."},
-        {t:"Close the door and the vents to keep the hot air out", why:"The heat comes from the servers inside. The room would get hotter."}
+        {t:"Restart all the servers so that they cool down", why:"A restart makes the servers work harder for a while, and the heat stays in the room."},
+        {t:"Close the door and the vents to keep the hot air out", why:"The heat comes from the servers inside, so the room would get even hotter."}
       ]
     },
     {
@@ -3457,10 +3457,10 @@ ICA.addUnit({
       level:3,
       q:"A company’s two data centers are 5 km apart, with separate power lines and their own generators. Which event could still stop both?",
       options:[
-        {t:"A failed cooling unit at one site", why:"That reaches one site. The other can take over."},
-        {t:"A worker who unplugs a cabinet", why:"This affects one cabinet in one building."},
-        {t:"A flood that covers the whole district", ok:true, why:"Yes. The sites have separate power, but they share the ground and the weather."},
-        {t:"A cut in one of the two power lines", why:"Each site has its own line and generator."}
+        {t:"A failed cooling unit at one site", why:"A failed cooling unit only affects one site, so the other can take over."},
+        {t:"A worker who unplugs a cabinet", why:"The worker only stops one cabinet in one building."},
+        {t:"A flood that covers the whole district", ok:true, why:"The two sites have separate power, but they’re only 5 km apart. A large flood can reach both."},
+        {t:"A cut in one of the two power lines", why:"Each site has its own line and its own generator, so both can keep running."}
       ]
     },
     {
@@ -3469,10 +3469,10 @@ ICA.addUnit({
       level:1,
       q:"You rent a server from a cloud provider. What is still your job?",
       options:[
-        {t:"Replacing disks that fail", why:"Hardware is part of the rent."},
-        {t:"Cooling the room", why:"The provider runs the building."},
-        {t:"Deciding who may sign in", ok:true, why:"Yes. Accounts, data and settings stay with the customer."},
-        {t:"Paying for the building’s electricity", why:"The rent covers it."}
+        {t:"Replacing disks that fail", why:"The disks are part of the hardware that you rent, so the provider replaces them."},
+        {t:"Cooling the room", why:"The provider runs the building, and that includes the cooling."},
+        {t:"Deciding who may sign in", ok:true, why:"Accounts, data and settings are the customer’s job, so you decide who may sign in."},
+        {t:"Paying for the building’s electricity", why:"Your rent already covers the electricity for the building."}
       ]
     },
     {
@@ -3481,10 +3481,10 @@ ICA.addUnit({
       level:1,
       q:"Which need is the best fit for renting?",
       options:[
-        {t:"Forty extra servers for a three-day event", ok:true, why:"Yes. You give them back on day four."},
-        {t:"One server that does the same small job for ten years", why:"A long, steady need may be cheaper to own."},
-        {t:"A machine that must work without any internet", why:"A rented server is reached over the internet."},
-        {t:"A large steady load, with a team of server specialists", why:"This is the case where owning may win."}
+        {t:"Forty extra servers for a three-day event", ok:true, why:"You only need these servers for three days, and you can give them back on day four."},
+        {t:"One server that does the same small job for ten years", why:"If you need one server for ten years, it may be cheaper to own it."},
+        {t:"A machine that must work without any internet", why:"You can only reach a rented server over the internet."},
+        {t:"A large steady load, with a team of server specialists", why:"With a steady load and its own specialists, a company may do better with servers that it owns."}
       ]
     },
     {
@@ -3493,10 +3493,10 @@ ICA.addUnit({
       level:2,
       q:"A server costs $2,400 to buy and $20 a month to run. A similar one costs $80 a month to rent. After how many months have you paid the same for both? (Leave out staff time.)",
       options:[
-        {t:"24 months", why:"After 24 months, buying has cost $2,880 and renting $1,920."},
-        {t:"30 months", why:"That is 2,400 ÷ 80. It leaves out the $20 a month for the bought server."},
-        {t:"40 months", ok:true, why:"Yes. Renting costs $60 more each month, and 2,400 ÷ 60 = 40."},
-        {t:"120 months", why:"That is 2,400 ÷ 20. Compare the two monthly costs first."}
+        {t:"24 months", why:"After 24 months, you’ve paid $2,880 to buy and only $1,920 to rent."},
+        {t:"30 months", why:"You divided 2,400 by 80 and left out the $20 a month for the bought server."},
+        {t:"40 months", ok:true, why:"Renting costs $60 more each month, so it takes 2,400 ÷ 60 = 40 months to catch up with the price of the server."},
+        {t:"120 months", why:"You divided 2,400 by 20. Compare the two monthly costs first."}
       ]
     },
     {
@@ -3507,11 +3507,11 @@ ICA.addUnit({
       options:[
         {
           t:"Staff time is always the largest cost of a server",
-          why:"It often matters, but not always. For large systems, the machines may cost more."
+          why:"Staff time often matters, but it isn’t always the largest cost. For large systems, the machines may cost more."
         },
-        {t:"The two choices need different amounts of care", ok:true, why:"Yes. So the row can change the result, as it did in the lesson’s five-year table."},
-        {t:"The cloud provider will send a bill for those hours", why:"The provider charges for services. It doesn’t charge for your team’s hours."},
-        {t:"A table with a zero in it can’t be added up correctly", why:"Zero adds up very well. The trouble is that it isn’t true."}
+        {t:"The two choices need different amounts of care", ok:true, why:"One choice may need many more hours than the other. In the lesson’s five-year table, staff time changed the result."},
+        {t:"The cloud provider will send a bill for those hours", why:"The provider charges for its services. It doesn’t send a bill for your own team’s hours."},
+        {t:"A table with a zero in it can’t be added up correctly", why:"You can add a zero without any problem. The trouble is that it isn’t true."}
       ]
     },
     {
@@ -3520,13 +3520,13 @@ ICA.addUnit({
       level:3,
       q:"A school rents ten servers all year for a site that is busy for one week in September. The bill is high. What should it try first?",
       options:[
-        {t:"Buy ten servers, because renting has been too expensive", why:"Then ten machines would be almost idle for 51 weeks."},
-        {t:"Move to another provider that has lower prices", why:"A lower price for the same waste is still waste."},
-        {t:"Close the site from October to August each year", why:"People still need it. It just needs less computing."},
+        {t:"Buy ten servers, because renting has been too expensive", why:"The school would own ten machines that have almost nothing to do for 51 weeks."},
+        {t:"Move to another provider that has lower prices", why:"The school would pay a little less, but it would still rent servers that it doesn’t need."},
+        {t:"Close the site from October to August each year", why:"People still need the site in those months. It just needs fewer servers."},
         {
           t:"Rent two servers all year and add eight for that week",
           ok:true,
-          why:"Yes. Renting saves money only if you give back what you don’t need."
+          why:"The school only needs ten servers for one week. Renting saves money when you give back what you don’t need."
         }
       ]
     },
@@ -3538,14 +3538,14 @@ ICA.addUnit({
       options:[
         {
           t:"Go ahead, because the low price makes up for the risk",
-          why:"If the price rises or the service closes, the charity can’t take its members with it."
+          why:"If the price rises or the service closes, the charity can’t take its member records with it."
         },
         {
           t:"Go ahead, and make screenshots of the records every year",
-          why:"Screenshots of hundreds of records can’t be loaded into another program."
+          why:"The charity would have hundreds of screenshots, and it couldn’t load them into another program."
         },
-        {t:"Look for a service with an export, or ask for one in writing first", ok:true, why:"Yes. Check the way out before you go in."},
-        {t:"Keep the records on paper until every service is free to leave", why:"That gives up a useful tool. Many services do offer an export."}
+        {t:"Look for a service with an export, or ask for one in writing first", ok:true, why:"With an export, the charity can take its records to another service later. It should check this before it moves."},
+        {t:"Keep the records on paper until every service is free to leave", why:"The charity would give up a useful tool, and many online services do offer an export."}
       ]
     },
     {
@@ -3554,10 +3554,10 @@ ICA.addUnit({
       level:1,
       q:"What is a single point of failure?",
       options:[
-        {t:"A server that has failed once and was repaired", why:"The phrase is about the design. It isn’t about the past."},
-        {t:"One part whose failure stops the whole service", ok:true, why:"Yes. There is no spare that can take over."},
-        {t:"The moment when an outage starts", why:"“Point” here means a part of the system, not a time."},
-        {t:"A mistake that only one person knows about", why:"People can be single points too, but that isn’t the meaning."}
+        {t:"A server that has failed once and was repaired", why:"The phrase is about how a system is built. It doesn’t matter whether a part has failed before."},
+        {t:"One part whose failure stops the whole service", ok:true, why:"If this one part fails, the whole service stops, because no spare can take over."},
+        {t:"The moment when an outage starts", why:"Here, “point” means a part of the system. It doesn’t mean a time."},
+        {t:"A mistake that only one person knows about", why:"A person can be a single point of failure too, but the phrase doesn’t mean a secret mistake."}
       ]
     },
     {
@@ -3566,10 +3566,10 @@ ICA.addUnit({
       level:1,
       q:"A cloud company divides a region into zones. Why?",
       options:[
-        {t:"To charge different prices to people in each language", why:"Zones aren’t about language."},
-        {t:"To keep old and new computers apart", why:"Both kinds can be in any zone."},
-        {t:"So that a local failure, such as a power cut, stays in one zone", ok:true, why:"Yes. Each zone has its own power and cooling."},
-        {t:"So that customers’ data can never be copied", why:"Zones make it easier to keep a second copy."}
+        {t:"To charge different prices to people in each language", why:"Zones have nothing to do with language."},
+        {t:"To keep old and new computers apart", why:"Old and new computers can be in any zone."},
+        {t:"So that a local failure, such as a power cut, stays in one zone", ok:true, why:"Each zone has its own power and cooling, so the others can keep working."},
+        {t:"So that customers’ data can never be copied", why:"Zones make it easier to keep a second copy of the data."}
       ]
     },
     {
@@ -3578,10 +3578,10 @@ ICA.addUnit({
       level:2,
       q:"A service was down for 14.4 hours in a 30-day month. What was its uptime?",
       options:[
-        {t:"99.9%", why:"That would be about 43 minutes of downtime."},
-        {t:"99%", why:"That would be 7.2 hours."},
-        {t:"98%", ok:true, why:"Yes. 14.4 ÷ 720 = 2% down."},
-        {t:"85.6%", why:"You took 14.4 from 100. First divide the hours by 720."}
+        {t:"99.9%", why:"With 99.9% uptime, the service would be down for only about 43 minutes."},
+        {t:"99%", why:"With 99% uptime, the service would be down for 7.2 hours."},
+        {t:"98%", ok:true, why:"A 30-day month has 720 hours, and 14.4 ÷ 720 = 2%. The service was down for 2% of the time."},
+        {t:"85.6%", why:"You took 14.4 away from 100, but 14.4 is a number of hours. Divide it by 720 first."}
       ]
     },
     {
@@ -3590,10 +3590,10 @@ ICA.addUnit({
       level:2,
       q:"Two servers do the same job, and one can take over from the other. Each is down 2% of the time, for unrelated reasons. How often are both down together?",
       options:[
-        {t:"0.04% of the time", ok:true, why:"Yes. 0.02 × 0.02 = 0.0004, which is 0.04%."},
-        {t:"4% of the time", why:"You added them. That would be right if you needed both to work."},
-        {t:"2% of the time", why:"That is one server alone."},
-        {t:"1% of the time", why:"Halving isn’t the right step. Multiply the two chances."}
+        {t:"0.04% of the time", ok:true, why:"Multiply the two chances: 0.02 × 0.02 = 0.0004, and that’s 0.04%."},
+        {t:"4% of the time", why:"You added the two. That would be right if you needed both servers to work."},
+        {t:"2% of the time", why:"One server alone is down 2% of the time. The question asks about both together."},
+        {t:"1% of the time", why:"You divided by two, but you need to multiply the two chances."}
       ]
     },
     {
@@ -3602,13 +3602,13 @@ ICA.addUnit({
       level:3,
       q:"A museum has servers in two zones, and it tests the failover every year. Its whole site still went down when an expired password locked the one admin account. What does this show?",
       options:[
-        {t:"Two zones were a waste of money for a small museum", why:"They protect against fire and power cuts. This was another kind of failure."},
-        {t:"The failover test was done badly", why:"The test may have been fine. It didn’t cover the account."},
-        {t:"The museum needs a third zone", why:"A third zone would depend on the same account."},
+        {t:"Two zones were a waste of money for a small museum", why:"Two zones protect the museum against fire and power cuts. This was another kind of failure."},
+        {t:"The failover test was done badly", why:"The test may have been fine. It just didn’t cover the admin account."},
+        {t:"The museum needs a third zone", why:"A third zone would depend on the same admin account."},
         {
           t:"The two zones shared a weak point: the account",
           ok:true,
-          why:"Yes. Look for what the copies have in common, including people and passwords."
+          why:"Both zones needed the same admin account. Look for everything that your copies share, including people and passwords."
         }
       ]
     },
@@ -3618,10 +3618,10 @@ ICA.addUnit({
       level:3,
       q:"A town library’s site gives opening hours. An offer promises 99.99% uptime for four times today’s price. Today’s service has 99.9%. What is the best reply?",
       options:[
-        {t:"Yes, because more uptime is always better value", why:"It costs four times as much to save about eight hours a year."},
-        {t:"No: a few hours offline a year do little harm here", ok:true, why:"Yes. Match the cost to the harm of the downtime."},
-        {t:"Yes, because 99.9% means the site is down one day in ten", why:"99.9% allows less than nine hours in a year."},
-        {t:"No, because no company can measure 99.99%", why:"It can be measured: 53 minutes in a year."}
+        {t:"Yes, because more uptime is always better value", why:"The library would pay four times as much to save about eight hours a year."},
+        {t:"No: a few hours offline a year do little harm here", ok:true, why:"If people can’t see the opening hours for a few hours a year, it does little harm. Four times the price is too much for that."},
+        {t:"Yes, because 99.9% means the site is down one day in ten", why:"With 99.9%, the site is down for less than nine hours in a whole year."},
+        {t:"No, because no company can measure 99.99%", why:"A company can measure 99.99%. It means about 53 minutes of downtime in a year."}
       ]
     },
     {
@@ -3630,10 +3630,10 @@ ICA.addUnit({
       level:1,
       q:"What does the recovery point tell you?",
       options:[
-        {t:"The place where the backup is stored", why:"It is about time. It isn’t about a place."},
-        {t:"How long the repair will take", why:"That is the recovery time."},
-        {t:"How much recent work you could lose", ok:true, why:"Yes. It depends on how often you make a copy."},
-        {t:"Which files are the most important", why:"That is a useful list, but it has another name."}
+        {t:"The place where the backup is stored", why:"The recovery point is about time. It doesn’t tell you where the backup is."},
+        {t:"How long the repair will take", why:"The time that the repair takes is called the recovery time."},
+        {t:"How much recent work you could lose", ok:true, why:"If you copy often, you can only lose a little work. The recovery point tells you how much."},
+        {t:"Which files are the most important", why:"A list of the most important files is useful, but “recovery point” means something else."}
       ]
     },
     {
@@ -3642,10 +3642,10 @@ ICA.addUnit({
       level:1,
       q:"What is the best evidence that a backup works?",
       options:[
-        {t:"A report that says “0 errors” every day", why:"It shows that the job ran. It doesn’t show that the files can be used."},
-        {t:"Files that someone has restored and opened", ok:true, why:"Yes. Only a restore shows that the data comes back."},
-        {t:"A contract that promises daily backups", why:"A contract may help you in court. It doesn’t bring files back."},
-        {t:"A large amount of data in the backup storage", why:"The wrong files also take up space."}
+        {t:"A report that says “0 errors” every day", why:"The report shows that the job ran. It doesn’t show that the files can be used."},
+        {t:"Files that someone has restored and opened", ok:true, why:"You only know that the data comes back when someone has restored it and opened the files."},
+        {t:"A contract that promises daily backups", why:"A contract may help you in court, but it doesn’t bring your files back."},
+        {t:"A large amount of data in the backup storage", why:"The storage may be full of the wrong files, because they take up space too."}
       ]
     },
     {
@@ -3654,10 +3654,10 @@ ICA.addUnit({
       level:2,
       q:"A sports club’s membership list is copied every Sunday night. On Friday at noon, the list is lost. About how much work is gone?",
       options:[
-        {t:"Two days, because the next copy is on Sunday night", why:"Count back to the last copy. The next one can’t help."},
-        {t:"One week, because the copy is weekly", why:"A week is the worst case. This happened on Friday."},
-        {t:"Four and a half days, since Sunday night", ok:true, why:"Yes. Monday to Thursday, and Friday morning."},
-        {t:"Nothing, because the club has a backup", why:"Everything that changed after Sunday night is missing."}
+        {t:"Two days, because the next copy is on Sunday night", why:"You counted to the next copy, but it can’t bring anything back. Count back to the last one."},
+        {t:"One week, because the copy is weekly", why:"The club would lose a whole week in the worst case, just before the next copy. This happened on Friday."},
+        {t:"Four and a half days, since Sunday night", ok:true, why:"The last copy is from Sunday night. The club loses the work from Monday to Thursday and from Friday morning."},
+        {t:"Nothing, because the club has a backup", why:"The backup helps, but it’s from Sunday night. Everything that changed after that is missing."}
       ]
     },
     {
@@ -3666,10 +3666,10 @@ ICA.addUnit({
       level:2,
       q:"A database has a live copy in another building. What does it protect against?",
       options:[
-        {t:"A failed disk in the main building", ok:true, why:"Yes. The copy has the same data and can take over."},
-        {t:"A wrong update that changes every price", why:"The change is copied within seconds."},
-        {t:"Someone who deletes old records by mistake", why:"The records disappear from the copy too."},
-        {t:"Ransomware that locks the files", why:"The locked files are copied as well."}
+        {t:"A failed disk in the main building", ok:true, why:"The live copy has the same data, so it can take over when the disk fails."},
+        {t:"A wrong update that changes every price", why:"The wrong prices are copied to the other building within seconds."},
+        {t:"Someone who deletes old records by mistake", why:"The deleted records disappear from the live copy too."},
+        {t:"Ransomware that locks the files", why:"The live copy repeats every change, so it gets the locked files as well."}
       ]
     },
     {
@@ -3678,13 +3678,13 @@ ICA.addUnit({
       level:3,
       q:"A theater restores its ticket data in a test. Everything opens, but it takes 11 hours. The director had promised, “We can sell tickets again within three hours.” What should happen next?",
       options:[
-        {t:"Nothing, because all the data came back", why:"The data is safe, but the promise is wrong."},
+        {t:"Nothing, because all the data came back", why:"The data is safe, but the theater can’t keep the director’s promise of three hours."},
         {
           t:"Compare a faster way to restore with a new promise",
           ok:true,
-          why:"Yes. The test found a gap between the promise and the truth. Either one may change."
+          why:"The director promised three hours, but the restore takes 11. The theater can restore faster, change the promise, or do some of both."
         },
-        {t:"Copy the data every hour instead of once every night", why:"This would lose less work. It doesn’t make the restore faster."},
+        {t:"Copy the data every hour instead of once every night", why:"The theater would lose less work, but the restore wouldn’t get any faster."},
         {t:"Repeat the test until it takes three hours", why:"Practice may save some time, but probably not eight hours."}
       ]
     },
@@ -3694,10 +3694,10 @@ ICA.addUnit({
       level:3,
       q:"An attacker gets a company’s admin password on Friday and deletes the servers and three backups in the same cloud account. What would have helped the most?",
       options:[
-        {t:"A fourth backup in the same account", why:"The same password would have deleted it."},
-        {t:"Backups every hour in place of every day", why:"More copies in the same place can be deleted just as easily."},
-        {t:"A report that lists all the backups each morning", why:"It would show on Saturday that they were gone."},
-        {t:"One copy that no admin can delete for 30 days", ok:true, why:"Yes. It must be out of reach, even for a stolen admin account."}
+        {t:"A fourth backup in the same account", why:"The attacker would have deleted the fourth backup with the same password."},
+        {t:"Backups every hour in place of every day", why:"If all the copies are in the same place, an attacker can delete more of them just as easily."},
+        {t:"A report that lists all the backups each morning", why:"The report would only tell the company on Saturday that the backups were gone."},
+        {t:"One copy that no admin can delete for 30 days", ok:true, why:"Even an attacker with a stolen admin account can’t delete this copy."}
       ]
     },
     {
@@ -3706,9 +3706,9 @@ ICA.addUnit({
       level:1,
       q:"What is packed in a software container?",
       options:[
-        {t:"A whole computer with its own operating system", why:"That is a virtual machine. A container shares the operating system."},
-        {t:"All the data that customers have uploaded", why:"Data should be kept outside, because containers are replaced."},
-        {t:"An app and the parts that it needs to run", ok:true, why:"Yes. That is why it works the same way on different machines."},
+        {t:"A whole computer with its own operating system", why:"A whole computer with its own operating system is a virtual machine. A container shares the operating system."},
+        {t:"All the data that customers have uploaded", why:"Keep customers’ data outside the container, because containers are replaced."},
+        {t:"An app and the parts that it needs to run", ok:true, why:"The app brings along the parts that it needs, so it works the same way on different machines."},
         {t:"The backup copies of a server’s disks", why:"A backup is a copy for emergencies. A container is a running app."}
       ]
     },
@@ -3718,10 +3718,10 @@ ICA.addUnit({
       level:1,
       q:"What does “serverless” mean for the customer?",
       options:[
-        {t:"The provider runs the servers, and you pay when your code runs", ok:true, why:"Yes. There are still servers, but you don’t manage them."},
-        {t:"The app runs without servers, only on the user’s phone", why:"The code runs on the provider’s servers."},
-        {t:"You buy your servers, and the provider repairs them", why:"With serverless, you don’t own any."},
-        {t:"The service can’t fail, because no server is involved", why:"Servers are involved, and they can fail."}
+        {t:"The provider runs the servers, and you pay when your code runs", ok:true, why:"There are still servers, but the provider manages them for you."},
+        {t:"The app runs without servers, only on the user’s phone", why:"The code runs on the provider’s servers, not on the user’s phone."},
+        {t:"You buy your servers, and the provider repairs them", why:"With serverless, you don’t own any servers."},
+        {t:"The service can’t fail, because no server is involved", why:"Your code still runs on servers, and they can fail."}
       ]
     },
     {
@@ -3730,10 +3730,10 @@ ICA.addUnit({
       level:2,
       q:"A program must always run in five copies. One copy crashes at night. What does an orchestration program do?",
       options:[
-        {t:"It sends the crashed copy to a developer for repair", why:"It doesn’t repair copies. It replaces them."},
-        {t:"It waits until morning and asks how many copies you want", why:"You have already said: five."},
-        {t:"It closes the other four, so that all copies are the same", why:"That would turn a small problem into an outage."},
-        {t:"It starts a new copy, so that there are five again", ok:true, why:"Yes. You describe the result, and the program keeps it that way."}
+        {t:"It sends the crashed copy to a developer for repair", why:"An orchestration program doesn’t repair crashed copies. It replaces them."},
+        {t:"It waits until morning and asks how many copies you want", why:"You’ve already told the program that you want five copies, so it doesn’t need to ask."},
+        {t:"It closes the other four, so that all copies are the same", why:"If the other four closed too, a small problem would become an outage."},
+        {t:"It starts a new copy, so that there are five again", ok:true, why:"You tell the program that you want five copies, and it makes sure there are always five."}
       ]
     },
     {
@@ -3742,10 +3742,10 @@ ICA.addUnit({
       level:2,
       q:"A function costs $0.001 for each run. A server that could do the same job costs $40 a month. From how many runs a month is the server cheaper?",
       options:[
-        {t:"More than 4,000", why:"4,000 × 0.001 is only $4."},
-        {t:"More than 40,000", ok:true, why:"Yes. 40 ÷ 0.001 = 40,000."},
-        {t:"More than 400,000", why:"That would cost $400. The server is cheaper long before this."},
-        {t:"Never. A function is always cheaper", why:"For constant work, the runs add up."}
+        {t:"More than 4,000", why:"For 4,000 runs, the function costs only $4."},
+        {t:"More than 40,000", ok:true, why:"The function costs as much as the server after 40 ÷ 0.001 = 40,000 runs."},
+        {t:"More than 400,000", why:"For 400,000 runs, the function would cost $400. The server is cheaper long before this."},
+        {t:"Never. A function is always cheaper", why:"If a function runs all the time, the small amounts add up."}
       ]
     },
     {
@@ -3756,11 +3756,11 @@ ICA.addUnit({
       options:[
         {
           t:"Do it, because the shop will be ready if it becomes famous",
-          why:"They would pay for complexity every month, for a day that may never come."
+          why:"The owners would pay for a complicated system every month, but the shop may never become famous."
         },
-        {t:"Do it, but with only one container, to keep it simple", why:"They would still have to learn and run the whole system."},
-        {t:"Buy a server, because containers are only for video", why:"Containers fit many kinds of apps. The question is who looks after them."},
-        {t:"Use a finished website service, because nobody there can run such a system", ok:true, why:"Yes. Choose what your team can look after."}
+        {t:"Do it, but with only one container, to keep it simple", why:"The owners would still have to learn and run the whole system."},
+        {t:"Buy a server, because containers are only for video", why:"Containers are good for many kinds of apps, not only video. But somebody has to look after them."},
+        {t:"Use a finished website service, because nobody there can run such a system", ok:true, why:"The shop has two people and a simple website. A finished service means they don’t have to look after a complicated system."}
       ]
     },
     {
@@ -3771,15 +3771,15 @@ ICA.addUnit({
       options:[
         {
           t:"Send all the video to a distant region, where computers are stronger",
-          why:"The distance adds delay, and a broken line stops the warnings."
+          why:"The distance adds delay, and the warnings stop when the internet line fails."
         },
-        {t:"Store the video and check it once a day, to save money", why:"A warning on the next day helps nobody."},
+        {t:"Store the video and check it once a day, to save money", why:"Drivers need the warning right away. A day later, it helps nobody."},
         {
           t:"Do the recognition in the camera itself, and send only short reports",
           ok:true,
-          why:"Yes. This is edge computing: the work is done close to where it is needed."
+          why:"The camera can warn drivers without the internet line. This is called edge computing, because the work is done close to where it’s needed."
         },
-        {t:"Use a serverless function in the cloud, because it runs only when needed", why:"It still needs the line that often fails."}
+        {t:"Use a serverless function in the cloud, because it runs only when needed", why:"The function still needs the internet line, and it often fails."}
       ]
     },
     {
@@ -3788,10 +3788,10 @@ ICA.addUnit({
       level:1,
       q:"What is an egress fee?",
       options:[
-        {t:"A fee for opening an account", why:"Egress means “way out.”"},
-        {t:"A charge for data that leaves the provider", ok:true, why:"Yes. A popular video, or a move to another provider, can make it large."},
-        {t:"A fine for paying the monthly bill much too late", why:"Egress is about data. It isn’t about payment dates."},
-        {t:"A charge for each person who signs in", why:"This exists for some services, but it has another name."}
+        {t:"A fee for opening an account", why:"“Egress” means “way out,” so it has nothing to do with opening an account."},
+        {t:"A charge for data that leaves the provider", ok:true, why:"Egress is data that leaves the provider. The fee can get large if you have a popular video or move to another provider."},
+        {t:"A fine for paying the monthly bill much too late", why:"An egress fee depends on data. It doesn’t depend on when you pay."},
+        {t:"A charge for each person who signs in", why:"Some services do charge for each person, but that fee has another name."}
       ]
     },
     {
@@ -3800,10 +3800,10 @@ ICA.addUnit({
       level:1,
       q:"A line on a cloud bill says “720 hours.” What does it tell you?",
       options:[
-        {t:"People used the server for 720 hours", why:"The bill counts the hours it was on. Perhaps nobody used it."},
-        {t:"The server was repaired for 720 hours", why:"Repairs aren’t on this line."},
-        {t:"The server has 720 hours left", why:"A rented server has no such limit."},
-        {t:"The server was switched on for 30 full days", ok:true, why:"Yes. 24 × 30 = 720."}
+        {t:"People used the server for 720 hours", why:"The bill counts the hours when the server was on. Perhaps nobody used it."},
+        {t:"The server was repaired for 720 hours", why:"This line doesn’t tell you anything about repairs."},
+        {t:"The server has 720 hours left", why:"A rented server doesn’t have a limit like this."},
+        {t:"The server was switched on for 30 full days", ok:true, why:"A server that stays on day and night for 30 days runs for 24 × 30 = 720 hours."}
       ]
     },
     {
@@ -3812,10 +3812,10 @@ ICA.addUnit({
       level:2,
       q:"A bill has these lines: server $40, storage $300, data out $12, support $20. The team has one hour to reduce the cost. Where should it start?",
       options:[
-        {t:"With the data, because data is the usual surprise", why:"It is $12. Even at zero, the bill would hardly change."},
-        {t:"With support, because it is the easiest to cancel", why:"Easy, but small. And they may need the support."},
-        {t:"With the storage, because it is most of the bill", ok:true, why:"Yes. 300 of 372 dollars. Ask what is stored, and for how long."},
-        {t:"With every line equally, to be fair", why:"An hour is short. Start where the money is."}
+        {t:"With the data, because data is the usual surprise", why:"The data costs only $12. Even if the team cut it to zero, the bill would hardly change."},
+        {t:"With support, because it is the easiest to cancel", why:"Support is easy to cancel, but it’s only $20, and the team may need it."},
+        {t:"With the storage, because it is most of the bill", ok:true, why:"Storage is 300 of the 372 dollars. The team should ask what is stored, and for how long."},
+        {t:"With every line equally, to be fair", why:"The team has only one hour, so it should start with the largest cost."}
       ]
     },
     {
@@ -3825,9 +3825,9 @@ ICA.addUnit({
       q:"A band puts a 0.5 GB video on its site. It is watched 1,000 times in a month. Data out costs $0.10 per GB, with nothing free. What does the video cost?",
       options:[
         {t:"$5", why:"Check the decimal point: 500 × 0.10 = 50."},
-        {t:"$50", ok:true, why:"Yes. 1,000 × 0.5 = 500 GB, and 500 × 0.10 = $50."},
-        {t:"$100", why:"You used 1 GB for each view. The video is half of that."},
-        {t:"$500", why:"500 is the number of GB. Multiply it by the price."}
+        {t:"$50", ok:true, why:"The views add up to 1,000 × 0.5 = 500 GB, and they cost 500 × 0.10 = $50."},
+        {t:"$100", why:"You used 1 GB for each view, but the video has only half of that."},
+        {t:"$500", why:"You found the number of GB. Now multiply it by the price."}
       ]
     },
     {
@@ -3836,14 +3836,14 @@ ICA.addUnit({
       level:3,
       q:"A new manager sees a server called “old-2” on the bill. It costs $90 a month, and no one in the office knows it. What is the best next step?",
       options:[
-        {t:"Delete it now, because nobody knows what it does", why:"Nobody in the office knows. It could still run the alarm or the payroll."},
-        {t:"Keep paying, because it may be important", why:"Then it will be on the bill forever. Find out."},
+        {t:"Delete it now, because nobody knows what it does", why:"The people in the office don’t know what it does, but it could still run the alarm or the payroll."},
+        {t:"Keep paying, because it may be important", why:"If nobody finds out what the server does, the company will pay for it forever."},
         {
           t:"Look for its creator, then switch it off for a week before deleting it",
           ok:true,
-          why:"Yes. Each step can be undone, and the last one comes after a test."
+          why:"The manager can undo each step until the last one. After a week with the server off, it’s much safer to delete it."
         },
-        {t:"Move it to a cheaper provider first", why:"That is a lot of work for something that may be useless."}
+        {t:"Move it to a cheaper provider first", why:"Moving the server is a lot of work, and it may be useless."}
       ]
     },
     {
@@ -3854,11 +3854,11 @@ ICA.addUnit({
       options:[
         {
           t:"Ask everyone in the company to be more careful from now on",
-          why:"This depends on memory. The next forgotten server will be forgotten, too."
+          why:"People will try to remember, but sooner or later somebody will forget a server again."
         },
-        {t:"Lower the limit to $0, so that all payments are stopped", why:"People would approve everything without reading, or work would stop."},
-        {t:"Wait until the bill passes $1,000, because then the rule works", why:"By then, a lot of money is gone. The growth is the warning."},
-        {t:"Add an alert for a sudden rise, and send it to two people", ok:true, why:"Yes. The rule looks at size. An alert can look at change."}
+        {t:"Lower the limit to $0, so that all payments are stopped", why:"People would approve everything without reading it, or work would stop."},
+        {t:"Wait until the bill passes $1,000, because then the rule works", why:"The company would lose a lot of money before then. It should already react when the bill grows this fast."},
+        {t:"Add an alert for a sudden rise, and send it to two people", ok:true, why:"The rule only checks how large a payment is. An alert can also notice that the bill is growing."}
       ]
     },
     {
@@ -3867,10 +3867,10 @@ ICA.addUnit({
       level:1,
       q:"What is the best use of a provider’s status page?",
       options:[
-        {t:"To repair the service yourself", why:"The page gives information. The provider does the repair."},
-        {t:"To see whether the provider already reports a problem", ok:true, why:"Yes. But it can be late, so use your own checks too."},
-        {t:"To ask for your money back", why:"That is a matter for the contract and the support team."},
-        {t:"To check whether your own internet line works", why:"If the page opens, your line works, but the page isn’t made for this."}
+        {t:"To repair the service yourself", why:"The status page only gives you information. The provider does the repair."},
+        {t:"To see whether the provider already reports a problem", ok:true, why:"The status page can tell you if the provider knows about the problem. It can be late, so use your own checks too."},
+        {t:"To ask for your money back", why:"For your money back, look at your contract and ask the support team."},
+        {t:"To check whether your own internet line works", why:"If the page opens, your line does work, but any other website would show you that too."}
       ]
     },
     {
@@ -3879,10 +3879,10 @@ ICA.addUnit({
       level:1,
       q:"In October 2025, one address at a large cloud provider became empty. Why did many apps fail?",
       options:[
-        {t:"Their servers had lost electricity", why:"The servers had power."},
+        {t:"Their servers had lost electricity", why:"The servers still had power."},
         {t:"Attackers had stolen their passwords", why:"It wasn’t an attack. Two automatic programs had collided."},
-        {t:"Computers couldn’t find a service that the apps depended on", ok:true, why:"Yes. The service was running, but its address was missing."},
-        {t:"Too many people had opened the apps at once", why:"The number of users didn’t start the problem."}
+        {t:"Computers couldn’t find a service that the apps depended on", ok:true, why:"The service was running, but the computers couldn’t reach it without its address."},
+        {t:"Too many people had opened the apps at once", why:"The outage didn’t start because of the number of users."}
       ]
     },
     {
@@ -3891,10 +3891,10 @@ ICA.addUnit({
       level:2,
       q:"A teacher can’t open the grades program. Her coworker at the next desk can. Both use the same Wi-Fi. Where is the fault, most likely?",
       options:[
-        {t:"At the company that makes the grades program", why:"Then it would fail for the coworker too."},
-        {t:"In the school’s internet line", why:"The coworker uses the same line."},
-        {t:"In the Wi-Fi of the whole building", why:"The coworker’s computer is on the same Wi-Fi."},
-        {t:"In the teacher’s computer or her account", ok:true, why:"Yes. It is the only thing that differs."}
+        {t:"At the company that makes the grades program", why:"If the fault were at the company, the program would fail for the coworker too."},
+        {t:"In the school’s internet line", why:"The coworker uses the same internet line and has no problem."},
+        {t:"In the Wi-Fi of the whole building", why:"The coworker’s computer is on the same Wi-Fi, and it works."},
+        {t:"In the teacher’s computer or her account", ok:true, why:"They both use the same program, line and Wi-Fi. Only the computer and the account are different."}
       ]
     },
     {
@@ -3903,10 +3903,10 @@ ICA.addUnit({
       level:2,
       q:"Your supplier’s service has been down for an hour. What is the best sentence for your customers?",
       options:[
-        {t:"“It will be working again in 20 minutes at the latest.”", why:"You don’t control the repair, so you can’t promise this."},
-        {t:"“We’ll write again at 3 p.m., with or without news.”", ok:true, why:"Yes. You can keep this promise."},
-        {t:"“There is nothing we can tell you at the moment.”", why:"People need at least the next step and a time."},
-        {t:"“A dependency in our vendor’s region is degraded.”", why:"Most customers can’t use this sentence."}
+        {t:"“It will be working again in 20 minutes at the latest.”", why:"You don’t control the repair, so you can’t promise a time."},
+        {t:"“We’ll write again at 3 p.m., with or without news.”", ok:true, why:"You decide when you write again, so you can keep this promise."},
+        {t:"“There is nothing we can tell you at the moment.”", why:"Tell people at least what happens next and when."},
+        {t:"“A dependency in our vendor’s region is degraded.”", why:"Most customers won’t understand this sentence, and it doesn’t help them."}
       ]
     },
     {
@@ -3915,10 +3915,10 @@ ICA.addUnit({
       level:3,
       q:"A provider reports at 9 a.m., “The cause is fixed.” At 10 a.m., your service is still very slow. What is the most likely reason?",
       options:[
-        {t:"The provider’s message was false", why:"It may be true. Repairing the cause and finishing the recovery are two steps."},
-        {t:"Your own network has failed at the same time", why:"Possible, but unlikely. Check it only if other sites are slow as well."},
-        {t:"The work that waited is now being done", ok:true, why:"Yes. The line has to become shorter first."},
-        {t:"The service has lost all its data", why:"Nothing suggests this. Slow is not the same as empty."}
+        {t:"The provider’s message was false", why:"The message may be true. The provider can fix the cause and still need more time to recover."},
+        {t:"Your own network has failed at the same time", why:"Your own network could have failed too, but that’s unlikely. Check it only if other sites are slow as well."},
+        {t:"The work that waited is now being done", ok:true, why:"A lot of work waited during the outage, and the service has to get through it first."},
+        {t:"The service has lost all its data", why:"The service is slow, but it still answers. That doesn’t mean its data is gone."}
       ]
     },
     {
@@ -3927,14 +3927,14 @@ ICA.addUnit({
       level:3,
       q:"A clinic uses three companies: for appointments, phone calls and payments. In one outage, all three fail together. What should the clinic learn?",
       options:[
-        {t:"That the three companies are badly run", why:"One shared supplier can explain it. The companies may be good."},
+        {t:"That the three companies are badly run", why:"The companies may be good. They could all depend on the same supplier."},
         {
           t:"That the three may share a provider, so it should ask each one where it runs",
           ok:true,
-          why:"Yes. Three contracts don’t always mean three independent systems."
+          why:"The clinic has three contracts, but all three services may run at the same provider. It should ask each company."
         },
-        {t:"That it should buy all three services from one company", why:"Then they would certainly share their weak points."},
-        {t:"That it should go back to paper for everything", why:"Paper for one day is a good plan. For every day, it creates other risks."}
+        {t:"That it should buy all three services from one company", why:"If one company ran all three services, they would certainly share their weak points."},
+        {t:"That it should go back to paper for everything", why:"It’s good to have a paper plan for one day. If the clinic used paper every day, it would create other risks."}
       ]
     }
   ]

@@ -130,44 +130,44 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u9-l1-x1", after:2, type:"sort", q:"Sort each sign by how it carries meaning.", buckets:["Pictogram (looks like the thing)","Association or agreement (has to be learned)"], items:[
-      {t:"A bicycle for bike parking", b:0, why:"The picture shows the thing itself."},
-      {t:"A bus for a bus stop", b:0, why:"The bus looks like the bus."},
-      {t:"A cup for a café", b:1, why:"A café is not a cup; you make a small jump from the linked object."},
-      {t:"A check mark for “done”", b:1, why:"Nothing in a check mark looks like “done”; people agreed on it."},
-      {t:"Three lines for a menu", b:1, why:"The three lines are not a picture of anything. The meaning is learned."},
-      {t:"A suitcase for baggage claim", b:1, why:"It shows a linked object, an association."}
+      {t:"A bicycle for bike parking", b:0, why:"The sign shows a bicycle, and you can park a bicycle there."},
+      {t:"A bus for a bus stop", b:0, why:"You see a bus on the sign, and a real bus stops there."},
+      {t:"A cup for a café", b:1, why:"A cup isn’t a café. You see the cup and think of the place where people drink from it."},
+      {t:"A check mark for “done”", b:1, why:"Nothing in a check mark looks like “done.” People agreed on this meaning, and you had to learn it."},
+      {t:"Three lines for a menu", b:1, why:"The three lines aren’t a picture of anything, so you have to learn that they mean “menu.”"},
+      {t:"A suitcase for baggage claim", b:1, why:"The suitcase makes you think of the place where you pick up your bags. The link is an association."}
     ]},
     {id:"d1u9-l1-x2", after:3, type:"mcq", q:"Who published the first 34 AIGA/DOT symbol signs, and when?", options:[
-      {t:"AIGA and the US transport department, 1974", ok:true, why:"Roger Cook and Don Shanosky drew them; 16 more followed in 1979."},
-      {t:"The Tokyo Olympic team, in 1964", why:"Tokyo 1964 had its own pictograms, ten years earlier."},
+      {t:"AIGA and the US transport department, 1974", ok:true, why:"Roger Cook and Don Shanosky drew the 34 signs. Another 16 followed in 1979."},
+      {t:"The Tokyo Olympic team, in 1964", why:"The Tokyo Olympics had their own pictograms in 1964, ten years earlier."},
       {t:"ISO, in 1985", why:"ISO publishes standards, but the AIGA/DOT set came from AIGA and the US DOT."},
-      {t:"Otl Aicher’s team, for the Munich Olympic Games in 1972", why:"Munich 1972 was another famous system, but not this one."}
+      {t:"Otl Aicher’s team, for the Munich Olympic Games in 1972", why:"The pictograms for Munich 1972 are famous too, but they’re a different system."}
     ]},
     {id:"d1u9-l1-x3", after:3, type:"mcq", q:"A hospital wants a new symbol for “blood tests”. What is the most reliable way to know whether visitors understand it?", options:[
-      {t:"Test it: count how many visitors name it", ok:true, why:"Testing with real readers is how standards bodies and designers check symbols."},
-      {t:"Ask the designer, who knows what it means", why:"The designer always knows; the question is whether visitors do."},
-      {t:"Make it as detailed as possible, so that every visitor sees exactly what happens", why:"More detail often makes a small sign harder to read."},
-      {t:"Use a color that means medicine", why:"Color alone can’t say “blood tests”, and color meanings vary."}
+      {t:"Test it: count how many visitors name it", ok:true, why:"Standards bodies and designers also check symbols by testing them with real readers."},
+      {t:"Ask the designer, who knows what it means", why:"The designer always knows what the symbol means. You need to find out whether visitors know it too."},
+      {t:"Make it as detailed as possible, so that every visitor sees exactly what happens", why:"Extra details often make a small sign harder to read."},
+      {t:"Use a color that means medicine", why:"Color alone can’t say “blood tests,” and colors mean different things to different people."}
     ]},
     {id:"d1u9-l1-x4", after:4, type:"mcq", fig:'<svg viewBox="0 0 340 120"><rect class="d-panel" x="10" y="10" width="150" height="100" rx="6" stroke-width="2"/><rect class="d-panel" x="180" y="10" width="150" height="100" rx="6" stroke-width="2"/><path class="d-ink" d="M64 40 V70 M53 60 L64 71 L75 60 M46 70 V80 H82 V70" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><text x="85" y="100" text-anchor="middle" class="s">(no label)</text><path class="d-ink" d="M206 40 V70 M195 60 L206 71 L217 60 M188 70 V80 H224 V70" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><text x="236" y="66" font-weight="bold">Download</text><text x="85" y="30" text-anchor="middle" font-weight="bold">B</text><text x="255" y="30" text-anchor="middle" font-weight="bold">A</text></svg>', alt:"Two buttons. B shows only an arrow pointing down into a tray. A shows the same icon with the word Download next to it.", q:"Which button follows the usability advice in this lesson?", options:[
-      {t:"A", ok:true, why:"The label removes the guessing: the arrow into a tray could mean download, save or import."},
-      {t:"B", why:"Only a few icons, such as home and search, are understood without words. This one splits people."}
+      {t:"A", ok:true, why:"An arrow into a tray could mean download, save or import. With the label, nobody has to guess."},
+      {t:"B", why:"People understand only a few icons without words, such as home and search. They don’t agree on what this one means."}
     ]},
     {id:"d1u9-l1-x5", after:4, type:"mcq", q:"Why can the floppy-disk “save” icon confuse some users?", options:[
-      {t:"Many users have never seen a floppy disk", ok:true, why:"It began as a pictogram of an object; for many people today it is a symbol by agreement."},
-      {t:"It is drawn with too many colors to read at small sizes", why:"The problem is the meaning, not the colors."},
-      {t:"It is too big on most screens", why:"Size is not the issue here."},
-      {t:"It works only on computers, not on phones", why:"It appears on both; the problem is the meaning."}
+      {t:"Many users have never seen a floppy disk", ok:true, why:"The icon began as a picture of a real object. Many people today have only learned that it means “save.”"},
+      {t:"It is drawn with too many colors to read at small sizes", why:"The colors aren’t the problem. Some users don’t understand what the picture means."},
+      {t:"It is too big on most screens", why:"The size of the icon doesn’t confuse people. Its meaning does."},
+      {t:"It works only on computers, not on phones", why:"You can see the icon on computers and on phones. Its meaning is what confuses people."}
     ]},
     {id:"d1u9-l1-x6", after:7, type:"mcq", fig:'<svg viewBox="0 0 340 120"><text x="10" y="20" font-weight="bold">A</text><path class="d-ink" d="M28 74 L48 56 L68 74 M34 70 V92 H62 V70" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><circle class="d-ink" cx="118" cy="68" r="13" stroke-width="4"/><path class="d-ink" d="M127 77 L140 90" stroke-width="4" stroke-linecap="round"/><text x="180" y="20" font-weight="bold">B</text><path class="d-inkf" d="M188 78 L210 54 L232 78 H226 V94 H194 V78 Z"/><circle class="d-ink" cx="290" cy="68" r="11" stroke-width="1.5"/><path class="d-ink" d="M298 76 L310 88" stroke-width="1.5"/></svg>', alt:"Pair A: an outline house and an outline magnifier with the same thick line. Pair B: a solid house and a thin-line magnifier.", q:"Which pair looks like part of one icon system?", options:[
-      {t:"A", ok:true, why:"Both use the same thick outline and the same size, so they read as one family."},
-      {t:"B", why:"A solid shape next to a thin outline looks like two different sets."}
+      {t:"A", ok:true, why:"Both icons have the same thick outline and the same size, so they look like one family."},
+      {t:"B", why:"One icon is solid and the other has a thin outline, so they look like parts of two different sets."}
     ]},
     {id:"d1u9-l1-x7", after:3, type:"mcq", q:"Which statement about the green running exit figure is accurate?", options:[
-      {t:"Yukio Ota drew it in Japan in 1979", ok:true, why:"It is now part of ISO 7010, the standard for safety signs."},
-      {t:"It was one of the first 34 AIGA/DOT symbols, published in the US in 1974", why:"The AIGA/DOT set is from the US; the running figure came from Japan."},
-      {t:"It was drawn for the Tokyo 1964 Olympics", why:"It came fifteen years later, in 1979."},
-      {t:"Every country has always used it", why:"Many countries still use word signs such as EXIT, or both."}
+      {t:"Yukio Ota drew it in Japan in 1979", ok:true, why:"The running figure is now part of ISO 7010, the standard for safety signs."},
+      {t:"It was one of the first 34 AIGA/DOT symbols, published in the US in 1974", why:"The AIGA/DOT set comes from the US, but the running figure comes from Japan."},
+      {t:"It was drawn for the Tokyo 1964 Olympics", why:"The figure was drawn in 1979, fifteen years after the Tokyo Olympics."},
+      {t:"Every country has always used it", why:"Many countries still use a word such as EXIT on their signs, or the word and the figure together."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -284,40 +284,40 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u9-l2-x1", after:0, type:"match", q:"Match each pictogram to the shapes that could build it.", pairs:[["Tree","Two triangles and a small box","The triangles are the leaves, the box is the trunk."],["Person","A circle, a pill and two lines","The shapes make the head, body and legs."],["Umbrella","A half circle, a line and an arc","They make the top, the shaft and the hooked handle."],["Bicycle","Two circles and a frame of lines","The circles are the wheels, and the lines are the frame between them."]]},
+    {id:"d1u9-l2-x1", after:0, type:"match", q:"Match each pictogram to the shapes that could build it.", pairs:[["Tree","Two triangles and a small box","You can use the triangles for the leaves and the box for the trunk."],["Person","A circle, a pill and two lines","You can make the head from the circle, the body from the pill and the legs from the two lines."],["Umbrella","A half circle, a line and an arc","The half circle is the top, the line is the shaft and the arc is the hooked handle."],["Bicycle","Two circles and a frame of lines","The two circles are the wheels, and the lines between them are the frame."]]},
     {id:"d1u9-l2-x2", after:1, type:"order", q:"Put these steps for simplifying a drawing in order.", items:[
-      {t:"Write down what makes the object recognizable", why:"You need to know what to keep before you remove anything."},
-      {t:"Draw it from basic shapes", why:"Construction gives you a clean starting point."},
-      {t:"Remove one detail at a time", why:"Small steps show you when the meaning starts to slip."},
-      {t:"Stop one step before the meaning is lost", why:"That is the simplest version that still works."}
+      {t:"Write down what makes the object recognizable", why:"Before you remove anything, you need to know what has to stay."},
+      {t:"Draw it from basic shapes", why:"When you build the drawing from basic shapes, you have a clean start."},
+      {t:"Remove one detail at a time", why:"If you take away one detail at a time, you’ll notice when the meaning starts to get lost."},
+      {t:"Stop one step before the meaning is lost", why:"At this point, you have the simplest version that people still understand."}
     ]},
     {id:"d1u9-l2-x3", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 120"><rect class="d-panel" x="10" y="10" width="150" height="100" rx="6" stroke-width="2"/><rect class="d-panel" x="180" y="10" width="150" height="100" rx="6" stroke-width="2"/><circle class="d-inkf" cx="85" cy="60" r="32"/><circle class="d-panel" cx="85" cy="60" r="22" stroke-width="0"/><rect class="d-inkf" x="216" y="34" width="62" height="56" rx="8"/><path class="d-ink" d="M284 46 C304 46 304 78 284 78" stroke-width="8"/><text x="22" y="30" font-weight="bold">A</text><text x="192" y="30" font-weight="bold">B</text></svg>', alt:"Two silhouettes of a cup. A is seen from above: a dark ring. B is seen from the side: a body with a handle on the right, with a gap.", q:"Which view makes the better cup pictogram?", options:[
-      {t:"A", why:"From above, a cup is a ring that could be a plate, a tire or a donut."},
-      {t:"B", ok:true, why:"The side view shows the handle, the feature that says “cup”."}
+      {t:"A", why:"From above, you only see a ring. It could also be a plate, a tire or a donut."},
+      {t:"B", ok:true, why:"From the side, you can see the handle, and that’s how people recognize a cup."}
     ]},
     {id:"d1u9-l2-x4", after:2, type:"mcq", q:"In a small pictogram, the handle of a cup touches the cup’s body. What will probably happen?", options:[
-      {t:"When small, the parts merge", ok:true, why:"Without a gap of negative space, the shapes run together."},
-      {t:"The cup will look bigger", why:"Size doesn’t change; clarity does."},
-      {t:"Nothing, because touching parts look stronger", why:"Parts that touch lose their separate outlines."},
-      {t:"The pictogram will fail the contrast test", why:"Contrast is about color, not about gaps between parts."}
+      {t:"When small, the parts merge", ok:true, why:"The parts need a gap of negative space between them. Without it, they run together when the picture is small."},
+      {t:"The cup will look bigger", why:"The cup doesn’t get any bigger, but it does get harder to recognize."},
+      {t:"Nothing, because touching parts look stronger", why:"When parts touch, you can’t see their separate outlines anymore."},
+      {t:"The pictogram will fail the contrast test", why:"The contrast test is about colors, not about gaps between the parts."}
     ]},
     {id:"d1u9-l2-x5", after:2, type:"mcq", q:"What does the silhouette test check?", options:[
-      {t:"Whether the shape alone is recognizable", ok:true, why:"If the outline alone says what it is, the shape is strong."},
-      {t:"Whether the colors have enough contrast", why:"That is a contrast check, not a silhouette test."},
-      {t:"Whether the drawing is the right size for print", why:"Size is a separate question."},
-      {t:"Whether it looks good in dark mode on a phone and on a computer screen", why:"The test is about shape, not about screen modes."}
+      {t:"Whether the shape alone is recognizable", ok:true, why:"If people recognize the object from its outline alone, you have a strong shape."},
+      {t:"Whether the colors have enough contrast", why:"You’d use a contrast check for the colors."},
+      {t:"Whether the drawing is the right size for print", why:"The right size for print is a different question."},
+      {t:"Whether it looks good in dark mode on a phone and on a computer screen", why:"The test is about the shape, not about dark mode or different screens."}
     ]},
     {id:"d1u9-l2-x6", after:6, type:"mcq", q:"In the Design Lab, you add a new shape to a page that already has a symbol. Where does the shape go?", options:[
-      {t:"Behind the symbol", ok:true, why:"New shapes go behind text and symbols, so they never hide them."},
-      {t:"On top of everything else on the page, so you can see it", why:"The lab puts new shapes behind text and symbols."},
-      {t:"On a new page", why:"It goes on the same page."},
-      {t:"It replaces the symbol", why:"Adding a shape never removes anything."}
+      {t:"Behind the symbol", ok:true, why:"The lab puts new shapes behind text and symbols, so they never hide them."},
+      {t:"On top of everything else on the page, so you can see it", why:"The lab never puts a new shape on top of text or symbols."},
+      {t:"On a new page", why:"The lab adds the new shape to the page you’re working on."},
+      {t:"It replaces the symbol", why:"When you add a shape, the lab never removes anything."}
     ]},
     {id:"d1u9-l2-x7", after:6, type:"mcq", q:"You want a shape turned to exactly 20°. The Rotate slider moves in 15° steps. What do you do?", options:[
-      {t:"Type 20 in the Angle ° box", ok:true, why:"The Angle ° box takes an exact angle."},
-      {t:"Use the slider and stop halfway between 15° and 30°", why:"The slider only stops at 15° steps."},
-      {t:"Duplicate the shape and move it", why:"Duplicate copies a shape; it doesn’t turn it."},
-      {t:"Turn the grid off", why:"The grid doesn’t control the slider’s steps."}
+      {t:"Type 20 in the Angle ° box", ok:true, why:"You can type any exact angle in the Angle ° box."},
+      {t:"Use the slider and stop halfway between 15° and 30°", why:"The slider can’t stop between two steps. It only moves by 15° at a time."},
+      {t:"Duplicate the shape and move it", why:"Duplicate makes a copy of the shape, but it doesn’t turn it."},
+      {t:"Turn the grid off", why:"The slider moves in 15° steps whether the grid is on or off."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -455,48 +455,48 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u9-l3-x1", after:0, type:"mcq", q:"Why are icons and logos usually drawn as vectors?", options:[
-      {t:"They must stay sharp at any size", ok:true, why:"A vector drawing is redrawn from its shapes at any size."},
+      {t:"They must stay sharp at any size", ok:true, why:"The computer draws a vector again from its shapes at every size, so the edges stay sharp."},
       {t:"Vector files always hold more colors than photos and paintings", why:"Vectors and pixel pictures can use the same colors."},
-      {t:"Photos can’t be printed", why:"Photos print well; they are stored as pixels."},
-      {t:"Vectors are easier to draw by hand", why:"The reason is scaling, not ease."}
+      {t:"Photos can’t be printed", why:"Photos are stored as pixels, and you can print them well."},
+      {t:"Vectors are easier to draw by hand", why:"Vectors are used because you can scale them, not because they’re easier to draw."}
     ]},
     {id:"d1u9-l3-x2", after:1, type:"sort", q:"Open path or closed path?", buckets:["Open","Closed"], items:[
-      {t:"A smile drawn as one curve", b:0, why:"It has two loose ends."},
-      {t:"A circle", b:1, why:"Its end joins its start."},
-      {t:"The hook of an umbrella handle", b:0, why:"A hook has two ends."},
-      {t:"A filled triangle", b:1, why:"A fill needs a closed shape."},
-      {t:"A check mark", b:0, why:"It has three nodes and no closing segment."}
+      {t:"A smile drawn as one curve", b:0, why:"The smile has two loose ends, so the path is open."},
+      {t:"A circle", b:1, why:"The end of a circle joins its start, so the path is closed."},
+      {t:"The hook of an umbrella handle", b:0, why:"The two ends of the hook don’t meet, so the path is open."},
+      {t:"A filled triangle", b:1, why:"A path has to be closed before you can fill it."},
+      {t:"A check mark", b:0, why:"A check mark has three nodes, and no segment joins the last one to the first."}
     ]},
     {id:"d1u9-l3-x3", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 130"><path class="d-ink" d="M30 110 C40 70 130 70 140 110" stroke-width="4"/><path class="d-soft" d="M30 110 L40 70 M140 110 L130 70" stroke-width="2"/><circle class="d-gold" cx="40" cy="70" r="5" stroke-width="2"/><circle class="d-gold" cx="130" cy="70" r="5" stroke-width="2"/><path class="d-ink" d="M200 110 C210 10 300 10 310 110" stroke-width="4"/><path class="d-soft" d="M200 110 L210 10 M310 110 L300 10" stroke-width="2"/><circle class="d-gold" cx="210" cy="10" r="5" stroke-width="2"/><circle class="d-gold" cx="300" cy="10" r="5" stroke-width="2"/><text x="85" y="126" text-anchor="middle" font-weight="bold">A</text><text x="255" y="126" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two curves between the same kind of nodes. In A the handles are short and the arch is low. In B the handles are long and the arch is much taller.", q:"What makes curve B taller than curve A?", options:[
-      {t:"Its handles are longer", ok:true, why:"Longer handles pull the curve further in their direction before it turns."},
+      {t:"Its handles are longer", ok:true, why:"A longer handle pulls the curve further in its direction before the curve turns."},
       {t:"It has more nodes along the curve, which push it up", why:"Both curves have two nodes."},
-      {t:"Its stroke is thicker", why:"The strokes are the same; the shape changes."},
-      {t:"It is a closed path", why:"Both are open curves."}
+      {t:"Its stroke is thicker", why:"Both strokes have the same width. Only the shape of the curve is different."},
+      {t:"It is a closed path", why:"Neither curve is closed."}
     ]},
     {id:"d1u9-l3-x4", after:2, type:"mcq", q:"Who gave his name to Bézier curves?", options:[
-      {t:"Pierre Bézier, a Renault engineer", ok:true, why:"Paul de Casteljau at Citroën found the same mathematics a little earlier."},
-      {t:"A type designer who drew the first digital font for computers", why:"Fonts use Bézier curves, but they are named after the Renault engineer."},
-      {t:"The team that wrote the SVG standard", why:"SVG uses Bézier curves; it didn’t invent them."},
-      {t:"Otto Neurath, for the Isotype symbols", why:"Isotype is from the 1920s and 1930s, before computer curves."}
+      {t:"Pierre Bézier, a Renault engineer", ok:true, why:"Paul de Casteljau, who worked at Citroën, found the same mathematics a little earlier."},
+      {t:"A type designer who drew the first digital font for computers", why:"Fonts do use Bézier curves, but the name comes from an engineer at Renault."},
+      {t:"The team that wrote the SVG standard", why:"SVG uses Bézier curves, but the SVG team didn’t invent them."},
+      {t:"Otto Neurath, for the Isotype symbols", why:"The Isotype symbols are from the 1920s and 1930s, before people drew curves on computers."}
     ]},
     {id:"d1u9-l3-x5", after:4, type:"mcq", q:"What shape does this path draw: M 2 2 L 8 2 L 5 8 Z?", options:[
-      {t:"A triangle pointing down", ok:true, why:"Two nodes along the top at (2, 2) and (8, 2), one below at (5, 8), then Z closes it. Down is larger numbers."},
-      {t:"A triangle pointing up, with its point at the top", why:"On screens, larger second numbers are lower, so (5, 8) is the bottom point."},
-      {t:"A square", why:"There are only three nodes."},
-      {t:"An open V shape", why:"The Z closes the path."}
+      {t:"A triangle pointing down", ok:true, why:"Two nodes are at the top, at (2, 2) and (8, 2). The third is below them at (5, 8), because larger numbers are lower. Z closes the path."},
+      {t:"A triangle pointing up, with its point at the top", why:"On screens, a larger second number means a lower position, so (5, 8) is at the bottom."},
+      {t:"A square", why:"The path has only three nodes, and a square needs four."},
+      {t:"An open V shape", why:"The Z at the end closes the path, so the shape isn’t open."}
     ]},
-    {id:"d1u9-l3-x6", after:5, type:"match", q:"Match each word to what it controls.", pairs:[["Fill","The color inside a closed shape","A fill needs a closed path."],["Stroke","The line along the path, with a width","Open paths usually have only a stroke."],["Cap","The shape of a stroke’s ends","A cap can be butt, round or square."],["Join","The shape of a stroke’s corners","A join can be miter, round or bevel."]]},
+    {id:"d1u9-l3-x6", after:5, type:"match", q:"Match each word to what it controls.", pairs:[["Fill","The color inside a closed shape","You need a closed path before you can fill a shape with color."],["Stroke","The line along the path, with a width","An open path usually has a stroke and no fill."],["Cap","The shape of a stroke’s ends","The ends of a stroke can be butt, round or square."],["Join","The shape of a stroke’s corners","The corners of a stroke can be miter, round or bevel."]]},
     {id:"d1u9-l3-x7", after:6, type:"mcq", q:"In SVG, what does the letter Z do at the end of a path?", options:[
-      {t:"It closes the path", ok:true, why:"Z makes a closed path, which can be filled."},
-      {t:"It zooms the drawing", why:"Z is a path command, not a zoom."},
-      {t:"It draws a curve", why:"C draws curves."},
-      {t:"It moves to a new point without drawing anything", why:"That is M, the move command."}
+      {t:"It closes the path", ok:true, why:"The path is closed after a Z, so you can fill it with color."},
+      {t:"It zooms the drawing", why:"Z is a command for drawing a path, and it doesn’t zoom."},
+      {t:"It draws a curve", why:"The letter C draws curves."},
+      {t:"It moves to a new point without drawing anything", why:"The letter M moves to a new point without drawing."}
     ]},
     {id:"d1u9-l3-x8", after:5, type:"mcq", q:"In the Design Lab, which shapes are strokes with a Thickness setting?", options:[
-      {t:"Line and Arc", ok:true, why:"They are the only strokes in the lab; all other shapes are fills."},
-      {t:"Box and Circle", why:"These are fills; the lab gives them no outline."},
-      {t:"Star and Drop", why:"These are fills too."},
-      {t:"All shapes", why:"Only Line and Arc have a Thickness."}
+      {t:"Line and Arc", ok:true, why:"Line and Arc are the only strokes in the lab. All the other shapes are fills."},
+      {t:"Box and Circle", why:"Box and Circle are fills, and the lab doesn’t give them an outline."},
+      {t:"Star and Drop", why:"Star and Drop are fills, so they have no Thickness setting."},
+      {t:"All shapes", why:"Most shapes in the lab have no Thickness setting, because they’re fills."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -604,40 +604,40 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u9-l4-x1", after:0, type:"match", q:"Match each job to the type of diagram that fits it best.", pairs:[["How to assemble a shelf","Exploded view","It shows how the parts fit, in order."],["What to do if a payment fails, with yes/no choices","Flowchart","Decisions need a flowchart."],["How rain, rivers and clouds repeat","Cycle diagram","The steps come back to the start."],["How the pages of a website are organized","Tree diagram","It shows what belongs under what."]]},
+    {id:"d1u9-l4-x1", after:0, type:"match", q:"Match each job to the type of diagram that fits it best.", pairs:[["How to assemble a shelf","Exploded view","An exploded view shows how the parts fit together and in what order."],["What to do if a payment fails, with yes/no choices","Flowchart","If people have to answer yes or no along the way, use a flowchart."],["How rain, rivers and clouds repeat","Cycle diagram","The water goes around again and again, so the last step leads back to the first."],["How the pages of a website are organized","Tree diagram","A tree diagram shows which pages belong under which."]]},
     {id:"d1u9-l4-x2", after:1, type:"mcq", q:"A diagram for a hotel room tries to explain the air conditioner, the Wi-Fi and the safe all at once. What is the best advice?", options:[
-      {t:"Make three diagrams", ok:true, why:"Each diagram should carry one message."},
-      {t:"Make the drawings smaller so everything fits", why:"Smaller drawings make three messages harder to read, not easier."},
-      {t:"Use a different color for each topic", why:"Color can help, but the diagram still answers three questions at once."},
-      {t:"Add a long paragraph under the diagram", why:"Text can help, but it doesn’t fix the crowded diagram."}
+      {t:"Make three diagrams", ok:true, why:"A diagram works best with one message, and here you have three."},
+      {t:"Make the drawings smaller so everything fits", why:"If you make the drawings smaller, the three messages are even harder to read."},
+      {t:"Use a different color for each topic", why:"Colors can help, but the diagram still has to answer three questions at once."},
+      {t:"Add a long paragraph under the diagram", why:"A text can help, but the diagram is still too crowded."}
     ]},
     {id:"d1u9-l4-x3", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 120"><rect class="d-panel" x="10" y="10" width="150" height="100" rx="6" stroke-width="2"/><rect class="d-panel" x="180" y="10" width="150" height="100" rx="6" stroke-width="2"/><circle class="d-lup" cx="60" cy="60" r="24" stroke-width="2"/><text x="56" y="65" class="s">1</text><text x="104" y="50" class="s">1 Lens</text><text x="104" y="70" class="s">2 Button</text><rect class="d-inkf" x="50" y="22" width="20" height="8"/><text x="72" y="30" class="s">2</text><circle class="d-lup" cx="230" cy="60" r="24" stroke-width="2"/><rect class="d-inkf" x="220" y="22" width="20" height="8"/><path class="d-soft" d="M254 60 H270 M240 26 H270" stroke-width="1.5"/><text x="274" y="64" class="s">Lens</text><text x="274" y="30" class="s">Button</text><text x="20" y="104" font-weight="bold">A</text><text x="190" y="104" font-weight="bold">B</text></svg>', alt:"Two drawings of a simple camera part. A uses numbers on the parts and a list of names beside them. B puts the names Lens and Button next to the parts with short lines.", q:"Which version follows the spatial contiguity principle?", options:[
-      {t:"A", why:"Numbers and a list make the reader match them up."},
-      {t:"B", ok:true, why:"The words are next to the parts, so the eye doesn’t jump back and forth."}
+      {t:"A", why:"The reader has to look at a number, find it in the list and then go back to the picture."},
+      {t:"B", ok:true, why:"The words are next to the parts, so your eyes don’t have to jump back and forth."}
     ]},
     {id:"d1u9-l4-x4", after:3, type:"mcq", q:"Why should the steps in a wordless instruction sheet be numbered?", options:[
-      {t:"The order is then clear in every reading direction", ok:true, why:"Numbers show the order whatever the reader’s habit."},
-      {t:"Numbers make the drawings look more professional and more like a real manual", why:"The reason is clarity of order, not looks."},
-      {t:"Numbers are required by law on all instructions", why:"No such general law exists."},
-      {t:"Numbers replace the need for pictures", why:"Numbers show order; pictures show the actions."}
+      {t:"The order is then clear in every reading direction", ok:true, why:"Some people read from left to right and others from right to left. Numbers show the order to everyone."},
+      {t:"Numbers make the drawings look more professional and more like a real manual", why:"Numbers are there to make the order clear, not to make the sheet look professional."},
+      {t:"Numbers are required by law on all instructions", why:"No general law says that all instructions need numbers."},
+      {t:"Numbers replace the need for pictures", why:"Numbers only show the order. You still need the pictures to show what to do."}
     ]},
     {id:"d1u9-l4-x5", after:3, type:"mcq", q:"A diagram uses a thick arrow for “water flows this way” and the same thick arrow for “then do this”. What is the problem?", options:[
-      {t:"One arrow style has two meanings", ok:true, why:"Give each meaning its own arrow style, or remove one."},
-      {t:"Thick arrows are always wrong in diagrams; thin arrows are easier to see", why:"Thick arrows are fine; the problem is the double meaning."},
-      {t:"Arrows should never show movement", why:"Showing movement is a common, good use of arrows."},
-      {t:"There is no problem", why:"Readers can’t tell which meaning is meant."}
+      {t:"One arrow style has two meanings", ok:true, why:"Use a different arrow style for each meaning, or take one of the arrows out."},
+      {t:"Thick arrows are always wrong in diagrams; thin arrows are easier to see", why:"You can use thick arrows in a diagram. Here the trouble is what the arrow means."},
+      {t:"Arrows should never show movement", why:"Arrows are often used to show movement, and they do it well."},
+      {t:"There is no problem", why:"Readers can’t tell whether an arrow shows the water or the next step."}
     ]},
     {id:"d1u9-l4-x6", after:6, type:"mcq", q:"What does an exploded view show?", options:[
-      {t:"The parts pulled apart, in order", ok:true, why:"It is the standard drawing for assembly and repair."},
-      {t:"An object with part of its outside removed", why:"That is a cutaway."},
-      {t:"An object breaking in an accident", why:"Exploded refers to the parts spread out, not to damage."},
-      {t:"A very large version of a small part", why:"That is an enlarged detail."}
+      {t:"The parts pulled apart, in order", ok:true, why:"People use this kind of drawing for assembly and repair."},
+      {t:"An object with part of its outside removed", why:"If you remove part of the outside to show the inside, you get a cutaway."},
+      {t:"An object breaking in an accident", why:"“Exploded” means that the parts are spread out. Nothing is broken."},
+      {t:"A very large version of a small part", why:"A drawing that shows a small part very large is called an enlarged detail."}
     ]},
     {id:"d1u9-l4-x7", after:10, type:"mcq", q:"In a three-step diagram, why should the arrows between the steps be smaller than the step symbols?", options:[
-      {t:"They connect steps; they aren’t steps", ok:true, why:"This is hierarchy: the main content gets the most weight."},
-      {t:"Small arrows print faster", why:"Printing speed doesn’t depend on arrow size."},
-      {t:"The lab can’t make big arrows", why:"It can; the reason is hierarchy."},
-      {t:"Arrows should always be exactly the same size as the text near them", why:"There is no such rule."}
+      {t:"They connect steps; they aren’t steps", ok:true, why:"The steps are the main content, so they should stand out most. This is hierarchy."},
+      {t:"Small arrows print faster", why:"The size of an arrow makes no difference to how fast it prints."},
+      {t:"The lab can’t make big arrows", why:"The lab can make big arrows. They’re small here because of hierarchy."},
+      {t:"Arrows should always be exactly the same size as the text near them", why:"No rule says that arrows must be the same size as the text."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -770,51 +770,51 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u9-l5-x1", after:1, type:"sort", q:"Sort each sign by its main job.", buckets:["Identification","Directional","Orientation"], items:[
-      {t:"“Pharmacy” over a store door", b:0, why:"It tells you that you have arrived."},
-      {t:"“← Platform 2”", b:1, why:"It tells you which way to go."},
-      {t:"A map of the station with a red dot", b:2, why:"It shows where you are and what is around you."},
-      {t:"“Room 104” next to a door", b:0, why:"It names the place you are at."},
-      {t:"“Parking ↑”", b:1, why:"An arrow and a destination make it directional."}
+      {t:"“Pharmacy” over a store door", b:0, why:"The sign tells you that you’ve arrived at the pharmacy."},
+      {t:"“← Platform 2”", b:1, why:"The arrow tells you which way to go to reach the platform."},
+      {t:"A map of the station with a red dot", b:2, why:"The map shows where you are and what’s around you."},
+      {t:"“Room 104” next to a door", b:0, why:"The sign names the room that you’re standing in front of."},
+      {t:"“Parking ↑”", b:1, why:"A sign with a destination and an arrow tells you which way to go."}
     ]},
     {id:"d1u9-l5-x2", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 130"><text x="10" y="18" font-weight="bold">B</text><rect class="d-inkf" x="10" y="24" width="150" height="96" rx="6"/><text x="22" y="56" class="d-panel" stroke-width="0" font-weight="bold">Elevators →</text><text x="22" y="80" class="d-panel" stroke-width="0" font-weight="bold">← Café</text><text x="22" y="104" class="d-panel" stroke-width="0" font-weight="bold">Exit →</text><text x="180" y="18" font-weight="bold">A</text><rect class="d-inkf" x="180" y="24" width="150" height="96" rx="6"/><text x="192" y="56" class="d-panel" stroke-width="0" font-weight="bold">← Café</text><text x="318" y="80" text-anchor="end" class="d-panel" stroke-width="0" font-weight="bold">Elevators →</text><text x="318" y="104" text-anchor="end" class="d-panel" stroke-width="0" font-weight="bold">Exit →</text></svg>', alt:"Two dark signs. B lists Elevators right, Café left, Exit right in one column. A puts Café with a left arrow at the left, and Elevators and Exit with right arrows at the right, grouped.", q:"Which sign follows the rules for directional signs?", options:[
-      {t:"A", ok:true, why:"Places are grouped by direction, and each arrow is on the side it points."},
-      {t:"B", why:"Directions are mixed, so the reader has to check every line."}
+      {t:"A", ok:true, why:"The places are grouped by direction, and each arrow is on the side that it points to."},
+      {t:"B", why:"The directions are mixed, so you have to check every line to find your way."}
     ]},
     {id:"d1u9-l5-x3", after:2, type:"mcq", q:"In most sign systems, what does an arrow pointing straight up mean?", options:[
-      {t:"Go straight ahead", ok:true, why:"Up means forward, the way the reader is facing."},
-      {t:"Go upstairs only", why:"Stairs and elevators usually have their own symbols; an up arrow alone means ahead."},
-      {t:"The place is behind you", why:"Up means ahead, the way you are facing."},
-      {t:"You have arrived", why:"An identification sign says that."}
+      {t:"Go straight ahead", ok:true, why:"An arrow pointing up means forward, the way you’re facing."},
+      {t:"Go upstairs only", why:"Stairs and elevators usually have their own symbols, so an up arrow alone doesn’t mean “upstairs.”"},
+      {t:"The place is behind you", why:"On most signs, up doesn’t mean behind. It’s the way you’re facing."},
+      {t:"You have arrived", why:"An identification sign tells you that you’ve arrived. It doesn’t need an arrow."}
     ]},
     {id:"d1u9-l5-x4", after:0, type:"mcq", q:"What is a decision point in wayfinding?", options:[
-      {t:"A place where a person must choose a direction", ok:true, why:"Examples are junctions, entrances, stairs and elevators. Each one needs information."},
-      {t:"The place where the designer decides the colors", why:"It is a place on the route, not a design step."},
-      {t:"The final destination", why:"The destination needs an identification sign; decision points are on the way."},
-      {t:"Any place with a landmark", why:"Landmarks help, but a decision point is about choosing a way."}
+      {t:"A place where a person must choose a direction", ok:true, why:"Junctions, entrances, stairs and elevators are decision points. People need information at each one."},
+      {t:"The place where the designer decides the colors", why:"A decision point is a place on the visitor’s route, not a step in the designer’s work."},
+      {t:"The final destination", why:"The destination needs an identification sign. Decision points come earlier, on the way there."},
+      {t:"Any place with a landmark", why:"Landmarks help people, but at a decision point you have to choose which way to go."}
     ]},
     {id:"d1u9-l5-x5", after:5, type:"mcq", q:"What made Harry Beck’s 1933 London Underground map easier to use than a street-accurate map?", options:[
-      {t:"Straight lines and even spacing", ok:true, why:"It is a schematic map: it gives up true distances for clarity."},
-      {t:"It showed every street above the stations, so riders could see where they were", why:"It left the streets out."},
-      {t:"It used photographs of each station", why:"It used lines, dots and names."},
-      {t:"It showed exact distances between stations", why:"It gave up exact distances on purpose."}
+      {t:"Straight lines and even spacing", ok:true, why:"Beck drew a schematic map. It doesn’t show true distances, and that makes it clearer."},
+      {t:"It showed every street above the stations, so riders could see where they were", why:"Beck’s map left out the streets."},
+      {t:"It used photographs of each station", why:"Beck’s map has lines, dots and names, but no photographs."},
+      {t:"It showed exact distances between stations", why:"Beck gave up exact distances on purpose."}
     ]},
     {id:"d1u9-l5-x6", after:6, type:"mcq", fig:'<svg viewBox="0 0 340 130"><rect class="d-panel" x="100" y="10" width="140" height="110" rx="6" stroke-width="2"/><rect class="d-gold" x="145" y="86" width="50" height="24" rx="3" stroke-width="2"/><text x="170" y="103" text-anchor="middle" class="s">Gate</text><circle class="d-rose" cx="170" cy="26" r="8" stroke-width="2"/><text x="182" y="31" class="s">You</text><path class="d-soft" d="M170 34 V86" stroke-width="8"/></svg>', alt:"A you-are-here map. The you-are-here dot is at the top of the map, and the gate is at the bottom.", q:"A visitor stands at this map, facing the gate. What is wrong?", options:[
-      {t:"It is upside down for this viewer", ok:true, why:"The gate is ahead of the viewer, so it should be at the top. Levine’s rule: what is in front of the viewer should be up on the map."},
-      {t:"Nothing; maps must always have north at the top", why:"For you-are-here maps, the view decides which way is up."},
-      {t:"The dot should be blue", why:"The color of the dot is not the problem."},
-      {t:"The map needs more streets", why:"More detail doesn’t fix a turned map."}
+      {t:"It is upside down for this viewer", ok:true, why:"The gate is ahead of the visitor, so it should be at the top of the map. Levine’s rule says that what’s in front of the viewer should be up on the map."},
+      {t:"Nothing; maps must always have north at the top", why:"On a you-are-here map, the direction that the viewer faces decides what goes at the top."},
+      {t:"The dot should be blue", why:"The dot is easy to understand in this color, so that isn’t the problem."},
+      {t:"The map needs more streets", why:"The map is turned the wrong way, and more streets wouldn’t change that."}
     ]},
     {id:"d1u9-l5-x7", after:5, type:"mcq", q:"Why did the Mexico City Metro give every station its own icon in 1969?", options:[
-      {t:"To help riders find stations by picture", ok:true, why:"Lance Wyman’s icons linked to each station’s name or place."},
-      {t:"To replace all the station names, which were too long for the signs", why:"The names stayed; the icons were added."},
-      {t:"Because the trains had no maps", why:"The icons were part of the maps and signs."},
-      {t:"To show which stations had ticket offices", why:"The icons identified the stations themselves."}
+      {t:"To help riders find stations by picture", ok:true, why:"Lance Wyman designed the icons, and each one had a link to the station’s name or place."},
+      {t:"To replace all the station names, which were too long for the signs", why:"The stations kept their names, and the icons were added to them."},
+      {t:"Because the trains had no maps", why:"The Metro did have maps, and the icons were on the maps and the signs."},
+      {t:"To show which stations had ticket offices", why:"The icons stood for the stations themselves, not for ticket offices."}
     ]},
     {id:"d1u9-l5-x8", after:1, type:"mcq", q:"One sign says “Exit” and the next sign on the same route says “Way out”. What is the risk?", options:[
-      {t:"Visitors may think these are two different places", ok:true, why:"Use exactly the same name everywhere."},
-      {t:"None; both words are correct English", why:"Both are correct, but changing names breaks the chain."},
-      {t:"The signs will fail the contrast test", why:"Contrast is a separate question."},
-      {t:"It is against the law in every country", why:"The problem is confusion, not law."}
+      {t:"Visitors may think these are two different places", ok:true, why:"If you use exactly the same name on every sign, visitors know that they’re still on the right route."},
+      {t:"None; both words are correct English", why:"Both are correct English, but visitors lose the route when the name changes."},
+      {t:"The signs will fail the contrast test", why:"The words on a sign don’t change its contrast."},
+      {t:"It is against the law in every country", why:"Different names can confuse people, but they aren’t against the law everywhere."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -945,53 +945,53 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u9-l6-x1", after:1, type:"sort", q:"Would an infographic help, or is a table or text better?", buckets:["An infographic helps","A table or text is better"], items:[
-      {t:"Three key numbers for a fundraising poster", b:0, why:"There are only a few numbers to remember, and people read posters quickly."},
-      {t:"The opening hours of 40 libraries", b:1, why:"Readers look up exact values; a table is clearer."},
-      {t:"The five steps of a recycling process", b:0, why:"A process is easy to show as a diagram."},
-      {t:"A legal contract’s conditions", b:1, why:"Conditions and exceptions need exact words."},
-      {t:"How two phone plans compare on three features", b:0, why:"A small comparison works well as a graphic."}
+      {t:"Three key numbers for a fundraising poster", b:0, why:"People read posters quickly, and they can remember three numbers."},
+      {t:"The opening hours of 40 libraries", b:1, why:"Readers look for the exact hours of one library, and they can find them faster in a table."},
+      {t:"The five steps of a recycling process", b:0, why:"A process has steps, and it’s easy to show steps in a diagram."},
+      {t:"A legal contract’s conditions", b:1, why:"A contract has conditions and exceptions, and they need exact words."},
+      {t:"How two phone plans compare on three features", b:0, why:"With two plans and three features, the comparison is small enough for a graphic."}
     ]},
     {id:"d1u9-l6-x2", after:0, type:"mcq", q:"What did Florence Nightingale’s 1858 diagrams show?", options:[
-      {t:"More soldiers died of disease than of wounds", ok:true, why:"Her rose diagrams helped her argue for better hygiene in army hospitals."},
-      {t:"The routes of supply ships", why:"They showed causes of death."},
-      {t:"The number of nurses working in each army hospital during the war", why:"They were about why soldiers died."},
-      {t:"How the war was won", why:"They were about health, not battles."}
+      {t:"More soldiers died of disease than of wounds", ok:true, why:"Nightingale used her rose diagrams to argue for better hygiene in army hospitals."},
+      {t:"The routes of supply ships", why:"Nightingale’s diagrams showed causes of death, not supply ships."},
+      {t:"The number of nurses working in each army hospital during the war", why:"The diagrams were about why soldiers died, not about how many nurses there were."},
+      {t:"How the war was won", why:"The diagrams were about soldiers’ health, not about battles."}
     ]},
     {id:"d1u9-l6-x3", after:2, type:"mcq", q:"What did Bateman and colleagues (2010) find about charts with large decorative pictures?", options:[
-      {t:"Equal accuracy, better memory weeks later", ok:true, why:"It was a small study of 20 people, so the finding needs care."},
-      {t:"People always misread decorated charts, so decoration should be removed", why:"Accuracy was about the same."},
-      {t:"Decoration made no difference to memory", why:"Long-term recall was better for decorated charts."},
-      {t:"3D effects improve accuracy", why:"The study didn’t test 3D, and 3D distorts data."}
+      {t:"Equal accuracy, better memory weeks later", ok:true, why:"Only 20 people took part in the study, so be careful with this finding."},
+      {t:"People always misread decorated charts, so decoration should be removed", why:"People read both kinds of charts about equally accurately."},
+      {t:"Decoration made no difference to memory", why:"There was a difference: people remembered the decorated charts better weeks later."},
+      {t:"3D effects improve accuracy", why:"The study didn’t test 3D effects, and 3D distorts data."}
     ]},
     {id:"d1u9-l6-x4", after:3, type:"mcq", fig:'<svg viewBox="0 0 340 130"><path class="d-ink" d="M30 110 H150" stroke-width="2"/><rect class="d-lup" x="50" y="90" width="36" height="20" stroke-width="2"/><rect class="d-rose" x="100" y="30" width="36" height="80" stroke-width="2"/><text x="68" y="126" text-anchor="middle" class="s">A 40</text><text x="118" y="126" text-anchor="middle" class="s">B 44</text><text x="180" y="50" class="s">Values: 40 and 44.</text><text x="180" y="70" class="s">Bar B looks about</text><text x="180" y="90" class="s">4 times as tall.</text></svg>', alt:"A bar chart with two bars for 40 and 44. Bar B looks about four times as tall as bar A.", q:"What has the designer probably done?", options:[
-      {t:"Started the axis well above zero", ok:true, why:"44 is only 10% more than 40; from a zero baseline the bars would be almost equal."},
-      {t:"Swapped the two values", why:"Even swapped, 40 and 44 are nearly equal."},
-      {t:"Used the wrong colors", why:"Color doesn’t change bar height."},
-      {t:"Nothing; the chart is correct", why:"Bar lengths must be proportional to the values."}
+      {t:"Started the axis well above zero", ok:true, why:"44 is only 10% more than 40. If the bars started at zero, they’d be almost equal."},
+      {t:"Swapped the two values", why:"40 and 44 are nearly equal, so the bars should look similar even if you swap them."},
+      {t:"Used the wrong colors", why:"The color of a bar doesn’t change its height."},
+      {t:"Nothing; the chart is correct", why:"The length of a bar must be proportional to its value, and that isn’t true here."}
     ]},
-    {id:"d1u9-l6-x5", after:4, type:"number", q:"A value grows from 10 to 30. The designer shows it with a circle and makes the circle’s width 3 times bigger. How many times bigger is the circle’s area?", answer:9, tol:0, unit:"times", why:"Width × 3 and height × 3: 3 × 3 = 9 times the area, for data that tripled. The area grows by 800% while the data grow by 200%, so the lie factor is 800 ÷ 200 = 4.", wrongs:[{v:3, tol:0, why:"That is how many times wider it is. Area grows with width times height."},{v:27, tol:0, why:"That would be the volume of a 3D object. A flat circle’s area grows 9 times."}]},
+    {id:"d1u9-l6-x5", after:4, type:"number", q:"A value grows from 10 to 30. The designer shows it with a circle and makes the circle’s width 3 times bigger. How many times bigger is the circle’s area?", answer:9, tol:0, unit:"times", why:"The circle is 3 times as wide and 3 times as high, so its area is 3 × 3 = 9 times bigger. The data only tripled. The area grows by 800% while the data grow by 200%, so the lie factor is 800 ÷ 200 = 4.", wrongs:[{v:3, tol:0, why:"The circle is 3 times wider. For the area, you have to think about the width and the height."},{v:27, tol:0, why:"A 3D object would have 27 times the volume. A flat circle’s area grows 9 times."}]},
     {id:"d1u9-l6-x6", after:4, type:"mcq", q:"Data doubles, and a designer wants a picture to show this honestly. Which is the clearest choice?", options:[
-      {t:"Show two copies of the picture", ok:true, why:"Repeating a picture keeps each one the same size, so readers can count."},
-      {t:"Draw the picture twice as wide and twice as tall as the first one", why:"That makes it look four times bigger."},
-      {t:"Draw the picture in 3D, twice as big", why:"3D makes it look about eight times bigger."},
-      {t:"Use a brighter color for the bigger value", why:"Color doesn’t show amount reliably."}
+      {t:"Show two copies of the picture", ok:true, why:"Each copy has the same size, so readers can count the pictures."},
+      {t:"Draw the picture twice as wide and twice as tall as the first one", why:"A picture that’s twice as wide and twice as tall looks four times bigger."},
+      {t:"Draw the picture in 3D, twice as big", why:"A 3D picture that’s twice as big in every direction looks about eight times bigger."},
+      {t:"Use a brighter color for the bigger value", why:"Readers can’t reliably tell an amount from a color."}
     ]},
     {id:"d1u9-l6-x7", after:7, type:"spot", q:"Tap the parts of this infographic footnote that should worry a careful reader.", ask:"should worry a careful reader", parts:[
-      {t:"Sales up 300%!", flag:true, why:"300% of what? Without a starting number, a jump from 1 to 4 sales could be “300%”."},
+      {t:"Sales up 300%!", flag:true, why:"You don’t know what the 300% is based on. If sales go from 1 to 4, that’s also “300%.”"},
       " · ",
-      {t:"Source: our survey of 12 customers", flag:true, why:"Twelve customers is a tiny sample for a big claim."},
+      {t:"Source: our survey of 12 customers", flag:true, why:"Twelve customers is a tiny sample for such a big claim."},
       " · ",
-      {t:"Bars start at 0", flag:false, why:"That is good practice."},
+      {t:"Bars start at 0", flag:false, why:"Bars should start at 0, so this part is good practice."},
       " · ",
-      {t:"Years shown: 2019 and 2025 only", flag:true, why:"Two chosen years may hide the years in between."},
+      {t:"Years shown: 2019 and 2025 only", flag:true, why:"You only see two years that somebody chose, and the years in between may look different."},
       " · ",
-      {t:"Updated March 2026", flag:false, why:"A date is good practice."}
+      {t:"Updated March 2026", flag:false, why:"It’s good practice to give a date, so there’s no need to worry about it."}
     ]},
     {id:"d1u9-l6-x8", after:7, type:"mcq", q:"Which of these must an honest infographic show on the graphic itself?", options:[
-      {t:"Where the numbers come from, and when", ok:true, why:"Readers need the source and date to judge and check the numbers."},
-      {t:"A photo of the designer", why:"That doesn’t help readers judge the data."},
-      {t:"At least five colors", why:"The number of colors has nothing to do with honesty."},
-      {t:"A 3D chart", why:"3D distorts data."}
+      {t:"Where the numbers come from, and when", ok:true, why:"With the source and the date, readers can judge the numbers and check them."},
+      {t:"A photo of the designer", why:"A photo of the designer doesn’t help readers judge the data."},
+      {t:"At least five colors", why:"A graphic can be honest with any number of colors."},
+      {t:"A 3D chart", why:"A 3D chart distorts the data, so it makes a graphic less honest."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1111,37 +1111,37 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u9-l7-x1", after:0, type:"match", q:"Match each person to their part in the Isotype story.", pairs:[["Otto Neurath","Directed the Vienna museum and led the method","He wanted everyone to understand social facts."],["Marie Reidemeister (Neurath)","The transformer: turned data into chart plans","She decided what each chart should say and how."],["Gerd Arntz","Drew the symbols, cut as linocuts","His simple figures could be repeated exactly."]]},
+    {id:"d1u9-l7-x1", after:0, type:"match", q:"Match each person to their part in the Isotype story.", pairs:[["Otto Neurath","Directed the Vienna museum and led the method","Otto Neurath wanted everyone to understand facts about society."],["Marie Reidemeister (Neurath)","The transformer: turned data into chart plans","Marie Neurath decided what each chart should say and how it should say it."],["Gerd Arntz","Drew the symbols, cut as linocuts","Arntz drew simple figures that could be repeated exactly."]]},
     {id:"d1u9-l7-x2", after:1, type:"mcq", fig:'<svg viewBox="0 0 340 130"><text x="10" y="18" font-weight="bold">A</text><g class="d-inkf"><circle cx="40" cy="70" r="6"/><rect x="34" y="78" width="12" height="20" rx="3"/><circle cx="110" cy="50" r="14"/><rect x="96" y="68" width="28" height="48" rx="8"/></g><text x="180" y="18" font-weight="bold">B</text><g class="d-inkf"><circle cx="200" cy="50" r="6"/><rect x="194" y="58" width="12" height="20" rx="3"/><circle cx="200" cy="96" r="6"/><rect x="194" y="104" width="12" height="20" rx="3"/><circle cx="224" cy="96" r="6"/><rect x="218" y="104" width="12" height="20" rx="3"/><circle cx="248" cy="96" r="6"/><rect x="242" y="104" width="12" height="20" rx="3"/></g></svg>', alt:"A shows a small person figure and a much bigger person figure. B shows one small figure in the top row and three figures of the same size in the bottom row.", q:"A town’s population grew three times. Which picture follows Isotype’s rules?", options:[
-      {t:"A", why:"A figure drawn bigger exaggerates the change, because area grows faster than height."},
-      {t:"B", ok:true, why:"Three same-size figures against one: you can count the change."}
+      {t:"A", why:"If a figure is drawn bigger, its area grows faster than its height, so the change looks too big."},
+      {t:"B", ok:true, why:"You see three figures next to one, all the same size, so you can count the change."}
     ]},
-    {id:"d1u9-l7-x3", after:1, type:"number", q:"In an Isotype chart, each symbol stands for 10 metric tons. A row must show 45 metric tons. How many symbols does it need? (Write halves as .5.)", answer:4.5, tol:0, unit:"symbols", why:"45 ÷ 10 = 4.5: four whole symbols and half a symbol.", wrongs:[{v:45, tol:0, why:"That is one symbol per metric ton. Divide by what one symbol stands for."},{v:5, tol:0, why:"Rounding up to 5 shows 50 metric tons. Use half a symbol for the remainder."}]},
+    {id:"d1u9-l7-x3", after:1, type:"number", q:"In an Isotype chart, each symbol stands for 10 metric tons. A row must show 45 metric tons. How many symbols does it need? (Write halves as .5.)", answer:4.5, tol:0, unit:"symbols", why:"45 ÷ 10 = 4.5, so you need four whole symbols and half a symbol.", wrongs:[{v:45, tol:0, why:"You drew one symbol for every metric ton. Divide 45 by what one symbol stands for."},{v:5, tol:0, why:"You rounded up to 5, but five symbols show 50 metric tons. Use half a symbol for the rest."}]},
     {id:"d1u9-l7-x4", after:2, type:"mcq", q:"What was the transformer’s job in Isotype?", options:[
-      {t:"Deciding what a chart should say and how to arrange it", ok:true, why:"Marie Neurath did this step between the experts and the artists."},
-      {t:"Changing the colors of symbols when they were printed in another country", why:"The role was about the message and the arrangement, not reprinting."},
-      {t:"Cutting the linocuts for the symbols", why:"Gerd Arntz drew and cut the symbols."},
-      {t:"Translating the charts into other languages", why:"The aim was charts that needed few words."}
+      {t:"Deciding what a chart should say and how to arrange it", ok:true, why:"Marie Neurath did this work. She stood between the experts and the artists."},
+      {t:"Changing the colors of symbols when they were printed in another country", why:"The transformer worked on the message and the arrangement of a chart, not on reprinting it."},
+      {t:"Cutting the linocuts for the symbols", why:"Gerd Arntz drew the symbols and cut the linocuts."},
+      {t:"Translating the charts into other languages", why:"The Isotype team wanted charts that need only a few words."}
     ]},
     {id:"d1u9-l7-x5", after:5, type:"mcq", q:"An icon array shows a 13% risk. Which design is easier to read correctly?", options:[
-      {t:"13 colored icons grouped together among 100", ok:true, why:"Grouped icons can be counted, and the total of 100 stays visible."},
-      {t:"13 colored icons scattered at random among 100", why:"Scattered icons are hard to count and look like more or less than they are."},
-      {t:"13 large icons alone, with no total shown anywhere on the page", why:"Without the total, readers can’t see “out of how many”."},
-      {t:"One icon that is 13% bigger than normal", why:"A size change is hard to judge and hides the total."}
+      {t:"13 colored icons grouped together among 100", ok:true, why:"You can count the icons when they’re in one group, and you still see all 100."},
+      {t:"13 colored icons scattered at random among 100", why:"Scattered icons are hard to count, and they can look like more or fewer than there really are."},
+      {t:"13 large icons alone, with no total shown anywhere on the page", why:"If you don’t show the total, readers can’t see “out of how many.”"},
+      {t:"One icon that is 13% bigger than normal", why:"It’s hard to judge how much bigger one icon is, and the total is missing too."}
     ]},
     {id:"d1u9-l7-x6", after:5, type:"mcq", q:"What did Galesic, García-Retamero and Gigerenzer (2009) find about icon arrays?", options:[
-      {t:"They helped people with low numeracy judge medical risks more accurately", ok:true, why:"Counting figures can be easier than reading percentages."},
+      {t:"They helped people with low numeracy judge medical risks more accurately", ok:true, why:"For some people, it’s easier to count figures than to read percentages."},
       {t:"They confused everyone more than plain percentages did", why:"The study found the opposite for people with low numeracy."},
-      {t:"They only work for experts in statistics", why:"They helped people who were less comfortable with numbers."},
-      {t:"They work best when the colored icons are scattered", why:"Grouping makes them easier to count."}
+      {t:"They only work for experts in statistics", why:"The icon arrays helped people who weren’t so comfortable with numbers."},
+      {t:"They work best when the colored icons are scattered", why:"It’s easier to count the colored icons when they’re grouped."}
     ]},
     {id:"d1u9-l7-x7", after:6, type:"sort", q:"When you restyle a chart for a designed page, what may you change and what must stay?", buckets:["May change","Must stay"], items:[
-      {t:"The typeface of the labels", b:0, why:"Style can match the page."},
-      {t:"Bars starting at zero", b:1, why:"The baseline is part of what makes a bar chart honest."},
-      {t:"A legend replaced by direct labels", b:0, why:"Direct labels are usually clearer."},
-      {t:"The values in the data", b:1, why:"Never change the data."},
-      {t:"Gray for most bars and one highlight color", b:0, why:"Color roles help readers see the point."},
-      {t:"The scale of the axis", b:1, why:"Changing the scale changes the message."}
+      {t:"The typeface of the labels", b:0, why:"The typeface is part of the style, so you can match it to the page."},
+      {t:"Bars starting at zero", b:1, why:"A bar chart is only honest if its bars start at zero, so don’t change that."},
+      {t:"A legend replaced by direct labels", b:0, why:"Direct labels are usually clearer than a legend, so you can make this change."},
+      {t:"The values in the data", b:1, why:"You may change how a chart looks, but never change its data."},
+      {t:"Gray for most bars and one highlight color", b:0, why:"A single highlight color helps readers see the main point."},
+      {t:"The scale of the axis", b:1, why:"If you change the scale, you change what the chart says."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1269,48 +1269,48 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u9-l8-x1", after:0, type:"mcq", q:"Which Gestalt principle explains why a consistent icon set looks like one group?", options:[
-      {t:"Similarity", ok:true, why:"Things that look alike are seen as belonging together."},
-      {t:"Closure", why:"Closure is about filling in missing parts of a shape."},
-      {t:"Common fate", why:"That is about things moving together."},
-      {t:"Figure–ground, because the icons stand out from the screen behind them", why:"Figure–ground separates objects from the background, not groups from each other."}
+      {t:"Similarity", ok:true, why:"When things look alike, we see them as belonging together."},
+      {t:"Closure", why:"Closure means that we fill in the missing parts of a shape."},
+      {t:"Common fate", why:"Common fate is about things that move together."},
+      {t:"Figure–ground, because the icons stand out from the screen behind them", why:"Figure–ground is about how an object stands out from its background, not about groups."}
     ]},
     {id:"d1u9-l8-x2", after:1, type:"mcq", q:"What is the live area of an icon grid for?", options:[
-      {t:"It leaves padding around the drawing", ok:true, why:"The drawing goes inside it; the padding stays empty."},
-      {t:"It marks the part of an icon that moves in an animation", why:"Live refers to the drawing area, not to motion."},
-      {t:"It shows where the text label goes", why:"Labels go outside the icon."},
-      {t:"It is the part that is colored", why:"Color can be anywhere in the drawing."}
+      {t:"It leaves padding around the drawing", ok:true, why:"You draw inside the live area, and the padding around it stays empty."},
+      {t:"It marks the part of an icon that moves in an animation", why:"“Live” means the area that you draw in. It has nothing to do with motion."},
+      {t:"It shows where the text label goes", why:"The text label goes outside the icon."},
+      {t:"It is the part that is colored", why:"You can use color anywhere in the drawing, so that isn’t what the live area is for."}
     ]},
     {id:"d1u9-l8-x3", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 120"><path class="d-soft" d="M10 20 H330 M10 100 H330" stroke-width="1" stroke-dasharray="4 4"/><rect class="d-inkf" x="40" y="20" width="80" height="80"/><circle class="d-inkf" cx="210" cy="60" r="40"/><text x="80" y="116" text-anchor="middle" class="s">square</text><text x="210" y="116" text-anchor="middle" class="s">circle</text></svg>', alt:"A square and a circle, both exactly as tall as the space between two dashed lines. The circle looks smaller.", q:"The circle and the square are exactly the same height. What should an icon designer do so they look equal?", options:[
-      {t:"Make the circle a little bigger", ok:true, why:"Round shapes need an overshoot to look the same size."},
-      {t:"Make the square a little bigger", why:"The square already looks bigger."},
-      {t:"Nothing, because shapes that measure the same will always look the same size", why:"The eye judges by area near the edges, so they don’t look equal."},
-      {t:"Make the circle a darker color", why:"Color doesn’t fix the size difference."}
+      {t:"Make the circle a little bigger", ok:true, why:"A round shape has to be drawn a little bigger to look the same size. This is called overshoot."},
+      {t:"Make the square a little bigger", why:"The square already looks bigger than the circle, so this would make the difference worse."},
+      {t:"Nothing, because shapes that measure the same will always look the same size", why:"Your eye judges by the area near the edges, so the two shapes don’t look equal."},
+      {t:"Make the circle a darker color", why:"A darker color doesn’t change how big the circle looks."}
     ]},
     {id:"d1u9-l8-x4", after:3, type:"sort", q:"Sort these Design Lab symbols by style.", buckets:["Line symbols","Solid symbols"], items:[
-      {t:"Clock", b:0, why:"It is drawn with strokes."},
-      {t:"Heart", b:1, why:"It is a filled shape."},
-      {t:"Globe", b:0, why:"It is drawn with strokes."},
-      {t:"House", b:1, why:"It is a filled shape."},
-      {t:"Check mark", b:0, why:"It is drawn with a single stroke."},
-      {t:"Person", b:1, why:"Its head and body are filled shapes."}
+      {t:"Clock", b:0, why:"The clock is drawn with strokes, so it’s a line symbol."},
+      {t:"Heart", b:1, why:"The heart is one filled shape, so it’s a solid symbol."},
+      {t:"Globe", b:0, why:"The globe is drawn with strokes, so it’s a line symbol."},
+      {t:"House", b:1, why:"The house is a filled shape, so it’s a solid symbol."},
+      {t:"Check mark", b:0, why:"A single stroke makes the check mark, so it’s a line symbol."},
+      {t:"Person", b:1, why:"The person’s head and body are filled shapes, so it’s a solid symbol."}
     ]},
     {id:"d1u9-l8-x5", after:3, type:"mcq", q:"A tab bar shows outline icons, and the selected tab’s icon is solid. Is the set inconsistent?", options:[
-      {t:"No: it follows one clear rule everywhere (solid means selected)", ok:true, why:"Consistency means the same rule everywhere, and here the rule carries meaning."},
-      {t:"Yes: a set must never mix line and solid icons for any reason", why:"Mixing by a clear rule is a common, consistent pattern."},
-      {t:"Yes: selected icons should be bigger instead", why:"Size changes can shift the layout; solid fill is a common signal."},
-      {t:"No, because users never notice icons", why:"Users do notice; the point is that the rule is consistent."}
+      {t:"No: it follows one clear rule everywhere (solid means selected)", ok:true, why:"The app uses the same rule everywhere, and the rule tells you which tab is selected."},
+      {t:"Yes: a set must never mix line and solid icons for any reason", why:"You can mix line and solid icons if you follow a clear rule. Many apps do this."},
+      {t:"Yes: selected icons should be bigger instead", why:"A bigger icon can shift the layout. Many apps show the selected tab with a solid icon instead."},
+      {t:"No, because users never notice icons", why:"Users do notice icons, so you need a better reason than this one."}
     ]},
     {id:"d1u9-l8-x6", after:5, type:"mcq", fig:'<svg viewBox="0 0 340 110"><path class="d-ink" d="M30 60 L50 42 L70 60 M36 56 V80 H64 V56" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><circle class="d-ink" cx="130" cy="60" r="18" stroke-width="4"/><path class="d-ink" d="M130 50 V60 L138 66" stroke-width="4" stroke-linecap="round"/><path class="d-ink" d="M196 48 H236 V78 H196 Z M196 48 L216 64 L236 48" stroke-width="4" stroke-linejoin="round"/><circle class="d-ink" cx="294" cy="60" r="18" stroke-width="1.5"/><path class="d-ink" d="M286 66 Q294 74 302 66" stroke-width="1.5"/><circle class="d-inkf" cx="288" cy="55" r="2"/><circle class="d-inkf" cx="300" cy="55" r="2"/><text x="50" y="104" text-anchor="middle" class="s">1</text><text x="130" y="104" text-anchor="middle" class="s">2</text><text x="216" y="104" text-anchor="middle" class="s">3</text><text x="294" y="104" text-anchor="middle" class="s">4</text></svg>', alt:"Four line icons: 1 a house, 2 a clock, 3 an envelope, all with the same thick line; 4 a smiling face with a much thinner line.", q:"Which icon breaks the family?", options:[
       {t:"4, because its line is much thinner", ok:true, why:"A set should use one stroke weight, and this line is much thinner than the others."},
-      {t:"1, because houses are bigger than clocks", why:"Icons are drawn at the same size whatever their real size."},
-      {t:"3, because envelopes are rectangles", why:"Different shapes are fine; the keyline shapes handle that."},
-      {t:"2, because it shows a time", why:"Meaning doesn’t break the style."}
+      {t:"1, because houses are bigger than clocks", why:"Icons in a set have the same size, even if the real things are bigger or smaller."},
+      {t:"3, because envelopes are rectangles", why:"Icons can have different shapes. The keyline shapes help you make them fit together."},
+      {t:"2, because it shows a time", why:"An icon can show anything and still match the style of the set."}
     ]},
     {id:"d1u9-l8-x7", after:6, type:"mcq", q:"Why should icons for an international app avoid hand gestures, such as a thumbs-up?", options:[
-      {t:"Gestures mean different things in different places", ok:true, why:"Gesture meanings vary between cultures."},
-      {t:"Hands are too hard to draw", why:"The reason is meaning, not difficulty."},
-      {t:"Gestures always need color", why:"Color isn’t the issue."},
-      {t:"App stores don’t allow pictures of hands or fingers in any app icons", why:"There is no such general rule."}
+      {t:"Gestures mean different things in different places", ok:true, why:"A gesture that’s friendly in one culture can mean something else in another."},
+      {t:"Hands are too hard to draw", why:"You can draw a hand if you want to. The problem is what the gesture means."},
+      {t:"Gestures always need color", why:"A gesture doesn’t need color, so that isn’t the reason."},
+      {t:"App stores don’t allow pictures of hands or fingers in any app icons", why:"App stores have no general rule against pictures of hands."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1440,45 +1440,45 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u9-l9-x1", after:1, type:"sort", q:"Informative, functional or decorative?", buckets:["Informative","Functional","Decorative"], items:[
-      {t:"A map of a park’s paths on a website", b:0, why:"It carries information people need."},
-      {t:"A trash-can icon that deletes a message", b:1, why:"It is a button; name the action."},
-      {t:"A pattern of leaves behind a heading", b:2, why:"It adds mood, not information."},
-      {t:"A diagram of how to fold a towel", b:0, why:"It explains a process."},
-      {t:"A printer icon that prints the page", b:1, why:"It does something when tapped."}
+      {t:"A map of a park’s paths on a website", b:0, why:"People need the information on the map to find their way in the park."},
+      {t:"A trash-can icon that deletes a message", b:1, why:"The icon is a button, so its text should name the action."},
+      {t:"A pattern of leaves behind a heading", b:2, why:"The leaves add a mood to the page, but they don’t give you any information."},
+      {t:"A diagram of how to fold a towel", b:0, why:"The diagram explains how to do something, so it gives information."},
+      {t:"A printer icon that prints the page", b:1, why:"Something happens when you tap the icon, so it’s functional."}
     ]},
     {id:"d1u9-l9-x2", after:1, type:"mcq", q:"A share button shows an arrow coming out of a box. What is the best alt text?", options:[
-      {t:"Share", ok:true, why:"For a functional image, name the action."},
-      {t:"Image of an arrow coming out of a box", why:"It describes the look, and “image of” is repeated by the screen reader anyway."},
-      {t:"Arrow", why:"It doesn’t say what the button does."},
-      {t:"Leave it empty", why:"Then the button has no name at all."}
+      {t:"Share", ok:true, why:"When an image does something, name the action in the alt text."},
+      {t:"Image of an arrow coming out of a box", why:"This describes how the icon looks. A screen reader also says “image” by itself, so you’d hear it twice."},
+      {t:"Arrow", why:"“Arrow” doesn’t tell people what happens when they press the button."},
+      {t:"Leave it empty", why:"If the alt text is empty, the button has no name at all."}
     ]},
     {id:"d1u9-l9-x3", after:2, type:"mcq", q:"What does the W3C suggest for a complex image, such as a detailed chart?", options:[
-      {t:"Short alt text plus a long description", ok:true, why:"The short text names it and its point; the long one gives the details."},
-      {t:"Alt text of at least 500 words, so that no detail of the chart is left out", why:"Long text belongs in a description on the page, not in the alt."},
-      {t:"No text, because charts can’t be described", why:"Charts can be described, often with a data table."},
-      {t:"Only a title above the chart", why:"A title alone leaves out the data."}
+      {t:"Short alt text plus a long description", ok:true, why:"The short text says what the image is and what it shows. The long one gives the details."},
+      {t:"Alt text of at least 500 words, so that no detail of the chart is left out", why:"A long text belongs in a description on the page, not in the alt text."},
+      {t:"No text, because charts can’t be described", why:"You can describe a chart, and a data table often helps."},
+      {t:"Only a title above the chart", why:"A title alone doesn’t give people the data."}
     ]},
     {id:"d1u9-l9-x4", after:5, type:"mcq", q:"A gray symbol on white has a contrast of 4.48 : 1. What does WCAG 2.2 say?", options:[
-      {t:"It passes for a symbol, not for small text", ok:true, why:"Symbols and graphics need 3 : 1; normal-size text needs 4.5 : 1."},
-      {t:"It fails for everything", why:"3 : 1 is enough for symbols."},
-      {t:"It passes for everything, because 4.48 is close enough to the 4.5 that text needs", why:"The check uses the exact value: 4.48 is below 4.5."},
-      {t:"Contrast rules don’t apply to symbols", why:"Rule 1.4.11 covers icons and graphics."}
+      {t:"It passes for a symbol, not for small text", ok:true, why:"Symbols and graphics need 3 : 1, but text at a normal size needs 4.5 : 1."},
+      {t:"It fails for everything", why:"Symbols only need 3 : 1, so 4.48 : 1 is enough for them."},
+      {t:"It passes for everything, because 4.48 is close enough to the 4.5 that text needs", why:"WCAG doesn’t round the value, and 4.48 is below 4.5."},
+      {t:"Contrast rules don’t apply to symbols", why:"Rule 1.4.11 covers icons and graphics, so symbols need enough contrast too."}
     ]},
     {id:"d1u9-l9-x5", after:6, type:"mcq", fig:'<svg viewBox="0 0 340 110"><text x="10" y="18" font-weight="bold">A</text><circle class="d-sage" cx="30" cy="46" r="9" stroke-width="2"/><text x="48" y="51">Room 1</text><circle class="d-rose" cx="30" cy="76" r="9" stroke-width="2"/><text x="48" y="81">Room 2</text><text x="180" y="18" font-weight="bold">B</text><circle class="d-sage" cx="200" cy="46" r="9" stroke-width="2"/><text x="218" y="51">Room 1 · free</text><circle class="d-rose" cx="200" cy="76" r="9" stroke-width="2"/><path class="d-ink" d="M194 70 L206 82 M206 70 L194 82" stroke-width="2"/><text x="218" y="81">Room 2 · busy</text></svg>', alt:"Two room lists. In A, Room 1 has a green dot and Room 2 a pink dot, with no words. In B, the dots have the words free and busy, and the busy dot also has a cross.", q:"Which version follows WCAG’s rule on use of color?", options:[
-      {t:"A", why:"Only color shows which room is busy."},
-      {t:"B", ok:true, why:"The words and the cross carry the meaning as well as the color."}
+      {t:"A", why:"You can only tell from the color which room is busy."},
+      {t:"B", ok:true, why:"You can see it from the words and the cross too, not only from the color."}
     ]},
     {id:"d1u9-l9-x6", after:9, type:"mcq", q:"What is WCAG 2.2’s minimum target size for things people tap or click?", options:[
-      {t:"24 × 24 CSS pixels, or enough space around smaller targets", ok:true, why:"This is success criterion 2.5.8. Platform guides such as Apple’s and Google’s suggest more (44 and 48)."},
-      {t:"10 × 10 CSS pixels", why:"That is far too small for most fingers."},
-      {t:"There is no size rule in WCAG", why:"WCAG 2.2 added rule 2.5.8."},
-      {t:"100 × 100 CSS pixels for every target on every screen", why:"That is much bigger than the rule asks."}
+      {t:"24 × 24 CSS pixels, or enough space around smaller targets", ok:true, why:"You’ll find this in success criterion 2.5.8. Platform guides such as Apple’s and Google’s suggest more (44 and 48)."},
+      {t:"10 × 10 CSS pixels", why:"A target of 10 × 10 pixels is far too small for most fingers."},
+      {t:"There is no size rule in WCAG", why:"There is a rule: WCAG 2.2 added criterion 2.5.8 about the size of targets."},
+      {t:"100 × 100 CSS pixels for every target on every screen", why:"The rule asks for much less than 100 × 100 pixels."}
     ]},
     {id:"d1u9-l9-x7", after:1, type:"mcq", q:"An icon has the visible label “Bike parking” right under it. What should the icon’s alt text be?", options:[
-      {t:"Empty, so the words aren’t read twice", ok:true, why:"The visible label already gives the meaning; the icon is decorative here."},
-      {t:"Bike parking icon", why:"Then a screen reader says “bike parking” twice, once with “icon”."},
-      {t:"A black bicycle on a white square", why:"That describes the look, and the meaning is already given."},
-      {t:"Image", why:"That tells the listener nothing."}
+      {t:"Empty, so the words aren’t read twice", ok:true, why:"The visible label already says what the icon means, so the icon is only decoration here."},
+      {t:"Bike parking icon", why:"A screen reader would say “bike parking” twice, once with the word “icon.”"},
+      {t:"A black bicycle on a white square", why:"You’ve described how the icon looks, but people already know what it means from the label."},
+      {t:"Image", why:"If the screen reader only says “image,” the listener learns nothing."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1570,35 +1570,35 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u9-l10-x1", after:0, type:"match", q:"Match each problem to the lesson rule that fixes it.", pairs:[["An icon that people can’t name","Add a text label","Lesson 1 taught this."],["A coin drawn twice as wide for twice the money","Repeat the symbol instead","Lessons 6 and 7 taught this."],["A thin-line icon among thick-line icons","One stroke weight for the set","Lesson 8 taught this."],["Red and green dots with no words","Add a shape or a word","Lesson 9 taught this."]]},
+    {id:"d1u9-l10-x1", after:0, type:"match", q:"Match each problem to the lesson rule that fixes it.", pairs:[["An icon that people can’t name","Add a text label","You learned in lesson 1 that a label stops people from guessing."],["A coin drawn twice as wide for twice the money","Repeat the symbol instead","You learned this in lessons 6 and 7. A coin that’s twice as wide looks much more than twice as big."],["A thin-line icon among thick-line icons","One stroke weight for the set","Lesson 8 showed that all the icons in a set need the same line thickness."],["Red and green dots with no words","Add a shape or a word","Lesson 9 taught you not to use color as the only signal."]]},
     {id:"d1u9-l10-x2", after:2, type:"mcq", q:"A plan says: “line icons, one color, Size 60”. Which lab symbol breaks the plan?", options:[
-      {t:"House, because it is a solid symbol", ok:true, why:"Clock, Book and Globe are line symbols; House is filled."},
-      {t:"Clock, because clocks are round shapes", why:"Round is fine; Clock is a line symbol."},
-      {t:"Book, because it has a line down the middle of its pages", why:"Book is a line symbol and fits."},
-      {t:"Globe, because it is detailed", why:"Globe is a line symbol and fits."}
+      {t:"House, because it is a solid symbol", ok:true, why:"The plan asks for line icons. Clock, Book and Globe are line symbols, but House is filled."},
+      {t:"Clock, because clocks are round shapes", why:"A line icon can be round, and Clock is a line symbol."},
+      {t:"Book, because it has a line down the middle of its pages", why:"Book is a line symbol, so it fits the plan."},
+      {t:"Globe, because it is detailed", why:"Globe has more detail, but it’s a line symbol, so it fits the plan."}
     ]},
     {id:"d1u9-l10-x3", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 130"><text x="10" y="18" font-weight="bold">A</text><rect class="d-panel" x="10" y="24" width="150" height="100" rx="4" stroke-width="1.5"/><circle class="d-gold" cx="34" cy="48" r="9" stroke-width="1.5"/><rect class="d-softf" x="50" y="44" width="90" height="7"/><circle class="d-gold" cx="34" cy="74" r="9" stroke-width="1.5"/><rect class="d-softf" x="50" y="70" width="80" height="7"/><circle class="d-gold" cx="34" cy="100" r="9" stroke-width="1.5"/><rect class="d-softf" x="50" y="96" width="94" height="7"/><text x="180" y="18" font-weight="bold">B</text><rect class="d-panel" x="180" y="24" width="150" height="100" rx="4" stroke-width="1.5"/><rect class="d-softf" x="192" y="36" width="126" height="7"/><rect class="d-softf" x="192" y="48" width="126" height="7"/><rect class="d-softf" x="192" y="60" width="100" height="7"/><circle class="d-gold" cx="214" cy="96" r="9" stroke-width="1.5"/><circle class="d-gold" cx="254" cy="96" r="9" stroke-width="1.5"/><circle class="d-gold" cx="294" cy="96" r="9" stroke-width="1.5"/></svg>', alt:"Two pages with three rules. In A, each rule has its symbol right next to its line of text. In B, the three lines of text are together at the top and the three symbols are in a row at the bottom.", q:"Which layout helps readers link each picture to its rule?", options:[
-      {t:"A", ok:true, why:"Each picture is next to its words: spatial contiguity from lesson 4."},
-      {t:"B", why:"The reader has to match the symbols to the text lines by position."}
+      {t:"A", ok:true, why:"Each picture is right next to its words. In lesson 4, you learned to call this spatial contiguity."},
+      {t:"B", why:"The reader has to work out which symbol belongs to which line of text."}
     ]},
     {id:"d1u9-l10-x4", after:4, type:"mcq", q:"Your tester remembers the title but not the rules. What is the best first change?", options:[
-      {t:"Make the rules the clear second level", ok:true, why:"Hierarchy: the rules are the message, so they need the next level of attention."},
-      {t:"Make the title even bigger so that people notice the page", why:"They already noticed the title; the rules need help."},
-      {t:"Add more colors", why:"Color alone doesn’t fix hierarchy."},
-      {t:"Remove the symbols", why:"The symbols help readers with little English."}
+      {t:"Make the rules the clear second level", ok:true, why:"The rules are your message, so they should stand out most after the title."},
+      {t:"Make the title even bigger so that people notice the page", why:"Your tester already remembers the title. The rules are what they forgot."},
+      {t:"Add more colors", why:"More colors alone won’t show readers which part is most important."},
+      {t:"Remove the symbols", why:"The symbols help readers who know only a little English, so keep them."}
     ]},
     {id:"d1u9-l10-x5", after:4, type:"order", q:"Put these steps for making an explainer in a sensible order.", items:[
-      {t:"Write the one message and think about the readers", why:"Everything else depends on it."},
-      {t:"Choose the rules for the icon set", why:"Decide the style, stroke, size and color before you pick symbols."},
-      {t:"Lay out the page on a grid", why:"Place the parts once you know what they are."},
-      {t:"Check contrast and the squint test", why:"Check the result against the rules."},
-      {t:"Test with a reader and improve", why:"Real readers show what still doesn’t work."}
+      {t:"Write the one message and think about the readers", why:"Write your message first, because every other step depends on it."},
+      {t:"Choose the rules for the icon set", why:"Decide on the style, stroke, size and color before you pick any symbols."},
+      {t:"Lay out the page on a grid", why:"Once you have your parts, you can place them on the page."},
+      {t:"Check contrast and the squint test", why:"When the layout is ready, check it against the rules."},
+      {t:"Test with a reader and improve", why:"At the end, a real reader can show you what still doesn’t work."}
     ]},
     {id:"d1u9-l10-x6", after:7, type:"mcq", q:"You want to draw your own icon for “no raw meat” and use it in print and on a website. Which free tool is designed for this?", options:[
-      {t:"Inkscape, a vector app (it needs a computer)", ok:true, why:"Vectors scale to any size, and Inkscape saves SVG."},
-      {t:"A photo editor that works with pixels", why:"Pixel pictures blur when enlarged."},
-      {t:"A spreadsheet", why:"Spreadsheets make charts, not icons."},
-      {t:"A text editor, by typing the word “meat” in it", why:"That makes words, not an icon."}
+      {t:"Inkscape, a vector app (it needs a computer)", ok:true, why:"Inkscape saves SVG files, and you can scale vectors to any size for print or a website."},
+      {t:"A photo editor that works with pixels", why:"Pixel pictures look blurry when you enlarge them."},
+      {t:"A spreadsheet", why:"You can make charts in a spreadsheet, but it isn’t made for drawing icons."},
+      {t:"A text editor, by typing the word “meat” in it", why:"A text editor gives you words, not an icon."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1613,76 +1613,76 @@ ICA.addUnit({
   ],
   cpBank:[
    {id:"d1u9-cp01", lesson:"d1u9-l1", level:2, q:"A museum wants one sign for its coat check that visitors from many countries understand. What should the designer do before printing?", options:[
-     {t:"Test the symbol with visitors and add a short word", ok:true, why:"Public symbols are not universal; testing and labels make them clear."},
-     {t:"Use the most detailed drawing of a coat on a hanger that the designer can make", why:"Detail can make a small sign harder to read."},
-     {t:"Use a color that means “coats” everywhere", why:"No color means “coats”."},
-     {t:"Copy the icon from a famous app", why:"Copying another designer’s icon is not allowed, and it may not fit."}
+     {t:"Test the symbol with visitors and add a short word", ok:true, why:"No public symbol is clear to everyone, so test it and add a label."},
+     {t:"Use the most detailed drawing of a coat on a hanger that the designer can make", why:"If a small sign has a lot of detail, it can be harder to read."},
+     {t:"Use a color that means “coats” everywhere", why:"No color means “coats” to everyone."},
+     {t:"Copy the icon from a famous app", why:"You aren’t allowed to copy another designer’s icon, and it may not fit your sign."}
    ]},
    {id:"d1u9-cp02", lesson:"d1u9-l2", level:2, fig:'<svg viewBox="0 0 340 120"><rect class="d-panel" x="10" y="10" width="150" height="100" rx="6" stroke-width="2"/><rect class="d-panel" x="180" y="10" width="150" height="100" rx="6" stroke-width="2"/><path class="d-inkf" d="M50 70 A35 35 0 0 1 120 70 Z"/><path class="d-ink" d="M85 70 V96 A8 8 0 0 1 69 96" stroke-width="5" stroke-linecap="round"/><path class="d-inkf" d="M220 70 A35 35 0 0 1 290 70 Z"/><path class="d-ink" d="M255 62 V96 A8 8 0 0 1 239 96" stroke-width="2"/><text x="22" y="30" font-weight="bold">A</text><text x="192" y="30" font-weight="bold">B</text></svg>', alt:"Two umbrella pictograms with the same solid top. A has a thick handle with a hook. B has a very thin handle.", q:"Which umbrella will stay clear at a small size?", options:[
-     {t:"A, with the thick handle", ok:true, why:"Its thick handle survives when the picture shrinks."},
-     {t:"B, with the thin handle", why:"A thin line almost disappears at a small size."},
-     {t:"Both the same, because their tops match", why:"The tops match, but B’s thin handle fades away when small."},
-     {t:"Neither, because umbrellas need color", why:"One dark color is enough for a pictogram; the line thickness is the issue."}
+     {t:"A, with the thick handle", ok:true, why:"You can still see the thick handle when the picture gets small."},
+     {t:"B, with the thin handle", why:"A thin line almost disappears when the picture is small."},
+     {t:"Both the same, because their tops match", why:"The tops do match, but the thin handle of B fades away at a small size."},
+     {t:"Neither, because umbrellas need color", why:"One dark color is enough for a pictogram. Look at how thick the lines are instead."}
    ]},
    {id:"d1u9-cp03", lesson:"d1u9-l3", level:2, q:"What shape does this path draw: M 1 1 L 9 1 L 9 9 L 1 9?", options:[
-     {t:"Three sides of a square, left open", ok:true, why:"There is no Z, so the last side is missing."},
-     {t:"A closed square, because four nodes always make a closed shape", why:"Without Z the path stays open."},
-     {t:"A triangle", why:"There are four nodes."},
-     {t:"A diagonal line", why:"The path turns at each corner."}
+     {t:"Three sides of a square, left open", ok:true, why:"There’s no Z at the end, so the last side of the square is missing."},
+     {t:"A closed square, because four nodes always make a closed shape", why:"Four nodes don’t close a shape. Without a Z, the path stays open."},
+     {t:"A triangle", why:"The path has four nodes, and a triangle needs three."},
+     {t:"A diagonal line", why:"The path turns at each corner, so it can’t be one diagonal line."}
    ]},
    {id:"d1u9-cp04", lesson:"d1u9-l4", level:2, q:"Which diagram plan follows this unit’s advice?", options:[
-     {t:"Four numbered panels, one action each, labels beside the parts", ok:true, why:"One message, a clear order and labels next to the parts."},
-     {t:"One big detailed drawing with all the steps together and a legend underneath it", why:"The reader has to find the order and match the legend."},
-     {t:"Panels in mixed styles, some photos and some drawings", why:"Mixed styles look like different diagrams."},
-     {t:"Arrows of three kinds with no key", why:"Arrows need one meaning each."}
+     {t:"Four numbered panels, one action each, labels beside the parts", ok:true, why:"The diagram has one message, its order is clear, and the labels are right next to the parts."},
+     {t:"One big detailed drawing with all the steps together and a legend underneath it", why:"The reader has to work out the order and match every part with the legend."},
+     {t:"Panels in mixed styles, some photos and some drawings", why:"If the styles are mixed, the panels look like parts of different diagrams."},
+     {t:"Arrows of three kinds with no key", why:"Without a key, readers can’t know what each kind of arrow means."}
    ]},
    {id:"d1u9-cp05", lesson:"d1u9-l5", level:2, q:"A station sign lists “Trains ←”, “Taxis →”, “Restrooms ←” and “Exit →” in that order. What is the best improvement?", options:[
-     {t:"Group the left places on the left and the right places on the right", ok:true, why:"Grouping by direction, with arrows on their side, makes it fast to read."},
-     {t:"Sort the places in alphabetical order, from top to bottom, so that each one is easy to find", why:"Alphabetical order mixes the directions."},
-     {t:"Make the words bigger", why:"Size helps reading distance, not the mixed directions."},
-     {t:"Remove the arrows", why:"The arrows are the main information."}
+     {t:"Group the left places on the left and the right places on the right", ok:true, why:"When the places are grouped by direction, people can read the sign quickly."},
+     {t:"Sort the places in alphabetical order, from top to bottom, so that each one is easy to find", why:"In alphabetical order, the left and right directions would still be mixed."},
+     {t:"Make the words bigger", why:"People could read bigger words from further away, but the directions would still be mixed."},
+     {t:"Remove the arrows", why:"People need the arrows most of all, because they show the way."}
    ]},
    {id:"d1u9-cp06", lesson:"d1u9-l6", level:2, q:"A graphic shows sales rising from 100 to 150 with a bag drawn 1.5 times wider and 1.5 times taller. How many times bigger does the second bag look?", options:[
-     {t:"About 2.25 times", ok:true, why:"1.5 × 1.5 = 2.25, for data that grew 1.5 times."},
-     {t:"1.5 times, the same as the data, because both the width and the height grew by 1.5", why:"Area multiplies the two changes."},
-     {t:"3 times", why:"Area is width × height: 1.5 × 1.5, not 1.5 + 1.5."},
-     {t:"It looks the same size", why:"It looks much bigger."}
+     {t:"About 2.25 times", ok:true, why:"The area is 1.5 × 1.5 = 2.25 times bigger, but the data grew only 1.5 times."},
+     {t:"1.5 times, the same as the data, because both the width and the height grew by 1.5", why:"Both the width and the height grew, so you have to multiply the two changes to get the area."},
+     {t:"3 times", why:"You added 1.5 + 1.5. An area is width × height, so multiply: 1.5 × 1.5."},
+     {t:"It looks the same size", why:"The second bag is wider and taller, so it looks much bigger."}
    ]},
    {id:"d1u9-cp07", lesson:"d1u9-l7", level:2, q:"Which chart follows Isotype’s rules for “Town A has 30 doctors, town B has 60”?", options:[
-     {t:"Rows of 3 and 6 doctor symbols, each = 10 doctors", ok:true, why:"Same-size symbols, a key, and rows you can count."},
-     {t:"One doctor symbol for town A and one twice as tall and twice as wide for town B", why:"The bigger symbol looks four times bigger."},
-     {t:"Two symbols in different colors", why:"Color doesn’t show amount."},
-     {t:"A 3D bar for each town", why:"3D distorts the amounts."}
+     {t:"Rows of 3 and 6 doctor symbols, each = 10 doctors", ok:true, why:"All the symbols have the same size, there’s a key, and you can count the rows."},
+     {t:"One doctor symbol for town A and one twice as tall and twice as wide for town B", why:"The symbol for town B is twice as tall and twice as wide, so it looks four times bigger."},
+     {t:"Two symbols in different colors", why:"A different color doesn’t tell readers how many doctors there are."},
+     {t:"A 3D bar for each town", why:"A 3D bar distorts the amounts."}
    ]},
    {id:"d1u9-cp08", lesson:"d1u9-l8", level:2, fig:'<svg viewBox="0 0 340 110"><path class="d-ink" d="M28 62 L50 42 L72 62 M34 58 V84 H66 V58" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><circle class="d-ink" cx="130" cy="62" r="20" stroke-width="4"/><path class="d-ink" d="M130 50 V62 L138 68" stroke-width="4" stroke-linecap="round"/><path class="d-inkf" d="M194 44 H238 V82 H194 Z"/><circle class="d-ink" cx="294" cy="60" r="14" stroke-width="4"/><path class="d-ink" d="M304 70 L316 82" stroke-width="4" stroke-linecap="round"/><text x="50" y="104" text-anchor="middle" class="s">1</text><text x="130" y="104" text-anchor="middle" class="s">2</text><text x="216" y="104" text-anchor="middle" class="s">3</text><text x="300" y="104" text-anchor="middle" class="s">4</text></svg>', alt:"Four icons: 1 an outline house, 2 an outline clock, 3 a solid dark rectangle, 4 an outline magnifier. All outlines use the same thick line.", q:"Which icon breaks the family?", options:[
-     {t:"1", why:"It matches the line weight and style."},
-     {t:"2", why:"It matches the line weight and style."},
-     {t:"3", ok:true, why:"It is solid, while the others are line icons."},
-     {t:"4", why:"It matches the line weight and style."}
+     {t:"1", why:"Icon 1 has the same line weight and style as most of the set."},
+     {t:"2", why:"Icon 2 has the same line weight and style as most of the set."},
+     {t:"3", ok:true, why:"Icon 3 is solid, but the others are line icons."},
+     {t:"4", why:"Icon 4 has the same line weight and style as most of the set."}
    ]},
    {id:"d1u9-cp09", lesson:"d1u9-l9", level:2, q:"An app’s map pin button opens directions. A designer writes the alt text “red pin icon”. What is better?", options:[
-     {t:"Get directions", ok:true, why:"A functional image is named by what it does."},
-     {t:"A red map pin icon on a white background, in the bottom corner of the screen", why:"That describes the look and the place, not the action."},
-     {t:"Pin", why:"It names the picture, not the action."},
-     {t:"Leave it empty", why:"Then the button has no name."}
+     {t:"Get directions", ok:true, why:"The image is a button, so the text should say what the button does."},
+     {t:"A red map pin icon on a white background, in the bottom corner of the screen", why:"You describe how the icon looks and where it is, but not what it does."},
+     {t:"Pin", why:"“Pin” names the picture, but people need to know what the button does."},
+     {t:"Leave it empty", why:"If the alt text is empty, the button has no name."}
    ]},
    {id:"d1u9-cp10", lesson:"d1u9-l10", level:2, q:"Your final explainer passes every contrast check, but a tester can’t tell which picture goes with which rule. What should you change?", options:[
-     {t:"Put each picture right next to its rule", ok:true, why:"Spatial contiguity: words and pictures that belong together go together."},
-     {t:"Give each picture a different bright color, so that readers can tell the pictures apart", why:"Telling pictures apart doesn’t link them to their rules."},
-     {t:"Make the title bigger", why:"The title isn’t the problem."},
-     {t:"Remove the pictures", why:"The pictures help readers with little English."}
+     {t:"Put each picture right next to its rule", ok:true, why:"Words and pictures that belong together should be next to each other. This is spatial contiguity."},
+     {t:"Give each picture a different bright color, so that readers can tell the pictures apart", why:"The tester could tell the pictures apart, but still wouldn’t know which rule each one belongs to."},
+     {t:"Make the title bigger", why:"The tester had no trouble with the title."},
+     {t:"Remove the pictures", why:"The pictures help readers who know only a little English, so keep them."}
    ]},
    {id:"d1u9-cp11", lesson:"d1u9-l3", level:2, q:"A designer wants a logo that works on a business card and on a 3-meter banner. How should it be made?", options:[
-     {t:"As vector paths, saved for example as SVG", ok:true, why:"Vectors are redrawn sharp at any size."},
-     {t:"As a small pixel picture, enlarged for the banner by the printer just before printing", why:"Enlarged pixels look blurry or blocky."},
-     {t:"As a photo of a paper sketch", why:"A photo is pixels; it won’t scale cleanly."},
-     {t:"As a screenshot", why:"A screenshot is a fixed grid of pixels."}
+     {t:"As vector paths, saved for example as SVG", ok:true, why:"The computer draws vectors again at every size, so the logo stays sharp."},
+     {t:"As a small pixel picture, enlarged for the banner by the printer just before printing", why:"If you enlarge a small pixel picture, it looks blurry or blocky."},
+     {t:"As a photo of a paper sketch", why:"A photo is made of pixels, so it won’t look clean on a big banner."},
+     {t:"As a screenshot", why:"A screenshot has a fixed number of pixels, so it gets blurry when you enlarge it."}
    ]},
    {id:"d1u9-cp12", lesson:"d1u9-l7", level:2, q:"In an Isotype chart, each symbol stands for 4 people. A group has 18 people. How should its row look?", options:[
-     {t:"4 whole symbols and half a symbol", ok:true, why:"18 ÷ 4 = 4.5. A part symbol shows the remainder."},
-     {t:"18 symbols, one for each person in the group, so that nobody is left out of the chart", why:"Each symbol stands for 4 people, not 1."},
-     {t:"5 whole symbols", why:"That would show 20 people."},
-     {t:"One symbol 4.5 times as big", why:"Isotype never enlarges a symbol."}
+     {t:"4 whole symbols and half a symbol", ok:true, why:"18 ÷ 4 = 4.5, so you draw half a symbol for the last 2 people."},
+     {t:"18 symbols, one for each person in the group, so that nobody is left out of the chart", why:"You drew one symbol for each person, but each symbol stands for 4 people."},
+     {t:"5 whole symbols", why:"Five symbols × 4 people would be 20 people, and the group has 18."},
+     {t:"One symbol 4.5 times as big", why:"In Isotype, you never make a symbol bigger to show a larger number."}
    ]}
   ],
   codex:[
@@ -1954,373 +1954,373 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"d1u9-q01", lesson:"d1u9-l1", level:1, q:"What is a pictogram?", options:[
-     {t:"A picture that looks like the thing it means", ok:true, why:"Examples are a bus for a bus stop and a bicycle for bike parking."},
-     {t:"A symbol people agreed on, like ✓", why:"That is a symbol by agreement; a pictogram resembles its meaning."},
-     {t:"A word written in a decorative typeface", why:"Pictograms are pictures, not words."},
-     {t:"A photo used on a sign", why:"Pictograms are simplified drawings, not photos."}
+     {t:"A picture that looks like the thing it means", ok:true, why:"For example, a bus means a bus stop, and a bicycle means bike parking."},
+     {t:"A symbol people agreed on, like ✓", why:"A check mark doesn’t look like the thing it means. People agreed on its meaning, so it’s a symbol by agreement."},
+     {t:"A word written in a decorative typeface", why:"A pictogram is a picture, so a word isn’t one, even in a decorative typeface."},
+     {t:"A photo used on a sign", why:"A pictogram is a simplified drawing, not a photo."}
    ]},
    {id:"d1u9-q02", lesson:"d1u9-l1", level:2, q:"An app’s “favorites” button shows only a heart. Testers give four different meanings for it. What is the best fix?", options:[
-     {t:"Add the label “Favorites” next to the heart", ok:true, why:"A short label stops the guessing. Research on usability supports labels."},
-     {t:"Make the heart bigger and brighter so that more people notice it on the screen", why:"Noticing it doesn’t tell people what it means."},
-     {t:"Replace the heart with a star", why:"A star has several meanings too; the label is the fix."},
-     {t:"Remove the button", why:"The feature is still needed; it just needs a clear label."}
+     {t:"Add the label “Favorites” next to the heart", ok:true, why:"With a short label, people don’t have to guess. Research on usability supports labels."},
+     {t:"Make the heart bigger and brighter so that more people notice it on the screen", why:"More people would notice the heart, but they still wouldn’t know what it means."},
+     {t:"Replace the heart with a star", why:"A star can mean several things too, so people would still have to guess."},
+     {t:"Remove the button", why:"People still need the feature. They just don’t understand the button yet."}
    ]},
    {id:"d1u9-q03", lesson:"d1u9-l1", level:1, q:"How many symbols does the full AIGA/DOT set have?", options:[
-     {t:"50", ok:true, why:"34 published in 1974 and 16 added in 1979."},
-     {t:"34, the number published in the first set in 1974", why:"Sixteen more were added in 1979."},
-     {t:"16", why:"That is the number added in 1979."},
-     {t:"100", why:"The set has 50 symbols."}
+     {t:"50", ok:true, why:"The first 34 symbols came out in 1974, and 16 more were added in 1979."},
+     {t:"34, the number published in the first set in 1974", why:"You’ve counted the first set, but sixteen more symbols were added in 1979."},
+     {t:"16", why:"Sixteen is only the number of symbols that were added in 1979."},
+     {t:"100", why:"The set is only half that big. It has 50 symbols."}
    ]},
    {id:"d1u9-q04", lesson:"d1u9-l1", level:2, q:"Why is the three-line menu icon a symbol by agreement rather than a pictogram?", options:[
-     {t:"It doesn’t look like a menu; people learn what it means", ok:true, why:"Its meaning comes from habit, not from its shape."},
-     {t:"It has too many lines", why:"There is no such rule; the difference is resemblance."},
-     {t:"It is always shown in color", why:"Color doesn’t decide the type."},
-     {t:"It was designed for the 1964 Olympics", why:"It comes from computer interfaces, not the Olympics."}
+     {t:"It doesn’t look like a menu; people learn what it means", ok:true, why:"People know what the icon means because they’ve seen it often, not because it looks like a menu."},
+     {t:"It has too many lines", why:"No rule sets a number of lines. A pictogram has to look like what it means."},
+     {t:"It is always shown in color", why:"The color of an icon doesn’t make it a pictogram or a symbol."},
+     {t:"It was designed for the 1964 Olympics", why:"The icon comes from computer interfaces, not from the Olympics."}
    ]},
    {id:"d1u9-q05", lesson:"d1u9-l1", level:3, q:"A city plans new signs with a figure in a skirt for women’s restrooms. A designer suggests testing it first. Why?", options:[
-     {t:"Its meaning rests on a habit that not every visitor shares", ok:true, why:"Public pictograms are not universal; testing shows whether the audience understands them."},
-     {t:"Skirts are hard to draw with simple shapes, so the figure may be unclear at small sizes", why:"Drawing is easy here; the question is meaning."},
-     {t:"Testing is required by law for every sign", why:"The reason is understanding, not a legal rule."},
-     {t:"A skirt is too wide to fit inside a standard sign", why:"Size is not the issue; the question is meaning."}
+     {t:"Its meaning rests on a habit that not every visitor shares", ok:true, why:"No public pictogram is clear to everyone. With a test, you find out whether your visitors understand it."},
+     {t:"Skirts are hard to draw with simple shapes, so the figure may be unclear at small sizes", why:"A skirt is easy to draw. The question is whether everyone knows what the figure means."},
+     {t:"Testing is required by law for every sign", why:"The city should test the sign to see if people understand it, not because of a law."},
+     {t:"A skirt is too wide to fit inside a standard sign", why:"You can draw a skirt to fit any sign. The question is whether people know what it means."}
    ]},
    {id:"d1u9-q06", lesson:"d1u9-l1", level:1, q:"Who designed the green running exit figure used on safety signs?", options:[
-     {t:"Yukio Ota", ok:true, why:"He designed it for a competition in Japan in 1979; it later became part of ISO 7010."},
-     {t:"Roger Cook and Don Shanosky, who drew the AIGA/DOT symbols for US transport", why:"They drew the AIGA/DOT set, not the exit figure."},
-     {t:"Otl Aicher", why:"Aicher designed the Munich 1972 pictograms."},
-     {t:"Gerd Arntz", why:"Arntz drew Isotype symbols in the 1920s and 1930s."}
+     {t:"Yukio Ota", ok:true, why:"Ota drew the figure for a competition in Japan in 1979. It later became part of ISO 7010."},
+     {t:"Roger Cook and Don Shanosky, who drew the AIGA/DOT symbols for US transport", why:"Cook and Shanosky drew the AIGA/DOT symbols, but not the exit figure."},
+     {t:"Otl Aicher", why:"Otl Aicher designed the pictograms for Munich 1972."},
+     {t:"Gerd Arntz", why:"Gerd Arntz drew the Isotype symbols in the 1920s and 1930s."}
    ]},
    /* ---- Lesson 2 ---- */
    {id:"d1u9-q07", lesson:"d1u9-l2", level:1, q:"What is geometric construction in drawing?", options:[
-     {t:"Building a drawing from basic shapes", ok:true, why:"It builds the drawing from circles, boxes, triangles and lines."},
-     {t:"Copying an object’s exact size", why:"Construction means building from simple shapes, not copying measurements."},
-     {t:"Drawing buildings", why:"It can be any object."},
-     {t:"Using a 3D app", why:"It works on paper and in 2D apps."}
+     {t:"Building a drawing from basic shapes", ok:true, why:"You put the drawing together from circles, boxes, triangles and lines."},
+     {t:"Copying an object’s exact size", why:"You don’t need the object’s exact measurements for this kind of drawing."},
+     {t:"Drawing buildings", why:"You can draw any object this way, not only buildings."},
+     {t:"Using a 3D app", why:"You don’t need 3D for this. It works on paper and in 2D apps."}
    ]},
    {id:"d1u9-q08", lesson:"d1u9-l2", level:2, q:"Which view of a teapot makes the strongest silhouette?", options:[
-     {t:"From the side, with the spout and handle showing", ok:true, why:"The spout and handle are what make it a teapot."},
-     {t:"From above, where you can see the lid and the round shape of the whole pot", why:"From above it is just a circle."},
-     {t:"From below", why:"The bottom is a plain circle."},
-     {t:"From the front, with the spout pointing at you", why:"The spout and handle hide behind the body."}
+     {t:"From the side, with the spout and handle showing", ok:true, why:"People recognize a teapot by its spout and handle."},
+     {t:"From above, where you can see the lid and the round shape of the whole pot", why:"From above, a teapot is only a circle."},
+     {t:"From below", why:"The bottom of a teapot is only a plain circle."},
+     {t:"From the front, with the spout pointing at you", why:"From the front, you can’t see the spout and handle well, because the body hides them."}
    ]},
    {id:"d1u9-q09", lesson:"d1u9-l2", level:2, q:"You simplify an umbrella pictogram. At step 4 it starts to look like a mushroom. What should you do?", options:[
-     {t:"Go back to step 3", ok:true, why:"Stop one step before the meaning is lost."},
-     {t:"Keep going, because simpler is always better for every pictogram, whatever happens", why:"Simplicity helps only while the meaning survives."},
-     {t:"Add a color", why:"Color doesn’t restore a lost shape."},
-     {t:"Make it bigger", why:"Size doesn’t fix the shape."}
+     {t:"Go back to step 3", ok:true, why:"Step 3 is the simplest version that people still recognize as an umbrella."},
+     {t:"Keep going, because simpler is always better for every pictogram, whatever happens", why:"A simpler drawing is only better as long as people still understand it."},
+     {t:"Add a color", why:"A color can’t bring back a shape that people don’t recognize anymore."},
+     {t:"Make it bigger", why:"A bigger mushroom still looks like a mushroom."}
    ]},
    {id:"d1u9-q10", lesson:"d1u9-l2", level:1, q:"What is negative space in a pictogram?", options:[
-     {t:"The empty space around and between its parts", ok:true, why:"Gaps keep parts like a cup and its handle separate."},
-     {t:"The dark parts of the drawing", why:"Negative space is the empty part, not the dark part."},
-     {t:"A mistake in the drawing", why:"It is a normal and important part of a design."},
-     {t:"The back side of the paper", why:"It is the space within the design."}
+     {t:"The empty space around and between its parts", ok:true, why:"A gap keeps parts such as a cup and its handle separate."},
+     {t:"The dark parts of the drawing", why:"The dark parts are what you draw. Negative space is the part of the picture that stays empty."},
+     {t:"A mistake in the drawing", why:"Every design has negative space, and it’s an important part of it."},
+     {t:"The back side of the paper", why:"Negative space is inside the design, not on the back of the paper."}
    ]},
    {id:"d1u9-q11", lesson:"d1u9-l2", level:2, q:"In the Design Lab, how do you make two legs that match exactly?", options:[
-     {t:"Make one Line, then use ⧉ Duplicate", ok:true, why:"A duplicate is an exact copy you can move."},
-     {t:"Draw each leg by hand with the pen tool, carefully, at the same size", why:"The lab has no pen tool, and Duplicate is exact."},
-     {t:"Use the Squint test", why:"The Squint test checks what stands out."},
-     {t:"Turn on Snap twice", why:"Snap helps placement; it doesn’t copy shapes."}
+     {t:"Make one Line, then use ⧉ Duplicate", ok:true, why:"A duplicate is an exact copy, and you can move it where you need it."},
+     {t:"Draw each leg by hand with the pen tool, carefully, at the same size", why:"The lab has no pen tool, and two legs drawn by hand wouldn’t match exactly."},
+     {t:"Use the Squint test", why:"The Squint test shows you what stands out on the page."},
+     {t:"Turn on Snap twice", why:"Snap helps you place shapes, but it doesn’t copy them."}
    ]},
    {id:"d1u9-q12", lesson:"d1u9-l2", level:3, q:"A pictogram of a key passes the silhouette test at a large size but turns into a blob when small. What is the most likely cause?", options:[
-     {t:"The hole in the key’s head is too small", ok:true, why:"Small gaps close up first when the picture shrinks."},
-     {t:"It uses too few colors for a small size, so the parts of the key run together", why:"Pictograms are often one color; the gap is the problem."},
-     {t:"It is drawn from the side", why:"The side view is right for a key."},
-     {t:"It was drawn on paper first", why:"Paper sketches are a normal first step."}
+     {t:"The hole in the key’s head is too small", ok:true, why:"When a picture shrinks, small gaps close up first."},
+     {t:"It uses too few colors for a small size, so the parts of the key run together", why:"Many pictograms have only one color, and you can still recognize them."},
+     {t:"It is drawn from the side", why:"The side is the right view for a key."},
+     {t:"It was drawn on paper first", why:"It’s normal to sketch a pictogram on paper first."}
    ]},
    /* ---- Lesson 3 ---- */
    {id:"d1u9-q13", lesson:"d1u9-l3", level:1, q:"What is a node in a vector path?", options:[
-     {t:"A point the path runs through", ok:true, why:"Segments run between nodes; some apps call them anchor points."},
-     {t:"The color inside a closed shape, which you set separately from the outline", why:"That is the fill."},
-     {t:"A pixel", why:"Vector drawings are not made of pixels."},
-     {t:"A type of file", why:"It is a point on a path."}
+     {t:"A point the path runs through", ok:true, why:"The segments run from one node to the next. Some apps call nodes anchor points."},
+     {t:"The color inside a closed shape, which you set separately from the outline", why:"The color inside a closed shape is called the fill."},
+     {t:"A pixel", why:"Vector drawings aren’t made of pixels."},
+     {t:"A type of file", why:"A node is a part of the drawing, not a file."}
    ]},
    {id:"d1u9-q14", lesson:"d1u9-l3", level:2, q:"Why does a logo drawn as vectors stay sharp on a large banner?", options:[
-     {t:"The computer redraws its shapes at the new size", ok:true, why:"Vectors are instructions, not a fixed grid of pixels."},
-     {t:"Vector files store far more pixels than photos do, so there is always enough detail", why:"Vectors don’t store pixels at all."},
-     {t:"Banners are printed at a lower quality", why:"The difference is how the logo is stored."},
-     {t:"Printers add sharpness to every file", why:"Printers can’t add lost detail to a pixel image."}
+     {t:"The computer redraws its shapes at the new size", ok:true, why:"A vector file tells the computer how to draw the shapes. It has no fixed grid of pixels."},
+     {t:"Vector files store far more pixels than photos do, so there is always enough detail", why:"Vector files don’t store any pixels."},
+     {t:"Banners are printed at a lower quality", why:"The quality of the banner isn’t the reason. Think about how the logo is stored."},
+     {t:"Printers add sharpness to every file", why:"A printer can’t add detail that a pixel image has lost."}
    ]},
    {id:"d1u9-q15", lesson:"d1u9-l3", level:2, q:"You drag one handle of a smooth node. What happens to the other handle?", options:[
-     {t:"It turns too, staying in one line", ok:true, why:"Smooth nodes keep both handles in line, so the curve flows through."},
-     {t:"Nothing at all, because each handle on a node always moves on its own", why:"That is how a corner node behaves."},
-     {t:"It disappears", why:"Handles don’t vanish when you drag the other one."},
-     {t:"The node becomes a pixel", why:"Nodes and pixels are different things."}
+     {t:"It turns too, staying in one line", ok:true, why:"In a smooth node, both handles stay in one line, so the curve has no corner there."},
+     {t:"Nothing at all, because each handle on a node always moves on its own", why:"At a corner node, each handle moves on its own, but this node is smooth."},
+     {t:"It disappears", why:"If you drag one handle, the other one doesn’t disappear."},
+     {t:"The node becomes a pixel", why:"A node belongs to a vector path, and it can’t turn into a pixel."}
    ]},
    {id:"d1u9-q16", lesson:"d1u9-l3", level:1, q:"In SVG, what does “L” do in a path?", options:[
-     {t:"Draws a straight line to a point", ok:true, why:"M moves, L draws a line, C draws a curve, Z closes."},
-     {t:"Starts a new layer", why:"L is the line command."},
-     {t:"Closes the path", why:"That is Z, the close command."},
-     {t:"Makes the line thicker", why:"Thickness is the stroke-width."}
+     {t:"Draws a straight line to a point", ok:true, why:"The other letters have their own jobs: M moves, C draws a curve and Z closes the path."},
+     {t:"Starts a new layer", why:"SVG paths don’t have layers. Every letter in a path is a drawing command."},
+     {t:"Closes the path", why:"The letter Z closes a path."},
+     {t:"Makes the line thicker", why:"The stroke-width setting makes a line thicker."}
    ]},
    {id:"d1u9-q17", lesson:"d1u9-l3", level:2, q:"Which shape can have a fill?", options:[
-     {t:"A circle", ok:true, why:"A circle is a closed path."},
-     {t:"An open hook shape for an umbrella handle, drawn with two loose ends", why:"An open path has no inside to fill; it uses a stroke."},
-     {t:"A single straight line", why:"A line has no inside."},
-     {t:"A check mark", why:"It is open, so it uses a stroke."}
+     {t:"A circle", ok:true, why:"A circle is a closed path, so it has an inside that you can fill."},
+     {t:"An open hook shape for an umbrella handle, drawn with two loose ends", why:"An open path has no inside to fill, so you use a stroke for it."},
+     {t:"A single straight line", why:"A line has no inside, so there’s nothing to fill."},
+     {t:"A check mark", why:"A check mark is an open path, so it uses a stroke."}
    ]},
    {id:"d1u9-q18", lesson:"d1u9-l3", level:3, q:"A beginner’s circle in Inkscape has 20 nodes and looks bumpy. What is the best advice?", options:[
-     {t:"Use about four nodes at the extremes", ok:true, why:"Few nodes at the top, bottom, left and right, with level or upright handles, give smooth curves."},
-     {t:"Add more nodes until the bumps are too small to see, at least 50 for a smooth circle", why:"More nodes usually make more bumps."},
-     {t:"Make the stroke thicker", why:"That hides the problem without fixing it."},
-     {t:"Export it as a PNG", why:"The bumps stay in the picture."}
+     {t:"Use about four nodes at the extremes", ok:true, why:"Put a node at the top, bottom, left and right, with level or upright handles. You’ll get smooth curves."},
+     {t:"Add more nodes until the bumps are too small to see, at least 50 for a smooth circle", why:"If you add more nodes, you usually get more bumps."},
+     {t:"Make the stroke thicker", why:"A thicker stroke hides the bumps, but they’re still there."},
+     {t:"Export it as a PNG", why:"The bumps would still be in the exported picture."}
    ]},
    /* ---- Lesson 4 ---- */
    {id:"d1u9-q19", lesson:"d1u9-l4", level:1, q:"What does a cutaway drawing show?", options:[
-     {t:"An object with part of its outside removed", ok:true, why:"This lets you see inside the object."},
-     {t:"Its parts pulled apart", why:"That is an exploded view."},
-     {t:"A drawing cut out of paper", why:"It is a kind of technical drawing."},
-     {t:"A drawing that was cropped", why:"Cropping changes the frame, not the object."}
+     {t:"An object with part of its outside removed", ok:true, why:"With a part of the outside gone, you can see inside the object."},
+     {t:"Its parts pulled apart", why:"If the parts are pulled apart, it’s called an exploded view."},
+     {t:"A drawing cut out of paper", why:"A cutaway is a kind of technical drawing. You don’t need scissors for it."},
+     {t:"A drawing that was cropped", why:"If you crop a drawing, you change its frame, not the object in it."}
    ]},
    {id:"d1u9-q20", lesson:"d1u9-l4", level:2, q:"A diagram of a coffee machine puts numbers on the parts and the names in a list at the bottom. What change would most help readers?", options:[
-     {t:"Put each name next to its part", ok:true, why:"This is spatial contiguity: words go near the parts they describe."},
-     {t:"Make the list bigger and put it at the top of the page, where people start reading", why:"The reader still has to jump between list and drawing."},
-     {t:"Use letters instead of numbers", why:"It is the same problem."},
-     {t:"Add a photo", why:"A photo doesn’t fix the labels."}
+     {t:"Put each name next to its part", ok:true, why:"Words should be near the parts that they describe. This is called spatial contiguity."},
+     {t:"Make the list bigger and put it at the top of the page, where people start reading", why:"Readers would still have to jump between the list and the drawing."},
+     {t:"Use letters instead of numbers", why:"With letters, readers still have to look up every name in the list."},
+     {t:"Add a photo", why:"If you add a photo, readers still have to look for the names in the list."}
    ]},
    {id:"d1u9-q21", lesson:"d1u9-l4", level:1, q:"What is the first step in planning a diagram?", options:[
-     {t:"Write its one message", ok:true, why:"Start with one sentence: “After looking, the reader can …”."},
-     {t:"Choose the colors and the typeface that will make the diagram look attractive", why:"Style comes after the message."},
-     {t:"Draw every part in detail", why:"First decide what the diagram must explain."},
-     {t:"Add arrows", why:"Arrows come once you know the steps."}
+     {t:"Write its one message", ok:true, why:"Start with one sentence: “After looking, the reader can …”"},
+     {t:"Choose the colors and the typeface that will make the diagram look attractive", why:"You can only choose a style that fits once you know your message."},
+     {t:"Draw every part in detail", why:"Before you draw any details, decide what the diagram has to explain."},
+     {t:"Add arrows", why:"You can’t add arrows until you know the steps."}
    ]},
    {id:"d1u9-q22", lesson:"d1u9-l4", level:2, q:"Who described the principle that people learn better when words are placed near the parts of a picture they describe?", options:[
-     {t:"Richard Mayer", ok:true, why:"He calls it spatial contiguity."},
-     {t:"Edward Tufte, in his book about the visual display of numbers", why:"Tufte wrote about charts and chartjunk."},
-     {t:"Otto Neurath", why:"Neurath led Isotype."},
-     {t:"Kevin Lynch", why:"Lynch studied how people see cities."}
+     {t:"Richard Mayer", ok:true, why:"Mayer calls this principle spatial contiguity."},
+     {t:"Edward Tufte, in his book about the visual display of numbers", why:"Edward Tufte wrote about charts and chartjunk."},
+     {t:"Otto Neurath", why:"Otto Neurath led the Isotype project."},
+     {t:"Kevin Lynch", why:"Kevin Lynch studied how people see cities."}
    ]},
    {id:"d1u9-q23", lesson:"d1u9-l4", level:3, q:"An instruction sheet uses a thick arrow both for “turn the handle this way” and for “go to the next step”. What should the designer do?", options:[
-     {t:"Give each meaning its own arrow style", ok:true, why:"Each kind of arrow should have only one meaning."},
-     {t:"Make all the arrows thicker and darker so that readers can see them more easily", why:"The problem is the double meaning, not visibility."},
-     {t:"Remove all arrows", why:"Arrows are useful when each has one job."},
-     {t:"Color the arrows red", why:"Color alone doesn’t separate the meanings clearly."}
+     {t:"Give each meaning its own arrow style", ok:true, why:"When each kind of arrow has only one meaning, readers don’t have to guess."},
+     {t:"Make all the arrows thicker and darker so that readers can see them more easily", why:"Readers can see the arrows well. They just can’t tell what each arrow means."},
+     {t:"Remove all arrows", why:"Arrows are useful, so keep them, but make each kind mean only one thing."},
+     {t:"Color the arrows red", why:"Color alone doesn’t separate the two meanings clearly."}
    ]},
    {id:"d1u9-q24", lesson:"d1u9-l4", level:2, q:"Why number the panels in wordless instructions?", options:[
-     {t:"The order is clear in every reading direction", ok:true, why:"Readers of right-to-left scripts may follow unnumbered panels the other way."},
-     {t:"Numbers make the page look technical and professional, which buyers prefer", why:"The reason is clarity of order."},
-     {t:"Numbers replace the drawings", why:"Numbers show order; drawings show actions."},
-     {t:"Printers need numbers", why:"Readers need them, not printers."}
+     {t:"The order is clear in every reading direction", ok:true, why:"Some people read from right to left, so without numbers they might start at the other end."},
+     {t:"Numbers make the page look technical and professional, which buyers prefer", why:"You number the panels to make the order clear, not to make the page look professional."},
+     {t:"Numbers replace the drawings", why:"Numbers can show the order, but people still need the drawings to see what to do."},
+     {t:"Printers need numbers", why:"The numbers are for the readers. A printer doesn’t need them."}
    ]},
    /* ---- Lesson 5 ---- */
    {id:"d1u9-q25", lesson:"d1u9-l5", level:1, q:"What does an orientation sign do?", options:[
-     {t:"Shows where you are and what is around you", ok:true, why:"For example, a map with “You are here”."},
-     {t:"Points the way with an arrow", why:"That is a directional sign."},
-     {t:"Names the place you have arrived at", why:"That is an identification sign."},
-     {t:"States a rule", why:"That is a rules sign."}
+     {t:"Shows where you are and what is around you", ok:true, why:"A map with “You are here” is an example of an orientation sign."},
+     {t:"Points the way with an arrow", why:"A sign with an arrow that points the way is a directional sign."},
+     {t:"Names the place you have arrived at", why:"If a sign names the place that you’ve reached, it’s an identification sign."},
+     {t:"States a rule", why:"If a sign tells you what you must or mustn’t do, it’s a rules sign."}
    ]},
    {id:"d1u9-q26", lesson:"d1u9-l5", level:2, q:"A directional sign lists the café to the right and the elevators to the left. Where should the left arrow go?", options:[
-     {t:"At the left edge of the sign", ok:true, why:"Each arrow goes on the side it points."},
-     {t:"At the right edge, so that all the arrows on the sign line up in one neat column", why:"Lined-up arrows that point the other way confuse readers."},
-     {t:"In the middle", why:"The side should match the direction."},
-     {t:"Under the café", why:"That links the arrow to the wrong place."}
+     {t:"At the left edge of the sign", ok:true, why:"Each arrow goes on the side that it points to."},
+     {t:"At the right edge, so that all the arrows on the sign line up in one neat column", why:"People get confused when an arrow is on one side of the sign and points to the other."},
+     {t:"In the middle", why:"The arrow should be on the side that it points to, and the middle isn’t a side."},
+     {t:"Under the café", why:"People would think that the arrow shows the way to the café."}
    ]},
    {id:"d1u9-q27", lesson:"d1u9-l5", level:1, q:"What did Harry Beck’s 1933 map of the London Underground give up to be clearer?", options:[
-     {t:"True distances and shapes", ok:true, why:"It is a schematic map: straight lines and even spacing."},
-     {t:"The names of the stations, which were replaced with numbers and small pictures", why:"The names stayed."},
-     {t:"Color", why:"It used colored lines."},
-     {t:"The connections between lines", why:"Showing connections was its main strength."}
+     {t:"True distances and shapes", ok:true, why:"Beck drew a schematic map with straight lines and even spacing."},
+     {t:"The names of the stations, which were replaced with numbers and small pictures", why:"The names of the stations stayed on Beck’s map."},
+     {t:"Color", why:"Beck’s map shows the lines in color."},
+     {t:"The connections between lines", why:"Beck’s map shows especially well where the lines connect."}
    ]},
    {id:"d1u9-q28", lesson:"d1u9-l5", level:3, q:"A you-are-here map in a park has north at the top, but people reading it face south. What will many of them do?", options:[
-     {t:"Walk the wrong way", ok:true, why:"They assume that up on the map means ahead. Levine’s alignment rule says to turn the map to match the view."},
-     {t:"Turn it in their mind easily", why:"Many people can’t do this reliably."},
-     {t:"Ignore the map", why:"They read it, but misread directions."},
-     {t:"Look for north", why:"Most people don’t check north first."}
+     {t:"Walk the wrong way", ok:true, why:"Many people think that up on the map means ahead. Levine’s alignment rule says to turn the map so it matches the view."},
+     {t:"Turn it in their mind easily", why:"It’s hard to turn a map in your mind, and many people can’t do it reliably."},
+     {t:"Ignore the map", why:"People do read the map, but they misunderstand the directions."},
+     {t:"Look for north", why:"Most people don’t check where north is first."}
    ]},
    {id:"d1u9-q29", lesson:"d1u9-l5", level:2, q:"Why did Lance Wyman give each Mexico City Metro station an icon?", options:[
-     {t:"So riders could find stations by picture as well as name", ok:true, why:"Each icon linked to the station’s name or place."},
-     {t:"So the city could save money by printing fewer words on the signs in each station", why:"The names stayed on the signs."},
-     {t:"For the 1964 Olympics", why:"The Metro opened in 1969."},
-     {t:"To show which lines were fastest", why:"The icons stood for stations, not for speed."}
+     {t:"So riders could find stations by picture as well as name", ok:true, why:"Wyman gave each icon a link to the station’s name or place."},
+     {t:"So the city could save money by printing fewer words on the signs in each station", why:"The icons didn’t replace any words. The names stayed on the signs."},
+     {t:"For the 1964 Olympics", why:"The Metro opened in 1969, five years after those Olympics."},
+     {t:"To show which lines were fastest", why:"Each icon stands for a station. It doesn’t tell you how fast a line is."}
    ]},
    {id:"d1u9-q30", lesson:"d1u9-l5", level:2, q:"A hospital map says “follow the blue line to X-ray”. What should be added?", options:[
-     {t:"A name or number for the line", ok:true, why:"Color must not be the only signal."},
-     {t:"A brighter blue, so that the line stands out more clearly against the white floor", why:"Brighter color still leaves out people who can’t tell colors apart."},
-     {t:"More lines", why:"More lines make it harder."},
-     {t:"Nothing", why:"Color alone excludes some visitors."}
+     {t:"A name or number for the line", ok:true, why:"Color must not be the only signal, because some visitors can’t tell colors apart."},
+     {t:"A brighter blue, so that the line stands out more clearly against the white floor", why:"Some people can’t tell colors apart, and a brighter blue doesn’t help them."},
+     {t:"More lines", why:"With more lines on the map, it’s even harder to find the right one."},
+     {t:"Nothing", why:"Some visitors can’t follow the line if color is the only signal."}
    ]},
    /* ---- Lesson 6 ---- */
    {id:"d1u9-q31", lesson:"d1u9-l6", level:1, q:"What is chartjunk, in Tufte’s sense?", options:[
-     {t:"Decoration in a chart that carries no data", ok:true, why:"Examples are heavy grids, 3D effects and pictures behind bars."},
-     {t:"A chart with unreliable data", why:"That is a data problem, not chartjunk."},
-     {t:"Any chart with color", why:"Color can carry data."},
-     {t:"An old chart", why:"Age doesn’t make a chart junk."}
+     {t:"Decoration in a chart that carries no data", ok:true, why:"Heavy grids, 3D effects and pictures behind the bars are examples of chartjunk."},
+     {t:"A chart with unreliable data", why:"Unreliable data are a problem too, but Tufte’s word is about something else."},
+     {t:"Any chart with color", why:"Color isn’t always chartjunk, because it can carry data."},
+     {t:"An old chart", why:"An old chart isn’t chartjunk just because of its age."}
    ]},
    {id:"d1u9-q32", lesson:"d1u9-l6", level:2, q:"A value doubles. A designer draws a square twice as wide and twice as tall. What is the lie factor?", options:[
-     {t:"3", ok:true, why:"The area grows from 1 to 4, an increase of 300%, while the value grows by 100%: 300 ÷ 100 = 3."},
-     {t:"4, because the area of the square has grown four times compared with the first square", why:"4 is how many times bigger the area is; the lie factor compares the two percent increases."},
-     {t:"1", why:"1 would be honest; this graphic exaggerates."},
-     {t:"2", why:"2 divides the two ratios (4 ÷ 2). Tufte’s lie factor divides the percent increases: 300% ÷ 100%."}
+     {t:"3", ok:true, why:"The area grows from 1 to 4, so it increases by 300%, while the value grows by 100%: 300 ÷ 100 = 3."},
+     {t:"4, because the area of the square has grown four times compared with the first square", why:"The area is 4 times bigger, but the lie factor compares the two increases in percent."},
+     {t:"1", why:"A lie factor of 1 means that a graphic is honest, and this one exaggerates."},
+     {t:"2", why:"You divided the two ratios (4 ÷ 2). For Tufte’s lie factor, divide the increases in percent: 300% ÷ 100%."}
    ]},
    {id:"d1u9-q33", lesson:"d1u9-l6", level:1, q:"Where should bars in a bar chart start?", options:[
-     {t:"At zero", ok:true, why:"Bar length must be proportional to the value."},
-     {t:"Just below the smallest value, so that the differences between the bars are easy to see", why:"That exaggerates the differences."},
-     {t:"At the average", why:"That is a different chart."},
-     {t:"Anywhere", why:"A non-zero start misleads."}
+     {t:"At zero", ok:true, why:"The length of a bar has to be proportional to its value."},
+     {t:"Just below the smallest value, so that the differences between the bars are easy to see", why:"If the bars start there, the differences look bigger than they really are."},
+     {t:"At the average", why:"Bars that start at the average belong to a different kind of chart."},
+     {t:"Anywhere", why:"Readers get the wrong idea when the bars start somewhere above zero."}
    ]},
    {id:"d1u9-q34", lesson:"d1u9-l6", level:2, q:"What did Bateman and colleagues (2010) find?", options:[
-     {t:"Decorated charts were remembered better weeks later", ok:true, why:"They were also read about as accurately. It was a small study of 20 people."},
-     {t:"Decorated charts were always misread by people, so decoration should never be used", why:"Accuracy was about the same as for plain charts."},
-     {t:"3D charts are the most accurate", why:"The study didn’t test 3D, and 3D distorts."},
-     {t:"Color makes no difference", why:"The study was about illustrations, not color."}
+     {t:"Decorated charts were remembered better weeks later", ok:true, why:"People also read them about as accurately as plain charts. It was a small study with 20 people."},
+     {t:"Decorated charts were always misread by people, so decoration should never be used", why:"People read the decorated charts about as accurately as the plain ones."},
+     {t:"3D charts are the most accurate", why:"The study didn’t test 3D charts, and 3D distorts data."},
+     {t:"Color makes no difference", why:"The study was about illustrations in charts, not about color."}
    ]},
    {id:"d1u9-q35", lesson:"d1u9-l6", level:3, q:"An infographic says “Crime DOUBLED!” and shows only two years, 2019 and 2024. What is the main concern?", options:[
-     {t:"Cherry-picked years may hide the trend", ok:true, why:"Two chosen years can hide ups and downs in between."},
-     {t:"The headline is in capital letters, which are harder to read than small letters", why:"Capitals are a style issue; the data choice is the bigger problem."},
-     {t:"It doesn’t use a pie chart", why:"A pie chart is not the right fix."},
-     {t:"The numbers should be rounded", why:"Rounding doesn’t fix a chosen time window."}
+     {t:"Cherry-picked years may hide the trend", ok:true, why:"You can’t see what happened between the two years, and there may be ups and downs."},
+     {t:"The headline is in capital letters, which are harder to read than small letters", why:"Capital letters are a question of style. The choice of data is a bigger problem."},
+     {t:"It doesn’t use a pie chart", why:"A pie chart wouldn’t show you how crime changed over the years."},
+     {t:"The numbers should be rounded", why:"You’d still see only two chosen years, even with rounded numbers."}
    ]},
    {id:"d1u9-q36", lesson:"d1u9-l6", level:1, q:"Who made hand-drawn charts of African American life for the 1900 Paris Exposition?", options:[
-     {t:"W. E. B. Du Bois and a team at Atlanta University", ok:true, why:"The Library of Congress keeps them online."},
-     {t:"Florence Nightingale, after her work in army hospitals during the Crimean War", why:"Nightingale’s diagrams were about soldiers’ deaths, in 1858."},
-     {t:"Otto Neurath", why:"Neurath started his work in Vienna in 1925."},
-     {t:"Edward Tufte", why:"Tufte wrote about charts in 1983."}
+     {t:"W. E. B. Du Bois and a team at Atlanta University", ok:true, why:"The Library of Congress keeps these charts online."},
+     {t:"Florence Nightingale, after her work in army hospitals during the Crimean War", why:"Nightingale’s diagrams are from 1858 and show why soldiers died."},
+     {t:"Otto Neurath", why:"Neurath started his work in Vienna in 1925, long after the exposition."},
+     {t:"Edward Tufte", why:"Tufte wrote about charts much later, in 1983."}
    ]},
    /* ---- Lesson 7 ---- */
    {id:"d1u9-q37", lesson:"d1u9-l7", level:1, q:"What does Isotype stand for?", options:[
-     {t:"International System Of TYpographic Picture Education", ok:true, why:"The name was used from around 1935."},
-     {t:"International Standard for Organized TYpe", why:"It was a picture system, not a type standard."},
-     {t:"Icons, Symbols and TYpe", why:"That is not the name."},
-     {t:"It is not short for anything", why:"It is an acronym."}
+     {t:"International System Of TYpographic Picture Education", ok:true, why:"The team used this name from around 1935."},
+     {t:"International Standard for Organized TYpe", why:"Isotype was a system of pictures, not a standard for type."},
+     {t:"Icons, Symbols and TYpe", why:"The letters do stand for words, but not for these."},
+     {t:"It is not short for anything", why:"Isotype is an acronym, so its letters do stand for words."}
    ]},
    {id:"d1u9-q38", lesson:"d1u9-l7", level:2, q:"In an Isotype chart, each symbol is 5 cars. A row must show 35 cars. How many symbols?", options:[
-     {t:"7", ok:true, why:"35 ÷ 5 = 7 symbols of the same size."},
-     {t:"35, one symbol for each car, so that readers can count every single car", why:"Each symbol stands for 5 cars."},
-     {t:"5", why:"5 is the value of one symbol."},
-     {t:"One symbol 7 times bigger", why:"Isotype repeats symbols; it never enlarges them."}
+     {t:"7", ok:true, why:"35 ÷ 5 = 7, so the row has 7 symbols of the same size."},
+     {t:"35, one symbol for each car, so that readers can count every single car", why:"You drew one symbol for each car, but each symbol stands for 5 cars."},
+     {t:"5", why:"One symbol stands for 5 cars, but you need the number of symbols in the row."},
+     {t:"One symbol 7 times bigger", why:"Isotype repeats a symbol and never makes it bigger."}
    ]},
    {id:"d1u9-q39", lesson:"d1u9-l7", level:1, q:"Who drew the Isotype symbols?", options:[
-     {t:"Gerd Arntz", ok:true, why:"He cut them as linocuts so they could be repeated exactly."},
-     {t:"Marie Reidemeister, who planned how each chart should look and what it should say", why:"She was the transformer; Arntz drew the symbols."},
-     {t:"Otto Neurath", why:"He directed the project."},
-     {t:"Harry Beck", why:"Beck designed the London Underground map."}
+     {t:"Gerd Arntz", ok:true, why:"Arntz cut the symbols as linocuts, so they could be repeated exactly."},
+     {t:"Marie Reidemeister, who planned how each chart should look and what it should say", why:"Marie Reidemeister was the transformer, so she planned the charts but didn’t draw the symbols."},
+     {t:"Otto Neurath", why:"Otto Neurath directed the project but didn’t draw the symbols."},
+     {t:"Harry Beck", why:"Harry Beck designed the London Underground map."}
    ]},
    {id:"d1u9-q40", lesson:"d1u9-l7", level:2, q:"Why do Isotype rows line up at one edge?", options:[
-     {t:"So rows compare like bars", ok:true, why:"Aligned rows make the longer row easy to see."},
-     {t:"To save paper", why:"The reason is comparison."},
-     {t:"So the symbols can be printed larger", why:"Every symbol stays the same size; lining up is for comparison."},
-     {t:"So every row ends at the same point", why:"Rows end at different points; that difference is the comparison."}
+     {t:"So rows compare like bars", ok:true, why:"If all the rows start at the same edge, you can see at once which one is longer."},
+     {t:"To save paper", why:"Lining up the rows helps readers. It isn’t about saving paper."},
+     {t:"So the symbols can be printed larger", why:"The symbols all stay the same size, however you line up the rows."},
+     {t:"So every row ends at the same point", why:"The rows end at different points, and that’s how you see the difference between them."}
    ]},
    {id:"d1u9-q41", lesson:"d1u9-l7", level:2, q:"An icon array shows 7 in 100. What makes it easier to read?", options:[
-     {t:"Grouping the 7 colored icons together", ok:true, why:"Grouped icons are easy to count, and the 100 stays visible."},
-     {t:"Scattering the 7 colored icons at random, which feels more like real chance", why:"Scattered icons are hard to count."},
-     {t:"Showing only the 7 icons", why:"Readers need the total too."},
-     {t:"Making the 7 icons bigger", why:"Size changes distort the comparison."}
+     {t:"Grouping the 7 colored icons together", ok:true, why:"You can count the 7 icons easily in one group, and you still see all 100."},
+     {t:"Scattering the 7 colored icons at random, which feels more like real chance", why:"It’s hard to count icons that are scattered."},
+     {t:"Showing only the 7 icons", why:"Readers also need to see the total, or they can’t judge how many 7 is."},
+     {t:"Making the 7 icons bigger", why:"Bigger icons look like a bigger risk, so the comparison would be wrong."}
    ]},
    {id:"d1u9-q42", lesson:"d1u9-l7", level:3, q:"A designer restyles a bar chart for a poster and starts the bars at 50 to “make it fit”. What is wrong?", options:[
-     {t:"The restyling changed the scale", ok:true, why:"Bars must start at zero; restyling must never change the scale."},
-     {t:"Nothing, as long as the typefaces and colors match the rest of the poster", why:"Matching style doesn’t excuse a misleading scale."},
-     {t:"Posters can’t have charts", why:"Posters can show charts, honestly drawn."},
-     {t:"Bars should be gray", why:"Color is not the problem here."}
+     {t:"The restyling changed the scale", ok:true, why:"You can change the look of a chart, but not its scale. The bars have to start at zero."},
+     {t:"Nothing, as long as the typefaces and colors match the rest of the poster", why:"The style may match the poster, but the scale is still misleading."},
+     {t:"Posters can’t have charts", why:"A poster can have a chart, as long as the chart is honest."},
+     {t:"Bars should be gray", why:"The bars can have other colors. Look at where they start."}
    ]},
    /* ---- Lesson 8 ---- */
    {id:"d1u9-q43", lesson:"d1u9-l8", level:1, q:"What is an icon grid?", options:[
-     {t:"A square of small units icons are drawn on", ok:true, why:"Many screen sets use 24 × 24 units."},
-     {t:"A home-screen layout", why:"That is a layout; the icon grid is for drawing one icon."},
-     {t:"A chart made of icons", why:"That is an Isotype chart or icon array."},
-     {t:"A filter in a photo app", why:"It is a drawing guide."}
+     {t:"A square of small units icons are drawn on", ok:true, why:"Many icon sets for screens use a grid of 24 × 24 units."},
+     {t:"A home-screen layout", why:"A home screen shows many icons. You use an icon grid to draw a single one."},
+     {t:"A chart made of icons", why:"A chart made of icons is an Isotype chart or an icon array."},
+     {t:"A filter in a photo app", why:"An icon grid helps you draw, and it doesn’t change photos."}
    ]},
    {id:"d1u9-q44", lesson:"d1u9-l8", level:2, q:"In a set of line icons, one icon has a much thinner line. What rule does it break?", options:[
-     {t:"One stroke weight for the set", ok:true, why:"All lines should be the same thickness."},
-     {t:"One color for the set, because thin lines always look like a lighter color", why:"The weight is the rule broken here."},
-     {t:"The live area", why:"The live area is about padding."},
-     {t:"Optical overshoot", why:"Overshoot is about round shapes."}
+     {t:"One stroke weight for the set", ok:true, why:"All the lines in the set should have the same thickness."},
+     {t:"One color for the set, because thin lines always look like a lighter color", why:"The icon can have the right color and still not fit. Look at its line."},
+     {t:"The live area", why:"The live area is about the empty space around the drawing."},
+     {t:"Optical overshoot", why:"Overshoot is about how big round shapes are drawn."}
    ]},
    {id:"d1u9-q45", lesson:"d1u9-l8", level:1, q:"Why does a round icon go slightly past the keyline square?", options:[
-     {t:"So it looks the same size as square icons", ok:true, why:"Round shapes look smaller at the same height, so designers draw them a little bigger. This is optical overshoot."},
-     {t:"Because round shapes are always drawn first and the other shapes are made to fit them", why:"The reason is how the eye sees size."},
-     {t:"To save space", why:"It uses a little more space."},
-     {t:"To leave room for a text label inside the icon", why:"Labels go outside icons; the overshoot is about how the eye sees size."}
+     {t:"So it looks the same size as square icons", ok:true, why:"A round shape looks smaller than a square of the same height, so designers draw it a little bigger. This is called optical overshoot."},
+     {t:"Because round shapes are always drawn first and the other shapes are made to fit them", why:"It doesn’t matter which shape you draw first. The reason is how our eyes see size."},
+     {t:"To save space", why:"A bigger circle needs a little more space, so it doesn’t save any."},
+     {t:"To leave room for a text label inside the icon", why:"Labels go outside an icon. The circle is bigger because of how our eyes see size."}
    ]},
    {id:"d1u9-q46", lesson:"d1u9-l8", level:2, q:"Which group of Design Lab symbols makes a consistent line set?", options:[
-     {t:"Clock, Book, Bicycle, Globe", ok:true, why:"All four are drawn with lines."},
-     {t:"Clock, House, Heart, Globe, which are all common symbols in apps", why:"House and Heart are solid."},
-     {t:"Person, People, Heart, House", why:"These are solid, not line symbols."},
-     {t:"Cup, Book, Star, Bus", why:"Book is a line symbol; the others are solid."}
+     {t:"Clock, Book, Bicycle, Globe", ok:true, why:"All four symbols are drawn with lines."},
+     {t:"Clock, House, Heart, Globe, which are all common symbols in apps", why:"House and Heart are solid, so they don’t fit into a line set."},
+     {t:"Person, People, Heart, House", why:"All of these are solid symbols, not line symbols."},
+     {t:"Cup, Book, Star, Bus", why:"Only Book is a line symbol. The others are solid."}
    ]},
    {id:"d1u9-q47", lesson:"d1u9-l8", level:3, q:"An icon set is for an app used in many countries. One icon shows an OK hand sign. What is the risk?", options:[
-     {t:"The gesture is rude in some places", ok:true, why:"Gesture meanings vary between cultures; avoid them in icons."},
-     {t:"Hands use more nodes than other shapes, so the file becomes too large for phones", why:"File size is not the issue."},
-     {t:"It breaks the stroke weight", why:"It could match the stroke and still offend."},
-     {t:"There is no risk", why:"Gestures don’t travel well."}
+     {t:"The gesture is rude in some places", ok:true, why:"A gesture can mean different things in different cultures, so avoid gestures in icons."},
+     {t:"Hands use more nodes than other shapes, so the file becomes too large for phones", why:"A few more nodes don’t make a file too large for a phone."},
+     {t:"It breaks the stroke weight", why:"You could draw the hand with the right stroke, and it could still offend people."},
+     {t:"There is no risk", why:"A gesture doesn’t mean the same thing in every country, so there is a risk."}
    ]},
    {id:"d1u9-q48", lesson:"d1u9-l8", level:2, q:"Why avoid letters or words inside icons?", options:[
-     {t:"They must be translated for other languages", ok:true, why:"Text inside icons breaks in other languages and is hard to read small."},
-     {t:"Letters are always too thin to see, even when the icon is shown at a large size", why:"The main reason is translation."},
-     {t:"Icons with letters can’t be vectors", why:"They can be vectors."},
-     {t:"Letters break the live area", why:"The problem is language."}
+     {t:"They must be translated for other languages", ok:true, why:"If an icon has words in it, you need a new icon for every language. Small text is also hard to read."},
+     {t:"Letters are always too thin to see, even when the icon is shown at a large size", why:"At a large size, you can see letters well. The main reason is a different one."},
+     {t:"Icons with letters can’t be vectors", why:"You can draw letters as vectors too."},
+     {t:"Letters break the live area", why:"You can fit letters into the live area. Think about people who speak other languages."}
    ]},
    /* ---- Lesson 9 ---- */
    {id:"d1u9-q49", lesson:"d1u9-l9", level:1, q:"What should the alt text of a decorative border be?", options:[
-     {t:"Empty", ok:true, why:"Screen readers skip it, as they should."},
-     {t:"A full description of the pattern, its colors and its shapes, so that nothing is missed", why:"Describing decoration wastes the listener’s time."},
-     {t:"“Image”", why:"That tells the listener nothing."},
-     {t:"The file name", why:"File names are not helpful."}
+     {t:"Empty", ok:true, why:"With an empty alt text, screen readers skip the border, and listeners don’t miss anything."},
+     {t:"A full description of the pattern, its colors and its shapes, so that nothing is missed", why:"The border gives no information, so a long description wastes the listener’s time."},
+     {t:"“Image”", why:"If a listener only hears “image,” they learn nothing."},
+     {t:"The file name", why:"A file name doesn’t help anyone who listens to the page."}
    ]},
    {id:"d1u9-q50", lesson:"d1u9-l9", level:2, q:"A button shows a printer icon. What is its best accessible name?", options:[
-     {t:"Print", ok:true, why:"A functional image is named by its action."},
-     {t:"Printer icon, black, on a white button in the top right corner of the screen", why:"That describes the look and the place, not the action."},
-     {t:"Image of a printer", why:"It describes the look."},
-     {t:"Icon", why:"It doesn’t say what happens."}
+     {t:"Print", ok:true, why:"The image is a button, so name it after what it does."},
+     {t:"Printer icon, black, on a white button in the top right corner of the screen", why:"You describe how the button looks and where it is, but not what it does."},
+     {t:"Image of a printer", why:"This describes the picture, but not what the button does."},
+     {t:"Icon", why:"“Icon” doesn’t tell people what will happen when they press it."}
    ]},
    {id:"d1u9-q51", lesson:"d1u9-l9", level:1, q:"What contrast does WCAG 2.2 ask for icons and the needed parts of graphics?", options:[
-     {t:"At least 3 : 1", ok:true, why:"This is success criterion 1.4.11, Non-text Contrast."},
-     {t:"At least 7 : 1, the same as the highest level for small text in the guidelines", why:"7 : 1 is the AAA level for text."},
-     {t:"At least 1.5 : 1", why:"That is far too low."},
-     {t:"No contrast rule", why:"Rule 1.4.11 covers graphics."}
+     {t:"At least 3 : 1", ok:true, why:"You can find this in success criterion 1.4.11, Non-text Contrast."},
+     {t:"At least 7 : 1, the same as the highest level for small text in the guidelines", why:"The value 7 : 1 is the AAA level, and it’s for text."},
+     {t:"At least 1.5 : 1", why:"A contrast of 1.5 : 1 is far too low to see icons well."},
+     {t:"No contrast rule", why:"WCAG does have a rule for this: 1.4.11 covers graphics."}
    ]},
    {id:"d1u9-q52", lesson:"d1u9-l9", level:2, q:"A chart uses a red line and a green line with a legend. What is the best fix for readers with color vision deficiency?", options:[
-     {t:"Label each line at its end", ok:true, why:"Direct labels carry the meaning without color."},
-     {t:"Make the colors brighter", why:"Some people still can’t tell them apart; add a second signal."},
-     {t:"Remove the legend", why:"Without labels, the lines can’t be told apart."},
-     {t:"Use thicker lines", why:"Thickness alone doesn’t say which is which."}
+     {t:"Label each line at its end", ok:true, why:"With a label on each line, readers don’t need to see the colors."},
+     {t:"Make the colors brighter", why:"Some people still can’t tell bright red and green apart, so add a second signal."},
+     {t:"Remove the legend", why:"If you only take the legend away, nobody can tell which line is which."},
+     {t:"Use thicker lines", why:"Thicker lines are easier to see, but they still don’t say which is which."}
    ]},
    {id:"d1u9-q53", lesson:"d1u9-l9", level:3, q:"A detailed map of a campus is put on a website. What text alternative is best?", options:[
-     {t:"A short alt text plus directions in words", ok:true, why:"A complex image needs a short alt text and a long description."},
-     {t:"A long list of every building on the campus in the alt text, with all their room numbers", why:"Long details belong in a description on the page."},
-     {t:"Empty alt", why:"The map is informative, not decorative."},
-     {t:"“Map”", why:"That doesn’t give its information."}
+     {t:"A short alt text plus directions in words", ok:true, why:"A map is a complex image, so it needs a short alt text and also a long description."},
+     {t:"A long list of every building on the campus in the alt text, with all their room numbers", why:"All these details belong in a description on the page, not in the alt text."},
+     {t:"Empty alt", why:"The map gives people information, so it isn’t decoration, and it needs a text."},
+     {t:"“Map”", why:"“Map” names the image but doesn’t give any of its information."}
    ]},
    {id:"d1u9-q54", lesson:"d1u9-l9", level:1, q:"What does WCAG 2.2 rule 2.5.8 set?", options:[
-     {t:"A minimum size for tap targets", ok:true, why:"It asks for at least 24 × 24 CSS pixels, or enough space around smaller targets."},
-     {t:"A minimum contrast for text in buttons and links on every page of a website", why:"Contrast is in rules 1.4.3 and 1.4.11."},
-     {t:"A maximum number of icons", why:"There is no such rule."},
-     {t:"Alt text length", why:"WCAG sets no fixed length."}
+     {t:"A minimum size for tap targets", ok:true, why:"A target needs at least 24 × 24 CSS pixels, or enough space around it if it’s smaller."},
+     {t:"A minimum contrast for text in buttons and links on every page of a website", why:"You’ll find the rules for contrast in 1.4.3 and 1.4.11."},
+     {t:"A maximum number of icons", why:"WCAG doesn’t limit how many icons you can use."},
+     {t:"Alt text length", why:"WCAG doesn’t set a fixed length for alt text."}
    ]},
    /* ---- Lesson 10 ---- */
    {id:"d1u9-q55", lesson:"d1u9-l10", level:1, q:"What should you decide before choosing symbols for an explainer?", options:[
-     {t:"The message and the icon-set rules", ok:true, why:"Style, stroke, size and color follow from the plan."},
-     {t:"The prettiest symbols", why:"Looks come after the message and the rules."},
-     {t:"The file format", why:"That comes at the end."},
-     {t:"The price of printing", why:"The price is useful later, but it is not the first decision."}
+     {t:"The message and the icon-set rules", ok:true, why:"When you have a plan, you know which style, stroke, size and color you need."},
+     {t:"The prettiest symbols", why:"First decide on the message and the rules. After that, you can think about looks."},
+     {t:"The file format", why:"You choose the file format at the end."},
+     {t:"The price of printing", why:"You’ll need the price later, but it isn’t the first thing to decide."}
    ]},
    {id:"d1u9-q56", lesson:"d1u9-l10", level:2, q:"A tester remembers only one of four rules after ten seconds. Which change is most likely to help?", options:[
-     {t:"A picture next to each numbered rule", ok:true, why:"Pictures with words, in a clear order, help memory and readers with little English."},
-     {t:"More decoration around the edges of the page, so that the page catches the eye", why:"Decoration doesn’t help people remember the rules."},
-     {t:"Smaller text", why:"Smaller text is harder to read."},
-     {t:"A longer title", why:"The title is not the problem."}
+     {t:"A picture next to each numbered rule", ok:true, why:"Pictures and words in a clear order are easier to remember. They also help readers who know only a little English."},
+     {t:"More decoration around the edges of the page, so that the page catches the eye", why:"Decoration may catch the eye, but it doesn’t help people remember the rules."},
+     {t:"Smaller text", why:"If you make the text smaller, it’s harder to read."},
+     {t:"A longer title", why:"The tester forgot the rules, and a longer title won’t help with that."}
    ]},
    {id:"d1u9-q57", lesson:"d1u9-l10", level:2, q:"Your explainer mixes Heart (solid), Clock (line) and Cup (solid). What is the fix?", options:[
-     {t:"Use one style throughout", ok:true, why:"Choose all solid symbols, or draw a line set."},
-     {t:"Give each symbol a different color, so that the differences in style look intended", why:"Different colors make it look even less like one family."},
-     {t:"Make the Clock bigger", why:"Size doesn’t fix style."},
-     {t:"Remove all labels", why:"Labels help; style is the issue."}
+     {t:"Use one style throughout", ok:true, why:"You could choose only solid symbols, or draw a set of line symbols."},
+     {t:"Give each symbol a different color, so that the differences in style look intended", why:"If every symbol has its own color, they look even less like one family."},
+     {t:"Make the Clock bigger", why:"A bigger Clock is still a line symbol, so it still doesn’t match."},
+     {t:"Remove all labels", why:"Labels help readers, so keep them. The styles of the symbols don’t match."}
    ]},
    {id:"d1u9-q58", lesson:"d1u9-l10", level:1, q:"Which free tool is best for drawing your own scalable icon set?", options:[
-     {t:"Inkscape", ok:true, why:"It is a free vector app. It needs a computer, and it saves SVG files."},
-     {t:"A photo editor", why:"Pixel pictures blur when enlarged."},
-     {t:"A spreadsheet", why:"Spreadsheets make charts."},
-     {t:"A word processor", why:"It isn’t made for drawing icons."}
+     {t:"Inkscape", ok:true, why:"Inkscape is a free vector app. You need a computer for it, and it saves SVG files."},
+     {t:"A photo editor", why:"A photo editor works with pixels, and they look blurry when you enlarge them."},
+     {t:"A spreadsheet", why:"You use a spreadsheet to make charts, not icons."},
+     {t:"A word processor", why:"A word processor isn’t made for drawing icons."}
    ]},
    {id:"d1u9-q59", lesson:"d1u9-l10", level:3, q:"In your final explainer, the Warning symbol stands for “No raw meat, fish or eggs”. A tester says it only means “be careful”. What is the best response?", options:[
-     {t:"Keep the words; later draw a clearer icon", ok:true, why:"The label carries the meaning now; a better icon can follow."},
-     {t:"Remove the words, so that the symbol has to work on its own and people learn it", why:"Removing the words makes the rule harder to understand."},
-     {t:"Make the triangle red", why:"Color doesn’t add the meaning “no meat”."},
-     {t:"Add a second Warning symbol to make it stronger", why:"Two warnings still say “be careful”, not “no meat”."}
+     {t:"Keep the words; later draw a clearer icon", ok:true, why:"The words already explain the rule, so you can draw a better icon later."},
+     {t:"Remove the words, so that the symbol has to work on its own and people learn it", why:"If you remove the words, the rule is harder to understand."},
+     {t:"Make the triangle red", why:"A red triangle still doesn’t tell people “no meat.”"},
+     {t:"Add a second Warning symbol to make it stronger", why:"If you show two warnings, people still read “be careful,” not “no meat.”"}
    ]},
    {id:"d1u9-q60", lesson:"d1u9-l10", level:2, q:"Why compare the starting and final versions of the explainer?", options:[
-     {t:"To see and name what you learned", ok:true, why:"Naming the changes helps you use them again."},
-     {t:"To prove that the first version was a complete failure and should be deleted", why:"The first version is a record of where you started."},
-     {t:"Because the lab requires it", why:"The purpose is learning."},
-     {t:"To choose the better colors", why:"The comparison covers much more than color."}
+     {t:"To see and name what you learned", ok:true, why:"When you can say what you changed, it’s easier to do it again next time."},
+     {t:"To prove that the first version was a complete failure and should be deleted", why:"Your first version shows where you started, so it’s worth keeping."},
+     {t:"Because the lab requires it", why:"You compare the versions to learn from them, not because the lab makes you do it."},
+     {t:"To choose the better colors", why:"You compare much more than the colors."}
    ]}
   ]
 });

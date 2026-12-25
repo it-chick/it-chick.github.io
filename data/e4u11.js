@@ -74,56 +74,56 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u11-l1-x1", type:"mcq", q:"Why do historians’ arguments about the origins of human rights matter for present-day debates?", options:[
-      {t:"Each history implies a view on whether rights are universal", ok:true, why:"Right. Each history suggests rights are either genuinely universal or the product of one region’s politics. Histories are used as evidence for or against the claim that human rights belong to everyone, so they shape arguments about legitimacy."},
-      {t:"Because only the oldest version of human rights is legally binding", why:"Legal force comes from treaties and custom, not from how old an idea is."},
-      {t:"Because international courts decide cases by asking when human rights began", why:"Courts apply treaties and custom; historians’ dating debates do not decide cases."},
-      {t:"They do not matter; the history is settled", why:"The history is actively contested, which is why the debate between Moyn, Sikkink and others is so lively."}
+      {t:"Each history implies a view on whether rights are universal", ok:true, why:"If you date human rights to an ancient or shared source, they look universal. If you date them to one region’s politics, they look like that region’s product. People use these histories as evidence for or against the claim that human rights belong to everyone, so they shape arguments about legitimacy."},
+      {t:"Because only the oldest version of human rights is legally binding", why:"Human rights are legally binding because of treaties and custom. It doesn’t matter how old the idea is."},
+      {t:"Because international courts decide cases by asking when human rights began", why:"Courts apply treaties and custom. They don’t decide cases by looking at historians’ debates about dates."},
+      {t:"They do not matter; the history is settled", why:"Historians still argue about this history. That’s why the debate between Moyn, Sikkink and others is so lively."}
     ]},
     {id:"e4u11-l1-x2", type:"match", q:"Match each work to its main argument.", pairs:[
-      ["Hunt, *Inventing Human Rights* (2007)","Eighteenth-century novels and campaigns built empathy that made equal rights thinkable","A cultural history of the Enlightenment origins."],
-      ["Moyn, *The Last Utopia* (2010)","Human rights broke through as a movement in the 1970s, after other utopias failed","The best-known “short history”."],
-      ["Sikkink, *Evidence for Hope* (2017)","Human rights had diverse origins, including Latin America, and have made measurable progress","A direct reply to Moyn and to pessimists."],
-      ["Burke, *Decolonization and the Evolution of International Human Rights* (2010)","Newly independent states shaped human rights at the UN in the 1950s and 1960s","Part of the decolonization strand of the debate."],
-      ["Mazower, *No Enchanted Palace* (2009)","Some UN founders saw the organization as a way to preserve empire","A study of the imperial ideas behind the UN’s founding."]
+      ["Hunt, *Inventing Human Rights* (2007)","Eighteenth-century novels and campaigns built empathy that made equal rights thinkable","Hunt wrote a cultural history that looks for the origins of human rights in the Enlightenment."],
+      ["Moyn, *The Last Utopia* (2010)","Human rights broke through as a movement in the 1970s, after other utopias failed","Moyn’s book is the best-known “short history” of human rights."],
+      ["Sikkink, *Evidence for Hope* (2017)","Human rights had diverse origins, including Latin America, and have made measurable progress","Sikkink’s book is a direct reply to Moyn and to people who are pessimistic about human rights."],
+      ["Burke, *Decolonization and the Evolution of International Human Rights* (2010)","Newly independent states shaped human rights at the UN in the 1950s and 1960s","Burke belongs to the group of historians who stress decolonization in this debate."],
+      ["Mazower, *No Enchanted Palace* (2009)","Some UN founders saw the organization as a way to preserve empire","Mazower studied the imperial ideas behind the founding of the UN."]
     ]},
     {id:"e4u11-l1-x3", type:"sort", q:"Which kind of history does each piece of evidence mainly support?", buckets:["A long history","Moyn’s 1970s breakthrough","Global South and 1940s origins"], items:[
-      {t:"The French Declaration of the Rights of Man and of the Citizen (1789)", b:0, why:"A classic milestone in the long, Enlightenment-centered story."},
-      {t:"Amnesty International wins the Nobel Peace Prize in 1977", b:1, why:"One of Moyn’s markers of the 1970s breakthrough of a transnational movement."},
-      {t:"The American Declaration of the Rights and Duties of Man is adopted in Bogotá in 1948", b:2, why:"Sikkink and Glendon use it to show Latin American leadership before the UDHR."},
-      {t:"Soviet-bloc dissidents cite the Helsinki Final Act (1975) against their governments", b:1, why:"Moyn treats Helsinki as part of the moment when human rights became a politics of accountability."},
-      {t:"Locke argues that people hold rights to life, liberty and property by nature", b:0, why:"Natural rights theory is the intellectual root in the long history."},
-      {t:"African and Asian states push the convention against racial discrimination through the UN in 1965", b:2, why:"Burke and Jensen use the 1960s to show the Global South shaping human rights law."}
+      {t:"The French Declaration of the Rights of Man and of the Citizen (1789)", b:0, why:"The 1789 declaration is a classic milestone in the long story, which centers on the Enlightenment."},
+      {t:"Amnesty International wins the Nobel Peace Prize in 1977", b:1, why:"Moyn uses this prize as one of the signs that a transnational movement broke through in the 1970s."},
+      {t:"The American Declaration of the Rights and Duties of Man is adopted in Bogotá in 1948", b:2, why:"Sikkink and Glendon use this declaration to show that Latin America was leading before the UDHR."},
+      {t:"Soviet-bloc dissidents cite the Helsinki Final Act (1975) against their governments", b:1, why:"For Moyn, Helsinki belongs to the moment when people began to use human rights to hold governments accountable."},
+      {t:"Locke argues that people hold rights to life, liberty and property by nature", b:0, why:"In the long history, natural rights theory is where the idea of human rights comes from."},
+      {t:"African and Asian states push the convention against racial discrimination through the UN in 1965", b:2, why:"Burke and Jensen use the 1960s to show how the Global South shaped human rights law."}
     ]},
     {id:"e4u11-l1-x4", type:"mcq", q:"Priya writes: “Moyn proves human rights are only fifty years old, so Sikkink is wrong.” What is the best response?", options:[
-      {t:"They date different things, so they partly talk past each other.", ok:true, why:"Right. Moyn dates a transnational movement and politics; Sikkink dates ideas, norms and law and who made them. Distinguishing what each author dates is the key to using the debate well."},
-      {t:"Moyn agrees with Sikkink that human rights began in Latin America.", why:"Moyn locates the breakthrough in the 1970s; Sikkink stresses Latin American and other origins in the 1940s."},
-      {t:"Sikkink argues human rights began with the Cyrus Cylinder.", why:"Sikkink focuses on the twentieth century; the Cyrus Cylinder claim is one historians dispute."},
-      {t:"The debate is settled in Moyn’s favor by the UN.", why:"The UN does not settle historical debates, and many historians disagree with Moyn."}
+      {t:"They date different things, so they partly talk past each other.", ok:true, why:"Moyn dates a transnational movement and its politics. Sikkink dates ideas, norms and law, and asks who made them. Before you use this debate, ask what each author is dating."},
+      {t:"Moyn agrees with Sikkink that human rights began in Latin America.", why:"Moyn puts the breakthrough in the 1970s, while Sikkink stresses Latin American and other origins in the 1940s."},
+      {t:"Sikkink argues human rights began with the Cyrus Cylinder.", why:"Sikkink writes about the twentieth century. Historians dispute the claim about the Cyrus Cylinder."},
+      {t:"The debate is settled in Moyn’s favor by the UN.", why:"The UN doesn’t settle debates among historians, and many historians disagree with Moyn."}
     ]},
     {id:"e4u11-l1-x5", type:"match", q:"Match each UDHR drafter to their contribution.", pairs:[
-      ["Hansa Mehta (India)","Widely credited with changing “all men” to “all human beings” in Article 1","A women’s rights campaigner as well as a delegate."],
-      ["P. C. Chang (China)","Argued for pluralism; often credited with adding “conscience” to Article 1","Linked by many scholars to the Confucian idea of ren."],
-      ["Charles Malik (Lebanon)","Rapporteur of the Commission and chair of the Third Committee in 1948","He steered the final debate in the General Assembly’s committee."],
-      ["John Humphrey (Canada)","Prepared the first draft as a UN official","René Cassin then reorganized it."],
-      ["Eleanor Roosevelt (United States)","Chaired the Commission on Human Rights","She led the drafting process."]
+      ["Hansa Mehta (India)","Widely credited with changing “all men” to “all human beings” in Article 1","Mehta was a women’s rights campaigner as well as a delegate."],
+      ["P. C. Chang (China)","Argued for pluralism; often credited with adding “conscience” to Article 1","Many scholars link the word “conscience” to the Confucian idea of ren."],
+      ["Charles Malik (Lebanon)","Rapporteur of the Commission and chair of the Third Committee in 1948","Malik led the final debate in the General Assembly’s committee."],
+      ["John Humphrey (Canada)","Prepared the first draft as a UN official","After Humphrey wrote the first draft, René Cassin reorganized it."],
+      ["Eleanor Roosevelt (United States)","Chaired the Commission on Human Rights","As chair of the Commission, Roosevelt led the drafting process."]
     ]},
-    {id:"e4u11-l1-x6", type:"number", q:"The UDHR was adopted by 48 votes to none, with 8 abstentions. What percentage of the states that **voted or abstained** voted in favor? (Round to one decimal place.)", answer:85.7, tol:0.1, unit:"%", why:"48 + 0 + 8 = 56 states voted or abstained. 48 ÷ 56 = 0.857, or about 85.7%.", wrongs:[
-      {v:100, tol:0, why:"That counts only yes and no votes. Abstentions are part of the total of states that took part."},
-      {v:14.3, tol:0.1, why:"That is the share that abstained (8 ÷ 56), not the share in favor."},
-      {v:82.8, tol:0.1, why:"That divides by 58, all UN members in 1948. Two members did not vote at all, so they are not among the states that voted or abstained: use 48 + 0 + 8 = 56."}
+    {id:"e4u11-l1-x6", type:"number", q:"The UDHR was adopted by 48 votes to none, with 8 abstentions. What percentage of the states that **voted or abstained** voted in favor? (Round to one decimal place.)", answer:85.7, tol:0.1, unit:"%", why:"First add up the states that voted or abstained: 48 + 0 + 8 = 56. Then divide: 48 ÷ 56 = 0.857, or about 85.7%.", wrongs:[
+      {v:100, tol:0, why:"You counted only the yes and no votes. The states that abstained also belong to the total."},
+      {v:14.3, tol:0.1, why:"14.3% is the share that abstained (8 ÷ 56), not the share in favor."},
+      {v:82.8, tol:0.1, why:"You divided by 58, which was the number of UN members in 1948. Two members did not vote at all, so they aren’t among the states that voted or abstained. Use 48 + 0 + 8 = 56."}
     ], hint2:"Add the yes votes, no votes and abstentions to get the total, then divide 48 by it."},
     {id:"e4u11-l1-x7", type:"spot", q:"A student’s paragraph on human rights history. Tap the claims that are **inaccurate or overstated**.", ask:"is inaccurate or overstated", parts:[
-      {t:"The UDHR was adopted by the General Assembly on December 10, 1948.", flag:false, why:"Correct date."},
+      {t:"The UDHR was adopted by the General Assembly on December 10, 1948.", flag:false, why:"The date is right. The General Assembly adopted the UDHR on that day."},
       " ",
-      {t:"It was a binding treaty from the start.", flag:true, why:"It was a declaration. Binding obligations came later, in the 1966 covenants and other treaties, and in custom."},
+      {t:"It was a binding treaty from the start.", flag:true, why:"The UDHR was a declaration, not a treaty. Binding obligations came later, in the 1966 covenants and other treaties, and in custom."},
       " ",
-      {t:"Its drafters came from several regions, including China, India, Lebanon and Chile.", flag:false, why:"Accurate: Chang, Mehta, Malik and Santa Cruz among others."},
+      {t:"Its drafters came from several regions, including China, India, Lebanon and Chile.", flag:false, why:"This is accurate. The drafters included Chang, Mehta, Malik and Santa Cruz, among others."},
       " ",
-      {t:"No state abstained in the vote.", flag:true, why:"Eight states abstained: six communist states, Saudi Arabia and South Africa."},
+      {t:"No state abstained in the vote.", flag:true, why:"Eight states abstained. They were six communist states, Saudi Arabia and South Africa."},
       " ",
-      {t:"Historians still disagree about when human rights as a movement took off.", flag:false, why:"Accurate: this is the Moyn–Sikkink debate."},
+      {t:"Historians still disagree about when human rights as a movement took off.", flag:false, why:"This is accurate. Moyn and Sikkink, for example, disagree about it."},
       " ",
-      {t:"The 1789 French Declaration already protected the rights of colonized and enslaved people.", flag:true, why:"Overstated. Its rights were rights of citizens, and colonized and enslaved people were excluded; the Haitian Revolution forced the question."}
+      {t:"The 1789 French Declaration already protected the rights of colonized and enslaved people.", flag:true, why:"This is overstated. The declaration gave rights to citizens, and colonized and enslaved people were excluded. The Haitian Revolution forced people to face this question."}
     ]},
     {id:"e4u11-l1-x8", type:"explain", q:"Jacques Maritain said that the people in UNESCO’s inquiry agreed on the rights “on condition that no one asks us why”. Explain what this shows about how the Universal Declaration was made, and how the drafting history bears on the claim that human rights are “Western”.", size:"3–5 sentences", hint:"Who drafted which words, and did they need to agree on a philosophy?", model:"The drafters agreed on a list of rights without agreeing on why people have them. Maritain’s remark about UNESCO’s 1947–48 inquiry captures this practical agreement without a shared philosophy, which many scholars see as a strength. The drafting also drew on many traditions. P. C. Chang of China is often credited with the word “conscience”, linked to the Confucian idea of *ren*; Hansa Mehta of India is widely credited with changing “all men” to “all human beings”; and Susan Waltz showed how small states shaped the text. That weakens the claim that the Declaration was simply Western, though the eight abstentions in 1948 show it was contested.", points:["Explains agreement on the rights without agreement on why", "Notes that many scholars see this practical agreement as a strength", "Gives at least one contribution from outside the West, such as Chang’s or Mehta’s, or small states’ role", "Links the drafting history to the “Western” charge, without overstating it", "Notes that the Declaration was still contested, for example by the abstentions"]}
    ],
@@ -212,53 +212,53 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u11-l2-x1", type:"sort", q:"Charter-based or treaty-based?", buckets:["Charter-based","Treaty-based"], items:[
-      {t:"The Universal Periodic Review", b:0, why:"A mechanism of the Council. It is a Charter body (set up under General Assembly resolution 60/251) and it reviews every UN member."},
-      {t:"The Committee on the Elimination of Discrimination against Women", b:1, why:"Created by CEDAW; it covers only states parties."},
-      {t:"The Special Rapporteur on freedom of expression", b:0, why:"A special procedure mandated by the Human Rights Council."},
-      {t:"The Committee against Torture", b:1, why:"Created by the Convention against Torture."},
-      {t:"The commission of inquiry on North Korea", b:0, why:"Created by the Human Rights Council."},
-      {t:"The Subcommittee on Prevention of Torture", b:1, why:"Created by the Optional Protocol to the Convention against Torture; it visits places of detention."}
+      {t:"The Universal Periodic Review", b:0, why:"The review belongs to the Human Rights Council, which is a Charter body (set up under General Assembly resolution 60/251). It covers every UN member."},
+      {t:"The Committee on the Elimination of Discrimination against Women", b:1, why:"CEDAW created this committee, and it covers only the states that are parties to that treaty."},
+      {t:"The Special Rapporteur on freedom of expression", b:0, why:"This is a special procedure, and the Human Rights Council gave it its mandate."},
+      {t:"The Committee against Torture", b:1, why:"The Convention against Torture created this committee."},
+      {t:"The commission of inquiry on North Korea", b:0, why:"The Human Rights Council created this commission."},
+      {t:"The Subcommittee on Prevention of Torture", b:1, why:"The Optional Protocol to the Convention against Torture created this subcommittee, which visits places of detention."}
     ]},
     {id:"e4u11-l2-x2", type:"mcq", q:"Kenji’s country has ratified the ICCPR but not its First Optional Protocol. He believes his rights under the Covenant were violated and his national courts rejected his case. Can he send a complaint to the Human Rights Committee?", options:[
-      {t:"No: his state has not accepted the complaints procedure", ok:true, why:"Right. The Committee hears individual complaints only against states that have accepted the procedure, here by ratifying the Optional Protocol. Ratifying the Covenant creates reporting duties; complaints need the extra step."},
-      {t:"Yes: every state party to a treaty is open to complaints", why:"Complaint procedures are optional; states must accept them separately."},
-      {t:"Yes, but only after the Human Rights Council approves", why:"The Council has no role in treaty body complaints."},
-      {t:"No, because individuals can never complain to UN bodies", why:"They can, against states that have accepted the procedure."}
+      {t:"No: his state has not accepted the complaints procedure", ok:true, why:"The Committee hears complaints from individuals only if their state has accepted the procedure. Here, Kenji’s state would have to ratify the Optional Protocol. By ratifying only the Covenant, it accepted a duty to report."},
+      {t:"Yes: every state party to a treaty is open to complaints", why:"Complaint procedures are optional, so a state has to accept them separately."},
+      {t:"Yes, but only after the Human Rights Council approves", why:"The Council plays no part in complaints to treaty bodies."},
+      {t:"No, because individuals can never complain to UN bodies", why:"Individuals can complain to UN bodies, if their state has accepted the procedure."}
     ]},
     {id:"e4u11-l2-x3", type:"match", q:"Match each output to the body and purpose.", pairs:[
-      ["Concluding observations","A treaty body’s recommendations after reviewing a state’s report","They follow a dialogue with the state’s delegation."],
-      ["General comment","A treaty body’s interpretation of what a treaty requires","For example General Comment No. 3 on states’ obligations under the ICESCR (1990)."],
-      ["Views","A treaty body’s decision on an individual complaint","Not enforceable, though committees say states should implement them in good faith."],
-      ["Supported or noted recommendations","The outcome of a state’s Universal Periodic Review","The state under review decides which to support."],
-      ["Country visit report","A special rapporteur’s findings after a visit made by invitation","Visits need the state’s consent."]
+      ["Concluding observations","A treaty body’s recommendations after reviewing a state’s report","The committee writes them after a dialogue with the state’s delegation."],
+      ["General comment","A treaty body’s interpretation of what a treaty requires","One example is General Comment No. 3 (1990), on states’ obligations under the ICESCR."],
+      ["Views","A treaty body’s decision on an individual complaint","Views can’t be enforced, though committees say that states should implement them in good faith."],
+      ["Supported or noted recommendations","The outcome of a state’s Universal Periodic Review","The state under review decides which recommendations it supports."],
+      ["Country visit report","A special rapporteur’s findings after a visit made by invitation","A special rapporteur can visit a country only if the state agrees."]
     ]},
     {id:"e4u11-l2-x4", type:"mcq", q:"Which statement about Human Rights Council membership is accurate?", options:[
-      {t:"The Assembly can suspend a member by a two-thirds vote", ok:true, why:"Correct. The General Assembly did so with Libya (2011) and Russia (2022). The Council’s 47 seats are allocated by regional group."},
-      {t:"Its members are independent experts, not states", why:"That describes treaty bodies and special procedures. The Council is made up of states."},
-      {t:"The five permanent members of the Security Council hold permanent seats", why:"There are no permanent seats; members are elected for three years."},
-      {t:"Only states with clean human rights records may be elected", why:"Candidates are asked to uphold high standards, but there is no such test, which is one criticism of the Council."}
+      {t:"The Assembly can suspend a member by a two-thirds vote", ok:true, why:"The General Assembly did this with Libya (2011) and Russia (2022). The Council has 47 seats, and they’re allocated by regional group."},
+      {t:"Its members are independent experts, not states", why:"Treaty bodies and special procedures have independent experts. The Council is made up of states."},
+      {t:"The five permanent members of the Security Council hold permanent seats", why:"The Council has no permanent seats. Its members are elected for three years."},
+      {t:"Only states with clean human rights records may be elected", why:"Candidates are asked to uphold high standards, but nobody tests their record. Some people criticize the Council for this."}
     ]},
     {id:"e4u11-l2-x5", type:"match", q:"Match each regional system with a feature that belongs to it.", pairs:[
-      ["European system","Any individual can apply to a full-time court; the Committee of Ministers supervises execution","Since Protocol 11 entered into force in 1998."],
-      ["Inter-American system","*Velásquez Rodríguez* (1988) on disappearances and the doctrine of conventionality control","The Court is based in San José, Costa Rica."],
-      ["African system","Peoples’ rights and duties; *SERAC v. Nigeria* on the Ogoni and oil","The Court is based in Arusha, Tanzania."],
-      ["ASEAN","A commission that works by consensus, with no court or complaint procedure","AICHR, created in 2009."]
+      ["European system","Any individual can apply to a full-time court; the Committee of Ministers supervises execution","Individuals have been able to do this since Protocol 11 entered into force in 1998."],
+      ["Inter-American system","*Velásquez Rodríguez* (1988) on disappearances and the doctrine of conventionality control","The Inter-American Court is based in San José, Costa Rica."],
+      ["African system","Peoples’ rights and duties; *SERAC v. Nigeria* on the Ogoni and oil","The African Court is based in Arusha, Tanzania."],
+      ["ASEAN","A commission that works by consensus, with no court or complaint procedure","The commission is called the AICHR, and it was created in 2009."]
     ]},
     {id:"e4u11-l2-x6", type:"spot", q:"Tap the claims in this briefing that are **wrong**.", ask:"is wrong", parts:[
-      {t:"The Human Rights Council replaced the Commission on Human Rights in 2006.", flag:false, why:"Correct (General Assembly resolution 60/251)."},
+      {t:"The Human Rights Council replaced the Commission on Human Rights in 2006.", flag:false, why:"This is correct. General Assembly resolution 60/251 created the Council."},
       " ",
-      {t:"Special rapporteurs are paid UN staff who can enter any country without permission.", flag:true, why:"Wrong twice: they are unpaid independent experts, and country visits need the state’s invitation."},
+      {t:"Special rapporteurs are paid UN staff who can enter any country without permission.", flag:true, why:"This is wrong in two ways. Special rapporteurs are unpaid independent experts, and they need the state’s invitation to visit a country."},
       " ",
-      {t:"National human rights institutions are judged against the Paris Principles.", flag:false, why:"Correct; accreditation reviews use them."},
+      {t:"National human rights institutions are judged against the Paris Principles.", flag:false, why:"This is correct. The Paris Principles are used in accreditation reviews."},
       " ",
-      {t:"Asia and the Pacific have a region-wide human rights court based in Bangkok.", flag:true, why:"There is no Asia-Pacific-wide system or court; ASEAN has a commission without a court."},
+      {t:"Asia and the Pacific have a region-wide human rights court based in Bangkok.", flag:true, why:"There’s no system or court for all of Asia and the Pacific. ASEAN has a commission, but no court."},
       " ",
-      {t:"European Court judgments bind the states concerned.", flag:false, why:"Correct; execution is supervised by the Committee of Ministers."}
+      {t:"European Court judgments bind the states concerned.", flag:false, why:"This is correct. The Committee of Ministers supervises how states carry out the judgments."}
     ]},
-    {id:"e4u11-l2-x7", type:"number", q:"Practice figures: a treaty body had 40 working weeks of meetings planned and its time was cut by 30%. How many working weeks remain?", answer:28, tol:0, unit:"weeks", why:"30% of 40 is 0.3 × 40 = 12 weeks. 40 − 12 = 28 weeks remain.", wrongs:[
-      {v:12, tol:0, why:"That is the amount cut, not what remains."},
-      {v:10, tol:0, why:"That subtracts 30 from 40 as if the cut were 30 weeks, not 30%."},
-      {v:52, tol:0, why:"That adds the cut instead of subtracting it."}
+    {id:"e4u11-l2-x7", type:"number", q:"Practice figures: a treaty body had 40 working weeks of meetings planned and its time was cut by 30%. How many working weeks remain?", answer:28, tol:0, unit:"weeks", why:"30% of 40 is 0.3 × 40 = 12 weeks, so 40 − 12 = 28 weeks remain.", wrongs:[
+      {v:12, tol:0, why:"12 weeks is the amount that was cut. The question asks how many weeks remain."},
+      {v:10, tol:0, why:"You subtracted 30 from 40, as if the cut were 30 weeks. It’s 30% of the 40 weeks."},
+      {v:52, tol:0, why:"You added the cut, but you need to subtract it."}
     ], hint2:"Find 30% of 40, then subtract it from 40."},
     {id:"e4u11-l2-x8", type:"explain", q:"Compare a UN treaty body with the Human Rights Council: who sits on each, what each produces, and why scholars call the Council a political body.", size:"3–5 sentences", hint:"One is a committee of experts watching one treaty; the other is a body of 47 states.", model:"A treaty body is a committee of experts that monitors one core treaty. It reviews state reports, reads NGO shadow reports and issues concluding observations, writes general comments, and hears individual complaints only against states that have accepted this. Committees say states must take its views seriously in good faith; many governments call them recommendations, and nobody can enforce them. The Human Rights Council is made up of 47 states elected by the General Assembly by regional group. Its votes show politics at work: in October 2022 it voted 19 to 17 not to debate an OHCHR report on Xinjiang, which China rejected.", points:["Describes treaty bodies as expert committees monitoring one treaty", "Names at least two things treaty bodies produce, such as concluding observations or general comments", "Notes the debate over whether their findings bind, and that nobody can enforce them", "Describes the Council as 47 elected states", "Gives evidence that the Council is political, such as the 2022 Xinjiang vote"]}
    ],
@@ -351,52 +351,52 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u11-l3-x1", type:"mcq", q:"Why is it hard to tell whether ratifying a treaty causes better behavior?", options:[
-      {t:"Ratifiers may differ from non-ratifiers in other ways", ok:true, why:"Right. States choose whether to ratify, and those differences may also affect their behavior. Ratification is not randomly assigned; selection and confounding make simple comparisons misleading."},
-      {t:"No data on human rights practices exist", why:"There are several datasets; the difficulty is interpreting them, not their absence."},
-      {t:"Treaties forbid researchers from studying compliance", why:"No treaty does this."},
+      {t:"Ratifiers may differ from non-ratifiers in other ways", ok:true, why:"States choose whether to ratify, and whatever leads them to ratify may also affect how they behave. So selection and confounding make simple comparisons between the two groups misleading."},
+      {t:"No data on human rights practices exist", why:"There are several datasets on human rights practices. The difficulty is how to interpret them."},
+      {t:"Treaties forbid researchers from studying compliance", why:"No treaty forbids research on compliance."},
       {t:"All states have ratified all treaties, so there is no variation", why:"Ratification varies a great deal by treaty, state and year."}
     ]},
     {id:"e4u11-l3-x2", type:"match", q:"Match each scholar to the argument.", pairs:[
-      ["Hathaway (2002)","Ratification often acts as a cheap expression of commitment rather than a cause of change","Her expressive-function argument."],
-      ["Simmons (2009)","Treaties matter most in transitional states. They work through agenda setting, litigation and mobilization","*Mobilizing for Human Rights*."],
-      ["Vreeland (2008)","Multi-party dictatorships both torture more and are more likely to join the torture convention","Correlation is not causation."],
-      ["Fariss (2014)","Monitors have become stricter, so constant scores can hide improvement","The changing standard of accountability."],
-      ["Hopgood (2013)","The global human rights system is losing authority as Western power declines","*The Endtimes of Human Rights*."]
+      ["Hathaway (2002)","Ratification often acts as a cheap expression of commitment rather than a cause of change","Hathaway called this the expressive function of treaties."],
+      ["Simmons (2009)","Treaties matter most in transitional states. They work through agenda setting, litigation and mobilization","Simmons made this argument in *Mobilizing for Human Rights*."],
+      ["Vreeland (2008)","Multi-party dictatorships both torture more and are more likely to join the torture convention","The two things go together, but that doesn’t mean that the convention causes torture."],
+      ["Fariss (2014)","Monitors have become stricter, so constant scores can hide improvement","Fariss called this the changing standard of accountability."],
+      ["Hopgood (2013)","The global human rights system is losing authority as Western power declines","Hopgood made this argument in *The Endtimes of Human Rights*."]
     ]},
     {id:"e4u11-l3-x3", type:"order", q:"Put the phases of the spiral model in order.", items:[
-      {t:"Repression: domestic opposition is too weak to challenge the government", why:"The starting point."},
-      {t:"Denial: the government calls criticism interference in internal affairs", why:"Denial already shows the issue has reached the international agenda."},
-      {t:"Tactical concessions: prisoners released, visits allowed, to ease pressure", why:"Concessions meant to be cosmetic open space for domestic groups."},
-      {t:"Prescriptive status: the government accepts the norms, ratifies and changes laws", why:"The rules are now accepted as valid."},
-      {t:"Rule-consistent behavior: practice matches the rules", why:"The end point, which many states never reach."}
+      {t:"Repression: domestic opposition is too weak to challenge the government", why:"The model starts here, while the opposition at home is still weak."},
+      {t:"Denial: the government calls criticism interference in internal affairs", why:"When a government denies the criticism, the issue has already reached the international agenda."},
+      {t:"Tactical concessions: prisoners released, visits allowed, to ease pressure", why:"The government means these concessions to be cosmetic, but they open space for domestic groups."},
+      {t:"Prescriptive status: the government accepts the norms, ratifies and changes laws", why:"In this phase, the government accepts the rules as valid."},
+      {t:"Rule-consistent behavior: practice matches the rules", why:"This is the last phase, and many states never reach it."}
     ]},
     {id:"e4u11-l3-x4", type:"mcq", q:"Ana studies a country where the government has signed every treaty and genuinely wants to stop police abuse, but has little control over police in remote provinces. Which concept from *The Persistent Power of Human Rights* fits best?", options:[
-      {t:"Limited statehood: the problem is capacity, not will", ok:true, why:"Right. Risse, Ropp and Sikkink (2013) added limited statehood as a scope condition that blocks compliance even when governments are committed."},
-      {t:"The denial phase", why:"The government is not denying; it accepts the norms."},
-      {t:"The expressive function of treaties", why:"That would mean ratifying without intending to comply; here the intention is genuine."},
-      {t:"The boomerang pattern", why:"The boomerang is about activists getting outside pressure, which is not the problem here."}
+      {t:"Limited statehood: the problem is capacity, not will", ok:true, why:"Risse, Ropp and Sikkink (2013) added limited statehood to explain why some states don’t comply even though their governments are committed."},
+      {t:"The denial phase", why:"The government isn’t denying anything. It accepts the norms."},
+      {t:"The expressive function of treaties", why:"In that case, the government would have ratified without intending to comply. Here, its intention is genuine."},
+      {t:"The boomerang pattern", why:"In the boomerang pattern, activists look for outside pressure on their government. That isn’t the problem here."}
     ]},
     {id:"e4u11-l3-x5", type:"sort", q:"Which mechanism from Simmons does each example show?", buckets:["Agenda setting","Litigation","Mobilization"], items:[
-      {t:"A national court cites the Convention on the Rights of the Child to strike down a law", b:1, why:"Courts applying the treaty is litigation."},
-      {t:"After ratifying CEDAW, a parliament debates a family law reform for the first time", b:0, why:"Ratification put the issue on the government’s agenda."},
-      {t:"Women’s groups organize a campaign framed around the government’s CEDAW promises", b:2, why:"Using the treaty to frame demands and build coalitions is mobilization."},
-      {t:"A lawyer brings a case arguing that a police practice violates the Convention against Torture", b:1, why:"Bringing the treaty into court is litigation."},
-      {t:"Disability organizations use the treaty’s language to recruit members and allies", b:2, why:"The treaty helps groups mobilize."}
+      {t:"A national court cites the Convention on the Rights of the Child to strike down a law", b:1, why:"A court is applying the treaty, so this is litigation."},
+      {t:"After ratifying CEDAW, a parliament debates a family law reform for the first time", b:0, why:"After ratification, the family law reform came onto the political agenda for the first time, so this is agenda setting."},
+      {t:"Women’s groups organize a campaign framed around the government’s CEDAW promises", b:2, why:"The groups use the treaty to frame their demands and build coalitions, so this is mobilization."},
+      {t:"A lawyer brings a case arguing that a police practice violates the Convention against Torture", b:1, why:"The lawyer brings the treaty into court, so this is litigation."},
+      {t:"Disability organizations use the treaty’s language to recruit members and allies", b:2, why:"The treaty helps these groups find members and allies, so this is mobilization."}
     ]},
     {id:"e4u11-l3-x6", type:"spot", q:"A practice summary of research. Tap the claims that **go beyond the evidence**.", ask:"goes beyond the evidence", parts:[
-      {t:"Ratification alone is rarely associated with large improvements.", flag:false, why:"A fair summary of much research since Hathaway."},
+      {t:"Ratification alone is rarely associated with large improvements.", flag:false, why:"This is a fair summary of much of the research since Hathaway."},
       " ",
-      {t:"Effects appear larger in partially democratic or transitional states.", flag:false, why:"This is Simmons’s central conditional finding."},
+      {t:"Effects appear larger in partially democratic or transitional states.", flag:false, why:"Simmons found this, and it’s her central conditional finding."},
       " ",
-      {t:"Because reports of abuses rose after ratification, treaties clearly cause abuses.", flag:true, why:"Reports may rise because monitoring increased (the information paradox). Also, correlation is not causation."},
+      {t:"Because reports of abuses rose after ratification, treaties clearly cause abuses.", flag:true, why:"Reports may rise because monitoring has increased (the information paradox). And even if two things rise together, one doesn’t have to cause the other."},
       " ",
-      {t:"Human rights scores may understate progress because monitors have become stricter.", flag:false, why:"This is Fariss’s argument, presented as a possibility."},
+      {t:"Human rights scores may understate progress because monitors have become stricter.", flag:false, why:"Fariss argues this, and the summary presents it only as a possibility."},
       " ",
-      {t:"Naming and shaming always improves every right it targets.", flag:true, why:"Hafner-Burton (2008) found mixed effects, including some rises in terror after shaming."}
+      {t:"Naming and shaming always improves every right it targets.", flag:true, why:"Hafner-Burton (2008) found mixed effects. In some cases, terror rose after shaming."}
     ]},
-    {id:"e4u11-l3-x7", type:"number", q:"A practice dataset scores 120 countries on a 1–5 scale. In 1990, 30 countries scored 4 or 5 (worst). In 2020, 24 did. By how many **percentage points** did the share of countries in the worst categories fall?", answer:5, tol:0.05, unit:"percentage points", why:"30 ÷ 120 = 25%; 24 ÷ 120 = 20%. 25 − 20 = 5 percentage points.", wrongs:[
-      {v:6, tol:0, why:"That is the fall in the number of countries (30 − 24), not in percentage points."},
-      {v:20, tol:0.05, why:"That is the relative fall (6 ÷ 30 = 20%), not the change in percentage points."}
+    {id:"e4u11-l3-x7", type:"number", q:"A practice dataset scores 120 countries on a 1–5 scale. In 1990, 30 countries scored 4 or 5 (worst). In 2020, 24 did. By how many **percentage points** did the share of countries in the worst categories fall?", answer:5, tol:0.05, unit:"percentage points", why:"In 1990, the share was 30 ÷ 120 = 25%. In 2020, it was 24 ÷ 120 = 20%. The difference is 25 − 20 = 5 percentage points.", wrongs:[
+      {v:6, tol:0, why:"You found how many fewer countries there are (30 − 24). The question asks for percentage points."},
+      {v:20, tol:0.05, why:"You found the relative fall (6 ÷ 30 = 20%). The question asks for the change in percentage points."}
     ], hint2:"Turn each count into a percentage of 120 first."},
     {id:"e4u11-l3-x8", type:"explain", q:"Compare Hathaway’s and Simmons’s answers to the question “Do human rights treaties make a difference?”. Explain why the modern consensus is called “conditional”.", size:"3–5 sentences", hint:"Who can actually use a treaty once it is ratified?", model:"Hathaway (2002) found that ratification was not generally linked to better practices, and sometimes to worse ones, especially in non-democracies. She explained this by the treaties’ expressive function: ratifying earns approval and, with weak enforcement, costs little, so it can replace real change. Simmons (2009) argued that treaties work through domestic politics: they set the agenda, give courts something to apply and help citizens mobilize. She found the largest effects in transitional or partly democratic states, where people have both the motive and the means to use them. So treaties rarely change behavior alone, but they give domestic actors tools that matter under the right conditions.", points:["States Hathaway’s finding that ratification often wasn’t linked to better practice", "Explains the expressive function", "Names at least two of Simmons’s mechanisms: agenda, litigation, mobilization", "Explains why effects are largest in transitional states", "States the conditional consensus"]}
    ],
@@ -472,53 +472,53 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u11-l4-x1", type:"sort", q:"Where does each statement fall on Donnelly’s spectrum?", buckets:["Strong relativism","Weak relativism (relative universality)","Radical universalism"], items:[
-      {t:"Fair trial rights apply everywhere, but how a jury or bench is organized can vary by legal tradition.", b:1, why:"Universal right, variable implementation: Donnelly’s relative universality."},
-      {t:"Each society’s traditions mainly decide which rights exist, with only a few universal limits such as a ban on genocide.", b:0, why:"Culture mainly decides, with narrow universal limits: strong relativism."},
-      {t:"Every state must protect every right in exactly the same way, with no room for local variation.", b:2, why:"No variation at all is radical universalism."},
-      {t:"Freedom of religion is universal; whether a state has an established church is a matter of national choice within limits.", b:1, why:"A universal right with variation in form, like the margin of appreciation."},
-      {t:"Outside criticism of a society’s practices is mostly illegitimate. The exception is a handful of acts condemned everywhere, such as slavery.", b:0, why:"Culture mainly decides, with only narrow universal limits: strong relativism."}
+      {t:"Fair trial rights apply everywhere, but how a jury or bench is organized can vary by legal tradition.", b:1, why:"The right is universal, but states can implement it in different ways. Donnelly calls this relative universality."},
+      {t:"Each society’s traditions mainly decide which rights exist, with only a few universal limits such as a ban on genocide.", b:0, why:"Here, culture mainly decides, and there are only a few universal limits. That’s strong relativism."},
+      {t:"Every state must protect every right in exactly the same way, with no room for local variation.", b:2, why:"This statement allows no variation at all, so it’s radical universalism."},
+      {t:"Freedom of religion is universal; whether a state has an established church is a matter of national choice within limits.", b:1, why:"The right is universal, but its form can vary. The margin of appreciation works in a similar way."},
+      {t:"Outside criticism of a society’s practices is mostly illegitimate. The exception is a handful of acts condemned everywhere, such as slavery.", b:0, why:"Here, culture mainly decides, and only a few acts are condemned everywhere. That’s strong relativism."}
     ]},
     {id:"e4u11-l4-x2", type:"mcq", q:"Which statement best summarizes the difference between the governments’ Bangkok Declaration and the 1993 Vienna Declaration?", options:[
-      {t:"Both accepted universality but differed in emphasis", ok:true, why:"Right. Bangkok stressed regional particularities and non-interference; Vienna said particularities must be borne in mind but states must protect all rights regardless of their systems. The difference is one of emphasis and of which principle has the last word."},
-      {t:"Bangkok rejected human rights entirely; Vienna accepted them", why:"Bangkok explicitly accepted that human rights are universal in nature."},
-      {t:"Vienna said culture overrides human rights", why:"Vienna said states must protect rights regardless of their cultural systems."},
-      {t:"They were adopted by the same meeting", why:"Bangkok was an Asian regional meeting in April; Vienna the World Conference in June."}
+      {t:"Both accepted universality but differed in emphasis", ok:true, why:"Bangkok stressed regional particularities and non-interference. Vienna said that states must bear particularities in mind but protect all rights, whatever their systems are. So they differ in what they stress and in which principle has the last word."},
+      {t:"Bangkok rejected human rights entirely; Vienna accepted them", why:"The Bangkok Declaration explicitly accepted that human rights are universal in nature."},
+      {t:"Vienna said culture overrides human rights", why:"The Vienna Declaration said that states must protect rights, whatever their cultural systems are."},
+      {t:"They were adopted by the same meeting", why:"Bangkok was an Asian regional meeting in April, and Vienna was the World Conference in June."}
     ]},
     {id:"e4u11-l4-x3", type:"match", q:"Match each critique or perspective to its author.", pairs:[
-      ["Rights must be justified from within each culture’s own traditions","Abdullahi Ahmed An-Na’im","Cross-cultural legitimacy (1992)."],
-      ["Human rights writing often casts savages, victims and saviors","Makau Mutua","*Harvard International Law Journal* (2001)."],
-      ["Violence against women in the home is a human rights issue","Charlotte Bunch","“Women’s Rights as Human Rights” (1990)."],
-      ["Asian traditions also contain arguments for freedom and tolerance","Amartya Sen","“Human Rights and Asian Values” (1997)."],
-      ["Universal concept, variable interpretation and implementation","Jack Donnelly","Relative universality."]
+      ["Rights must be justified from within each culture’s own traditions","Abdullahi Ahmed An-Na’im","An-Na’im wrote about this cross-cultural legitimacy in 1992."],
+      ["Human rights writing often casts savages, victims and saviors","Makau Mutua","Mutua published this critique in the *Harvard International Law Journal* (2001)."],
+      ["Violence against women in the home is a human rights issue","Charlotte Bunch","Bunch made this argument in “Women’s Rights as Human Rights” (1990)."],
+      ["Asian traditions also contain arguments for freedom and tolerance","Amartya Sen","Sen made this argument in “Human Rights and Asian Values” (1997)."],
+      ["Universal concept, variable interpretation and implementation","Jack Donnelly","Donnelly calls his position relative universality."]
     ]},
     {id:"e4u11-l4-x4", type:"mcq", q:"A government says: “We cannot afford the right to health yet, so we owe nothing now.” Which reply fits the ICESCR as the treaty committee interprets it?", options:[
-      {t:"Minimum core duties and non-discrimination apply now", ok:true, why:"Right. Progressive realization allows gradual progress, but not a delay of everything. General Comment No. 3 (1990) sets a floor and immediate duties within progressive realization."},
-      {t:"The government is right: economic rights create no obligations", why:"The treaty creates obligations, including immediate ones."},
-      {t:"The government must provide the same health care as the richest country at once", why:"The standard is relative to available resources, with a minimum core."},
-      {t:"Only courts can decide, so the committee has no view", why:"The committee has a well-known interpretation, and some courts apply similar ideas."}
+      {t:"Minimum core duties and non-discrimination apply now", ok:true, why:"Progressive realization allows a state to move forward gradually, but it can’t delay everything. General Comment No. 3 (1990) says that there’s a minimum level and that some duties are immediate."},
+      {t:"The government is right: economic rights create no obligations", why:"The treaty does create obligations, and some of them are immediate."},
+      {t:"The government must provide the same health care as the richest country at once", why:"The standard depends on the resources that a country has, with a minimum core for everyone."},
+      {t:"Only courts can decide, so the committee has no view", why:"The committee has a well-known interpretation of this, and some courts apply similar ideas."}
     ]},
     {id:"e4u11-l4-x5", type:"order", q:"Put these steps of human rights due diligence, as described in the UN Guiding Principles, in a sensible order.", items:[
-      {t:"Identify and assess actual and potential human rights impacts", why:"You cannot act on impacts you have not found."},
-      {t:"Integrate findings and act to prevent or mitigate impacts", why:"Assessment leads to action."},
-      {t:"Track whether the responses work", why:"Monitoring shows whether action had effect."},
-      {t:"Communicate publicly how impacts are addressed", why:"Accounting for impacts closes the cycle; remediation is required where the company caused or contributed to harm."}
+      {t:"Identify and assess actual and potential human rights impacts", why:"This comes first, because a company can’t act on impacts that it hasn’t found."},
+      {t:"Integrate findings and act to prevent or mitigate impacts", why:"Once the company knows the impacts, it can act on them."},
+      {t:"Track whether the responses work", why:"The company has acted, and now it has to check whether that had any effect."},
+      {t:"Communicate publicly how impacts are addressed", why:"At the end, the company reports on what it has done. If it caused or contributed to harm, it also has to provide a remedy."}
     ]},
     {id:"e4u11-l4-x6", type:"spot", q:"Tap the claims in this op-ed summary that are **inaccurate**.", ask:"is inaccurate", parts:[
-      {t:"The 1993 Bangkok Declaration of governments rejected the idea of universal human rights.", flag:true, why:"It accepted that rights are universal in nature. It also stressed particularities and non-interference."},
+      {t:"The 1993 Bangkok Declaration of governments rejected the idea of universal human rights.", flag:true, why:"The Bangkok Declaration accepted that rights are universal in nature. It also stressed particularities and non-interference."},
       " ",
-      {t:"Vienna described all human rights as universal, indivisible, interdependent and interrelated.", flag:false, why:"An accurate quotation of paragraph 5."},
+      {t:"Vienna described all human rights as universal, indivisible, interdependent and interrelated.", flag:false, why:"This accurately quotes paragraph 5 of the Vienna Declaration."},
       " ",
-      {t:"The UN Guiding Principles on Business and Human Rights are a binding treaty.", flag:true, why:"They are soft law endorsed by the Human Rights Council; a treaty was still under negotiation as of November 2026."},
+      {t:"The UN Guiding Principles on Business and Human Rights are a binding treaty.", flag:true, why:"The Guiding Principles are soft law that the Human Rights Council endorsed. As of November 2026, a treaty was still under negotiation."},
       " ",
-      {t:"South Africa’s Constitutional Court has ruled on the right to housing.", flag:false, why:"Correct: *Grootboom* (2000)."},
+      {t:"South Africa’s Constitutional Court has ruled on the right to housing.", flag:false, why:"This is correct. The case is *Grootboom* (2000)."},
       " ",
-      {t:"The Declaration on the Right to Development was adopted unanimously.", flag:true, why:"It passed 146–1–8; the United States voted against."}
+      {t:"The Declaration on the Right to Development was adopted unanimously.", flag:true, why:"The declaration passed by 146–1–8, and the United States voted against it."}
     ]},
     {id:"e4u11-l4-x7", type:"mcq", q:"Lucía reads that “human rights are imposed on the Global South”. Which response best reflects the scholarship in this lesson?", options:[
-      {t:"It captures a real critique but ignores Global South voices", ok:true, why:"Right. The critique comes from scholars such as Mutua and Kapur, but Global South contributions and voices, such as the Bangkok NGOs, defend universal rights. A balanced answer attributes the critique and its limits."},
-      {t:"The claim is simply true, as all postcolonial scholars want to abolish human rights", why:"Most postcolonial critics want a more plural practice, not abolition."},
-      {t:"The claim is simply false, as no scholar has made it", why:"Serious scholars make versions of it; it deserves engagement."},
-      {t:"The claim is about economics, not human rights", why:"It is a claim about the legitimacy of human rights."}
+      {t:"It captures a real critique but ignores Global South voices", ok:true, why:"Scholars such as Mutua and Kapur have made this critique. But voices from the Global South, such as the Bangkok NGOs, have also defended universal rights. A balanced answer says who makes the critique and where its limits are."},
+      {t:"The claim is simply true, as all postcolonial scholars want to abolish human rights", why:"Most postcolonial critics don’t want to abolish human rights. They want a more plural practice."},
+      {t:"The claim is simply false, as no scholar has made it", why:"Serious scholars have made versions of this claim, so you should discuss it."},
+      {t:"The claim is about economics, not human rights", why:"The claim is about whether human rights are legitimate."}
     ]},
     {id:"e4u11-l4-x8", type:"explain", q:"Agreement on rights “thins” on questions such as the right to marry whom you choose. Explain how a strong relativist, Donnelly’s relative universality and An-Na’im’s cross-cultural legitimacy would each approach such a question, without choosing between them.", size:"3–5 sentences", hint:"Is culture the main judge, a guide to application, or a source of arguments from within?", model:"Donnelly showed that relativism comes in degrees. A strong relativist holds that culture mainly decides what rights mean, with a few universal limits, so rules on marriage reflect each society’s values and outside criticism is interference. Donnelly’s relative universality holds that the concept and the list of rights are universal, but their interpretation and implementation can legitimately vary, so the question becomes how far variation can go. An-Na’im argues that rights last only when people can justify them from within their own traditions, so he looks for internal and cross-cultural dialogue, not imposition. A good paper describes these positions and their evidence without needing to pick one.", points:["Explains the strong relativist position", "Explains relative universality: universal concept, varied interpretation", "Explains An-Na’im’s call for justification from within traditions", "Applies the positions to the example", "Presents them without taking sides"]}
    ],
@@ -613,54 +613,54 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u11-l5-x1", type:"sort", q:"What makes each case hard?", buckets:["Rights in conflict","Disputed facts","Legitimate state interest against a right"], items:[
-      {t:"A court weighs a newspaper’s right to publish against a person’s privacy", b:0, why:"Two rights collide: expression and privacy."},
-      {t:"Two inquiries give very different death tolls for the same event", b:1, why:"The disagreement is about facts."},
-      {t:"A state wants to deport rejected asylum seekers to control its borders, but non-refoulement limits whom it may send back", b:2, why:"Border control is a legitimate interest; non-refoulement limits it."},
-      {t:"A government says bulk data collection is needed to prevent attacks", b:2, why:"Security is a legitimate aim; the question is whether the means is necessary and proportionate."},
-      {t:"A law against hate speech is challenged as a limit on free expression", b:0, why:"Protection from incitement and free expression pull in different directions."}
+      {t:"A court weighs a newspaper’s right to publish against a person’s privacy", b:0, why:"Two rights are in conflict here, free expression and privacy."},
+      {t:"Two inquiries give very different death tolls for the same event", b:1, why:"The two inquiries disagree about the facts, not about rights."},
+      {t:"A state wants to deport rejected asylum seekers to control its borders, but non-refoulement limits whom it may send back", b:2, why:"A state has a legitimate interest in controlling its borders, but non-refoulement limits what it may do."},
+      {t:"A government says bulk data collection is needed to prevent attacks", b:2, why:"Security is a legitimate aim. The question is whether bulk collection is necessary and proportionate."},
+      {t:"A law against hate speech is challenged as a limit on free expression", b:0, why:"People have a right to be protected from incitement and a right to free expression, and here the two pull in different directions."}
     ]},
     {id:"e4u11-l5-x2", type:"mcq", q:"Fatima notes that a state has not ratified the 1951 Refugee Convention. Can it still be bound not to send someone to face torture?", options:[
-      {t:"Yes: other treaties, such as the ICCPR, also forbid it", ok:true, why:"Right. The Convention against Torture and the ICCPR forbid return to a real risk of torture, absolutely, for their states parties. The human rights layer of non-refoulement does not depend on the Refugee Convention."},
-      {t:"No: non-refoulement exists only in the Refugee Convention", why:"Human rights treaties contain their own, wider non-refoulement obligations."},
-      {t:"Only if the person is a recognized refugee", why:"The torture protection covers everyone, including people excluded from refugee status."},
-      {t:"Only if the Security Council orders it", why:"Treaty obligations apply without any Security Council decision."}
+      {t:"Yes: other treaties, such as the ICCPR, also forbid it", ok:true, why:"The Convention against Torture and the ICCPR absolutely forbid their states parties to return anyone to a real risk of torture. This protection doesn’t depend on the Refugee Convention."},
+      {t:"No: non-refoulement exists only in the Refugee Convention", why:"Human rights treaties contain their own rules on non-refoulement, and these are wider."},
+      {t:"Only if the person is a recognized refugee", why:"Everyone is protected against return to torture, even people who are excluded from refugee status."},
+      {t:"Only if the Security Council orders it", why:"Treaty obligations apply even if the Security Council hasn’t decided anything."}
     ]},
     {id:"e4u11-l5-x3", type:"mcq", q:"In *Big Brother Watch v. UK* (2021), what did the European Court’s Grand Chamber decide about bulk interception?", options:[
-      {t:"It is not unlawful as such but needs end-to-end safeguards", ok:true, why:"Right. The Court accepted bulk interception in principle but found that the UK regime then lacked some of the safeguards it needed."},
+      {t:"It is not unlawful as such but needs end-to-end safeguards", ok:true, why:"The Court accepted bulk interception in principle. But it found that the UK regime at the time lacked some of the safeguards it needed."},
       {t:"It is always unlawful under the Convention, whatever the safeguards", why:"The Court did not find bulk interception unlawful in itself."},
-      {t:"States may intercept in bulk without safeguards for security reasons", why:"The Court required strong safeguards."},
-      {t:"The Court refused to hear the case because it concerned security", why:"It decided the case."}
+      {t:"States may intercept in bulk without safeguards for security reasons", why:"The Court required strong safeguards, even when security is the reason."},
+      {t:"The Court refused to hear the case because it concerned security", why:"The Court did hear the case, and it decided it."}
     ]},
     {id:"e4u11-l5-x4", type:"match", q:"Match each truth commission or concept to its feature.", pairs:[
-      ["South Africa’s TRC","Amnesty for politically motivated crimes in exchange for full disclosure","Conditional amnesty."],
-      ["Timor-Leste’s CAVR","A Community Reconciliation Process for lesser offenses, and the report *Chega!*","Delivered in October 2005."],
-      ["Commission of Truth and Friendship","A joint Indonesia–Timor-Leste body that reported in 2008 without prosecutions","Criticized by victims’ groups, defended as good-neighborly."],
-      ["Mamdani’s critique","The TRC focused on individual violations, not apartheid’s system and beneficiaries","*Diacritics* (2002)."],
-      ["The justice cascade","A trend since the 1980s toward criminal accountability for leaders","Sikkink (2011)."]
+      ["South Africa’s TRC","Amnesty for politically motivated crimes in exchange for full disclosure","This is called conditional amnesty, because people had to tell everything to get it."],
+      ["Timor-Leste’s CAVR","A Community Reconciliation Process for lesser offenses, and the report *Chega!*","The CAVR delivered its report in October 2005."],
+      ["Commission of Truth and Friendship","A joint Indonesia–Timor-Leste body that reported in 2008 without prosecutions","Victims’ groups criticized this commission, while others defended it as good for relations between neighbors."],
+      ["Mamdani’s critique","The TRC focused on individual violations, not apartheid’s system and beneficiaries","Mamdani published this critique in *Diacritics* (2002)."],
+      ["The justice cascade","A trend since the 1980s toward criminal accountability for leaders","Sikkink wrote about this trend in 2011."]
     ]},
     {id:"e4u11-l5-x5", type:"spot", q:"A draft seminar paragraph. Tap the phrases that slip into an **advocacy tone or unattributed claims**.", ask:"slips into advocacy", parts:[
-      {t:"In 2021, a consortium of journalists reported that commercial spyware had been used against reporters in several countries.", flag:false, why:"Dated, attributed description."},
+      {t:"In 2021, a consortium of journalists reported that commercial spyware had been used against reporters in several countries.", flag:false, why:"The sentence gives a date and says who reported this, so it’s a neutral description."},
       " ",
-      {t:"The company stated that it sells only to vetted governments.", flag:false, why:"Attributes the other side’s position fairly."},
+      {t:"The company stated that it sells only to vetted governments.", flag:false, why:"The sentence fairly reports what the other side says."},
       " ",
-      {t:"This outrageous scandal proves governments cannot be trusted with any technology.", flag:true, why:"Loaded language and a sweeping conclusion the evidence cannot support."},
+      {t:"This outrageous scandal proves governments cannot be trusted with any technology.", flag:true, why:"“Outrageous scandal” is loaded language, and the evidence can’t support such a sweeping conclusion."},
       " ",
-      {t:"Several UN experts called for a moratorium on sales until safeguards exist.", flag:false, why:"An attributed position."},
+      {t:"Several UN experts called for a moratorium on sales until safeguards exist.", flag:false, why:"The sentence says who holds this position, so it’s neutral."},
       " ",
-      {t:"Obviously, everyone agrees a ban is the only answer.", flag:true, why:"False consensus. Governments and the company disagreed; say who supports what."}
+      {t:"Obviously, everyone agrees a ban is the only answer.", flag:true, why:"Not everyone agrees. Governments and the company saw it differently, so the draft should say who supports what."}
     ]},
     {id:"e4u11-l5-x6", type:"order", q:"Put these steps for planning a human rights seminar paper in a sensible order.", items:[
-      {t:"Turn the topic into an analytical question (why, how, under what conditions)", why:"An analytical question keeps the paper from becoming a campaign."},
-      {t:"Map the debate: positions, who holds them and their evidence", why:"You need the structure of disagreement before your own view."},
-      {t:"Write the description and attribution sections: what happened, and who argues what", why:"Readers need the facts and the positions before your judgment."},
-      {t:"Write your marked evaluation, with counter-arguments and replies", why:"Your own view comes last and is clearly signposted."},
-      {t:"Check dates and wording (“as of…”, neutral verbs, defined labels)", why:"A final check catches advocacy slips and outdated facts."}
+      {t:"Turn the topic into an analytical question (why, how, under what conditions)", why:"If you start with an analytical question, your paper won’t turn into a campaign."},
+      {t:"Map the debate: positions, who holds them and their evidence", why:"You need to know who disagrees about what before you form your own view."},
+      {t:"Write the description and attribution sections: what happened, and who argues what", why:"Your readers need the facts and the positions before they read your judgment."},
+      {t:"Write your marked evaluation, with counter-arguments and replies", why:"Your own view comes after the facts and positions, and you mark it clearly as yours."},
+      {t:"Check dates and wording (“as of…”, neutral verbs, defined labels)", why:"At the end, you check for outdated facts and for places where the paper sounds like advocacy."}
     ]},
     {id:"e4u11-l5-x7", type:"mcq", q:"Which research question is best suited to a neutral, analytical seminar paper?", options:[
-      {t:"Why did some Asian states support, and others note, UPR death penalty recommendations (2008–2022)?", ok:true, why:"Right. It asks for an explanation, has a clear scope and can be answered with evidence."},
-      {t:"Why must the world act now to stop the death penalty in every country?", why:"This presumes the answer and calls for a campaign, not analysis."},
-      {t:"Is the death penalty evil, and should every state abolish it at once?", why:"A purely moral question without a scope or method; fine for philosophy, weak for an IR seminar paper."},
-      {t:"What is the death penalty, and which countries still use it today?", why:"Too descriptive: there is no puzzle to explain."}
+      {t:"Why did some Asian states support, and others note, UPR death penalty recommendations (2008–2022)?", ok:true, why:"This question asks for an explanation and has a clear scope, and you can answer it with evidence."},
+      {t:"Why must the world act now to stop the death penalty in every country?", why:"This question already assumes the answer. It calls for a campaign, not for analysis."},
+      {t:"Is the death penalty evil, and should every state abolish it at once?", why:"This is a purely moral question without a scope or a method. It would be fine in philosophy, but it’s weak for an IR seminar paper."},
+      {t:"What is the death penalty, and which countries still use it today?", why:"This question only asks for a description. There’s no puzzle that the paper could explain."}
     ]},
     {id:"e4u11-l5-x8", type:"explain", q:"Governments say bulk collection of communications data is needed against terrorism. Privacy advocates say it is disproportionate by design. Explain how the limitation test (legality, legitimate aim, necessity and proportionality) structures this disagreement. Explain also why the disagreement turns mostly on the last step.", size:"3–5 sentences", hint:"Governments almost always cite a legitimate aim.", model:"The test asks three questions in order. Is the measure provided by a clear, public law? Does it pursue a legitimate aim, such as national security or public order? And is it necessary and proportionate: is there a less restrictive option, and how much does it cost everyone else? Governments can usually point to a law and a legitimate aim, so the real disagreement is over the third. Advocates and several UN experts argue that collecting everyone’s data is disproportionate by design. Governments reply that oversight makes it lawful, and the European Court in *Big Brother Watch* (2021) held that bulk interception needs end-to-end safeguards but isn’t unlawful as such.", points:["Names the three parts of the test in order", "Explains that governments usually meet the legality and aim steps", "Explains what necessity and proportionality ask", "Attributes both positions on bulk collection", "Uses *Big Brother Watch* or another case from the lesson"]}
    ],
@@ -702,64 +702,64 @@ ICA.addUnit({
   cpBank:[
    {id:"e4u11-cp01", lesson:"e4u11-l1", level:1, q:"A historian argues that eighteenth-century novels and campaigns against torture taught readers to feel for strangers, and that this made equal rights thinkable. Whose argument is this?", options:[
      {t:"Samuel Moyn’s", why:"Moyn dates the breakthrough of human rights as a movement to the 1970s. He doesn’t build his case on eighteenth-century empathy."},
-     {t:"Mary Ann Glendon’s", why:"Glendon called Latin America the “forgotten crucible” of the universal human rights idea. That is a different story."},
-     {t:"Lynn Hunt’s", ok:true, why:"Right. In *Inventing Human Rights* (2007) Hunt argued that novels and anti-torture campaigns taught empathy for strangers, which made equal rights thinkable."},
-     {t:"Mark Mazower’s", why:"Mazower showed that some UN founders saw the organization as a way to preserve empire. He isn’t the source of the empathy argument."}]},
+     {t:"Mary Ann Glendon’s", why:"Glendon called Latin America the “forgotten crucible” of the universal human rights idea. She wasn’t writing about eighteenth-century novels."},
+     {t:"Lynn Hunt’s", ok:true, why:"Hunt made this argument in *Inventing Human Rights* (2007). She said that novels and campaigns against torture taught people empathy for strangers."},
+     {t:"Mark Mazower’s", why:"Mazower showed that some UN founders saw the organization as a way to preserve empire. The argument about empathy isn’t his."}]},
    {id:"e4u11-cp02", lesson:"e4u11-l1", level:2, q:"A scholar shows that a statesman who helped write the UN Charter’s preamble saw the new organization as a way to keep his country’s empire. Which point does this evidence support best?", options:[
-     {t:"Mazower’s point that the founding texts served different projects, even empire", ok:true, why:"Right. Mazower’s *No Enchanted Palace* used figures such as Jan Smuts to show that rights language at the UN’s founding could serve empire as well as freedom."},
+     {t:"Mazower’s point that the founding texts served different projects, even empire", ok:true, why:"In *No Enchanted Palace*, Mazower used figures such as Jan Smuts to show that rights language at the founding of the UN could serve empire as well as freedom."},
      {t:"Hunt’s point that empathy for strangers made equal rights thinkable", why:"Hunt’s argument is about eighteenth-century culture, not about the UN founders’ imperial aims."},
-     {t:"Sikkink’s point that Latin American states pushed hard for rights language in 1945", why:"Sikkink stresses Global South contributions. This evidence is about a founder who wanted to preserve empire."},
+     {t:"Sikkink’s point that Latin American states pushed hard for rights language in 1945", why:"Sikkink stresses what the Global South contributed. This evidence is about a founder who wanted to preserve empire."},
      {t:"Vasak’s point that rights come in three generations, from civil to collective", why:"Vasak’s scheme classifies kinds of rights. It says nothing about the founders’ motives."}]},
    {id:"e4u11-cp03", lesson:"e4u11-l2", level:1, q:"Leila believes her rights under the European Convention were violated. She sends her complaint straight to the European Court of Human Rights without trying her own country’s courts. What problem will she face?", options:[
-     {t:"The Court hears complaints only from states, not individuals", why:"Since 1998 any individual can reach the full-time European Court."},
-     {t:"She needs an invitation from her government first", why:"Invitations matter for visits by UN special procedures, not for complaints to the European Court."},
-     {t:"The Court can hear her only if the Human Rights Council refers the case", why:"The Human Rights Council is a UN body with no role in sending cases to the European Court."},
-     {t:"She must normally exhaust domestic remedies first", ok:true, why:"Right. Before a regional court will hear a complaint, a person must normally go through national courts first."}]},
+     {t:"The Court hears complaints only from states, not individuals", why:"Since 1998, any individual has been able to take a case to the full-time European Court."},
+     {t:"She needs an invitation from her government first", why:"UN special procedures need an invitation for their visits. You don’t need one to complain to the European Court."},
+     {t:"The Court can hear her only if the Human Rights Council refers the case", why:"The Human Rights Council is a UN body, and it plays no part in sending cases to the European Court."},
+     {t:"She must normally exhaust domestic remedies first", ok:true, why:"Before a regional court hears a complaint, the person normally has to go through the courts of their own country."}]},
    {id:"e4u11-cp04", lesson:"e4u11-l2", level:2, q:"A country that recently became a democracy rushes to accept a regional human rights court’s binding judgments. Its leaders say they want to make it harder for any future government to slide back. Which explanation fits best?", options:[
-     {t:"The realist view that the human rights machinery is only cheap talk", why:"Accepting binding judgments is costly, not cheap talk, and the leaders’ reason is about the future at home."},
-     {t:"Moravcsik’s argument that new democracies “lock in” rights against backsliding", ok:true, why:"Right. Moravcsik (2000) offered this domestic explanation for why newly democratic governments in Europe accepted the European Convention."},
-     {t:"Hathaway’s expressive function, in which ratifying a treaty substitutes for real change", why:"Hathaway described low-cost signals that replace real change. Accepting a binding court to tie future governments is the opposite."},
-     {t:"The boomerang pattern of activists finding allies abroad", why:"The boomerang is about activists blocked at home finding allies abroad. Here the government itself is choosing to bind its successors."}]},
+     {t:"The realist view that the human rights machinery is only cheap talk", why:"It’s costly to accept binding judgments, so this isn’t cheap talk. The leaders’ reason is also about the future at home."},
+     {t:"Moravcsik’s argument that new democracies “lock in” rights against backsliding", ok:true, why:"Moravcsik (2000) used this domestic explanation to show why newly democratic governments in Europe accepted the European Convention."},
+     {t:"Hathaway’s expressive function, in which ratifying a treaty substitutes for real change", why:"Hathaway described cheap signals that replace real change. This government does the opposite when it accepts a binding court to tie future governments."},
+     {t:"The boomerang pattern of activists finding allies abroad", why:"In the boomerang pattern, activists who are blocked at home look for allies abroad. Here, the government itself chooses to bind the governments that come after it."}]},
    {id:"e4u11-cp05", lesson:"e4u11-l2", level:3, q:"The ASEAN Human Rights Declaration (2012) allows rights to be balanced against “national and regional contexts”. Which earlier text does this echo, and how did each side respond?", options:[
-     {t:"The Vienna Declaration’s “universal, indivisible” formula; all sides welcomed the new clause", why:"Vienna stressed that states must protect rights regardless of their systems. And the clause was criticized, not welcomed by all."},
-     {t:"The Cairo Declaration of the OIC; ASEAN members made all rights subject to Sharia", why:"The Cairo Declaration came from the OIC. The ASEAN text refers to national and regional contexts, not to Sharia."},
-     {t:"The Bangkok Declaration (1993); critics attacked the clause and ASEAN governments defended it", ok:true, why:"Right. This combines Lesson 2 (the AICHR and the 2012 Declaration) with Lesson 4 (the Bangkok Declaration’s “national and regional particularities” and the Asian values debate). NGOs and the then High Commissioner criticized the clause; ASEAN governments said it reflected the region’s approach of consultation and non-interference."},
-     {t:"The African Charter’s peoples’ rights; the clause came with a new regional court for Southeast Asia", why:"The AICHR has no court and no complaint procedure. Peoples’ rights are a feature of the African system."}]},
+     {t:"The Vienna Declaration’s “universal, indivisible” formula; all sides welcomed the new clause", why:"Vienna stressed that states must protect rights, whatever their systems are. And not everyone welcomed the clause. Some criticized it."},
+     {t:"The Cairo Declaration of the OIC; ASEAN members made all rights subject to Sharia", why:"The Cairo Declaration came from the OIC. The ASEAN text speaks of national and regional contexts, not of Sharia."},
+     {t:"The Bangkok Declaration (1993); critics attacked the clause and ASEAN governments defended it", ok:true, why:"Bangkok also spoke of “national and regional particularities”. NGOs and the then High Commissioner criticized the ASEAN clause, while ASEAN governments said that it reflected the region’s approach of consultation and non-interference. This combines Lesson 2 (the AICHR and the 2012 Declaration) with Lesson 4 (Bangkok and the Asian values debate)."},
+     {t:"The African Charter’s peoples’ rights; the clause came with a new regional court for Southeast Asia", why:"ASEAN’s commission, the AICHR, has no court and no complaint procedure. Peoples’ rights belong to the African system."}]},
    {id:"e4u11-cp06", lesson:"e4u11-l3", level:2, q:"After years of NGO reports, media coverage and UN statements about Country V, political rights improve somewhat, but killings by the security forces rise. Which research finding does this pattern match?", options:[
-     {t:"Simmons’s finding that treaties work best in transitional, partly democratic states", why:"Simmons studied treaty ratification and domestic mobilization. She did not study the effects of public shaming."},
-     {t:"Fariss’s finding that the standards of accountability used by monitors have risen", why:"Fariss explains why scores may hide improvement. The pattern here is mixed effects after shaming."},
-     {t:"Hathaway’s finding that ratification often goes with worse practices, not better", why:"Hathaway compared ratification with practices. Nothing here involves ratification."},
-     {t:"Hafner-Burton: shaming helped some rights, while terror sometimes rose", ok:true, why:"Right. Hafner-Burton (2008) found shaming associated with improvements in rights such as political rights, while terror sometimes increased."}]},
+     {t:"Simmons’s finding that treaties work best in transitional, partly democratic states", why:"Simmons studied what happens after states ratify treaties and people at home mobilize. She didn’t study the effects of public shaming."},
+     {t:"Fariss’s finding that the standards of accountability used by monitors have risen", why:"Fariss explains why scores may hide improvement. In this case, shaming had mixed effects."},
+     {t:"Hathaway’s finding that ratification often goes with worse practices, not better", why:"Hathaway compared ratification with practices, but this case doesn’t involve ratification."},
+     {t:"Hafner-Burton: shaming helped some rights, while terror sometimes rose", ok:true, why:"Hafner-Burton (2008) found that shaming was associated with improvements in rights such as political rights, while terror sometimes increased."}]},
    {id:"e4u11-cp07", lesson:"e4u11-l3", level:2, q:"A dataset coded from NGO and government reports gives Country W the same physical-integrity score in 1985 and 2015. Jun concludes that nothing improved. What would Christopher Fariss say?", options:[
-     {t:"Monitors grow stricter over time, so a constant score can hide real improvement", ok:true, why:"Right. Fariss argued that the standard of accountability has risen; correcting for it shows gradual improvement in physical integrity rights."},
-     {t:"The scores are objective counts of events, so the question is already settled", why:"The scores are coded from reports, which depend on how hard monitors look and how strictly they judge."},
-     {t:"The constant score proves that the treaties W ratified made things worse", why:"A constant score can’t show things got worse, and Fariss’s point is that it may hide improvement."},
-     {t:"The constant score shows selection bias in which kinds of states ratify treaties", why:"Selection bias is about which states join treaties. Fariss’s point is about how the scores themselves are produced."}]},
+     {t:"Monitors grow stricter over time, so a constant score can hide real improvement", ok:true, why:"Fariss argued that the standard of accountability has risen. When he corrects for this, physical integrity rights show gradual improvement."},
+     {t:"The scores are objective counts of events, so the question is already settled", why:"The scores are coded from reports. These depend on how hard the monitors look and how strictly they judge."},
+     {t:"The constant score proves that the treaties W ratified made things worse", why:"A constant score can’t show that things got worse. Fariss’s point is that it may hide improvement."},
+     {t:"The constant score shows selection bias in which kinds of states ratify treaties", why:"Selection bias has to do with which states join treaties. Fariss writes about how the scores themselves are produced."}]},
    {id:"e4u11-cp08", lesson:"e4u11-l3", level:3, q:"A dictatorship ratifies several human rights treaties within a year and praises its own record at its UPR, yet its practices don’t change. Which pair of readings best explains the gap?", options:[
-     {t:"Moravcsik’s lock-in and Simmons’s mobilization", why:"Lock-in describes new democracies binding their successors, and mobilization needs citizens able to use the treaty. Neither fits a closed dictatorship."},
-     {t:"Realist “cheap talk” and Hathaway’s expressive function of treaties", ok:true, why:"Right. A realist calls the machinery cheap talk, and Hathaway’s expressive function says ratifying sends a low-cost signal that can replace real change. This combines Lesson 2 (IR lenses on the machinery) with Lesson 3 (Hathaway’s explanation of the commitment–compliance gap)."},
-     {t:"The state has reached rule-consistent behavior, the final phase of the spiral model", why:"Rule-consistent behavior means practice follows the rules. Here practice hasn’t changed."},
-     {t:"Liberal institutionalism: reviews produce public facts, so practice must already have improved", why:"Producing information doesn’t mean practice has improved. The scenario says it hasn’t."}]},
+     {t:"Moravcsik’s lock-in and Simmons’s mobilization", why:"Lock-in is about new democracies that bind their successors, and mobilization needs citizens who are able to use the treaty. Neither fits a closed dictatorship."},
+     {t:"Realist “cheap talk” and Hathaway’s expressive function of treaties", ok:true, why:"A realist would call the reviews cheap talk. Hathaway would say that ratifying is a low-cost signal that can replace real change. This combines Lesson 2 (IR lenses on the machinery) with Lesson 3 (Hathaway’s explanation of the commitment–compliance gap)."},
+     {t:"The state has reached rule-consistent behavior, the final phase of the spiral model", why:"In that phase, a state’s practice follows the rules. Here, practice hasn’t changed."},
+     {t:"Liberal institutionalism: reviews produce public facts, so practice must already have improved", why:"A review can produce public facts without improving anything. We’re told that practices haven’t changed."}]},
    {id:"e4u11-cp09", lesson:"e4u11-l4", level:1, q:"Amina, a legal scholar, argues for ending child marriage using arguments from within her own religious and legal tradition, and invites dialogue with other traditions. Whose approach is this closest to?", options:[
-     {t:"Radical relativism", why:"Radical relativism treats culture as the only source of moral validity, so it gives no basis for arguing for change across traditions."},
-     {t:"Makau Mutua’s “savages, victims and saviors” critique", why:"Mutua criticizes how human rights stories cast their characters. Amina is building support for a right from inside her tradition."},
-     {t:"Vasak’s three generations of rights", why:"Vasak’s scheme classifies kinds of rights. It isn’t a method for justifying rights within a culture."},
-     {t:"An-Na’im’s cross-cultural legitimacy", ok:true, why:"Right. An-Na’im argued that rights last when people can justify them from within their own traditions, through internal and cross-cultural dialogue."}]},
+     {t:"Radical relativism", why:"A radical relativist sees culture as the only source of moral validity, so they’d have no basis for arguing for change across traditions."},
+     {t:"Makau Mutua’s “savages, victims and saviors” critique", why:"Mutua criticizes the roles that people get in human rights stories. Amina is building support for a right from inside her own tradition."},
+     {t:"Vasak’s three generations of rights", why:"Vasak’s scheme classifies kinds of rights. It doesn’t tell you how to justify a right within a culture."},
+     {t:"An-Na’im’s cross-cultural legitimacy", ok:true, why:"An-Na’im argued that rights last when people can justify them from within their own traditions, through internal and cross-cultural dialogue."}]},
    {id:"e4u11-cp10", lesson:"e4u11-l4", level:2, q:"Marco believes his state has violated his right to food. Can he take a complaint to a UN body?", options:[
-     {t:"No: economic and social rights are only goals, so no complaint procedure exists", why:"An optional protocol to the ICESCR (2008, in force 2013) allows individual complaints. General Comment No. 3 sets minimum core obligations."},
-     {t:"Yes, to the Security Council, which can enforce the right", why:"The Security Council doesn’t hear individual human rights complaints."},
-     {t:"Yes, if his state has ratified the ICESCR’s Optional Protocol", ok:true, why:"Right. The committee’s views are not enforceable, though many argue states must consider them in good faith. This combines Lesson 4 (the 2008 Optional Protocol on economic and social rights) with Lesson 2 (complaints need an optional protocol, and “views” can’t be enforced)."},
-     {t:"Yes, any individual from any state may complain, without using national courts first", why:"Complaints are possible only against states that accepted the procedure. Domestic remedies must normally be used up first."}]},
+     {t:"No: economic and social rights are only goals, so no complaint procedure exists", why:"An optional protocol to the ICESCR (2008, in force 2013) allows individuals to complain. General Comment No. 3 also sets minimum core obligations."},
+     {t:"Yes, to the Security Council, which can enforce the right", why:"The Security Council doesn’t hear complaints from individuals about human rights."},
+     {t:"Yes, if his state has ratified the ICESCR’s Optional Protocol", ok:true, why:"The committee’s views can’t be enforced, though many argue that states must consider them in good faith. This combines Lesson 4 (the 2008 Optional Protocol on economic and social rights) with Lesson 2 (complaints need an optional protocol, and “views” can’t be enforced)."},
+     {t:"Yes, any individual from any state may complain, without using national courts first", why:"People can complain only about states that have accepted the procedure. They normally also have to go through the courts at home first."}]},
    {id:"e4u11-cp11", lesson:"e4u11-l5", level:3, q:"A minister argues: “The three-part test allows torture if a law permits it, the aim is national security and it is proportionate to an imminent attack.” What is the best reply?", options:[
-     {t:"The ban on torture is absolute, so no balancing test applies to it", ok:true, why:"Right. Some rights, such as the ban on torture, are absolute and allow no balancing at all, whatever the law or aim. The three-part test is for restrictable rights such as privacy or expression."},
-     {t:"He is right, as long as the law allowing it is published in advance", why:"Being provided by law is one part of the test for restrictable rights. It can’t make torture lawful."},
-     {t:"He is right, but only for detainees who are not citizens of the state", why:"The ban on torture protects every person. Human rights law even forbids sending anyone to face torture abroad."},
-     {t:"He is right if a truth commission later grants the officials an amnesty", why:"An amnesty decision years later can’t make an act lawful at the time, and torture is never permitted."}]},
+     {t:"The ban on torture is absolute, so no balancing test applies to it", ok:true, why:"Some rights, such as the ban on torture, are absolute, and no law or aim can be balanced against them. The three-part test is for rights that may be restricted, such as privacy or expression."},
+     {t:"He is right, as long as the law allowing it is published in advance", why:"“Provided by law” is only one part of the test for rights that may be restricted. A law can’t make torture lawful."},
+     {t:"He is right, but only for detainees who are not citizens of the state", why:"The ban on torture protects every person. Human rights law even forbids sending anyone to a place where they’d face torture."},
+     {t:"He is right if a truth commission later grants the officials an amnesty", why:"An amnesty years later can’t make an act lawful at the time, and torture is never permitted."}]},
    {id:"e4u11-cp12", lesson:"e4u11-l5", level:3, q:"A draft paragraph reads: “A barbaric regime brutalized helpless villagers until heroic Western NGOs came to save them.” Which feedback best uses the unit?", options:[
-     {t:"It is fine, because NGO accounts are neutral", why:"The unit says to treat every source as having a position, including NGOs, governments and UN bodies."},
-     {t:"It tells Mutua’s savage–victim–savior story; describe and attribute instead", ok:true, why:"Right. Use neutral verbs, attribute claims, and add the government’s reply and local actors. This combines Lesson 4 (Mutua’s critique) with Lesson 5 (description, attribution and clearly marked evaluation)."},
-     {t:"Remove only the word “heroic”; the rest is plain description", why:"“Barbaric”, “brutalized” and “helpless” are also evaluative and unattributed, and the whole story shape is the problem."},
-     {t:"Replace it with the government’s account, because official sources are neutral", why:"Swapping one side’s story for the other’s isn’t neutral. Attribute both and describe the evidence."}]},
+     {t:"It is fine, because NGO accounts are neutral", why:"The unit tells you to treat every source as having a position. That includes NGOs, governments and UN bodies."},
+     {t:"It tells Mutua’s savage–victim–savior story; describe and attribute instead", ok:true, why:"Use neutral verbs, say who claims what, and add the government’s reply and the local actors. This combines Lesson 4 (Mutua’s critique) with Lesson 5 (description, attribution and clearly marked evaluation)."},
+     {t:"Remove only the word “heroic”; the rest is plain description", why:"“Barbaric”, “brutalized” and “helpless” also judge, and the draft doesn’t say whose judgment it is. The way the whole story is told is the problem."},
+     {t:"Replace it with the government’s account, because official sources are neutral", why:"You won’t be neutral if you replace one side’s story with the other’s. Say who claims what on both sides, and describe the evidence."}]},
   ],
   codex:[
    {id:"human-rights-histories", title:"Histories of human rights", aka:["origins of human rights","Moyn–Sikkink debate","the last utopia debate"], tags:["human rights","history","historiography"],
@@ -1162,233 +1162,233 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"e4u11-q01", lesson:"e4u11-l1", level:1, q:"What is the central claim of Samuel Moyn’s *The Last Utopia* (2010)?", options:[
-     {t:"Human rights as a movement broke through in the 1970s", ok:true, why:"Right. The international movement grew after other utopias faded. Moyn accepts older rights talk but dates the movement to the 1970s."},
-     {t:"Human rights began with the Cyrus Cylinder", why:"Moyn rejects long histories of this kind."},
-     {t:"Human rights were invented by Latin American diplomats in 1945", why:"That is closer to Sikkink’s and Glendon’s emphasis, not Moyn’s."},
-     {t:"Human rights are a utopia that has now been fully achieved", why:"“Last utopia” means the last remaining utopian project, not an achieved one."}]},
+     {t:"Human rights as a movement broke through in the 1970s", ok:true, why:"Moyn says that the international movement grew after other utopias had faded. He accepts that people talked about rights earlier, but he dates the movement to the 1970s."},
+     {t:"Human rights began with the Cyrus Cylinder", why:"Moyn rejects long histories like this one."},
+     {t:"Human rights were invented by Latin American diplomats in 1945", why:"Sikkink and Glendon stress Latin America’s role more than Moyn does."},
+     {t:"Human rights are a utopia that has now been fully achieved", why:"“Last utopia” means the last utopian project that remained. It doesn’t mean that the utopia has been achieved."}]},
    {id:"e4u11-q02", lesson:"e4u11-l1", level:2, q:"Which piece of evidence would Kathryn Sikkink most likely use against Moyn?", options:[
-     {t:"The American Declaration of the Rights and Duties of Man, adopted in Bogotá in 1948", ok:true, why:"Right. Sikkink uses Latin American leadership in the 1940s to show diverse, earlier origins."},
-     {t:"Amnesty International’s Nobel Peace Prize in 1977", why:"That supports Moyn’s 1970s breakthrough."},
-     {t:"US President Carter’s human rights policy from 1977", why:"Another of Moyn’s 1970s markers."},
-     {t:"The Helsinki Final Act of 1975", why:"Also part of Moyn’s 1970s story."}]},
+     {t:"The American Declaration of the Rights and Duties of Man, adopted in Bogotá in 1948", ok:true, why:"Sikkink points to Latin American leadership in the 1940s to show that human rights had earlier and more diverse origins."},
+     {t:"Amnesty International’s Nobel Peace Prize in 1977", why:"The 1977 prize supports Moyn’s idea of a breakthrough in the 1970s."},
+     {t:"US President Carter’s human rights policy from 1977", why:"Carter’s policy is another of the signs that Moyn uses for the 1970s."},
+     {t:"The Helsinki Final Act of 1975", why:"The Helsinki Final Act also belongs to Moyn’s story about the 1970s."}]},
    {id:"e4u11-q03", lesson:"e4u11-l1", level:1, q:"Which drafter of the UDHR is widely credited with changing “all men” to “all human beings” in Article 1?", options:[
-     {t:"Hansa Mehta of India", ok:true, why:"Correct; she was also a women’s rights campaigner."},
-     {t:"René Cassin of France", why:"Cassin reorganized the draft; the Article 1 wording change is credited to Mehta."},
-     {t:"John Humphrey of Canada", why:"Humphrey wrote the first draft as a UN official."},
-     {t:"Charles Malik of Lebanon", why:"Malik was rapporteur and chaired the Third Committee in 1948."}]},
+     {t:"Hansa Mehta of India", ok:true, why:"Mehta was also a women’s rights campaigner."},
+     {t:"René Cassin of France", why:"Cassin reorganized the draft. The change in Article 1 is credited to someone else."},
+     {t:"John Humphrey of Canada", why:"Humphrey wrote the first draft as a UN official. The change in Article 1 came later."},
+     {t:"Charles Malik of Lebanon", why:"Malik was rapporteur and chaired the Third Committee in 1948. The change in Article 1 is credited to someone else."}]},
    {id:"e4u11-q04", lesson:"e4u11-l1", level:1, q:"The UDHR was adopted on December 10, 1948, by what vote?", options:[
-     {t:"48 in favor, none against, 8 abstentions", ok:true, why:"Correct. The abstainers were six communist states, Saudi Arabia and South Africa."},
-     {t:"Unanimously, with no abstentions", why:"Eight states abstained."},
-     {t:"51 in favor, 2 against", why:"No state voted against."},
-     {t:"193 in favor", why:"The UN had far fewer members in 1948; 193 is today’s membership."}]},
+     {t:"48 in favor, none against, 8 abstentions", ok:true, why:"The eight states that abstained were six communist states, Saudi Arabia and South Africa."},
+     {t:"Unanimously, with no abstentions", why:"No state voted against the UDHR, but eight states abstained."},
+     {t:"51 in favor, 2 against", why:"No state voted against the UDHR."},
+     {t:"193 in favor", why:"The UN had far fewer members in 1948. It has 193 members today."}]},
    {id:"e4u11-q05", lesson:"e4u11-l1", level:2, q:"Critics say long histories of human rights are often anachronistic. What do they mean?", options:[
-     {t:"They project today’s idea of rights onto older texts", ok:true, why:"Right. Older texts often describe rulers’ duties or justice, not individual rights held against the state. Anachronism means attributing present concepts to the past."},
-     {t:"Old documents are too difficult for modern readers to understand", why:"The point is about concepts, not difficulty."},
-     {t:"Long histories focus too much on the 1970s", why:"Long histories reach much further back; the 1970s focus is Moyn’s."},
-     {t:"Long histories ignore Europe", why:"Most long histories are, if anything, centered on Europe."}]},
+     {t:"They project today’s idea of rights onto older texts", ok:true, why:"Older texts often describe a ruler’s duties or justice. They don’t speak of individual rights that people hold against the state. A history is anachronistic when it attributes present-day concepts to the past."},
+     {t:"Old documents are too difficult for modern readers to understand", why:"The critics are talking about concepts. They don’t mean that the texts are hard to read."},
+     {t:"Long histories focus too much on the 1970s", why:"Long histories reach much further back. It’s Moyn who focuses on the 1970s."},
+     {t:"Long histories ignore Europe", why:"If anything, most long histories center on Europe."}]},
    {id:"e4u11-q06", lesson:"e4u11-l1", level:3, q:"Oluwaseun argues: “Since most of Africa was colonized in 1948, the UDHR cannot claim universal legitimacy.” Which reply best reflects the scholarship?", options:[
-     {t:"The absence is real, but new states soon reshaped rights law", ok:true, why:"Right. Burke, Jensen and others show that newly independent states soon adopted and reshaped human rights law, for example with ICERD in 1965. A balanced answer accepts the fact and adds the later evidence."},
-     {t:"The claim is false because African states drafted the UDHR", why:"Most of Africa was indeed absent in 1948."},
-     {t:"Legitimacy depends only on the vote count in 1948", why:"Legitimacy is a broader question that includes later acceptance and use."},
-     {t:"The UDHR was later replaced by a new declaration drafted in Africa", why:"No such replacement exists; the African Charter is a regional treaty."}]},
+     {t:"The absence is real, but new states soon reshaped rights law", ok:true, why:"Burke, Jensen and others show that newly independent states soon adopted and reshaped human rights law, for example with ICERD in 1965. A balanced answer accepts that they were absent in 1948 and adds this later evidence."},
+     {t:"The claim is false because African states drafted the UDHR", why:"Oluwaseun has this fact right. Most of Africa was absent in 1948."},
+     {t:"Legitimacy depends only on the vote count in 1948", why:"Legitimacy is a broader question. It also depends on whether people accepted and used the UDHR later."},
+     {t:"The UDHR was later replaced by a new declaration drafted in Africa", why:"The UDHR hasn’t been replaced. The African Charter is a regional treaty."}]},
    {id:"e4u11-q07", lesson:"e4u11-l1", level:1, q:"What does the “International Bill of Human Rights” consist of?", options:[
-     {t:"The UDHR plus the ICCPR and the ICESCR", ok:true, why:"Correct: the Declaration and the two 1966 covenants."},
-     {t:"The UN Charter and the Geneva Conventions", why:"Those are other foundational texts, not the International Bill."},
-     {t:"All nine core treaties", why:"The term refers only to the UDHR and the two covenants."},
-     {t:"The European and American conventions", why:"Those are regional treaties."}]},
+     {t:"The UDHR plus the ICCPR and the ICESCR", ok:true, why:"The two covenants were both adopted in 1966."},
+     {t:"The UN Charter and the Geneva Conventions", why:"These are other important founding texts, but they aren’t part of the International Bill."},
+     {t:"All nine core treaties", why:"The name covers only the UDHR and the two covenants, not all nine treaties."},
+     {t:"The European and American conventions", why:"The European and American conventions are regional treaties."}]},
    {id:"e4u11-q08", lesson:"e4u11-l1", level:2, q:"Why is Vasak’s “three generations of rights” scheme contested?", options:[
-     {t:"It can suggest a ranking of rights", ok:true, why:"Right. A ranking and sequence clash with the UN principle that rights are indivisible. Critics worry that “first generation” sounds more important or more urgent."},
-     {t:"It was never published", why:"Vasak set it out in 1977."},
-     {t:"It includes only civil and political rights", why:"It covers three kinds, including economic and solidarity rights."},
-     {t:"It was rejected by every scholar immediately", why:"It is widely used as a teaching device, despite criticism."}]},
+     {t:"It can suggest a ranking of rights", ok:true, why:"A ranking or an order would clash with the UN principle that rights are indivisible. Critics worry that “first generation” sounds more important or more urgent."},
+     {t:"It was never published", why:"Vasak published the scheme in 1977."},
+     {t:"It includes only civil and political rights", why:"The scheme covers three kinds of rights, including economic and solidarity rights."},
+     {t:"It was rejected by every scholar immediately", why:"Teachers still use the scheme widely, although it has been criticized."}]},
    {id:"e4u11-q09", lesson:"e4u11-l1", level:3, q:"Mei is writing about Maritain’s remark that the UNESCO participants agreed on rights “on condition that no one asks us why”. Which interpretation fits the lesson best?", options:[
-     {t:"They agreed on rights but not on their basis", ok:true, why:"Right. Practical agreement without a shared philosophical foundation is seen by some as a strength and by others as a weakness."},
-     {t:"The drafters refused to discuss the content of rights", why:"They debated the content in great detail; it was the justification they did not share."},
-     {t:"Maritain opposed the Declaration", why:"Maritain was describing how agreement was possible."},
-     {t:"It proves human rights have no foundation at all", why:"That overstates it; it shows foundations differ."}]},
+     {t:"They agreed on rights but not on their basis", ok:true, why:"They could agree on a list of rights without sharing a philosophy behind it. Some see this as a strength, and others see it as a weakness."},
+     {t:"The drafters refused to discuss the content of rights", why:"They debated the content in great detail. What they didn’t share was the justification."},
+     {t:"Maritain opposed the Declaration", why:"Maritain wasn’t opposing the Declaration. He was explaining how agreement was possible."},
+     {t:"It proves human rights have no foundation at all", why:"This goes too far. The remark shows that people had different foundations for rights."}]},
    /* ---- Lesson 2 ---- */
    {id:"e4u11-q10", lesson:"e4u11-l2", level:1, q:"What distinguishes treaty-based bodies from Charter-based bodies?", options:[
-     {t:"Their legal basis and which states they cover", ok:true, why:"Correct. Treaty bodies are independent experts covering only states parties; Charter bodies derive from the UN Charter and cover all members."},
-     {t:"Treaty bodies are made up of government representatives", why:"Treaty bodies are made up of independent experts."},
-     {t:"Charter bodies issue binding judgments", why:"No UN human rights body issues binding judgments on states."},
-     {t:"There is no difference", why:"The distinction matters for membership, coverage and authority."}]},
+     {t:"Their legal basis and which states they cover", ok:true, why:"Treaty bodies are made up of independent experts and cover only states parties. Charter bodies get their authority from the UN Charter and cover all UN members."},
+     {t:"Treaty bodies are made up of government representatives", why:"Treaty bodies are made up of independent experts, not of government representatives."},
+     {t:"Charter bodies issue binding judgments", why:"No UN human rights body can issue binding judgments on states."},
+     {t:"There is no difference", why:"The two kinds differ in who sits on them, which states they cover and what authority they have."}]},
    {id:"e4u11-q11", lesson:"e4u11-l2", level:1, q:"How many seats does the Human Rights Council have, and how are they shared?", options:[
-     {t:"47, allocated among the five UN regional groups", ok:true, why:"Correct: 13 African, 13 Asia-Pacific, 8 Latin America and Caribbean, 7 Western Europe and others, and 6 Eastern Europe."},
-     {t:"15, with five permanent members", why:"That is the Security Council."},
-     {t:"193, one per UN member", why:"That is the General Assembly."},
-     {t:"18 independent experts", why:"That describes the size of some treaty bodies."}]},
+     {t:"47, allocated among the five UN regional groups", ok:true, why:"There are 13 seats for Africa, 13 for Asia-Pacific, 8 for Latin America and the Caribbean, 7 for Western Europe and others, and 6 for Eastern Europe."},
+     {t:"15, with five permanent members", why:"The Security Council has 15 seats and five permanent members."},
+     {t:"193, one per UN member", why:"The General Assembly has one seat for every UN member, so it has 193."},
+     {t:"18 independent experts", why:"Some treaty bodies have 18 independent experts, but the Council is made up of states."}]},
    {id:"e4u11-q12", lesson:"e4u11-l2", level:2, q:"Sione wants a UN expert to examine prison conditions in a country. The government has not invited anyone. What is most accurate?", options:[
-     {t:"A rapporteur can report, but a visit needs an invitation", ok:true, why:"Right. A special rapporteur can write to the government and report publicly. Visits need consent; communications and reports do not."},
-     {t:"A special rapporteur can enter without consent", why:"Visits require the state’s invitation."},
-     {t:"Only the Security Council can ask questions about prisons", why:"Special procedures and treaty bodies regularly address detention."},
-     {t:"Nothing can be done without a treaty body’s judgment", why:"Treaty bodies do not issue judgments, and other tools exist."}]},
+     {t:"A rapporteur can report, but a visit needs an invitation", ok:true, why:"A special rapporteur can write to the government and report publicly without its consent. Only a visit needs an invitation."},
+     {t:"A special rapporteur can enter without consent", why:"A special rapporteur can’t visit a country unless the state invites them."},
+     {t:"Only the Security Council can ask questions about prisons", why:"Special procedures and treaty bodies regularly deal with detention, so the Security Council isn’t the only one."},
+     {t:"Nothing can be done without a treaty body’s judgment", why:"Treaty bodies don’t issue judgments, and there are other tools that Sione could use."}]},
    {id:"e4u11-q13", lesson:"e4u11-l2", level:1, q:"What are the Paris Principles?", options:[
-     {t:"UN standards (1993) for national human rights institutions", ok:true, why:"Correct. They set standards for the independence, mandate and funding of NHRIs and guide their accreditation."},
-     {t:"The rules of the European Court of Human Rights", why:"The Court follows the European Convention and its rules of court."},
-     {t:"The principles of the Paris climate agreement", why:"A different instrument altogether."},
+     {t:"UN standards (1993) for national human rights institutions", ok:true, why:"The Paris Principles set standards for the independence, mandate and funding of NHRIs, and they guide their accreditation."},
+     {t:"The rules of the European Court of Human Rights", why:"The European Court follows the European Convention and its own rules of court."},
+     {t:"The principles of the Paris climate agreement", why:"The Paris climate agreement is a completely different document."},
      {t:"The 1948 rules for drafting the UDHR", why:"The UDHR was adopted in Paris, but the Paris Principles date from 1993."}]},
    {id:"e4u11-q14", lesson:"e4u11-l2", level:2, q:"Which regional system is known for “peoples’ rights” and individual duties, and decided *SERAC v. Nigeria* on the Ogoni people?", options:[
-     {t:"The African system", ok:true, why:"Correct: the African Charter and Commission."},
-     {t:"The European system", why:"The European Convention focuses on individual civil and political rights."},
-     {t:"The Inter-American system", why:"Its landmark *Velásquez Rodríguez* case concerned disappearance."},
-     {t:"The ASEAN system", why:"AICHR hears no complaints."}]},
+     {t:"The African system", ok:true, why:"The African Charter includes peoples’ rights and individual duties, and the African Commission decided the Ogoni case."},
+     {t:"The European system", why:"The European Convention focuses on the civil and political rights of individuals."},
+     {t:"The Inter-American system", why:"The landmark case of the Inter-American system is *Velásquez Rodríguez*, which concerned a disappearance."},
+     {t:"The ASEAN system", why:"ASEAN’s commission, the AICHR, doesn’t hear complaints."}]},
    {id:"e4u11-q15", lesson:"e4u11-l2", level:3, q:"Hana compares two outputs on the same country: a treaty body’s detailed concluding observations and a UPR outcome with many mild recommendations from friendly states. What best explains the difference?", options:[
-     {t:"Independent experts versus peer review among states", ok:true, why:"Right. Treaty bodies apply a treaty; in the UPR, politics shapes who recommends what. Different authors, different logics."},
+     {t:"Independent experts versus peer review among states", ok:true, why:"The experts in a treaty body apply a treaty. In the UPR, states review each other, and politics shapes who recommends what."},
      {t:"The UPR has no recommendations", why:"The UPR produces many recommendations."},
-     {t:"Treaty bodies are elected by the country under review", why:"Members are elected by states parties and serve in their personal capacity."},
-     {t:"The two must always say the same thing", why:"They are separate mechanisms with different methods."}]},
+     {t:"Treaty bodies are elected by the country under review", why:"The members of treaty bodies are elected by the states parties, and they serve in their personal capacity."},
+     {t:"The two must always say the same thing", why:"They’re separate mechanisms with different methods, so they can come to different results."}]},
    {id:"e4u11-q16", lesson:"e4u11-l2", level:2, q:"Which statement about the UN human rights system in 2025–26 is accurate?", options:[
-     {t:"Budget cuts reduced treaty body meetings in 2025", ok:true, why:"Correct. Meeting time fell by about 30%, and some committees canceled sessions for the first time, according to the High Commissioner’s figures as compiled by the International Service for Human Rights."},
-     {t:"The treaty bodies were abolished in 2025", why:"They continue, with reduced meeting time."},
-     {t:"OHCHR received more money than ever before in 2025", why:"It received only part of its approved budget."},
-     {t:"All UPR reviews were canceled in 2025", why:"Reviews continued; the US review was rescheduled after the US did not take part."}]},
+     {t:"Budget cuts reduced treaty body meetings in 2025", ok:true, why:"Meeting time fell by about 30%, and some committees canceled sessions for the first time. These are the High Commissioner’s figures, as compiled by the International Service for Human Rights."},
+     {t:"The treaty bodies were abolished in 2025", why:"The treaty bodies still exist, but they have less meeting time."},
+     {t:"OHCHR received more money than ever before in 2025", why:"OHCHR received only part of its approved budget in 2025."},
+     {t:"All UPR reviews were canceled in 2025", why:"Reviews went on in 2025. The US review was rescheduled after the US did not take part."}]},
    {id:"e4u11-q17", lesson:"e4u11-l2", level:1, q:"What is the “margin of appreciation”?", options:[
-     {t:"Room the Court gives states on sensitive questions", ok:true, why:"Correct. States may decide such questions their own way, within limits; the European Court still reviews whether states stayed within the limits."},
-     {t:"The period a state has to pay compensation", why:"That is a matter of execution, not the margin."},
-     {t:"A rule that the Court must agree with national courts", why:"The Court can and does find violations despite national decisions."},
-     {t:"The number of judges needed for a decision", why:"That is a procedural rule, unrelated to the margin."}]},
+     {t:"Room the Court gives states on sensitive questions", ok:true, why:"States may decide such questions in their own way, within limits. The European Court still checks whether they stayed within these limits."},
+     {t:"The period a state has to pay compensation", why:"The deadline for paying compensation is part of how a judgment is executed. The margin is about something else."},
+     {t:"A rule that the Court must agree with national courts", why:"The Court doesn’t have to agree with national courts. It can find a violation despite their decisions, and it does."},
+     {t:"The number of judges needed for a decision", why:"The number of judges is a rule of procedure and has nothing to do with the margin."}]},
    {id:"e4u11-q18", lesson:"e4u11-l2", level:3, q:"A minister says: “Our region does not need a human rights court; dialogue works better.” A critic replies: “Without complaints there is no protection.” Which description of ASEAN’s AICHR is accurate and neutral?", options:[
-     {t:"It works by dialogue, with no court; views on this differ", ok:true, why:"Right. It promotes rights by consensus and has no complaint procedure; defenders see this as fitting the ASEAN way, critics as avoiding scrutiny. Both positions are attributed."},
-     {t:"It is a court whose judgments bind ASEAN members", why:"AICHR is not a court."},
-     {t:"It has been abolished", why:"It continues to exist."},
-     {t:"Its members are independent judges elected directly by citizens", why:"Members are appointed by governments."}]},
+     {t:"It works by dialogue, with no court; views on this differ", ok:true, why:"The AICHR promotes rights by consensus and has no complaint procedure. Defenders say that this fits the ASEAN way, and critics say that it avoids scrutiny. The description gives both positions and says who holds them."},
+     {t:"It is a court whose judgments bind ASEAN members", why:"The AICHR isn’t a court, so it can’t issue binding judgments."},
+     {t:"It has been abolished", why:"The AICHR hasn’t been abolished. It continues to exist."},
+     {t:"Its members are independent judges elected directly by citizens", why:"Governments appoint the members of the AICHR."}]},
    /* ---- Lesson 3 ---- */
    {id:"e4u11-q19", lesson:"e4u11-l3", level:1, q:"What is the “commitment–compliance gap”?", options:[
-     {t:"The gap between commitments and actual behavior", ok:true, why:"Correct: promises on paper versus practice."},
-     {t:"The time between signing a treaty and ratifying it at home", why:"That is part of the treaty process, not the gap."},
-     {t:"A gap in the UN budget", why:"Unrelated to the concept."},
-     {t:"The difference between two regional courts", why:"Unrelated to the concept of the gap."}]},
+     {t:"The gap between commitments and actual behavior", ok:true, why:"States make promises on paper, but their practice can look very different."},
+     {t:"The time between signing a treaty and ratifying it at home", why:"The time between signing and ratifying is part of the treaty process. The gap is about something else."},
+     {t:"A gap in the UN budget", why:"The concept has nothing to do with the UN budget."},
+     {t:"The difference between two regional courts", why:"The concept doesn’t compare regional courts."}]},
    {id:"e4u11-q20", lesson:"e4u11-l3", level:2, q:"Hathaway explained her finding by the “expressive function” of treaties. What does that mean?", options:[
-     {t:"Ratifying is a cheap signal that can replace real change", ok:true, why:"Right. The signal of commitment can earn approval; weak enforcement makes it cheap."},
-     {t:"Treaties express the will of the UN Secretary-General", why:"Treaties are agreements between states."},
-     {t:"Treaties are only about free expression", why:"The term refers to the signaling role of ratification."},
-     {t:"Treaties must be read aloud in parliament to take effect", why:"Not a real requirement."}]},
+     {t:"Ratifying is a cheap signal that can replace real change", ok:true, why:"A state can earn approval by signaling commitment. Because enforcement is weak, the signal costs it little."},
+     {t:"Treaties express the will of the UN Secretary-General", why:"The Secretary-General doesn’t decide what’s in a treaty. Treaties are agreements between states."},
+     {t:"Treaties are only about free expression", why:"“Expressive” doesn’t refer to free expression here. Hathaway means that ratification sends a signal."},
+     {t:"Treaties must be read aloud in parliament to take effect", why:"There’s no rule that treaties must be read aloud in parliament."}]},
    {id:"e4u11-q21", lesson:"e4u11-l3", level:2, q:"According to Simmons (2009), in which kind of state do human rights treaties have the largest effects?", options:[
-     {t:"Transitional or partially democratic states", ok:true, why:"Right. People there have both motive and means to mobilize."},
-     {t:"Stable democracies", why:"Rights are already largely protected there, so treaties add less."},
-     {t:"Closed autocracies", why:"People there cannot easily use treaties."},
-     {t:"States that have not ratified", why:"The question is about the effects of ratification."}]},
+     {t:"Transitional or partially democratic states", ok:true, why:"In these states, people have both a motive and the means to mobilize."},
+     {t:"Stable democracies", why:"In stable democracies, rights are already largely protected, so treaties add less."},
+     {t:"Closed autocracies", why:"In closed autocracies, people can’t easily use treaties."},
+     {t:"States that have not ratified", why:"The question is about the effects of treaties, so the states have to have ratified them."}]},
    {id:"e4u11-q22", lesson:"e4u11-l3", level:3, q:"Researchers find that multi-party dictatorships are more likely both to join the torture convention and to torture. Which interpretation is best?", options:[
-     {t:"A common cause may drive both", ok:true, why:"Right. Organized opposition may lead such regimes both to repress more and to make concessions like ratifying, so the correlation does not show the treaty causes torture. This is Vreeland’s (2008) argument about a common cause."},
-     {t:"Joining the convention causes governments to torture", why:"That reads correlation as causation."},
-     {t:"The data must be wrong", why:"The pattern can be explained without dismissing the data."},
-     {t:"Only democracies join treaties", why:"Many non-democracies have ratified."}]},
+     {t:"A common cause may drive both", ok:true, why:"Organized opposition may lead such regimes to repress more and also to make concessions, such as ratifying. So the correlation doesn’t show that the treaty causes torture. This is Vreeland’s (2008) argument."},
+     {t:"Joining the convention causes governments to torture", why:"The two things go together, but that doesn’t show that one causes the other."},
+     {t:"The data must be wrong", why:"There’s an explanation for this pattern, so we don’t have to dismiss the data."},
+     {t:"Only democracies join treaties", why:"Many states that aren’t democracies have ratified treaties."}]},
    {id:"e4u11-q23", lesson:"e4u11-l3", level:1, q:"Which is the correct order of the first three phases of the spiral model?", options:[
-     {t:"Repression, denial, tactical concessions", ok:true, why:"Correct; prescriptive status and rule-consistent behavior follow."},
-     {t:"Denial, repression, prescriptive status", why:"Repression comes first, and concessions come before prescriptive status."},
-     {t:"Tactical concessions, repression, denial", why:"Concessions come third."},
-     {t:"Prescriptive status, denial, repression", why:"This reverses the model."}]},
+     {t:"Repression, denial, tactical concessions", ok:true, why:"After these three phases come prescriptive status and rule-consistent behavior."},
+     {t:"Denial, repression, prescriptive status", why:"In the model, repression comes first, and concessions come before prescriptive status."},
+     {t:"Tactical concessions, repression, denial", why:"In the model, concessions come third."},
+     {t:"Prescriptive status, denial, repression", why:"This order runs through the model backward."}]},
    {id:"e4u11-q24", lesson:"e4u11-l3", level:2, q:"A government that had long dismissed criticism as interference releases some political prisoners and invites a UN expert, while saying nothing has changed. Which phase is this?", options:[
-     {t:"Tactical concessions", ok:true, why:"Right. Steps to ease pressure without accepting the norms."},
-     {t:"Prescriptive status", why:"That needs acceptance of the norms in law and discourse."},
-     {t:"Repression", why:"The government is already engaging with outside pressure."},
-     {t:"Rule-consistent behavior", why:"Practice has not yet changed overall."}]},
+     {t:"Tactical concessions", ok:true, why:"The government takes steps to ease the pressure, but it doesn’t accept the norms."},
+     {t:"Prescriptive status", why:"For prescriptive status, the government would have to accept the norms in its laws and in what it says."},
+     {t:"Repression", why:"The government is already dealing with outside pressure, so it’s past this phase."},
+     {t:"Rule-consistent behavior", why:"The government’s practice hasn’t changed overall yet."}]},
    {id:"e4u11-q25", lesson:"e4u11-l3", level:2, q:"What did Christopher Fariss (2014) argue about human rights data?", options:[
-     {t:"Stricter monitors can make constant scores hide improvement", ok:true, why:"Right. This is the changing standard of accountability: monitors look harder and judge more strictly over time."},
-     {t:"Human rights data are fabricated", why:"He argued for correcting a bias, not that data are fabricated."},
-     {t:"Human rights have worsened everywhere since 1980", why:"His corrected estimates suggest improvement."},
-     {t:"Only government statistics should be used", why:"The datasets rely mainly on NGO and State Department reports."}]},
+     {t:"Stricter monitors can make constant scores hide improvement", ok:true, why:"Fariss calls this the changing standard of accountability. Over time, monitors look harder and judge more strictly."},
+     {t:"Human rights data are fabricated", why:"Fariss didn’t say that the data are fabricated. He argued that a bias in them should be corrected."},
+     {t:"Human rights have worsened everywhere since 1980", why:"His corrected estimates suggest that human rights have improved."},
+     {t:"Only government statistics should be used", why:"The datasets rely mainly on reports from NGOs and the State Department."}]},
    {id:"e4u11-q26", lesson:"e4u11-l3", level:3, q:"Tomás writes: “Since abuses persist in most countries, human rights law has failed.” Which response best uses the lesson?", options:[
-     {t:"It depends on the benchmark", ok:true, why:"Right. Sikkink compares with the past and sees progress, pessimists compare with the ideal; a strong claim specifies the right, mechanism, type of state and period. This reframes a sweeping claim into a testable one."},
-     {t:"He is right; every study shows no effect", why:"Studies such as Simmons (2009) find conditional effects."},
-     {t:"He is wrong; every study shows strong effects", why:"Evidence is mixed and conditional."},
-     {t:"The question cannot be studied at all", why:"It is studied, with careful designs."}]},
+     {t:"It depends on the benchmark", ok:true, why:"Sikkink compares today with the past and sees progress. Pessimists compare today with the ideal. Tomás could make his claim testable by naming the right, the mechanism, the type of state and the period."},
+     {t:"He is right; every study shows no effect", why:"Some studies do show effects. Simmons (2009), for example, finds that they depend on conditions."},
+     {t:"He is wrong; every study shows strong effects", why:"The evidence is mixed, and the effects depend on conditions."},
+     {t:"The question cannot be studied at all", why:"Researchers do study this question, with careful designs."}]},
    {id:"e4u11-q27", lesson:"e4u11-l3", level:1, q:"In *The Persistent Power of Human Rights* (2013), what does “limited statehood” refer to?", options:[
-     {t:"Governments lacking capacity, not will", ok:true, why:"Correct. A government that cannot implement its decisions may fail to comply despite good will."},
-     {t:"States that are not UN members", why:"It concerns capacity, not membership."},
-     {t:"Small states with few people", why:"Size is not the issue; control is."},
-     {t:"States that limit their own power by treaty", why:"That is a different idea."}]},
+     {t:"Governments lacking capacity, not will", ok:true, why:"A government that can’t implement its own decisions may fail to comply, even if it wants to."},
+     {t:"States that are not UN members", why:"The term is about what a government is able to do. It has nothing to do with UN membership."},
+     {t:"Small states with few people", why:"The size of a state doesn’t matter here. What matters is whether the government has control."},
+     {t:"States that limit their own power by treaty", why:"When a state limits its own power by treaty, that’s a different idea."}]},
    /* ---- Lesson 4 ---- */
    {id:"e4u11-q28", lesson:"e4u11-l4", level:1, q:"What did the governments’ Bangkok Declaration of April 1993 say about universality?", options:[
-     {t:"Universal, but with regional particularities in mind", ok:true, why:"Correct. Rights are universal in nature, but national and regional particularities must be kept in mind. The declaration also stressed sovereignty and non-interference."},
-     {t:"Human rights are a Western idea that Asia should reject", why:"It accepted universality."},
-     {t:"Culture can never be considered", why:"It stressed cultural and regional backgrounds."},
-     {t:"Only economic rights are universal", why:"It did not say this, though it stressed the right to development."}]},
+     {t:"Universal, but with regional particularities in mind", ok:true, why:"The declaration says that rights are universal in nature, but that national and regional particularities must be kept in mind. It also stressed sovereignty and non-interference."},
+     {t:"Human rights are a Western idea that Asia should reject", why:"The Bangkok Declaration accepted that human rights are universal."},
+     {t:"Culture can never be considered", why:"The Bangkok Declaration stressed cultural and regional backgrounds, so it did want culture to be considered."},
+     {t:"Only economic rights are universal", why:"The declaration didn’t say this, though it did stress the right to development."}]},
    {id:"e4u11-q29", lesson:"e4u11-l4", level:1, q:"Which phrase comes from the Vienna Declaration of 1993?", options:[
-     {t:"All human rights are universal, indivisible and interdependent and interrelated", ok:true, why:"Correct (paragraph 5)."},
-     {t:"Sovereignty as responsibility", why:"That idea is associated with Francis Deng and R2P."},
-     {t:"Anarchy is what states make of it", why:"That is Wendt (1992)."},
-     {t:"Protect, respect and remedy", why:"That is the business and human rights framework."}]},
+     {t:"All human rights are universal, indivisible and interdependent and interrelated", ok:true, why:"You can find this phrase in paragraph 5 of the Vienna Declaration."},
+     {t:"Sovereignty as responsibility", why:"“Sovereignty as responsibility” is associated with Francis Deng and R2P."},
+     {t:"Anarchy is what states make of it", why:"Wendt wrote this in 1992."},
+     {t:"Protect, respect and remedy", why:"“Protect, respect and remedy” is the framework for business and human rights."}]},
    {id:"e4u11-q30", lesson:"e4u11-l4", level:2, q:"Which position is closest to Donnelly’s “relative universality”?", options:[
-     {t:"Fair trials are universal; their procedures may vary", ok:true, why:"Right. Legal systems may organize trials differently within limits. The concept is universal and the implementation varies."},
-     {t:"Each culture decides which rights exist", why:"That is strong or radical relativism."},
-     {t:"Every state must use identical procedures for fair trials", why:"That is radical universalism."},
-     {t:"Rights apply only to citizens", why:"Human rights apply to all persons."}]},
+     {t:"Fair trials are universal; their procedures may vary", ok:true, why:"The concept is universal, but how states implement it varies. Legal systems may organize trials differently, within limits."},
+     {t:"Each culture decides which rights exist", why:"If each culture decides which rights exist, that’s strong or radical relativism."},
+     {t:"Every state must use identical procedures for fair trials", why:"If every state must do everything in the same way, that’s radical universalism."},
+     {t:"Rights apply only to citizens", why:"Human rights apply to all people, not only to citizens."}]},
    {id:"e4u11-q31", lesson:"e4u11-l4", level:2, q:"Charlotte Bunch’s “Women’s Rights as Human Rights” (1990) is best known for challenging what?", options:[
-     {t:"The public/private divide in human rights", ok:true, why:"Right. It left violence in homes and families outside human rights. Feminist scholars pushed human rights into the “private” sphere."},
-     {t:"The existence of the UN", why:"She worked within and with the UN system."},
-     {t:"Economic rights", why:"Her focus was gender-based violence and the scope of rights."},
-     {t:"The authority of the European Court of Human Rights", why:"Not the focus of the article."}]},
+     {t:"The public/private divide in human rights", ok:true, why:"The old divide left violence in homes and families outside human rights. Feminist scholars brought human rights into the “private” sphere."},
+     {t:"The existence of the UN", why:"Bunch didn’t question the UN’s existence. She worked within and with the UN system."},
+     {t:"Economic rights", why:"Bunch focused on gender-based violence and on what counts as a human rights issue."},
+     {t:"The authority of the European Court of Human Rights", why:"Bunch’s article doesn’t focus on the European Court."}]},
    {id:"e4u11-q32", lesson:"e4u11-l4", level:2, q:"Which statement about the ICESCR is accurate?", options:[
-     {t:"Some duties, like non-discrimination, apply immediately", ok:true, why:"Correct. It allows progressive realization within available resources. But its committee says minimum core obligations and non-discrimination apply immediately (General Comment No. 3, 1990)."},
-     {t:"It creates no obligations", why:"It creates obligations, some immediate."},
-     {t:"It cannot be enforced by any court anywhere in the world", why:"Courts such as South Africa’s have enforced similar rights; an optional protocol allows complaints."},
-     {t:"It was adopted in 1948 with the UDHR", why:"It was adopted in 1966."}]},
+     {t:"Some duties, like non-discrimination, apply immediately", ok:true, why:"The ICESCR allows progressive realization within available resources. But its committee says that minimum core obligations and non-discrimination apply immediately (General Comment No. 3, 1990)."},
+     {t:"It creates no obligations", why:"The ICESCR does create obligations, and some of them are immediate."},
+     {t:"It cannot be enforced by any court anywhere in the world", why:"Some courts, such as South Africa’s, have enforced similar rights. An optional protocol also allows complaints."},
+     {t:"It was adopted in 1948 with the UDHR", why:"The ICESCR was adopted in 1966."}]},
    {id:"e4u11-q33", lesson:"e4u11-l4", level:1, q:"What are the three pillars of the UN Guiding Principles on Business and Human Rights?", options:[
-     {t:"State duty to protect, corporate responsibility to respect, access to remedy", ok:true, why:"Correct: protect, respect and remedy."},
-     {t:"Prevention, reaction, rebuilding", why:"That resembles R2P’s responsibilities, not the UNGPs."},
-     {t:"Agenda setting, litigation, mobilization", why:"Those are Simmons’s mechanisms."},
-     {t:"Respect, protect, fulfill for companies only", why:"The UNGPs assign protection to states and respect to companies."}]},
+     {t:"State duty to protect, corporate responsibility to respect, access to remedy", ok:true, why:"People often shorten the three pillars to “protect, respect and remedy”."},
+     {t:"Prevention, reaction, rebuilding", why:"Prevention, reaction and rebuilding sound like the responsibilities in R2P, not like the UNGPs."},
+     {t:"Agenda setting, litigation, mobilization", why:"Agenda setting, litigation and mobilization are Simmons’s mechanisms."},
+     {t:"Respect, protect, fulfill for companies only", why:"In the UNGPs, states have the duty to protect, and companies have the responsibility to respect."}]},
    {id:"e4u11-q34", lesson:"e4u11-l4", level:3, q:"Amara reads that the EU “abandoned” its due diligence directive in 2026. What is the accurate, neutral description?", options:[
-     {t:"It was amended to narrow it and delay compliance", ok:true, why:"Right. In February 2026 amendments narrowed it to the largest companies and delayed compliance to 2029; NGOs called it a weakening, business groups a simplification. Facts plus attributed positions."},
-     {t:"The directive was repealed entirely", why:"It was amended, not repealed."},
-     {t:"The directive now applies to all companies of any size", why:"The amendments raised the thresholds."},
-     {t:"Nothing changed", why:"Significant amendments were adopted."}]},
+     {t:"It was amended to narrow it and delay compliance", ok:true, why:"In February 2026, amendments narrowed the directive to the largest companies and delayed compliance to 2029. NGOs called this a weakening, and business groups called it a simplification. A neutral text gives the facts and says who holds which position."},
+     {t:"The directive was repealed entirely", why:"The directive was changed, but it wasn’t repealed."},
+     {t:"The directive now applies to all companies of any size", why:"The amendments raised the thresholds, so fewer companies are covered."},
+     {t:"Nothing changed", why:"The directive was changed in important ways."}]},
    {id:"e4u11-q35", lesson:"e4u11-l4", level:2, q:"Makau Mutua’s “savages, victims and saviors” critique argues that human rights discourse often…", options:[
-     {t:"casts Western actors as saviors", ok:true, why:"Right. It casts Global South states as savages and their people as victims. Mutua wants a less hierarchical practice."},
-     {t:"ignores the role of NGOs entirely", why:"His critique includes Western NGOs among the “saviors”."},
-     {t:"is too focused on economic rights", why:"Not his argument."},
-     {t:"should be abolished", why:"Mutua argues for reconstruction, not abolition."}]},
+     {t:"casts Western actors as saviors", ok:true, why:"In this story, Global South states are the savages and their people are the victims. Mutua wants a practice with less hierarchy."},
+     {t:"ignores the role of NGOs entirely", why:"Mutua does write about NGOs. He counts Western NGOs among the “saviors”."},
+     {t:"is too focused on economic rights", why:"Mutua doesn’t argue this. His critique is about the roles that people get in human rights stories."},
+     {t:"should be abolished", why:"Mutua wants to rebuild human rights, not abolish them."}]},
    {id:"e4u11-q36", lesson:"e4u11-l4", level:3, q:"A government argues that a binding business and human rights treaty would harm investment, while a coalition of NGOs argues that voluntary principles leave victims without remedy. As of November 2026, what was the status of the treaty talks?", options:[
-     {t:"Several drafts, but no agreed text", ok:true, why:"Correct. A Human Rights Council working group negotiates; it held its twelfth session in October 2026, still without an agreed text."},
-     {t:"A treaty entered into force in 2020", why:"No treaty has been agreed."},
-     {t:"The talks were never started", why:"They started in 2014."},
-     {t:"The Guiding Principles became binding in 2011", why:"They remain soft law."}]},
+     {t:"Several drafts, but no agreed text", ok:true, why:"A Human Rights Council working group is negotiating the treaty. It held its twelfth session in October 2026, still without an agreed text."},
+     {t:"A treaty entered into force in 2020", why:"States haven’t agreed on any treaty yet."},
+     {t:"The talks were never started", why:"The talks started in 2014."},
+     {t:"The Guiding Principles became binding in 2011", why:"The Guiding Principles are still soft law."}]},
    /* ---- Lesson 5 ---- */
    {id:"e4u11-q37", lesson:"e4u11-l5", level:1, q:"What is the usual three-part test for restricting a right such as privacy?", options:[
-     {t:"Provided by law, pursuing a legitimate aim, necessary and proportionate", ok:true, why:"Correct: legality, legitimate aim, necessity and proportionality."},
-     {t:"Approved by the UN, popular, and cheap", why:"These are not legal criteria."},
-     {t:"Temporary, secret and effective", why:"Secrecy is not a criterion; legality requires accessible law."},
-     {t:"Signed, ratified and in force", why:"Those are treaty stages."}]},
+     {t:"Provided by law, pursuing a legitimate aim, necessary and proportionate", ok:true, why:"The test asks about legality, a legitimate aim, necessity and proportionality."},
+     {t:"Approved by the UN, popular, and cheap", why:"The law doesn’t ask whether a restriction is popular or cheap, or whether the UN approved it."},
+     {t:"Temporary, secret and effective", why:"A restriction can’t be based on a secret law. Legality requires a law that people can find and read."},
+     {t:"Signed, ratified and in force", why:"Signing, ratifying and entering into force are stages in the life of a treaty."}]},
    {id:"e4u11-q38", lesson:"e4u11-l5", level:2, q:"Why does the human rights layer of non-refoulement matter for a state that is not party to the Refugee Convention?", options:[
-     {t:"Other treaties, such as the ICCPR, forbid such returns too", ok:true, why:"Right. The Convention against Torture and the ICCPR forbid return to a real risk of torture for their states parties. Many Asian states are outside the Refugee Convention but party to these treaties."},
-     {t:"Non-refoulement applies only to Refugee Convention parties", why:"Human rights treaties contain their own obligations."},
-     {t:"It does not matter at all", why:"It matters greatly in regions with few Refugee Convention parties."},
-     {t:"It applies only to recognized refugees", why:"The torture protection covers everyone."}]},
+     {t:"Other treaties, such as the ICCPR, forbid such returns too", ok:true, why:"The Convention against Torture and the ICCPR forbid their states parties to return anyone to a real risk of torture. Many Asian states are outside the Refugee Convention but are parties to these treaties."},
+     {t:"Non-refoulement applies only to Refugee Convention parties", why:"Human rights treaties contain their own obligations on non-refoulement."},
+     {t:"It does not matter at all", why:"It matters a lot in regions where few states are parties to the Refugee Convention."},
+     {t:"It applies only to recognized refugees", why:"Everyone is protected against return to torture, not only recognized refugees."}]},
    {id:"e4u11-q39", lesson:"e4u11-l5", level:2, q:"What did the UN Human Rights Committee decide in *Teitiota v. New Zealand* (views published 2020)?", options:[
-     {t:"No violation, but a door left open", ok:true, why:"Correct. There was no violation on the facts, but climate change could in future make return unlawful under the right to life."},
-     {t:"New Zealand must grant him refugee status", why:"The Committee found no violation."},
-     {t:"Climate change is irrelevant to human rights", why:"The Committee said it could be relevant."},
-     {t:"The case was inadmissible", why:"The Committee examined the merits."}]},
+     {t:"No violation, but a door left open", ok:true, why:"The Committee found no violation on the facts of the case. But it said that climate change could in future make return unlawful under the right to life."},
+     {t:"New Zealand must grant him refugee status", why:"The Committee found no violation, so New Zealand didn’t have to do this."},
+     {t:"Climate change is irrelevant to human rights", why:"The Committee said that climate change could be relevant."},
+     {t:"The case was inadmissible", why:"The Committee did examine the merits of the case."}]},
    {id:"e4u11-q40", lesson:"e4u11-l5", level:1, q:"What was distinctive about South Africa’s Truth and Reconciliation Commission?", options:[
-     {t:"Amnesty in exchange for full disclosure", ok:true, why:"Correct. It offered conditional amnesty for politically motivated crimes in exchange for the whole truth, decided by its Amnesty Committee."},
-     {t:"It prosecuted all perpetrators in an international court", why:"It was not a court and offered amnesty."},
-     {t:"It was run by the United Nations", why:"It was a national body created by South African law."},
-     {t:"It refused to hear victims", why:"Victims’ hearings were central to its work."}]},
+     {t:"Amnesty in exchange for full disclosure", ok:true, why:"The TRC offered conditional amnesty for politically motivated crimes in exchange for the whole truth. Its Amnesty Committee decided who received it."},
+     {t:"It prosecuted all perpetrators in an international court", why:"The TRC wasn’t a court, and it offered amnesty."},
+     {t:"It was run by the United Nations", why:"The TRC was a national body, created by South African law."},
+     {t:"It refused to hear victims", why:"Hearings with victims were central to the TRC’s work."}]},
    {id:"e4u11-q41", lesson:"e4u11-l5", level:2, q:"What is a distinctive feature of Timor-Leste’s CAVR?", options:[
-     {t:"Community reconciliation and the report *Chega!*", ok:true, why:"Correct. Its Community Reconciliation Process handled lesser offenses. *Chega!* estimated at least 102,800 conflict-related deaths."},
-     {t:"It covered only the year 1999", why:"Its mandate ran from April 1974 to October 1999."},
-     {t:"It sentenced Indonesian generals in its own court", why:"It had no power to prosecute."},
-     {t:"It was set up in 2015", why:"It was established in 2001 and reported in 2005."}]},
+     {t:"Community reconciliation and the report *Chega!*", ok:true, why:"The CAVR’s Community Reconciliation Process handled lesser offenses. *Chega!* estimated that there were at least 102,800 conflict-related deaths."},
+     {t:"It covered only the year 1999", why:"The CAVR’s mandate ran from April 1974 to October 1999."},
+     {t:"It sentenced Indonesian generals in its own court", why:"The CAVR had no power to prosecute anyone."},
+     {t:"It was set up in 2015", why:"The CAVR was established in 2001 and reported in 2005."}]},
    {id:"e4u11-q42", lesson:"e4u11-l5", level:2, q:"What was Mahmood Mamdani’s main criticism of South Africa’s TRC?", options:[
-     {t:"It missed apartheid’s everyday system", ok:true, why:"Right (*Diacritics*, 2002). By focusing on individual gross violations, it left out the everyday system and its many beneficiaries."},
-     {t:"It prosecuted too many people", why:"It prosecuted no one; it was not a court."},
-     {t:"It should have been run by the UN, not South Africa", why:"Not his argument."},
-     {t:"It ignored the amnesty question", why:"Amnesty was central to the TRC."}]},
+     {t:"It missed apartheid’s everyday system", ok:true, why:"By focusing on individual gross violations, the TRC left out the everyday system of apartheid and the many people who benefited from it (*Diacritics*, 2002)."},
+     {t:"It prosecuted too many people", why:"The TRC wasn’t a court, and it didn’t prosecute anyone."},
+     {t:"It should have been run by the UN, not South Africa", why:"Mamdani didn’t argue this. He criticized what the TRC looked at, not who ran it."},
+     {t:"It ignored the amnesty question", why:"The TRC didn’t ignore amnesty. Amnesty was central to its work."}]},
    {id:"e4u11-q43", lesson:"e4u11-l5", level:3, q:"Dmitri’s draft says: “The regime’s outrageous spying proves it is evil.” Which revision best fits a seminar paper?", options:[
-     {t:"“A 2021 investigation reported spyware use; the government denied it.”", ok:true, why:"Right: dated and attributed. The paper can then assess, clearly signposted, whether the use met the test of necessity and proportionality."},
-     {t:"“Everyone agrees the regime is evil.”", why:"False consensus and loaded language."},
-     {t:"“Spying is always wrong in every case, so no further evidence is needed.”", why:"Human rights law does not ban all surveillance, and evidence is always needed."},
-     {t:"“The government is obviously lying.”", why:"An unattributed accusation; report positions and evidence instead."}]},
+     {t:"“A 2021 investigation reported spyware use; the government denied it.”", ok:true, why:"The sentence gives a date and says who claimed what. After that, Dmitri can assess whether the use was necessary and proportionate, and mark this clearly as an evaluation."},
+     {t:"“Everyone agrees the regime is evil.”", why:"Not everyone agrees, and “evil” is loaded language."},
+     {t:"“Spying is always wrong in every case, so no further evidence is needed.”", why:"Human rights law doesn’t ban all surveillance, and you always need evidence."},
+     {t:"“The government is obviously lying.”", why:"This accuses the government without saying who makes the claim. Report positions and evidence instead."}]},
    {id:"e4u11-q44", lesson:"e4u11-l5", level:1, q:"What is the “justice cascade”?", options:[
-     {t:"A trend toward criminal accountability for leaders", ok:true, why:"Correct. It is Sikkink’s term for the trend since the 1980s (*The Justice Cascade*, 2011)."},
-     {t:"A rule that lower courts must follow higher courts’ rulings", why:"That is precedent, not the justice cascade."},
-     {t:"A UN funding mechanism", why:"Unrelated: the term describes a trend in accountability."},
-     {t:"The fall of a government after protests", why:"Unrelated: the term is about prosecutions of leaders."}]},
+     {t:"A trend toward criminal accountability for leaders", ok:true, why:"Sikkink uses this term for the trend since the 1980s (*The Justice Cascade*, 2011)."},
+     {t:"A rule that lower courts must follow higher courts’ rulings", why:"When lower courts follow higher courts, we call it precedent."},
+     {t:"A UN funding mechanism", why:"The term has nothing to do with UN funding. It describes a trend in how leaders are held accountable."},
+     {t:"The fall of a government after protests", why:"The term isn’t about protests. It’s about the prosecution of leaders."}]},
    {id:"e4u11-q45", lesson:"e4u11-l5", level:3, q:"Priya is planning a paper on Rohingya refugees in Bangladesh. Which approach best avoids an advocacy tone while staying accurate?", options:[
-     {t:"Describe and attribute first, then evaluate", ok:true, why:"Right. Describe the legal framework, report Bangladesh’s stated position and the UN agencies’ assessment of conditions for return with dates, then evaluate the evidence for a clear question."},
-     {t:"Quote only one NGO’s campaign material", why:"A single positioned source cannot support balanced analysis."},
-     {t:"Avoid all facts and give only her opinion", why:"Seminar papers need evidence and attribution."},
-     {t:"Leave out Bangladesh’s position because it is controversial", why:"Fairness requires stating each side’s position."}]}
+     {t:"Describe and attribute first, then evaluate", ok:true, why:"Start with the legal framework. Then report Bangladesh’s stated position and the UN agencies’ assessment of conditions for return, with dates. After that, evaluate the evidence for a clear question."},
+     {t:"Quote only one NGO’s campaign material", why:"One source with its own position isn’t enough for a balanced analysis."},
+     {t:"Avoid all facts and give only her opinion", why:"A seminar paper needs evidence, and it needs to say who holds which position."},
+     {t:"Leave out Bangladesh’s position because it is controversial", why:"To be fair, Priya has to state each side’s position."}]}
   ]
 });

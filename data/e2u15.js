@@ -92,37 +92,37 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u15-l1-x1", after:0, type:"sort", q:"Is each question mainly about **microeconomics** or **macroeconomics**?", buckets:["Microeconomics","Macroeconomics"], items:[
-      {t:"Why did the price of avocados rise at one market this month?", b:0, why:"One product in one market: a microeconomic question."},
-      {t:"Why are prices across the whole country rising faster this year?", b:1, why:"A general rise in prices is inflation. It is a topic for macroeconomics."},
-      {t:"Should a small café hire a second cook?", b:0, why:"One firm’s choice is microeconomics."},
-      {t:"Why did the share of people without work rise across the country?", b:1, why:"The national unemployment rate is one of the three big macroeconomic measures."},
-      {t:"How much did the whole economy produce last year?", b:1, why:"Total output, measured by GDP, is the core macroeconomic measure."},
-      {t:"How does a tax on sugary drinks change what one family buys?", b:0, why:"How one household responds to one price is a microeconomic question."}
+      {t:"Why did the price of avocados rise at one market this month?", b:0, why:"This question is about one product in one market, so it’s microeconomics."},
+      {t:"Why are prices across the whole country rising faster this year?", b:1, why:"When prices rise in general, that’s inflation, and inflation is a topic for macroeconomics."},
+      {t:"Should a small café hire a second cook?", b:0, why:"One firm is making a choice here, so it’s microeconomics."},
+      {t:"Why did the share of people without work rise across the country?", b:1, why:"The question is about the national unemployment rate, one of the three big macroeconomic measures."},
+      {t:"How much did the whole economy produce last year?", b:1, why:"GDP measures total output, and it’s the core measure of macroeconomics."},
+      {t:"How does a tax on sugary drinks change what one family buys?", b:0, why:"The question asks how one household responds to one price, so it’s microeconomic."}
     ]},
     {id:"e2u15-l1-x2", after:1, type:"match", q:"Match each flow in the simple circular flow with its description.", pairs:[
       ["Households → goods market → firms","Spending that becomes firms’ sales revenue","Households pay for goods and services, and the money goes to the firms that sell them."],
-      ["Firms → factor market → households","Wages, rent and profits that become household income","Firms pay for work, land and capital, which households own."],
-      ["Firms → households, through the goods market","Goods and services","Real things flow from firms to the households that buy them."],
-      ["Households → firms, through the factor market","Work, land and capital","Households supply the factors that firms use to produce."]
+      ["Firms → factor market → households","Wages, rent and profits that become household income","Firms pay for work, land and capital, and households own these."],
+      ["Firms → households, through the goods market","Goods and services","In this direction, real things flow, not money. Firms make them and households buy them."],
+      ["Households → firms, through the factor market","Work, land and capital","Firms need these factors to produce, and households supply them."]
     ]},
-    {id:"e2u15-l1-x3", after:2, type:"number", q:"Practice figures. In one year, households in a small country spend 340 million euros on new goods and services. Firms spend 90 million on new equipment. The government buys 70 million of services. Ignoring trade, what is the country’s total **income** from producing these things?", answer:500, tol:0, unit:"million euros", why:"Total spending = 340 + 90 + 70 = **500 million euros**. Every euro spent on new goods and services is someone’s income, so total income is also 500 million.", wrongs:[
-      {v:340, why:"340 is household spending only. Firms’ and the government’s spending also become someone’s income."},
-      {v:1000, why:"You counted the same money twice, once as spending and once as income. They are two views of the same 500 million, not two separate amounts."},
-      {v:430, why:"You left out government spending. Payments to teachers or builders are income too."}
+    {id:"e2u15-l1-x3", after:2, type:"number", q:"Practice figures. In one year, households in a small country spend 340 million euros on new goods and services. Firms spend 90 million on new equipment. The government buys 70 million of services. Ignoring trade, what is the country’s total **income** from producing these things?", answer:500, tol:0, unit:"million euros", why:"Total spending = 340 + 90 + 70 = **500 million euros**. Every euro that’s spent on new goods and services is someone’s income, so total income is also 500 million.", wrongs:[
+      {v:340, why:"340 is only what households spend. What firms and the government spend also becomes someone’s income."},
+      {v:1000, why:"You counted the same money twice, once as spending and once as income. Both describe the same 500 million."},
+      {v:430, why:"You left out what the government spends. When it pays teachers or builders, that’s income too."}
     ]},
     {id:"e2u15-l1-x4", after:3, type:"sort", q:"Is each item a **leakage** from the circular flow or an **injection** into it?", buckets:["Leakage","Injection"], items:[
-      {t:"A family puts part of its income into a savings account", b:0, why:"Saving takes money out of the spending circle, at least for now."},
-      {t:"A firm buys new machines for its factory", b:1, why:"Investment spending adds to demand for goods."},
-      {t:"A tourist from abroad pays for hotel nights", b:1, why:"Spending by foreign buyers is an export, an injection."},
-      {t:"A shopper buys a phone made in another country", b:0, why:"An import: the income goes to producers abroad."},
-      {t:"Workers pay income tax", b:0, why:"Taxes take money out of households’ spending power."},
-      {t:"The government pays nurses’ wages", b:1, why:"Government spending adds money to the circle."}
+      {t:"A family puts part of its income into a savings account", b:0, why:"The money that the family saves leaves the spending circle, at least for now."},
+      {t:"A firm buys new machines for its factory", b:1, why:"When a firm invests in machines, it adds to the demand for goods."},
+      {t:"A tourist from abroad pays for hotel nights", b:1, why:"When foreign buyers spend money here, it counts as an export, and exports are an injection."},
+      {t:"A shopper buys a phone made in another country", b:0, why:"The phone is an import, so the income goes to producers abroad."},
+      {t:"Workers pay income tax", b:0, why:"After taxes, households have less money to spend."},
+      {t:"The government pays nurses’ wages", b:1, why:"The government’s spending adds money to the circle."}
     ]},
     {id:"e2u15-l1-x5", after:4, type:"mcq", q:"A country’s households become worried and cut spending on travel and restaurants by a lot. According to the circular flow, what is most likely to happen next?", options:[
-      {t:"Travel and restaurant firms earn less, cut jobs or hours, and those workers then spend less too", ok:true, why:"Right. Spending is income, so lower spending lowers firms’ income, then workers’ income, and the fall spreads."},
-      {t:"Nothing changes, because the money they don’t spend stays in the country’s banks and can be spent later", why:"Money that is saved is not spent on goods, at least at first. Firms that relied on that spending earn less."},
-      {t:"Prices rise, because people are saving", why:"Less spending usually puts downward, not upward, pressure on prices."},
-      {t:"Total income rises, because saving makes the country richer", why:"Higher saving can pay for investment later, but in the short run lower spending means lower income for others."}
+      {t:"Travel and restaurant firms earn less, cut jobs or hours, and those workers then spend less too", ok:true, why:"One person’s spending is another person’s income. When people spend less, firms earn less, then workers earn less, and the fall spreads."},
+      {t:"Nothing changes, because the money they don’t spend stays in the country’s banks and can be spent later", why:"The saved money isn’t spent on goods, at least at first. Firms that relied on that spending earn less."},
+      {t:"Prices rise, because people are saving", why:"When people spend less, prices usually come under pressure to go down, not up."},
+      {t:"Total income rises, because saving makes the country richer", why:"Higher saving can pay for investment later. In the short run, though, lower spending means lower income for others."}
     ]},
     {id:"e2u15-l1-x6", after:4, type:"explain", q:"A friend says, “When I spend money, it’s gone. It doesn’t help anyone but me.” Use the circular flow to explain why, for the whole economy, spending and income are linked.", size:"3–4 sentences", model:"In the circular flow, every purchase is also someone’s income. When you pay a café, the money becomes wages for the staff, profit for the owner, rent for the landlord and taxes for the government. Those people then spend it again. So, for the whole economy, total spending on new goods and services equals total income from producing them. That is also why a big fall in spending can lower incomes and jobs elsewhere.", points:["Says one person’s spending is another person’s income", "Names at least two kinds of income (wages, profits, rent, taxes)", "Says total spending equals total income for the whole economy", "Mentions that a fall in spending can spread"]}
    ],
@@ -217,41 +217,41 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u15-l2-x1", after:0, type:"mcq", q:"Which of these adds to a country’s GDP this year?", options:[
-      {t:"A builder finishes a new house this year", ok:true, why:"Right. A newly produced home counts in GDP (as investment) in the year it is built."},
-      {t:"Ana sells her 2015 bicycle to a neighbor", why:"The bicycle was counted when it was made. A second-hand sale produces nothing new."},
-      {t:"Kenji buys shares in a railway company", why:"Buying shares changes who owns part of a company. Nothing new is produced."},
-      {t:"A student receives a government grant", why:"A grant is a transfer payment. GDP counts what the student later buys with it, not the grant itself."}
+      {t:"A builder finishes a new house this year", ok:true, why:"A new home counts in GDP (as investment) in the year when it’s built."},
+      {t:"Ana sells her 2015 bicycle to a neighbor", why:"The bicycle was already counted when it was made. Selling it second-hand doesn’t produce anything new."},
+      {t:"Kenji buys shares in a railway company", why:"When Kenji buys shares, he becomes a part-owner of a company. Nothing new is produced."},
+      {t:"A student receives a government grant", why:"A grant is a transfer payment. GDP doesn’t count the grant itself, only what the student later buys with it."}
     ]},
-    {id:"e2u15-l2-x2", after:1, type:"number", q:"Practice figures. A tea farm sells leaves to a factory for 60 shillings. The factory sells packed tea to a supermarket for 150 shillings. The supermarket sells it to shoppers for 210 shillings. What do these activities add to **GDP**?", answer:210, tol:0, unit:"shillings", why:"Value added: farm 60; factory 150 − 60 = 90; supermarket 210 − 150 = 60. Total 60 + 90 + 60 = **210 shillings**, the price of the final tea.", wrongs:[
-      {v:420, why:"420 adds every sale (60 + 150 + 210). The leaves and the packed tea are counted twice."},
-      {v:60, why:"60 is only the farm’s value added (or the supermarket’s). Add every stage."},
-      {v:150, why:"150 is the factory’s selling price, an intermediate sale. GDP counts value up to the final sale."}
+    {id:"e2u15-l2-x2", after:1, type:"number", q:"Practice figures. A tea farm sells leaves to a factory for 60 shillings. The factory sells packed tea to a supermarket for 150 shillings. The supermarket sells it to shoppers for 210 shillings. What do these activities add to **GDP**?", answer:210, tol:0, unit:"shillings", why:"The farm adds 60, the factory 150 − 60 = 90, and the supermarket 210 − 150 = 60. Together that’s 60 + 90 + 60 = **210 shillings**, the price of the final tea.", wrongs:[
+      {v:420, why:"You added every sale (60 + 150 + 210). That counts the leaves and the packed tea twice."},
+      {v:60, why:"60 is the value that only the farm adds (or only the supermarket). Add up every stage."},
+      {v:150, why:"150 is the price that the factory gets, and that’s an intermediate sale. GDP counts value up to the final sale."}
     ]},
     {id:"e2u15-l2-x3", after:3, type:"sort", q:"In the expenditure approach, which part of GDP does each purchase belong to?", buckets:["Consumption (C)","Investment (I)","Government purchases (G)","Net exports (X − M)"], items:[
-      {t:"A family pays for a month of internet service", b:0, why:"Household spending on a service is consumption."},
-      {t:"A clinic buys a new X-ray machine", b:1, why:"New equipment that a business uses to produce services later is investment."},
-      {t:"A city pays workers to repair a bridge", b:2, why:"Government spending on goods and services."},
+      {t:"A family pays for a month of internet service", b:0, why:"When a household pays for a service, that’s consumption."},
+      {t:"A clinic buys a new X-ray machine", b:1, why:"The clinic will use the new machine to produce services for years, so it’s investment."},
+      {t:"A city pays workers to repair a bridge", b:2, why:"The city is part of the government, and it’s paying for a service."},
       {t:"A software company sells a program to a buyer abroad", b:3, why:"A sale to a buyer in another country is an export."},
-      {t:"A couple buys a newly built apartment", b:1, why:"New homes count as investment, not consumption, in the national accounts."},
-      {t:"Visitors from abroad pay for hotel rooms and guided tours", b:3, why:"Services sold to people from other countries are exports, even though the tourists buy them inside the country."}
+      {t:"A couple buys a newly built apartment", b:1, why:"In the national accounts, new homes count as investment, not as consumption."},
+      {t:"Visitors from abroad pay for hotel rooms and guided tours", b:3, why:"Services that are sold to people from other countries are exports, even though the tourists buy them inside the country."}
     ]},
     {id:"e2u15-l2-x4", after:3, type:"number", q:"Practice figures, in billions of naira: consumption 5,400, investment 1,300, government purchases 900, exports 1,700, imports 2,100. What is GDP?", answer:7200, tol:0, unit:"billion naira", why:"GDP = C + I + G + (X − M) = 5,400 + 1,300 + 900 + (1,700 − 2,100) = 7,600 − 400 = **7,200 billion naira**.", wrongs:[
-      {v:11400, why:"You added imports instead of subtracting them. Imports are taken away because they were produced abroad."},
-      {v:9300, why:"You added exports but did not subtract imports."},
-      {v:7600, why:"7,600 is C + I + G only. Add net exports, which here are −400."}
+      {v:11400, why:"You added the imports. Subtract them, because they were produced abroad."},
+      {v:9300, why:"You added the exports but didn’t subtract the imports."},
+      {v:7600, why:"7,600 is only C + I + G. You still have to add net exports, which are −400 here."}
     ]},
     {id:"e2u15-l2-x6", after:4, type:"match", q:"Match each approach to GDP with what it adds up.", pairs:[
-      ["Production approach","Value added in every industry","It asks who produced the output."],
-      ["Expenditure approach","C + I + G + (X − M)","It asks who bought the final output."],
-      ["Income approach","Wages, profits and taxes on production minus subsidies","It asks who earned income from production."]
+      ["Production approach","Value added in every industry","This approach asks who produced the output."],
+      ["Expenditure approach","C + I + G + (X − M)","This approach asks who bought the final output."],
+      ["Income approach","Wages, profits and taxes on production minus subsidies","This approach asks who earned income from production."]
     ]},
     {id:"e2u15-l2-x5", after:5, type:"sort", q:"Is each item **counted** in this year’s GDP or **not counted**?", buckets:["Counted","Not counted"], items:[
-      {t:"A haircut at a salon", b:0, why:"A new service produced and sold this year."},
-      {t:"A pension paid to a retired nurse", b:1, why:"A transfer payment: no new good or service is produced in return."},
-      {t:"A second-hand phone sold online", b:1, why:"The phone was counted when it was made. (The website’s fee, if any, is a new service.)"},
-      {t:"New software written for a bank", b:0, why:"New software is investment, part of GDP."},
-      {t:"Buying land to build on later", b:1, why:"Land is not produced. Buying it changes who owns it."},
-      {t:"A car made in the country by a foreign-owned factory", b:0, why:"GDP counts production within the country, whoever owns the factory."}
+      {t:"A haircut at a salon", b:0, why:"A haircut is a new service that’s produced and sold this year."},
+      {t:"A pension paid to a retired nurse", b:1, why:"The nurse’s pension is a transfer payment, so no new good or service is produced in return."},
+      {t:"A second-hand phone sold online", b:1, why:"The phone was already counted when it was made. (If the website charges a fee, that’s a new service.)"},
+      {t:"New software written for a bank", b:0, why:"New software counts as investment, and investment is part of GDP."},
+      {t:"Buying land to build on later", b:1, why:"Nobody produces land. When you buy it, it only gets a new owner."},
+      {t:"A car made in the country by a foreign-owned factory", b:0, why:"GDP counts what is produced inside the country, whoever owns the factory."}
     ]},
     {id:"e2u15-l2-x7", after:5, type:"explain", q:"Explain why the three approaches to GDP should give the same total. Then explain why the published figures still differ a little.", size:"3–4 sentences", model:"Every final good is produced by someone and bought by someone, and the money paid becomes someone’s income. So value added, final spending and incomes all measure the same total from different sides. In practice, each approach uses different data. Examples are business surveys, sales and trade records, and tax records. These data are never perfect, so the totals differ a little, and statistics offices report a statistical discrepancy or combine them into one estimate.", points:["Says each final sale is production, spending and income at the same time", "Names all three approaches", "Explains that the data sources differ", "Mentions the statistical discrepancy or a combined estimate"]}
    ],
@@ -337,40 +337,40 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u15-l3-x1", after:0, type:"mcq", q:"An imaginary country grows exactly the same harvest and makes exactly the same goods as last year, but every price is 6% higher. What happens?", options:[
-      {t:"Nominal GDP rises about 6%; real GDP does not change", ok:true, why:"Right. Nominal GDP includes the price rise. Real GDP uses fixed prices, so with the same quantities it stays the same."},
-      {t:"Real GDP rises about 6%; nominal GDP does not change", why:"This is the wrong way round. Nominal GDP follows prices; real GDP follows quantities."},
-      {t:"Both rise about 6%", why:"Real GDP values output at fixed base-year prices, so a price rise alone does not change it."},
-      {t:"Neither changes", why:"Nominal GDP is measured at current prices, so it rises when prices rise."}
+      {t:"Nominal GDP rises about 6%; real GDP does not change", ok:true, why:"Nominal GDP includes the higher prices. Real GDP uses fixed prices, so with the same quantities it stays the same."},
+      {t:"Real GDP rises about 6%; nominal GDP does not change", why:"It’s the other way around. Nominal GDP follows prices, and real GDP follows quantities."},
+      {t:"Both rise about 6%", why:"Real GDP values output at the fixed prices of the base year, so it doesn’t change when only prices rise."},
+      {t:"Neither changes", why:"Nominal GDP uses current prices, so it rises when prices rise."}
     ]},
-    {id:"e2u15-l3-x2", after:1, type:"number", q:"Practice figures, with base year 2020. In 2020, apples cost 2 and bicycles cost 100. In 2024 the economy makes 1,500 apples (price 3) and 40 bicycles (price 130). What is **real** GDP in 2024, at 2020 prices?", answer:7000, tol:0, unit:"", why:"Real GDP uses 2024 quantities and 2020 prices: 1,500 × 2 + 40 × 100 = 3,000 + 4,000 = **7,000**.", wrongs:[
-      {v:9700, why:"9,700 is nominal GDP for 2024 (1,500 × 3 + 40 × 130). Real GDP uses base-year prices."},
-      {v:3000, why:"3,000 is only the apples. Add the bicycles at their 2020 price."},
-      {v:102, why:"You added the prices instead of multiplying each quantity by its base-year price."}
+    {id:"e2u15-l3-x2", after:1, type:"number", q:"Practice figures, with base year 2020. In 2020, apples cost 2 and bicycles cost 100. In 2024 the economy makes 1,500 apples (price 3) and 40 bicycles (price 130). What is **real** GDP in 2024, at 2020 prices?", answer:7000, tol:0, unit:"", why:"Real GDP uses the quantities of 2024 and the prices of 2020: 1,500 × 2 + 40 × 100 = 3,000 + 4,000 = **7,000**.", wrongs:[
+      {v:9700, why:"9,700 is nominal GDP for 2024 (1,500 × 3 + 40 × 130). For real GDP, use the prices of the base year."},
+      {v:3000, why:"You only counted the apples, which are worth 3,000. Add the bicycles at their price from 2020."},
+      {v:102, why:"You added the prices. Multiply each quantity by its price in the base year instead."}
     ]},
     {id:"e2u15-l3-x3", after:2, type:"number", q:"Suppose a country’s nominal GDP this year is 1,500 billion pesos. Its GDP deflator is 125 (base year = 100). What is real GDP, in base-year pesos?", answer:1200, tol:0, unit:"billion pesos", why:"Real GDP = nominal ÷ (deflator ÷ 100) = 1,500 ÷ 1.25 = **1,200 billion pesos**.", wrongs:[
-      {v:1875, why:"You multiplied by 1.25 instead of dividing. To remove price rises, divide."},
-      {v:1125, why:"You subtracted 25% of 1,500. Dividing by 1.25 is not the same as taking away 25%."},
-      {v:12, why:"You divided by 125 without turning it into 1.25 first."}
+      {v:1875, why:"You multiplied by 1.25. To take out the price rises, divide."},
+      {v:1125, why:"You subtracted 25% of 1,500. When you divide by 1.25, you get a different number."},
+      {v:12, why:"You divided by 125. Turn it into 1.25 first."}
     ]},
     {id:"e2u15-l3-x4", after:3, type:"number", q:"Say a country’s real GDP was 2,000 billion rand last year and is 2,050 billion rand this year. What was the real growth rate, in percent?", answer:2.5, tol:0.01, unit:"%", why:"(2,050 − 2,000) ÷ 2,000 × 100 = 50 ÷ 2,000 × 100 = **2.5%**.", wrongs:[
-      {v:50, why:"50 is the change in billions, not the growth rate. Divide by the old value and multiply by 100."},
-      {v:2.44, tol:0.01, why:"You divided by the new value (2,050). Growth rates divide by the old value."},
+      {v:50, why:"50 is the change in billions, not the growth rate. Divide it by the old value and multiply by 100."},
+      {v:2.44, tol:0.01, why:"You divided by the new value (2,050). For a growth rate, divide by the old value."},
       {v:102.5, tol:0.01, why:"102.5 is this year as a percentage of last year. Subtract 100 to get the growth rate."}
     ]},
     {id:"e2u15-l3-x5", after:4, type:"order", q:"Put the steps in order to find real growth from nominal GDP and a price index.", items:[
-      {t:"Find nominal GDP for both years", why:"You start with the figures measured at current prices."},
-      {t:"Divide each year’s nominal GDP by its price index (as a decimal)", why:"This turns each figure into base-year prices, that is, real GDP."},
-      {t:"Subtract last year’s real GDP from this year’s", why:"This gives the change in real output."},
-      {t:"Divide the change by last year’s real GDP and multiply by 100", why:"This turns the change into a percentage growth rate."}
+      {t:"Find nominal GDP for both years", why:"You need these figures first. They’re measured at current prices."},
+      {t:"Divide each year’s nominal GDP by its price index (as a decimal)", why:"Now each figure is in the prices of the base year, so you have real GDP."},
+      {t:"Subtract last year’s real GDP from this year’s", why:"The difference between the two years is the change in real output."},
+      {t:"Divide the change by last year’s real GDP and multiply by 100", why:"In the last step, you turn the change into a growth rate in percent."}
     ]},
     {id:"e2u15-l3-x6", after:4, type:"spot", q:"A news paragraph about an imaginary country, where prices rose 40% last year. Tap each claim that **gets it wrong**.", ask:"gets it wrong", parts:[
-      {t:"Nominal GDP rose 47% last year.", flag:false, why:"A plain statement of a nominal figure. Nothing wrong with reporting it."},
+      {t:"Nominal GDP rose 47% last year.", flag:false, why:"This sentence only reports a nominal figure, and there’s nothing wrong with that."},
       " ",
-      {t:"So the economy produced almost half as much again as the year before.", flag:true, why:"Wrong. Most of the 47% is higher prices. Real growth was about 1.47 ÷ 1.40 − 1 = 5%."},
+      {t:"So the economy produced almost half as much again as the year before.", flag:true, why:"Most of the 47% comes from higher prices. Real growth was only about 1.47 ÷ 1.40 − 1 = 5%."},
       " ",
-      {t:"Using the shortcut, real growth was 47 − 40 = 7%, and that is exact.", flag:true, why:"Wrong. The shortcut is only rough, and with 40% inflation it is far off. The exact figure is about 5%."},
+      {t:"Using the shortcut, real growth was 47 − 40 = 7%, and that is exact.", flag:true, why:"The shortcut only gives a rough number, and with 40% inflation it’s far off. The exact figure is about 5%."},
       " ",
-      {t:"To compare output across years, economists use real GDP at constant prices.", flag:false, why:"Correct: real GDP takes out the effect of price changes."}
+      {t:"To compare output across years, economists use real GDP at constant prices.", flag:false, why:"Economists do this because real GDP takes out the effect of price changes."}
     ]},
     {id:"e2u15-l3-x7", after:5, type:"explain", q:"A minister says, “Our GDP doubled in five years!” Explain what you would need to know before deciding whether the country really produced twice as much, and why.", size:"3–5 sentences", model:"I would first ask whether the figure is nominal or real. Nominal GDP uses current prices, so it can double just because prices rose a lot. Real GDP values output at the prices of a fixed base year, so it changes only when the amount produced changes. If prices also rose a lot over the five years, real GDP may have grown much less. I would also check whether the base year was changed (rebasing), because that can raise measured GDP without any change in production.", points:["Asks whether the figure is nominal or real", "Explains that nominal GDP can rise because prices rise", "Explains that real GDP uses base-year prices", "Mentions inflation over the period or rebasing"]}
    ],
@@ -457,45 +457,45 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u15-l4-x1", after:0, type:"number", q:"An imaginary country has GDP of 1,200 billion yen and a population of 8 million. What is its GDP per person, in yen?", answer:150000, tol:0, unit:"yen", why:"1,200 billion ÷ 8 million = 1,200,000,000,000 ÷ 8,000,000 = **150,000 yen** per person.", wrongs:[
-      {v:150, why:"You divided 1,200 by 8 without the billions and millions. A billion is a thousand millions, so multiply by 1,000."},
-      {v:150000000, why:"You divided by 8 thousand instead of 8 million. Check the zeros: 8 million is 8,000,000."},
-      {v:9600, why:"You multiplied instead of dividing. GDP per person is GDP divided by population."}
+      {v:150, why:"You divided 1,200 by 8 and left out the billions and millions. A billion is a thousand millions, so multiply by 1,000."},
+      {v:150000000, why:"You divided by 8 thousand instead of 8 million. Check the zeros, because 8 million is 8,000,000."},
+      {v:9600, why:"You multiplied. To get GDP per person, divide GDP by the population."}
     ]},
-    {id:"e2u15-l4-x2", after:0, type:"number", q:"Suppose a country’s real GDP grows 2.5% in a year, while its population grows 3%. Using the quick shortcut, by about how much does real GDP per person change, in percent?", answer:-0.5, tol:0.05, unit:"%", why:"Per-person growth ≈ GDP growth − population growth = 2.5 − 3 = **−0.5%**. The economy grew, but not as fast as the number of people, so the average person has a little less. (Exact: 1.025 ÷ 1.03 − 1 ≈ −0.49%.)", wrongs:[
-      {v:0.5, tol:0.05, why:"The sign is wrong. The population grew faster than GDP, so GDP per person fell."},
-      {v:5.5, tol:0.05, why:"You added population growth. More people means the output is shared among more, so subtract."},
-      {v:2.5, tol:0.05, why:"2.5% is total GDP growth. Take away population growth to get growth per person."}
+    {id:"e2u15-l4-x2", after:0, type:"number", q:"Suppose a country’s real GDP grows 2.5% in a year, while its population grows 3%. Using the quick shortcut, by about how much does real GDP per person change, in percent?", answer:-0.5, tol:0.05, unit:"%", why:"Growth per person ≈ GDP growth − population growth = 2.5 − 3 = **−0.5%**. The economy grew, but more slowly than the number of people, so the average person has a little less. (Exact: 1.025 ÷ 1.03 − 1 ≈ −0.49%.)", wrongs:[
+      {v:0.5, tol:0.05, why:"Check the sign. The population grew faster than GDP, so GDP per person fell."},
+      {v:5.5, tol:0.05, why:"You added population growth. When there are more people, the output is shared among more of them, so subtract."},
+      {v:2.5, tol:0.05, why:"2.5% is the growth of total GDP. Subtract population growth to get the growth per person."}
     ]},
     {id:"e2u15-l4-x3", after:2, type:"mcq", q:"Two imaginary countries have the same GDP per person. In Country X, median household income is close to the mean. In Country Y, median income is far below the mean. What does this suggest?", options:[
-      {t:"Income is shared much more unequally in Country Y", ok:true, why:"Right. A median far below the mean means a few very high incomes are pulling the average up."},
-      {t:"Country Y produces less per person than Country X does", why:"They have the same GDP per person. The difference is in how income is shared, not in total output."},
-      {t:"Country X has more unpaid work", why:"Mean and median income say nothing directly about unpaid work."},
-      {t:"Country Y must have high inflation", why:"Inflation affects all incomes in money terms. It does not explain a gap between mean and median."}
+      {t:"Income is shared much more unequally in Country Y", ok:true, why:"When the median is far below the mean, a few very high incomes are pulling the average up."},
+      {t:"Country Y produces less per person than Country X does", why:"Both countries have the same GDP per person. They differ in how the income is shared."},
+      {t:"Country X has more unpaid work", why:"Mean and median income don’t tell you anything directly about unpaid work."},
+      {t:"Country Y must have high inflation", why:"Inflation affects all incomes in money terms, so it doesn’t explain a gap between the mean and the median."}
     ]},
     {id:"e2u15-l4-x4", after:4, type:"sort", q:"Is each activity **counted in GDP** or **mostly missing from GDP**?", buckets:["Counted in GDP","Mostly missing from GDP"], items:[
-      {t:"A paid nanny looks after two children", b:0, why:"Paid childcare is a service sold in a market."},
-      {t:"A grandfather looks after his grandchildren for free", b:1, why:"Unpaid care at home is outside GDP, even though it is the same work as the nanny’s."},
-      {t:"A company sells timber from a cut forest", b:0, why:"The timber sale counts. The loss of the forest itself does not."},
-      {t:"A river becomes too polluted for fishing", b:1, why:"The harm from pollution is not subtracted from GDP."},
-      {t:"A construction firm rebuilds homes after a flood", b:0, why:"Rebuilding is new production, so it counts, even though people are not better off than before the flood."},
-      {t:"Neighbors share a free community garden", b:1, why:"Food grown for free and shared, and the friendships, are not sold and are mostly not counted."}
+      {t:"A paid nanny looks after two children", b:0, why:"Paid childcare is a service that’s sold in a market."},
+      {t:"A grandfather looks after his grandchildren for free", b:1, why:"GDP leaves out unpaid care at home, even though the grandfather does the same work as the nanny."},
+      {t:"A company sells timber from a cut forest", b:0, why:"The sale of the timber counts. The loss of the forest doesn’t."},
+      {t:"A river becomes too polluted for fishing", b:1, why:"Pollution does harm, but nobody subtracts that harm from GDP."},
+      {t:"A construction firm rebuilds homes after a flood", b:0, why:"Rebuilding is new production, so it counts, even though people aren’t better off than before the flood."},
+      {t:"Neighbors share a free community garden", b:1, why:"The neighbors share the food for free, and nobody sells a friendship. So GDP mostly doesn’t count what the garden gives them."}
     ]},
     {id:"e2u15-l4-x5", after:5, type:"match", q:"Match each question with the measure that fits it best.", pairs:[
-      ["How big is this country’s economy in total?","Total GDP","Total GDP measures the size of the economy."],
-      ["How much is produced for the average person?","GDP per person","Dividing by population allows fair comparison of averages."],
-      ["How well off is the household in the middle?","Median household income","The median is not pulled up by a few very high incomes."],
+      ["How big is this country’s economy in total?","Total GDP","Total GDP measures how big the whole economy is."],
+      ["How much is produced for the average person?","GDP per person","When you divide by the population, you can compare averages fairly."],
+      ["How well off is the household in the middle?","Median household income","A few very high incomes can pull up the mean, but not the median."],
       ["How do incomes, health and education compare?","Human Development Index","The HDI combines income with life expectancy and education."]
     ]},
     {id:"e2u15-l4-x6", after:5, type:"spot", q:"A speech about an imaginary country. Tap each claim that **gets it wrong**.", ask:"gets it wrong", parts:[
-      {t:"Our GDP is the third largest in the region,", flag:false, why:"A statement about total size. Fine, if it is true."},
+      {t:"Our GDP is the third largest in the region,", flag:false, why:"The sentence is only about the total size of the economy. It’s fine if it’s true."},
       " ",
-      {t:"so our people are the third richest in the region.", flag:true, why:"Wrong. Total GDP does not tell you income per person. A country with many people can have a large GDP and low income per person."},
+      {t:"so our people are the third richest in the region.", flag:true, why:"Total GDP doesn’t tell you the income per person. A country with many people can have a large GDP and still a low income per person."},
       " ",
-      {t:"GDP per person rose 4% last year,", flag:false, why:"A clear per-person figure. Fine, if it is real GDP per person."},
+      {t:"GDP per person rose 4% last year,", flag:false, why:"The sentence gives a clear figure per person. It’s fine if it means real GDP per person."},
       " ",
-      {t:"which proves that every family is better off.", flag:true, why:"Wrong. An average can rise while many families earn the same or less. Look at the median and at inequality."},
+      {t:"which proves that every family is better off.", flag:true, why:"An average can rise while many families earn the same or less. Look at the median and at inequality."},
       " ",
-      {t:"Our statistics office also estimates informal production.", flag:false, why:"Correct. The rules for GDP say informal work should be counted. The estimates are rough, though."}
+      {t:"Our statistics office also estimates informal production.", flag:false, why:"The rules for GDP say that informal work should be counted. The estimates are rough, though."}
     ]},
     {id:"e2u15-l4-x7", after:5, type:"explain", q:"Fatima says, “GDP is useless because it ignores housework and pollution.” Give a balanced reply: say what GDP misses and what it is still good for.", size:"4–5 sentences", model:"Fatima is right that GDP misses a lot. It leaves out most unpaid care and housework, which the ILO valued at about 9% of world GDP. It counts timber or pollution clean-up, but it does not subtract the damage to nature. It also says nothing about how income is shared. But GDP measures production in a similar way across countries and is published quickly. It is closely linked to income, jobs and the taxes that pay for schools and hospitals. So it is a useful tool for some questions, best used alongside measures of well-being, inequality and the environment.", points:["Names at least two things GDP misses", "Explains at least one thing GDP is good for", "Mentions income sharing or inequality", "Concludes that GDP should be used with other measures"]}
    ],
@@ -585,34 +585,34 @@ ICA.addUnit({
    try:[
     {id:"e2u15-l5-x1", after:0, type:"number", q:"Use the rule of 70. An economy’s real GDP grows 2.5% a year. About how many years until it doubles?", answer:28, tol:0.5, unit:"years", why:"70 ÷ 2.5 = **28 years**. (The exact figure is about 28.1 years.)", wrongs:[
       {v:175, tol:0.5, why:"You multiplied 70 by 2.5. Divide 70 by the growth rate instead."},
-      {v:40, tol:0.5, why:"40 is 100 ÷ 2.5: how long it would take to add 100% with no compounding. The rule of 70 includes compounding."},
-      {v:2.8, tol:0.05, why:"Check the decimal point: 70 ÷ 2.5 is 28, not 2.8."}
+      {v:40, tol:0.5, why:"You divided 100 by 2.5. That’s how long it would take to add 100% without compounding. The rule of 70 includes compounding."},
+      {v:2.8, tol:0.05, why:"Check the decimal point, because 70 ÷ 2.5 is 28, not 2.8."}
     ]},
     {id:"e2u15-l5-x2", after:1, type:"mcq", q:"Country A grows 1% a year and Country B grows 4% a year, both for 70 years. Using the rule of 70, which is closest?", options:[
-      {t:"A doubles once; B doubles about four times, so B ends up about 16 times larger", ok:true, why:"Right. A: 70 ÷ 1 = 70 years, one doubling. B: 70 ÷ 4 = 17.5 years, so four doublings in 70 years: 2 × 2 × 2 × 2 = 16."},
-      {t:"B ends up four times larger than A’s growth, so about 8 times larger", why:"Compound growth does not scale like that. Four doublings make 16 times, not 8."},
-      {t:"Both double, because 70 years is a long time", why:"B’s faster rate means it doubles four times in the same period."},
-      {t:"A doubles 70 times", why:"At 1% a year, doubling takes about 70 years, so A doubles only once."}
+      {t:"A doubles once; B doubles about four times, so B ends up about 16 times larger", ok:true, why:"For A, 70 ÷ 1 = 70 years, so it doubles once. For B, 70 ÷ 4 = 17.5 years, so it doubles four times in 70 years: 2 × 2 × 2 × 2 = 16."},
+      {t:"B ends up four times larger than A’s growth, so about 8 times larger", why:"Compound growth works differently. If something doubles four times, it’s 16 times as large, not 8."},
+      {t:"Both double, because 70 years is a long time", why:"B grows faster, so it doubles four times in the same period."},
+      {t:"A doubles 70 times", why:"At 1% a year, it takes about 70 years to double, so A doubles only once."}
     ]},
     {id:"e2u15-l5-x3", after:2, type:"sort", q:"Which source of growth does each change mainly add to?", buckets:["Physical capital","Human capital","Technology"], items:[
-      {t:"A country builds a new port", b:0, why:"A port is a structure made by people and used to produce and trade: physical capital."},
-      {t:"More young people finish secondary school", b:1, why:"Education raises workers’ knowledge and skills: human capital."},
-      {t:"Scientists develop a rice variety that gives bigger harvests", b:2, why:"New knowledge about how to produce more from the same inputs is technology."},
-      {t:"A factory buys new sewing machines", b:0, why:"Machines are physical capital."},
-      {t:"Nurses take a training course in new procedures", b:1, why:"Training builds workers’ skills: human capital."},
-      {t:"Shops start using a new, faster system to track stock", b:2, why:"A better way of organizing work is a kind of technology."}
+      {t:"A country builds a new port", b:0, why:"People built the port, and they use it to produce and trade, so it’s physical capital."},
+      {t:"More young people finish secondary school", b:1, why:"Education gives workers more knowledge and skills, so it adds to human capital."},
+      {t:"Scientists develop a rice variety that gives bigger harvests", b:2, why:"The scientists found out how to produce more from the same inputs. New knowledge like this is technology."},
+      {t:"A factory buys new sewing machines", b:0, why:"Sewing machines are physical capital, like all machines."},
+      {t:"Nurses take a training course in new procedures", b:1, why:"Training gives the nurses new skills, so it adds to human capital."},
+      {t:"Shops start using a new, faster system to track stock", b:2, why:"A better way to organize work is a kind of technology."}
     ]},
     {id:"e2u15-l5-x4", after:3, type:"mcq", q:"Suppose a country keeps adding more and more machines, but its number of workers, their skills and its technology stay the same. What does the idea of diminishing returns predict?", options:[
-      {t:"Each extra machine adds less output than the one before, so growth slows", ok:true, why:"Correct. With the same workers and methods, extra machines are used less and less, so they add less and less."},
-      {t:"Output grows faster and faster", why:"That would need rising returns. With fixed workers and technology, returns to extra capital fall."},
-      {t:"Output stops growing at once", why:"Extra machines still add something at first; they just add less each time."},
-      {t:"Output falls, because the new machines replace the workers", why:"Diminishing returns means smaller gains, not losses."}
+      {t:"Each extra machine adds less output than the one before, so growth slows", ok:true, why:"The same workers can’t make full use of more and more machines, so each new one adds less."},
+      {t:"Output grows faster and faster", why:"Output would only grow like that with rising returns. When workers and technology stay the same, returns to extra capital fall."},
+      {t:"Output stops growing at once", why:"Extra machines still add something at first. They just add less each time."},
+      {t:"Output falls, because the new machines replace the workers", why:"Diminishing returns means that the gains get smaller. It doesn’t mean losses."}
     ]},
     {id:"e2u15-l5-x5", after:4, type:"match", q:"Match each explanation of growth differences with its main claim.", pairs:[
-      ["Institutions","Secure rights and fair courts encourage people to invest and invent","Acemoglu, Johnson and Robinson stress inclusive institutions."],
-      ["Geography","Climate, disease and access to the sea shape what is possible","Geography explanations focus on natural conditions."],
-      ["Diminishing returns and catch-up","Poorer countries can grow faster by adding capital and adopting known technology","Solow’s model predicts faster growth where capital is scarce."],
-      ["History","Colonial rule and the slave trade shaped institutions in many countries","Historical explanations look at how past events built today’s rules."]
+      ["Institutions","Secure rights and fair courts encourage people to invest and invent","Acemoglu, Johnson and Robinson stress how important inclusive institutions are."],
+      ["Geography","Climate, disease and access to the sea shape what is possible","These explanations look at natural conditions."],
+      ["Diminishing returns and catch-up","Poorer countries can grow faster by adding capital and adopting known technology","In Solow’s model, a country grows faster when it still has little capital."],
+      ["History","Colonial rule and the slave trade shaped institutions in many countries","These explanations look at how past events shaped today’s rules."]
     ]},
     {id:"e2u15-l5-x6", after:4, type:"explain", q:"Explain why a country cannot keep growing for ever just by building more machines, and what else lasting growth in output per person needs.", size:"3–5 sentences", model:"With the same number of workers and the same skills and methods, each extra machine adds less output than the one before. This is diminishing returns: the extra machines end up standing idle. So growth from capital alone slows and stops, as Solow’s model shows. Lasting growth in output per person needs better technology, meaning better ways to produce, and more human capital, meaning workers with more skills. Good institutions help, because they encourage people to invest and invent.", points:["Explains diminishing returns with an example or in words", "Says growth from capital alone slows", "Names technology as necessary for lasting growth", "Mentions human capital or institutions"]}
    ],
@@ -698,38 +698,38 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u15-l6-x1", after:0, type:"number", q:"A workshop has 30 workers who each work 40 hours a week. In one week they make 2,400 chairs. What is labor productivity, in chairs per hour?", answer:2, tol:0, unit:"chairs per hour", why:"Hours = 30 × 40 = 1,200. Productivity = 2,400 ÷ 1,200 = **2 chairs per hour**.", wrongs:[
-      {v:80, why:"80 is chairs per worker (2,400 ÷ 30). The question asks per hour."},
-      {v:60, why:"60 is chairs per hour for the whole workshop (2,400 ÷ 40). Divide by the total hours of all workers: 1,200."},
-      {v:0.5, why:"You divided hours by chairs. Productivity is output divided by hours."}
+    {id:"e2u15-l6-x1", after:0, type:"number", q:"A workshop has 30 workers who each work 40 hours a week. In one week they make 2,400 chairs. What is labor productivity, in chairs per hour?", answer:2, tol:0, unit:"chairs per hour", why:"The workers put in 30 × 40 = 1,200 hours. Productivity = 2,400 ÷ 1,200 = **2 chairs per hour**.", wrongs:[
+      {v:80, why:"You found the chairs per worker (2,400 ÷ 30). The question asks for chairs per hour."},
+      {v:60, why:"60 is what the whole workshop makes in an hour (2,400 ÷ 40). Divide by the total hours of all the workers, 1,200."},
+      {v:0.5, why:"You divided the hours by the chairs. Productivity is output divided by hours."}
     ]},
-    {id:"e2u15-l6-x2", after:0, type:"number", q:"The next year, the same workshop makes 2,700 chairs with the same 1,200 hours of work. By what percentage did productivity grow?", answer:12.5, tol:0.05, unit:"%", why:"New productivity = 2,700 ÷ 1,200 = 2.25 chairs per hour. Growth = (2.25 − 2) ÷ 2 × 100 = **12.5%**.", wrongs:[
-      {v:300, tol:0.5, why:"300 is the extra chairs. Turn it into a percentage of the old output: 300 ÷ 2,400 × 100."},
-      {v:0.25, tol:0.01, why:"0.25 is the rise in chairs per hour. Divide it by the old value, 2, and multiply by 100."},
-      {v:11.1, tol:0.05, why:"You divided by the new value. Growth rates divide by the old value."}
+    {id:"e2u15-l6-x2", after:0, type:"number", q:"The next year, the same workshop makes 2,700 chairs with the same 1,200 hours of work. By what percentage did productivity grow?", answer:12.5, tol:0.05, unit:"%", why:"The new productivity is 2,700 ÷ 1,200 = 2.25 chairs per hour. Growth = (2.25 − 2) ÷ 2 × 100 = **12.5%**.", wrongs:[
+      {v:300, tol:0.5, why:"300 is the number of extra chairs. Turn it into a percentage of the old output: 300 ÷ 2,400 × 100."},
+      {v:0.25, tol:0.01, why:"0.25 is how many more chairs they make per hour. Divide it by the old value, 2, and multiply by 100."},
+      {v:11.1, tol:0.05, why:"You divided by the new value. For a growth rate, divide by the old value."}
     ]},
     {id:"e2u15-l6-x3", after:1, type:"mcq", q:"In Country L, most people work 50 hours a week. In Country M, many work part-time, and the average is 30 hours. Both produce the same output per worker. Which statement is right?", options:[
-      {t:"Country M produces more per hour worked", ok:true, why:"Right. The same output per worker from fewer hours means more output per hour in M."},
-      {t:"Country L produces more per hour worked", why:"L’s workers need more hours to produce the same output, so L produces less per hour."},
-      {t:"They have the same productivity in every sense", why:"Output per worker is the same, but output per hour is not."},
-      {t:"Productivity can only be measured per worker", why:"Per hour is the usual measure, because hours differ between countries."}
+      {t:"Country M produces more per hour worked", ok:true, why:"Workers in M produce the same amount in fewer hours, so they produce more in each hour."},
+      {t:"Country L produces more per hour worked", why:"Workers in L need more hours for the same output, so they produce less per hour."},
+      {t:"They have the same productivity in every sense", why:"Output per worker is the same in both countries, but output per hour isn’t."},
+      {t:"Productivity can only be measured per worker", why:"Economists usually measure productivity per hour, because working hours differ between countries."}
     ]},
     {id:"e2u15-l6-x4", after:3, type:"sort", q:"Does each change raise **output per hour**, or only **total output**?", buckets:["Raises output per hour","Raises total output only"], items:[
-      {t:"Farmers start using a better irrigation system", b:0, why:"More crop from the same hours of work: higher productivity."},
-      {t:"Workers agree to work an extra day each week", b:1, why:"More hours raise total output, but output per hour stays about the same."},
-      {t:"A clinic reorganizes its booking system so doctors wait less between patients", b:0, why:"Better organization gets more out of the same hours."},
-      {t:"More people join the labor force", b:1, why:"More workers mean more output, not necessarily more per hour."},
-      {t:"Mechanics complete a training course", b:0, why:"More skills mean more work done per hour."},
-      {t:"Workers move from small farms into factories with modern machines", b:0, why:"Moving into higher-productivity work raises the economy’s average output per hour."}
+      {t:"Farmers start using a better irrigation system", b:0, why:"The farmers get more crop from the same hours of work, so productivity rises."},
+      {t:"Workers agree to work an extra day each week", b:1, why:"More hours raise total output, but the workers still make about the same amount per hour."},
+      {t:"A clinic reorganizes its booking system so doctors wait less between patients", b:0, why:"With better organization, the doctors get more done in the same hours."},
+      {t:"More people join the labor force", b:1, why:"More workers mean more output, but each hour of work doesn’t necessarily bring more."},
+      {t:"Mechanics complete a training course", b:0, why:"With more skills, the mechanics get more work done per hour."},
+      {t:"Workers move from small farms into factories with modern machines", b:0, why:"The workers now do jobs with higher productivity, so the economy’s average output per hour goes up."}
     ]},
     {id:"e2u15-l6-x5", after:4, type:"spot", q:"A short opinion piece. Tap each claim that **gets it wrong**.", ask:"gets it wrong", parts:[
-      {t:"Measuring productivity is harder for services such as teaching than for making bread.", flag:false, why:"Correct: service output and quality are hard to measure."},
+      {t:"Measuring productivity is harder for services such as teaching than for making bread.", flag:false, why:"It’s hard to measure how much a service such as teaching produces and how good it is."},
       " ",
-      {t:"Our workers now work longer hours, so our productivity is rising fast.", flag:true, why:"Wrong. Longer hours raise output, not output per hour."},
+      {t:"Our workers now work longer hours, so our productivity is rising fast.", flag:true, why:"Longer hours raise output, but they don’t raise output per hour."},
       " ",
-      {t:"In the long run, higher output per hour is the main source of higher living standards.", flag:false, why:"Correct: more workers and longer hours have limits; productivity does not."},
+      {t:"In the long run, higher output per hour is the main source of higher living standards.", flag:false, why:"You can’t add workers and hours without end, but productivity can keep rising."},
       " ",
-      {t:"Every new machine has always reduced the total number of jobs in the economy.", flag:true, why:"Wrong. Machines ended some jobs, but over the long run new industries created others, and total employment grew."}
+      {t:"Every new machine has always reduced the total number of jobs in the economy.", flag:true, why:"Machines ended some jobs. But over the long run, new industries created others, and total employment grew."}
     ]},
     {id:"e2u15-l6-x6", after:5, type:"explain", q:"Explain how a country’s average output per hour can rise even if each farm and factory stays the same.", size:"3–4 sentences", model:"Output per hour differs a lot between kinds of work. An hour in a modern factory or office often produces much more than an hour on a small farm. If workers move to the kinds of work that produce more per hour, the average for the whole economy rises. This can happen even if each kind of work stays the same. This happened in many East Asian economies as people moved from farms into factories. For example, moving 30 of 100 workers from farms (2 per hour) to factories (6 per hour) raised the average from 3.6 to 4.8.", points:["Says productivity differs between activities or sectors", "Explains that moving workers changes the average", "Gives an example or a calculation", "Says this can happen with no change inside each activity"]}
    ],
@@ -820,41 +820,41 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u15-l7-x1", after:0, type:"order", q:"Put the phases of one business cycle in order, starting from the end of a trough.", items:[
-      {t:"Expansion: output and jobs rise", why:"After a trough, activity starts to grow again."},
-      {t:"Peak: the highest point of activity", why:"An expansion ends at a peak."},
-      {t:"Contraction: activity falls", why:"After the peak, activity falls; a broad, lasting fall is a recession."},
-      {t:"Trough: the lowest point", why:"The contraction ends at a trough, and a new expansion begins."}
+      {t:"Expansion: output and jobs rise", why:"After a trough, the economy starts to grow again."},
+      {t:"Peak: the highest point of activity", why:"An expansion goes on until it reaches a peak."},
+      {t:"Contraction: activity falls", why:"After the peak, activity falls. If the fall is broad and lasting, it’s a recession."},
+      {t:"Trough: the lowest point", why:"The contraction ends at the trough, and then a new expansion begins."}
     ]},
     {id:"e2u15-l7-x2", after:1, type:"mcq", q:"Which series of quarterly real GDP growth figures contains a **technical recession** (two quarters in a row of falling real GDP)?", options:[
-      {t:"+0.5%, −0.4%, +0.2%, −0.1%, +0.3%", why:"Two quarters fell, but not in a row: a rise came between them."},
-      {t:"+0.3%, +0.1%, −0.2%, −0.6%, +0.4%", ok:true, why:"Right. The third and fourth quarters both fell, one after the other."},
+      {t:"+0.5%, −0.4%, +0.2%, −0.1%, +0.3%", why:"Two quarters fell, but not in a row. There was a rise between them."},
+      {t:"+0.3%, +0.1%, −0.2%, −0.6%, +0.4%", ok:true, why:"The third and the fourth quarter both fell, one after the other."},
       {t:"−2.5%, +1.8%, +0.9%, +0.6%, +0.5%", why:"Only one quarter fell, even though it fell sharply. The rule of thumb needs two in a row."},
-      {t:"+0.1%, +0.1%, 0.0%, +0.2%, +0.3%", why:"Growth of 0.0% is flat, not a fall. No quarter fell here."}
+      {t:"+0.1%, +0.1%, 0.0%, +0.2%, +0.3%", why:"At 0.0%, GDP stayed the same, and that isn’t a fall. No quarter fell here."}
     ]},
     {id:"e2u15-l7-x3", after:1, type:"number", q:"Say a country’s real GDP was 500 billion at the peak and 485 billion at the trough. By what percentage did real GDP fall from peak to trough? (Give a negative number.)", answer:-3, tol:0.01, unit:"%", why:"(485 − 500) ÷ 500 × 100 = −15 ÷ 500 × 100 = **−3%**.", wrongs:[
-      {v:3, tol:0.01, why:"The size is right, but it is a fall, so the answer is negative."},
-      {v:-15, tol:0.01, why:"−15 is the fall in billions, not a percentage. Divide by 500 and multiply by 100."},
-      {v:-3.09, tol:0.01, why:"You divided by the trough (485). Percentage changes divide by the starting value, the peak."}
+      {v:3, tol:0.01, why:"The size is right, but GDP fell, so the answer is negative."},
+      {v:-15, tol:0.01, why:"−15 is the fall in billions, not a percentage. Divide it by 500 and multiply by 100."},
+      {v:-3.09, tol:0.01, why:"You divided by the trough (485). For a percentage change, divide by the starting value, which is the peak."}
     ]},
     {id:"e2u15-l7-x4", after:2, type:"match", q:"Match each place with the body that dates its business cycle.", pairs:[
-      ["United States","NBER Business Cycle Dating Committee","A private, non-profit research organization dates US cycles by month."],
-      ["Euro area","Euro Area Business Cycle Dating Committee (CEPR)","Set up in 2003; it dates the euro area cycle by quarter."],
-      ["Japan","Cabinet Office (ESRI)","Japan’s government dates its cycle using a monthly index of activity."],
-      ["Brazil","CODACE at the Getulio Vargas Foundation","A committee of economists dates Brazil’s cycle."]
+      ["United States","NBER Business Cycle Dating Committee","The NBER is a private, non-profit research organization. It dates US cycles by month."],
+      ["Euro area","Euro Area Business Cycle Dating Committee (CEPR)","This committee was set up in 2003. It dates the cycle of the euro area by quarter."],
+      ["Japan","Cabinet Office (ESRI)","Japan’s government dates its cycle with a monthly index of activity."],
+      ["Brazil","CODACE at the Getulio Vargas Foundation","In Brazil, a committee of economists dates the cycle."]
     ]},
     {id:"e2u15-l7-x5", after:2, type:"mcq", q:"Imagine that real GDP falls in one quarter, then rises a little in the next. But jobs, incomes and factory output fall sharply for eight months across most industries. Using the NBER’s approach, what is the best conclusion?", options:[
-      {t:"It can be a recession, because the fall is deep, widespread and lasts more than a few months", ok:true, why:"Right. The NBER weighs depth, diffusion and duration across many measures, rather than two quarters of GDP."},
-      {t:"It cannot be a recession, because GDP did not fall for two quarters in a row", why:"That is the rule of thumb. The NBER does not require two falling quarters of GDP."},
-      {t:"It is a depression, because jobs fell", why:"A depression means a very deep and long downturn. Eight months of falling activity is more like a recession."},
+      {t:"It can be a recession, because the fall is deep, widespread and lasts more than a few months", ok:true, why:"The NBER doesn’t only count quarters of GDP. It looks at many measures and asks how deep the fall is, how widely it has spread and how long it lasts."},
+      {t:"It cannot be a recession, because GDP did not fall for two quarters in a row", why:"You’re using the rule of thumb. The NBER doesn’t require two quarters of falling GDP."},
+      {t:"It is a depression, because jobs fell", why:"A depression is a very deep and long downturn. Eight months of falling activity is more like a recession."},
       {t:"Nothing can be said until GDP falls again", why:"Many other measures of activity are falling, and a dating body would look at them."}
     ]},
     {id:"e2u15-l7-x6", after:4, type:"sort", q:"Is each event mainly a **fall in spending (demand shock)** or a **rise in costs or loss of production (supply shock)**?", buckets:["Demand shock","Supply shock"], items:[
-      {t:"Households become worried about jobs and cut spending", b:0, why:"Lower spending is a fall in demand."},
-      {t:"The world price of oil triples", b:1, why:"A key input becomes much more expensive, raising firms’ costs."},
-      {t:"Firms cancel plans for new factories because they expect weak sales", b:0, why:"Lower investment spending is a fall in demand."},
-      {t:"A drought destroys much of a country’s harvest", b:1, why:"Less can be produced: a supply shock."},
-      {t:"Exports fall because trading partners are in recession", b:0, why:"Lower spending by foreign buyers is a fall in demand."},
-      {t:"A big earthquake damages ports and factories", b:1, why:"Production capacity is lost: a supply shock."}
+      {t:"Households become worried about jobs and cut spending", b:0, why:"When households spend less, demand falls."},
+      {t:"The world price of oil triples", b:1, why:"Oil is a key input. When it gets much more expensive, firms’ costs rise."},
+      {t:"Firms cancel plans for new factories because they expect weak sales", b:0, why:"The firms spend less on investment, so demand falls."},
+      {t:"A drought destroys much of a country’s harvest", b:1, why:"After the drought, the country can produce less, so it’s a supply shock."},
+      {t:"Exports fall because trading partners are in recession", b:0, why:"Foreign buyers are spending less, so demand falls."},
+      {t:"A big earthquake damages ports and factories", b:1, why:"The country has lost part of what it needs to produce, so it’s a supply shock."}
     ]},
     {id:"e2u15-l7-x7", after:5, type:"explain", q:"Explain why the two-quarter rule of thumb is useful. Then give two reasons why bodies such as the NBER look at more evidence.", size:"3–5 sentences", model:"The two-quarter rule is simple: if real GDP falls for two quarters in a row, it calls the period a recession. It is easy to check, so news reports use it, especially where there is no official dating body. But it can miss a very sharp fall that lasts only one quarter, and it can count two tiny falls while jobs are still growing. GDP figures are also revised, so the result can change. That is why the NBER weighs the depth, spread and length of the fall across many measures, such as jobs, income, spending and production.", points:["Says the rule is simple or easy to check", "Gives at least two weaknesses (a sharp one-quarter fall, small falls with rising jobs, revisions)", "Mentions depth, diffusion and duration, or many measures", "Names at least one measure other than GDP"]}
    ],
@@ -944,43 +944,43 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u15-l8-x1", after:2, type:"sort", q:"Using the ILO rules, where does each person belong?", buckets:["Employed","Unemployed","Outside the labor force"], items:[
-      {t:"Fatima works three hours a week tutoring for pay", b:0, why:"At least one hour of paid work in the reference week counts as employed."},
-      {t:"Hana has no work, applies for jobs every week and could start at once", b:1, why:"No work, looking and available: all three tests are met."},
-      {t:"Joseph, 70, has retired and does not want a job", b:2, why:"Not looking for work, so outside the labor force."},
-      {t:"Rosa wants a job but stopped looking a year ago, thinking there is no work", b:2, why:"Wanting work is not enough. Without looking, she is a discouraged worker outside the labor force."},
-      {t:"Ahmed is on two weeks’ paid vacation from his job", b:0, why:"People with a job who are away for a short time still count as employed."},
-      {t:"Lin, a full-time student, is not looking for work", b:2, why:"Not looking, so outside the labor force."}
+      {t:"Fatima works three hours a week tutoring for pay", b:0, why:"If you work at least one hour for pay in the reference week, you count as employed."},
+      {t:"Hana has no work, applies for jobs every week and could start at once", b:1, why:"Hana has no work, is looking and could start at once, so all three tests are met."},
+      {t:"Joseph, 70, has retired and does not want a job", b:2, why:"Joseph isn’t looking for work, so he’s outside the labor force."},
+      {t:"Rosa wants a job but stopped looking a year ago, thinking there is no work", b:2, why:"It isn’t enough to want work. Rosa isn’t looking anymore, so she’s a discouraged worker outside the labor force."},
+      {t:"Ahmed is on two weeks’ paid vacation from his job", b:0, why:"If you have a job and are away for a short time, you still count as employed."},
+      {t:"Lin, a full-time student, is not looking for work", b:2, why:"Lin isn’t looking for work, so Lin is outside the labor force."}
     ]},
-    {id:"e2u15-l8-x2", after:3, type:"number", q:"Suppose 864 thousand people in a region are employed and 36 thousand are unemployed. What is the unemployment rate, in percent?", answer:4, tol:0.01, unit:"%", why:"Labor force = 864 + 36 = 900 thousand. Unemployment rate = 36 ÷ 900 × 100 = **4%**.", wrongs:[
-      {v:4.17, tol:0.01, why:"You divided by the employed (864) only. Divide by the whole labor force: employed plus unemployed."},
+    {id:"e2u15-l8-x2", after:3, type:"number", q:"Suppose 864 thousand people in a region are employed and 36 thousand are unemployed. What is the unemployment rate, in percent?", answer:4, tol:0.01, unit:"%", why:"The labor force is 864 + 36 = 900 thousand. Unemployment rate = 36 ÷ 900 × 100 = **4%**.", wrongs:[
+      {v:4.17, tol:0.01, why:"You divided by the employed (864) only. Divide by the whole labor force, which is the employed plus the unemployed."},
       {v:36, tol:0.01, why:"36 thousand is the number of unemployed people, not a rate."},
-      {v:96, tol:0.01, why:"96% is the share of the labor force that is employed. The unemployment rate is the other 4%."}
+      {v:96, tol:0.01, why:"96% is the share of the labor force that has work. The unemployment rate is the other 4%."}
     ]},
-    {id:"e2u15-l8-x3", after:3, type:"number", q:"Suppose a country has 80 million people of working age. 57.6 million are employed and 2.4 million are unemployed. What is the labor force participation rate, in percent?", answer:75, tol:0.01, unit:"%", why:"Labor force = 57.6 + 2.4 = 60 million. Participation rate = 60 ÷ 80 × 100 = **75%**.", wrongs:[
-      {v:72, tol:0.01, why:"72% is the employed divided by the working-age population. The labor force also includes the unemployed."},
+    {id:"e2u15-l8-x3", after:3, type:"number", q:"Suppose a country has 80 million people of working age. 57.6 million are employed and 2.4 million are unemployed. What is the labor force participation rate, in percent?", answer:75, tol:0.01, unit:"%", why:"The labor force is 57.6 + 2.4 = 60 million. Participation rate = 60 ÷ 80 × 100 = **75%**.", wrongs:[
+      {v:72, tol:0.01, why:"For 72%, you divided only the employed by the working-age population. The labor force also includes the unemployed."},
       {v:4, tol:0.01, why:"4% is the unemployment rate (2.4 ÷ 60 × 100), not the participation rate."},
-      {v:3, tol:0.01, why:"You divided the jobless by everyone of working age. For participation, use the whole labor force on top."}
+      {v:3, tol:0.01, why:"You divided the unemployed by everyone of working age. For the participation rate, divide the whole labor force by the working-age population."}
     ]},
     {id:"e2u15-l8-x4", after:4, type:"mcq", q:"Country A says its unemployment rate is 4%, based on people registered with its public employment office. Country B says 7%, from a labor force survey using ILO rules. What is the best conclusion?", options:[
-      {t:"The figures use different methods, so they can’t be compared directly", ok:true, why:"Right. Registered counts depend on each country’s registration and benefit rules. Survey figures with ILO rules compare much better."},
-      {t:"Country A clearly has lower unemployment", why:"Many unemployed people don’t register, so a registered count can be much lower than the survey rate."},
-      {t:"Country B’s figure must be wrong, because it is so much higher than A’s", why:"Higher does not mean wrong. The two figures measure different things."},
+      {t:"The figures use different methods, so they can’t be compared directly", ok:true, why:"A registered count depends on each country’s rules for registration and benefits. Survey figures that follow the ILO rules are much easier to compare."},
+      {t:"Country A clearly has lower unemployment", why:"Many unemployed people don’t register, so a registered count can be much lower than the rate from a survey."},
+      {t:"Country B’s figure must be wrong, because it is so much higher than A’s", why:"A higher figure isn’t automatically wrong. The two figures measure different things."},
       {t:"Both are survey figures, so they compare perfectly", why:"Only Country B’s figure comes from a survey."}
     ]},
     {id:"e2u15-l8-x5", after:5, type:"mcq", q:"Say a country’s unemployment rate falls from 9% to 7% in a year when almost no new jobs appear. Which explanation fits best?", options:[
-      {t:"Many unemployed people stopped looking for work and left the labor force", ok:true, why:"Correct. Discouraged workers leave the labor force, so the rate falls without anyone finding work. Check the participation rate."},
-      {t:"The working-age population grew", why:"A larger population alone does not lower the share of the labor force that is unemployed."},
-      {t:"Inflation fell", why:"Inflation is measured separately. It does not change how jobless people are counted."},
-      {t:"More people started part-time jobs they don’t want", why:"That would need new jobs, which the question rules out. It would also show up as underemployment."}
+      {t:"Many unemployed people stopped looking for work and left the labor force", ok:true, why:"When discouraged workers leave the labor force, the rate falls even though nobody found work. That’s why you should check the participation rate too."},
+      {t:"The working-age population grew", why:"A larger population alone doesn’t lower the share of the labor force that’s unemployed."},
+      {t:"Inflation fell", why:"Inflation is measured separately, and it doesn’t change how unemployed people are counted."},
+      {t:"More people started part-time jobs they don’t want", why:"There were almost no new jobs that year, so this doesn’t fit. It would also show up as underemployment."}
     ]},
     {id:"e2u15-l8-x6", after:5, type:"spot", q:"A news paragraph about an imaginary low-income country. Tap each claim that **gets it wrong**.", ask:"gets it wrong", parts:[
-      {t:"The labor force survey found an unemployment rate of 3%.", flag:false, why:"A plain report of a survey figure. Fine."},
+      {t:"The labor force survey found an unemployment rate of 3%.", flag:false, why:"This sentence only reports a figure from the survey, and that’s fine."},
       " ",
-      {t:"This shows that almost everyone who wants a good job has one.", flag:true, why:"Wrong. Many people may be in low-paid informal work or underemployed. A low rate can hide a shortage of good jobs."},
+      {t:"This shows that almost everyone who wants a good job has one.", flag:true, why:"Many people may have low-paid informal work or fewer hours than they want. A low rate can hide a shortage of good jobs."},
       " ",
-      {t:"The survey counts someone who worked one hour for pay last week as employed.", flag:false, why:"Correct: that is the ILO rule."},
+      {t:"The survey counts someone who worked one hour for pay last week as employed.", flag:false, why:"The ILO rules do count people this way."},
       " ",
-      {t:"The 3% means 3% of all the country’s people have no job.", flag:true, why:"Wrong. The rate is a share of the labor force, not of the whole population."}
+      {t:"The 3% means 3% of all the country’s people have no job.", flag:true, why:"The rate is a share of the labor force, not of the whole population."}
     ]},
     {id:"e2u15-l8-x7", after:5, type:"explain", q:"Explain to a friend why the unemployment rate can fall even when no one finds a job, and what other figure you would check.", size:"3–4 sentences", model:"To count as unemployed, a person must have no work, be looking for work and be able to start soon. If some unemployed people give up looking, they become discouraged workers and leave the labor force. They are no longer counted as unemployed, so the unemployment rate falls, even though nobody found a job. To check, I would look at the participation rate, or at wider ILO measures of labor underutilization that include people who want work but have stopped looking.", points:["Gives the three tests for being unemployed", "Explains that people who stop looking leave the labor force", "Says the rate falls without new jobs", "Names the participation rate or a wider measure to check"]}
    ],
@@ -1068,34 +1068,34 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u15-l9-x1", after:3, type:"sort", q:"Which kind of unemployment does each case show?", buckets:["Frictional","Structural","Cyclical"], items:[
-      {t:"A builder loses work when a recession stops new construction projects", b:2, why:"The job loss comes from a fall in total spending; it should return when the economy recovers."},
-      {t:"A bank clerk loses her job after most customers switch to online banking", b:1, why:"A lasting change in how the service is provided removed the job: structural."},
-      {t:"A chef leaves one restaurant and spends three weeks choosing between offers", b:0, why:"Time spent finding a good match while jobs are available is frictional."},
-      {t:"Textile workers lose jobs when the industry moves to another country", b:1, why:"A lasting change in trade means the jobs will not return: structural."},
-      {t:"A new graduate spends two months applying for engineering jobs", b:0, why:"Looking for a first job while jobs exist is frictional."},
-      {t:"Car factory workers are laid off as sales fall in a recession, with plans to rehire", b:2, why:"Falling demand in a downturn causes cyclical unemployment."}
+      {t:"A builder loses work when a recession stops new construction projects", b:2, why:"The builder lost the work because total spending fell. The job should come back when the economy recovers."},
+      {t:"A bank clerk loses her job after most customers switch to online banking", b:1, why:"Banking has changed for good, and that change removed the job. So it’s structural."},
+      {t:"A chef leaves one restaurant and spends three weeks choosing between offers", b:0, why:"There are jobs, and the chef is taking time to find a good match. That’s frictional unemployment."},
+      {t:"Textile workers lose jobs when the industry moves to another country", b:1, why:"Trade has changed for good and the jobs won’t return, so it’s structural."},
+      {t:"A new graduate spends two months applying for engineering jobs", b:0, why:"There are jobs, and the graduate is looking for a first one, so it’s frictional."},
+      {t:"Car factory workers are laid off as sales fall in a recession, with plans to rehire", b:2, why:"People buy fewer cars in a downturn, and that causes cyclical unemployment."}
     ]},
     {id:"e2u15-l9-x2", after:3, type:"mcq", q:"Dmitri’s coal mine has closed for good. Jobs exist in his country, but in other regions and needing different skills. Which response matches his kind of unemployment best?", options:[
-      {t:"Training in new skills and help with moving", ok:true, why:"Right. Structural unemployment is a mismatch of skills or place, so training and help with moving address the cause."},
-      {t:"Lower interest rates to raise total spending", why:"That targets cyclical unemployment. More spending will not reopen a mine that closed for good."},
-      {t:"Doing nothing, because his unemployment is frictional and short", why:"His job is gone for good and he lacks the skills for available jobs, so it is structural, and it may last a long time."},
-      {t:"Waiting for the next economic boom", why:"A boom brings back cyclical jobs, not jobs lost to a lasting change."}
+      {t:"Training in new skills and help with moving", ok:true, why:"In structural unemployment, people’s skills or homes don’t match the jobs. Training and help with moving work on that cause."},
+      {t:"Lower interest rates to raise total spending", why:"Lower interest rates help against cyclical unemployment. But even with more spending, the mine won’t reopen."},
+      {t:"Doing nothing, because his unemployment is frictional and short", why:"Dmitri’s job is gone for good, and he doesn’t have the skills for the jobs that exist. So it’s structural, and it may last a long time."},
+      {t:"Waiting for the next economic boom", why:"A boom brings back cyclical jobs. It doesn’t bring back jobs that were lost to a lasting change."}
     ]},
     {id:"e2u15-l9-x3", after:4, type:"number", q:"Suppose economists estimate a country’s natural rate of unemployment at 4.5%. During a recession the actual rate is 7.0%. About how much of the unemployment rate is cyclical, in percentage points?", answer:2.5, tol:0.01, unit:"percentage points", why:"Cyclical ≈ actual − natural = 7.0 − 4.5 = **2.5 percentage points**.", wrongs:[
       {v:11.5, tol:0.01, why:"You added the two rates. Cyclical unemployment is the part above the natural rate, so subtract."},
-      {v:4.5, tol:0.01, why:"4.5 is the natural rate itself: frictional plus structural."},
-      {v:-2.5, tol:0.01, why:"The actual rate is above the natural rate, so cyclical unemployment is positive."}
+      {v:4.5, tol:0.01, why:"4.5 is the natural rate itself, so it’s frictional plus structural unemployment."},
+      {v:-2.5, tol:0.01, why:"The actual rate is above the natural rate, so cyclical unemployment is a positive number."}
     ]},
     {id:"e2u15-l9-x4", after:4, type:"mcq", q:"Why do economists say the natural rate of unemployment is not really “natural”?", options:[
-      {t:"Because it changes with job-search speed, skills, ages of workers and labor market rules", ok:true, why:"Correct. It is the rate without cyclical unemployment, but it depends on many things and changes over time."},
-      {t:"Because it is always zero", why:"It includes the frictional and structural kinds. Both exist even in good times, so it is above zero."},
-      {t:"Because governments choose it by law", why:"No law sets it. It is estimated from data and models."},
-      {t:"Because it only includes cyclical unemployment", why:"It is the opposite: the natural rate leaves out cyclical unemployment."}
+      {t:"Because it changes with job-search speed, skills, ages of workers and labor market rules", ok:true, why:"The natural rate is the rate without cyclical unemployment. It depends on many things and changes over time."},
+      {t:"Because it is always zero", why:"The natural rate includes frictional and structural unemployment. Both exist even in good times, so the rate is above zero."},
+      {t:"Because governments choose it by law", why:"No law sets the natural rate. Economists estimate it from data and models."},
+      {t:"Because it only includes cyclical unemployment", why:"It’s the opposite. The natural rate leaves out cyclical unemployment."}
     ]},
     {id:"e2u15-l9-x5", after:5, type:"match", q:"Match each kind of unemployment with the response most often discussed for it.", pairs:[
-      ["Frictional","Better job websites and employment services","These help workers and employers find each other faster."],
-      ["Structural","Training linked to jobs employers need","New skills address a lasting mismatch."],
-      ["Cyclical","Supporting total spending during a recession","More demand brings back jobs lost in the downturn."]
+      ["Frictional","Better job websites and employment services","Websites and services like these help workers and employers find each other faster."],
+      ["Structural","Training linked to jobs employers need","In structural unemployment, workers’ skills no longer match the jobs, so new skills help."],
+      ["Cyclical","Supporting total spending during a recession","More demand brings back the jobs that were lost in the downturn."]
     ]},
     {id:"e2u15-l9-x6", after:5, type:"explain", q:"Two people lose their jobs in the same month: one at a hotel during a recession, one at a factory replaced by robots. Explain why their unemployment is of different kinds, and why that matters for policy.", size:"3–5 sentences", model:"The hotel worker is cyclically unemployed. The job was lost because total spending fell in the recession. It is likely to come back when tourism recovers. The factory worker is structurally unemployed. Robots have replaced the job for good, so a recovery will not bring it back. This matters because the cures differ. Supporting total spending can help the hotel worker. The factory worker needs new skills or a job in another industry, so training or help with moving fits better.", points:["Identifies the hotel job loss as cyclical", "Identifies the robot job loss as structural", "Explains that only cyclical jobs return with recovery", "Matches each with a different policy response"]}
    ],
@@ -1181,44 +1181,44 @@ ICA.addUnit({
    try:[
     {id:"e2u15-l10-x1", after:1, type:"number", q:"Suppose a country’s CPI rises from 216.0 to 230.4 in a year. What is the inflation rate, in percent, to one decimal place?", answer:6.7, tol:0.05, unit:"%", why:"(230.4 − 216.0) ÷ 216.0 × 100 = 14.4 ÷ 216 × 100 ≈ **6.7%**.", wrongs:[
       {v:14.4, tol:0.05, why:"14.4 is the rise in index points. Divide it by the starting index, 216, and multiply by 100."},
-      {v:130.4, tol:0.05, why:"You subtracted 100 from the new index. That shows the rise since the base year, not over the last year."},
-      {v:6.25, tol:0.02, why:"You divided by the new index (230.4). Percentage changes divide by the old value."}
+      {v:130.4, tol:0.05, why:"You subtracted 100 from the new index. That gives you the rise since the base year, not over the last year."},
+      {v:6.25, tol:0.02, why:"You divided by the new index (230.4). For a percentage change, divide by the old value."}
     ]},
-    {id:"e2u15-l10-x2", after:2, type:"number", q:"A practice basket: food (weight 25%) rises 12%, energy (weight 15%) rises 30%, and everything else (weight 60%) rises 3%. What is overall inflation, in percent?", answer:9.3, tol:0.05, unit:"%", why:"0.25 × 12 = 3.0; 0.15 × 30 = 4.5; 0.60 × 3 = 1.8. Total = 3.0 + 4.5 + 1.8 = **9.3%**.", wrongs:[
+    {id:"e2u15-l10-x2", after:2, type:"number", q:"A practice basket: food (weight 25%) rises 12%, energy (weight 15%) rises 30%, and everything else (weight 60%) rises 3%. What is overall inflation, in percent?", answer:9.3, tol:0.05, unit:"%", why:"0.25 × 12 = 3.0, 0.15 × 30 = 4.5 and 0.60 × 3 = 1.8. Together that’s 3.0 + 4.5 + 1.8 = **9.3%**.", wrongs:[
       {v:15, tol:0.05, why:"15 is the simple average of 12, 30 and 3. The CPI weights each price change by its share of spending."},
-      {v:45, tol:0.05, why:"You added the three price changes. Multiply each by its weight first."},
+      {v:45, tol:0.05, why:"You added the three price changes. Multiply each one by its weight first."},
       {v:7.5, tol:0.05, why:"You left out one group. Add all three weighted changes: 3.0 + 4.5 + 1.8."}
     ]},
     {id:"e2u15-l10-x3", after:2, type:"mcq", q:"Food and energy prices jump, while other prices rise slowly. Which household is likely to face the highest inflation?", options:[
-      {t:"A low-income household that spends half its budget on food and energy", ok:true, why:"Right. The bigger the share of spending on the items that rose most, the higher a household’s own inflation."},
-      {t:"A high-income household that spends a small share on food and energy each month", why:"A small share on the fast-rising items means a lower personal inflation rate."},
-      {t:"All households face exactly the CPI rate", why:"The CPI is an average. Households with different spending face different rates."},
-      {t:"A household that buys mostly services, such as haircuts and lessons", why:"If services rose slowly, this household’s inflation is lower than average."}
+      {t:"A low-income household that spends half its budget on food and energy", ok:true, why:"Food and energy rose the most. The more of its money a household spends on them, the higher its own inflation is."},
+      {t:"A high-income household that spends a small share on food and energy each month", why:"This household spends only a little on the things that got much more expensive, so its own inflation is lower."},
+      {t:"All households face exactly the CPI rate", why:"The CPI is an average. Households that spend their money differently have different inflation rates."},
+      {t:"A household that buys mostly services, such as haircuts and lessons", why:"If the prices of services rose slowly, this household’s inflation is lower than average."}
     ]},
     {id:"e2u15-l10-x4", after:5, type:"sort", q:"Which cause of inflation does each situation show best?", buckets:["Demand-pull","Cost-push","Expectations"], items:[
-      {t:"A long boom leaves firms unable to keep up with orders, so they raise prices", b:0, why:"Spending is growing faster than production: demand-pull."},
-      {t:"The world price of wheat doubles, and bakeries raise bread prices", b:1, why:"A key input became more expensive: cost-push."},
-      {t:"Workers ask for 9% raises because they believe prices will rise 9% next year", b:2, why:"Beliefs about future inflation are changing behavior today."},
-      {t:"A sharp fall in the currency makes imported fuel and parts more expensive", b:1, why:"Imports cost more, raising firms’ costs: cost-push."},
-      {t:"Firms raise prices now because they expect their suppliers to raise prices soon", b:2, why:"Expected future costs are pushing up prices today."},
-      {t:"Spending by the government and households jumps, but factories are already working at their limit", b:0, why:"More spending than the economy can supply: demand-pull."}
+      {t:"A long boom leaves firms unable to keep up with orders, so they raise prices", b:0, why:"People want to buy more than firms can produce, so this is demand-pull inflation."},
+      {t:"The world price of wheat doubles, and bakeries raise bread prices", b:1, why:"Wheat is a key input for bread, and it got more expensive. That’s cost-push inflation."},
+      {t:"Workers ask for 9% raises because they believe prices will rise 9% next year", b:2, why:"The workers act today because of what they believe about next year’s inflation."},
+      {t:"A sharp fall in the currency makes imported fuel and parts more expensive", b:1, why:"Imports now cost more, and so do the things that firms need. That’s cost-push inflation."},
+      {t:"Firms raise prices now because they expect their suppliers to raise prices soon", b:2, why:"The firms expect higher costs in the future, so they raise their prices today."},
+      {t:"Spending by the government and households jumps, but factories are already working at their limit", b:0, why:"People want to buy more than the economy can supply, so this is demand-pull inflation."}
     ]},
     {id:"e2u15-l10-x5", after:6, type:"mcq", q:"Ana borrowed money at a fixed interest rate of 4% a year. Then inflation rises unexpectedly to 9%. Who is likely to gain from this, compared with what they expected?", options:[
-      {t:"Ana, the borrower, because the money she repays buys less than expected", ok:true, why:"Right. With a fixed rate, unexpected inflation reduces the real value of what she repays. The lender loses."},
-      {t:"The lender, because it receives 4% interest", why:"The 4% buys less than expected when prices rise 9%, so the lender loses purchasing power."},
-      {t:"Neither of them, because inflation affects borrowers and lenders the same", why:"When inflation is a surprise, lenders lose and borrowers with fixed-rate loans gain."},
-      {t:"Both gain, because everything is more valuable", why:"Prices rising does not make things more valuable in real terms; it makes money worth less."}
+      {t:"Ana, the borrower, because the money she repays buys less than expected", ok:true, why:"Ana’s rate is fixed, so surprise inflation lowers the real value of what she repays. The lender loses."},
+      {t:"The lender, because it receives 4% interest", why:"When prices rise 9%, the 4% buys less than the lender expected. So the lender loses purchasing power."},
+      {t:"Neither of them, because inflation affects borrowers and lenders the same", why:"When inflation is a surprise, lenders lose, and borrowers with fixed-rate loans gain."},
+      {t:"Both gain, because everything is more valuable", why:"When prices rise, things don’t become more valuable in real terms. The money becomes worth less."}
     ]},
     {id:"e2u15-l10-x6", after:6, type:"spot", q:"A short report on an imaginary economy. Tap each claim that **gets it wrong**.", ask:"gets it wrong", parts:[
-      {t:"Inflation fell from 7% to 4% this year,", flag:false, why:"A plain description of two inflation rates."},
+      {t:"Inflation fell from 7% to 4% this year,", flag:false, why:"This sentence only reports two inflation rates, and that’s fine."},
       " ",
-      {t:"so prices in the shops are now lower than last year.", flag:true, why:"Wrong. 4% inflation means prices are still rising, just more slowly. Lower prices would be deflation."},
+      {t:"so prices in the shops are now lower than last year.", flag:true, why:"With 4% inflation, prices are still rising, just more slowly. If prices were lower, that would be deflation."},
       " ",
-      {t:"The CPI is a weighted average of many prices,", flag:false, why:"Correct: each item is weighted by its share of household spending."},
+      {t:"The CPI is a weighted average of many prices,", flag:false, why:"Each item in the CPI is weighted by its share of household spending."},
       " ",
-      {t:"so every household faces exactly the same inflation rate.", flag:true, why:"Wrong. Households with different spending patterns face different rates."},
+      {t:"so every household faces exactly the same inflation rate.", flag:true, why:"Households that spend their money differently have different inflation rates."},
       " ",
-      {t:"Pensioners on fixed incomes lose when inflation rises unexpectedly.", flag:false, why:"Correct: a fixed income buys less when prices rise."}
+      {t:"Pensioners on fixed incomes lose when inflation rises unexpectedly.", flag:false, why:"A fixed income buys less when prices rise."}
     ]},
     {id:"e2u15-l10-x7", after:6, type:"explain", q:"Explain how inflation expectations can turn into real inflation, and why central banks care about them.", size:"3–5 sentences", model:"Inflation expectations are what workers and firms believe inflation will be in the future. If workers expect prices to rise fast, they ask for bigger pay rises. If firms expect higher costs, they raise prices early. These actions push up costs and prices, so the expected inflation becomes real, and it can turn into a wage-price spiral. Central banks care because if people believe inflation will stay low, they set wages and prices in a way that helps keep it low.", points:["Defines inflation expectations", "Gives an example of how expectations change wages or prices", "Mentions the wage-price spiral or self-fulfilling inflation", "Explains why central banks want expectations to stay low"]}
    ],
@@ -1307,42 +1307,42 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u15-l11-x1", after:0, type:"sort", q:"Does each event mainly shift **aggregate demand** or **aggregate supply**?", buckets:["Aggregate demand","Aggregate supply"], items:[
-      {t:"Households become confident and spend more", b:0, why:"More consumption is more total spending: AD."},
-      {t:"The price of imported oil jumps", b:1, why:"Higher input costs change how much firms can produce at each price level: AS."},
-      {t:"The government builds many new schools", b:0, why:"Government purchases are part of total spending: AD."},
-      {t:"A new technology raises productivity across factories", b:1, why:"Firms can produce more with the same inputs: AS."},
-      {t:"A trading partner’s recession cuts its imports from us", b:0, why:"Our exports, part of total spending, fall: AD."},
-      {t:"A drought destroys a large part of the harvest", b:1, why:"Less can be produced: AS."}
+      {t:"Households become confident and spend more", b:0, why:"Consumption is part of total spending, so AD shifts."},
+      {t:"The price of imported oil jumps", b:1, why:"When inputs cost more, firms can produce less at each price level, so AS shifts."},
+      {t:"The government builds many new schools", b:0, why:"What the government buys is part of total spending, so AD shifts."},
+      {t:"A new technology raises productivity across factories", b:1, why:"Firms can produce more with the same inputs, so AS shifts."},
+      {t:"A trading partner’s recession cuts its imports from us", b:0, why:"Our exports are part of total spending, and they fall. So AD shifts."},
+      {t:"A drought destroys a large part of the harvest", b:1, why:"The country can produce less after the drought, so AS shifts."}
     ]},
     {id:"e2u15-l11-x2", after:1, type:"mcq", q:"Firms in an imaginary country become pessimistic and cancel many investment plans. According to the AD/AS model, what is most likely?", options:[
-      {t:"Output falls, unemployment rises and inflation falls", ok:true, why:"Right. Lower investment cuts aggregate demand. With a demand shock, output and prices move in the same direction, both down."},
-      {t:"Output falls and inflation rises", why:"That is the pattern of a bad supply shock, not a fall in demand."},
-      {t:"Output rises and inflation falls", why:"Lower spending reduces output; it doesn’t raise it."},
+      {t:"Output falls, unemployment rises and inflation falls", ok:true, why:"Lower investment cuts aggregate demand. After a demand shock, output and prices move in the same direction, and here both go down."},
+      {t:"Output falls and inflation rises", why:"You’d see this after a bad supply shock, not when demand falls."},
+      {t:"Output rises and inflation falls", why:"When firms spend less, output falls. It doesn’t rise."},
       {t:"Nothing changes, because investment is not part of GDP", why:"Investment is one of the four parts of spending in GDP."}
     ]},
     {id:"e2u15-l11-x3", after:2, type:"mcq", q:"Which event is most likely to cause **stagflation**?", options:[
-      {t:"A sharp, lasting rise in world energy prices", ok:true, why:"Correct. A bad supply shock raises costs, so output falls while prices rise."},
-      {t:"A big rise in household spending", why:"A demand rise raises output and prices together; unemployment falls, so it is not stagflation."},
-      {t:"A new technology that lowers production costs", why:"That is a good supply shock: output rises and prices fall or rise more slowly."},
-      {t:"A fall in exports to trading partners", why:"Falling demand lowers output and inflation together."}
+      {t:"A sharp, lasting rise in world energy prices", ok:true, why:"A bad supply shock raises firms’ costs, so output falls while prices rise."},
+      {t:"A big rise in household spending", why:"When demand rises, output and prices rise together. Unemployment falls, so it isn’t stagflation."},
+      {t:"A new technology that lowers production costs", why:"Lower costs are a good supply shock. Output rises, and prices fall or rise more slowly."},
+      {t:"A fall in exports to trading partners", why:"When demand falls, output and inflation go down together."}
     ]},
     {id:"e2u15-l11-x4", after:3, type:"mcq", q:"Suppose a country’s currency loses 20% of its value against other currencies. Which pair of effects is most likely?", options:[
-      {t:"Exports rise and imported goods become more expensive", ok:true, why:"Right. A weaker currency makes exports cheaper abroad and imports dearer at home, which supports demand but raises prices."},
-      {t:"Exports fall and imported goods become cheaper", why:"That is what a stronger currency tends to do."},
-      {t:"Nothing changes, because exchange rates only affect tourists", why:"Exchange rates affect the prices of all traded goods and services."},
-      {t:"Exports and imports both become cheaper", why:"A weaker currency moves them in opposite directions. Exports get cheaper abroad, and imports get dearer at home."}
+      {t:"Exports rise and imported goods become more expensive", ok:true, why:"With a weaker currency, our exports are cheaper abroad, but imports cost more at home. That supports demand and also raises prices."},
+      {t:"Exports fall and imported goods become cheaper", why:"A stronger currency usually has these effects."},
+      {t:"Nothing changes, because exchange rates only affect tourists", why:"Exchange rates affect the prices of all goods and services that are traded."},
+      {t:"Exports and imports both become cheaper", why:"With a weaker currency, these prices move in opposite directions. Exports get cheaper abroad, and imports get more expensive at home."}
     ]},
     {id:"e2u15-l11-x5", after:5, type:"match", q:"Match each economist with the idea from this lesson.", pairs:[
-      ["A. W. Phillips (1958)","Low unemployment went with fast wage growth in UK data from 1861 to 1957","His study gave the curve its name."],
-      ["Samuelson and Solow (1960)","The curve described as a set of policy choices for the United States","Some treated it as a menu of inflation and unemployment."],
-      ["Phelps (1967) and Friedman (1968)","No lasting trade-off, because expectations adjust","They argued unemployment returns to its natural rate in the long run."]
+      ["A. W. Phillips (1958)","Low unemployment went with fast wage growth in UK data from 1861 to 1957","The curve is named after Phillips because of this study."],
+      ["Samuelson and Solow (1960)","The curve described as a set of policy choices for the United States","Some people treated the curve as a menu, from which a country could choose its inflation and unemployment."],
+      ["Phelps (1967) and Friedman (1968)","No lasting trade-off, because expectations adjust","Both argued that in the long run, unemployment goes back to its natural rate."]
     ]},
     {id:"e2u15-l11-x6", after:5, type:"order", q:"Put these steps of the Phillips curve debate in time order.", items:[
-      {t:"Phillips finds a link between low unemployment and fast wage growth in UK data", why:"His study was published in 1958."},
-      {t:"Some economists treat the curve as a menu of policy choices", why:"Samuelson and Solow’s 1960 paper is often linked to this view."},
-      {t:"Phelps and Friedman argue that expectations remove any lasting trade-off", why:"Their papers appeared in 1967 and 1968."},
+      {t:"Phillips finds a link between low unemployment and fast wage growth in UK data", why:"Phillips published his study in 1958."},
+      {t:"Some economists treat the curve as a menu of policy choices", why:"People often link this view to the paper that Samuelson and Solow published in 1960."},
+      {t:"Phelps and Friedman argue that expectations remove any lasting trade-off", why:"Their papers came out in 1967 and 1968."},
       {t:"Stagflation: high inflation and high unemployment together in the 1970s", why:"Oil shocks and rising expectations broke the simple curve."},
-      {t:"Debate about a “flat” curve after low inflation with low unemployment in the 2010s", why:"Then the 2021–23 inflation surge opened the debate again."}
+      {t:"Debate about a “flat” curve after low inflation with low unemployment in the 2010s", why:"After that, the inflation surge of 2021–23 opened the debate again."}
     ]},
     {id:"e2u15-l11-x7", after:5, type:"explain", q:"Explain why demand shocks fit the simple Phillips curve but bad supply shocks do not.", size:"3–5 sentences", model:"A demand shock moves output and prices in the same direction. When spending rises, output rises, unemployment falls and inflation rises; when spending falls, the opposite happens. That gives the Phillips curve pattern: low unemployment with high inflation, or high unemployment with low inflation. A bad supply shock, such as a jump in oil prices, cuts output and raises prices at the same time. So unemployment and inflation rise together, which is stagflation and does not fit the simple curve.", points:["Says demand shocks move output and prices in the same direction", "Links this to the unemployment–inflation trade-off", "Says supply shocks move output and prices in opposite directions", "Names stagflation or gives the 1970s oil shocks as an example"]}
    ],
@@ -1433,45 +1433,45 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u15-l12-x1", after:1, type:"mcq", q:"A statistics office first reported that GDP fell 0.2% last quarter. Three months later, it says GDP rose 0.1%. What is the best reading?", options:[
-      {t:"The estimate was revised as more complete data arrived; quote the latest vintage with its date", ok:true, why:"Right. Revisions are normal. Use the latest figure and say which release it comes from."},
-      {t:"The office made a mistake in its first report, so its figures cannot be trusted any more", why:"Revisions are a normal part of good statistics. Offices publish their revision policies openly."},
-      {t:"Both figures are true at the same time", why:"They are two estimates of the same thing; the later one uses more data."},
-      {t:"The economy changed during the three months", why:"The figures are about the same past quarter. What changed was the data, not the quarter."}
+      {t:"The estimate was revised as more complete data arrived; quote the latest vintage with its date", ok:true, why:"It’s normal that figures are revised. Use the latest one and say which release it comes from."},
+      {t:"The office made a mistake in its first report, so its figures cannot be trusted any more", why:"Good statistics offices revise their figures all the time, and they publish their rules for it openly."},
+      {t:"Both figures are true at the same time", why:"Both figures are estimates of the same thing. The later one uses more data."},
+      {t:"The economy changed during the three months", why:"Both figures are about the same past quarter. Only the data changed."}
     ]},
     {id:"e2u15-l12-x2", after:2, type:"sort", q:"Does each comparison avoid the usual seasonal pattern, or not?", buckets:["Avoids seasonal effects","Does not avoid them"], items:[
-      {t:"Unadjusted December sales compared with unadjusted November sales", b:1, why:"December usually has holiday shopping, so the jump may be only the season."},
-      {t:"Seasonally adjusted December sales compared with seasonally adjusted November sales", b:0, why:"Adjustment removes the usual seasonal pattern."},
-      {t:"This July’s unemployment compared with last July’s", b:0, why:"Year-on-year comparisons compare the same season."},
-      {t:"Unadjusted jobless figures for July compared with May, where students finish school in June", b:1, why:"School leavers raise July unemployment every year, so the change may be seasonal."},
-      {t:"Harvest-season farm jobs compared with the same season last year", b:0, why:"Same season, so the harvest effect is in both figures."}
+      {t:"Unadjusted December sales compared with unadjusted November sales", b:1, why:"December usually has holiday shopping, so the jump may only come from the season."},
+      {t:"Seasonally adjusted December sales compared with seasonally adjusted November sales", b:0, why:"The adjustment removes the usual seasonal pattern."},
+      {t:"This July’s unemployment compared with last July’s", b:0, why:"If you compare a month with the same month last year, both are in the same season."},
+      {t:"Unadjusted jobless figures for July compared with May, where students finish school in June", b:1, why:"School leavers raise unemployment every July, so the change may be seasonal."},
+      {t:"Harvest-season farm jobs compared with the same season last year", b:0, why:"Both figures are from the harvest season, so both include its effect."}
     ]},
     {id:"e2u15-l12-x3", after:3, type:"number", q:"Real GDP grows 0.8% compared with the previous quarter. What is the annualized rate, in percent, to one decimal place?", answer:3.2, tol:0.05, unit:"%", why:"Annualized = 1.008⁴ − 1 = 1.0324 − 1 ≈ **3.2%**.", wrongs:[
-      {v:0.8, tol:0.05, why:"0.8% is the quarter-on-quarter rate. Annualizing shows the yearly pace if it continued."},
-      {v:0.2, tol:0.05, why:"You divided by four. Annualizing goes the other way: about four times the quarterly rate, with compounding."},
-      {v:36, tol:0.2, why:"You used 1.08 instead of 1.008. A quarterly growth rate of 0.8% is 0.008 as a decimal."}
+      {v:0.8, tol:0.05, why:"0.8% is the growth from one quarter to the next. The annualized rate shows how fast GDP would grow in a year at this pace."},
+      {v:0.2, tol:0.05, why:"You divided by four. The annualized rate is about four times the quarterly rate, with compounding."},
+      {v:36, tol:0.2, why:"You used 1.08 instead of 1.008. As a decimal, a quarterly growth rate of 0.8% is 0.008."}
     ]},
-    {id:"e2u15-l12-x4", after:3, type:"number", q:"Suppose a country’s unemployment rate rises from 6% to 7.5%. By what **percentage** did the rate increase?", answer:25, tol:0.01, unit:"%", why:"(7.5 − 6) ÷ 6 × 100 = 1.5 ÷ 6 × 100 = **25%**. The rise is also 1.5 percentage points.", wrongs:[
-      {v:1.5, tol:0.01, why:"1.5 is the change in percentage points. The question asks for the percentage increase in the rate."},
-      {v:20, tol:0.01, why:"You divided by the new rate (7.5). Percentage changes divide by the old value."},
+    {id:"e2u15-l12-x4", after:3, type:"number", q:"Suppose a country’s unemployment rate rises from 6% to 7.5%. By what **percentage** did the rate increase?", answer:25, tol:0.01, unit:"%", why:"(7.5 − 6) ÷ 6 × 100 = 1.5 ÷ 6 × 100 = **25%**. You can also say that the rate rose by 1.5 percentage points.", wrongs:[
+      {v:1.5, tol:0.01, why:"1.5 is the change in percentage points. The question asks by what percentage the rate increased."},
+      {v:20, tol:0.01, why:"You divided by the new rate (7.5). For a percentage change, divide by the old value."},
       {v:7.5, tol:0.01, why:"7.5% is the new rate, not the change."}
     ]},
     {id:"e2u15-l12-x5", after:5, type:"spot", q:"A news story about an imaginary country. Tap each sentence that **needs a correction or a warning**.", ask:"needs a correction or a warning", parts:[
-      {t:"According to the statistics office’s flash estimate, released today,", flag:false, why:"Good practice: it names the source, the kind of estimate and the date."},
+      {t:"According to the statistics office’s flash estimate, released today,", flag:false, why:"The writer names the source, the kind of estimate and the date, and that’s good practice."},
       " ",
-      {t:"sales jumped 30% in December compared with November, proving a boom.", flag:true, why:"December usually has holiday shopping. Without adjustment for the season, a December jump proves nothing."},
+      {t:"sales jumped 30% in December compared with November, proving a boom.", flag:true, why:"December usually has holiday shopping. If the figures aren’t adjusted for the season, a jump in December doesn’t prove anything."},
       " ",
-      {t:"Unemployment rose from 5% to 6%, a 1% increase.", flag:true, why:"It rose 1 percentage point, which is a 20% increase in the rate."},
+      {t:"Unemployment rose from 5% to 6%, a 1% increase.", flag:true, why:"The rate rose by 1 percentage point, and that’s an increase of 20%."},
       " ",
-      {t:"GDP growth was 0.4% on the previous quarter, seasonally adjusted.", flag:false, why:"Clear: it names the comparison and the adjustment."},
+      {t:"GDP growth was 0.4% on the previous quarter, seasonally adjusted.", flag:false, why:"This sentence is clear. It says what the figure is compared with and that it’s adjusted."},
       " ",
       {t:"After the 2024 rebasing, GDP is 40% larger, so output grew 40%.", flag:true, why:"Rebasing changes how output is measured, not how much was produced."}
     ]},
     {id:"e2u15-l12-x6", after:5, type:"order", q:"Put the steps for checking an economic headline in a sensible order.", items:[
-      {t:"Find the original release and its date", why:"Start with the source, not the headline."},
-      {t:"Check what is measured: nominal or real, total or per person, adjusted or not", why:"Know what the number is before judging it."},
-      {t:"Check the comparison: quarter-on-quarter, annualized or year-on-year", why:"The same pace can look very different in different forms."},
-      {t:"Put it in context: earlier periods, other countries, other measures", why:"Context shows whether the number is unusual."},
-      {t:"Write a short verdict on what the headline gets right and what it leaves out", why:"Finish with a balanced judgment."}
+      {t:"Find the original release and its date", why:"Always start with the source, not with the headline."},
+      {t:"Check what is measured: nominal or real, total or per person, adjusted or not", why:"Before you judge a number, you need to know what it measures."},
+      {t:"Check the comparison: quarter-on-quarter, annualized or year-on-year", why:"The same pace can look very different when it’s reported in another form."},
+      {t:"Put it in context: earlier periods, other countries, other measures", why:"When you compare it with other numbers, you can see whether it’s unusual."},
+      {t:"Write a short verdict on what the headline gets right and what it leaves out", why:"Once you’ve checked everything, you can give a balanced judgment."}
     ]},
     {id:"e2u15-l12-x7", after:5, type:"explain", q:"A friend shares a post: “GDP crashed last quarter! We’re in recession!” It is based on a flash estimate of −0.3%. Explain three things you would check before agreeing.", size:"3–5 sentences", model:"First, a flash estimate is an early figure that is often revised, so I would check later releases. Second, one falling quarter is not a recession, even by the two-quarter rule of thumb. Official dating bodies also look at many measures, such as jobs and income. Third, I would check whether −0.3% is a quarter-on-quarter, annualized or year-on-year rate, and whether it is seasonally adjusted. I would also compare it with earlier quarters, because a small fall after strong growth means something different from a long decline.", points:["Mentions that flash estimates are revised", "Says one quarter does not make a recession", "Checks which growth rate is meant or seasonal adjustment", "Puts the figure in context"]}
    ],
@@ -1502,65 +1502,65 @@ ICA.addUnit({
   checkpoint:["e2u15-q02","e2u15-q10","e2u15-q15","e2u15-q21","e2u15-q27","e2u15-q33","e2u15-q39","e2u15-q45","e2u15-q51","e2u15-q57","e2u15-q63","e2u15-q69"],
   cpBank:[
    {id:"e2u15-cp01", lesson:"e2u15-l1", level:1, q:"Visitors from abroad spend money at a country’s markets and hotels. In the circular flow of that country, what is this spending?", options:[
-     {t:"A leakage, because the money comes from abroad", why:"Leakages take money out of the domestic circle. Money arriving from foreign buyers adds to it."},
-     {t:"An injection: export spending", ok:true, why:"Right. Spending by people from abroad on local goods and services counts as exports, which add to the circle."},
-     {t:"A transfer payment", why:"The visitors receive goods and services in return, so this is a sale, not a transfer."},
-     {t:"Saving by households", why:"The visitors are spending, not saving, and they are not the country’s households."}]},
+     {t:"A leakage, because the money comes from abroad", why:"A leakage takes money out of the domestic circle. When foreign buyers spend money here, they add to it."},
+     {t:"An injection: export spending", ok:true, why:"When people from abroad buy local goods and services, it counts as exports, and exports add money to the circle."},
+     {t:"A transfer payment", why:"The visitors get goods and services for their money, so it’s a sale, not a transfer."},
+     {t:"Saving by households", why:"The visitors are spending money, not saving it. They also aren’t households of this country."}]},
    {id:"e2u15-cp02", lesson:"e2u15-l2", level:2, q:"Practice figures. A fisher sells fish to a restaurant for 300 pesos. A farmer sells vegetables to the same restaurant for 100. The restaurant sells meals to diners for 800. Neither the fisher nor the farmer bought anything. What do these activities add to GDP?", options:[
-     {t:"1,200 pesos", why:"This adds every sale, so the fish and vegetables are counted twice: once alone and again inside the meals."},
-     {t:"400 pesos", why:"400 is only the restaurant’s value added (800 − 300 − 100). Add the fisher’s and the farmer’s too."},
-     {t:"800 pesos", ok:true, why:"Correct. Value added: fisher 300 + farmer 100 + restaurant 400 = 800, the value of the final meals."},
-     {t:"500 pesos", why:"This subtracts only the fish. The restaurant also bought vegetables, and the producers’ value added must be included."}]},
+     {t:"1,200 pesos", why:"You added every sale. That counts the fish and vegetables twice, once alone and again inside the meals."},
+     {t:"400 pesos", why:"400 is only the value that the restaurant adds (800 − 300 − 100). Add what the fisher and the farmer added too."},
+     {t:"800 pesos", ok:true, why:"The fisher adds 300, the farmer 100 and the restaurant 400. Together that’s 800, the price of the final meals."},
+     {t:"500 pesos", why:"You only subtracted the fish. The restaurant also bought vegetables, and you need to include what the fisher and the farmer added."}]},
    {id:"e2u15-cp03", lesson:"e2u15-l4", level:3, q:"Suppose a country’s nominal GDP grew 8% last year, prices rose 5%, and the population grew 3%. Roughly how did real GDP **per person** change?", options:[
      {t:"It grew about 8%", why:"8% is nominal growth. It includes the price rise and ignores population growth."},
-     {t:"It grew about 3%", why:"About 3% is real GDP growth (8 − 5). It still needs to be divided among 3% more people."},
-     {t:"It stayed about the same", ok:true, why:"Right. Real growth ≈ 8 − 5 = 3%, and per-person growth ≈ 3 − 3 = 0%. Output grew only as fast as the population."},
-     {t:"It grew about 16%", why:"Adding all three rates goes the wrong way. Price rises and population growth must be taken out."}]},
+     {t:"It grew about 3%", why:"About 3% is the growth of real GDP (8 − 5). But there are also 3% more people who share it."},
+     {t:"It stayed about the same", ok:true, why:"Real growth is about 8 − 5 = 3%, and growth per person is about 3 − 3 = 0%. Output grew only as fast as the population."},
+     {t:"It grew about 16%", why:"You added all three rates. Take out the price rises and the population growth instead."}]},
    {id:"e2u15-cp04", lesson:"e2u15-l4", level:2, q:"Which event would raise measured GDP **without** making people better off than before?", options:[
-     {t:"A firm pays workers to clean up oil spilled from its own pipeline", ok:true, why:"Right. The clean-up is paid work, so it counts in GDP, but it only repairs damage. The harm from the spill is never subtracted."},
-     {t:"A family grows vegetables in its garden and eats them", why:"Food grown and eaten at home is mostly not counted, so measured GDP barely changes."},
-     {t:"A parent stops paid work to care for a newborn at home", why:"Paid work stops, so measured GDP falls, though unpaid care is valuable."},
-     {t:"A new vaccine is invented, made in local factories and sold widely", why:"This raises GDP and also makes people better off, so it doesn’t fit the question."}]},
+     {t:"A firm pays workers to clean up oil spilled from its own pipeline", ok:true, why:"The clean-up is paid work, so it counts in GDP, but it only repairs damage. Nobody subtracts the harm that the spill did."},
+     {t:"A family grows vegetables in its garden and eats them", why:"GDP mostly doesn’t count food that people grow and eat at home, so it barely changes."},
+     {t:"A parent stops paid work to care for a newborn at home", why:"The parent’s paid work stops, so measured GDP falls, even though the unpaid care is valuable."},
+     {t:"A new vaccine is invented, made in local factories and sold widely", why:"A vaccine raises GDP, but it also makes people better off. So it doesn’t fit the question."}]},
    {id:"e2u15-cp05", lesson:"e2u15-l10", level:2, q:"Suppose a country’s prices rise steadily by 7% a year. Using the rule of 70, about how long until the price level doubles?", options:[
-     {t:"About 7 years", why:"This confuses the rate with the time. Divide 70 by the rate."},
-     {t:"About 10 years", ok:true, why:"Correct. 70 ÷ 7 = 10 years. The rule of 70 works for prices as well as for GDP."},
-     {t:"About 14 years", why:"14 years is the doubling time at 5% a year, not 7%."},
-     {t:"About 49 years", why:"This multiplies 7 by 7. The rule divides 70 by the yearly rate."}]},
+     {t:"About 7 years", why:"7 is the yearly rate, not the time. Divide 70 by the rate."},
+     {t:"About 10 years", ok:true, why:"70 ÷ 7 = 10 years. The rule of 70 works for prices as well as for GDP."},
+     {t:"About 14 years", why:"It takes 14 years to double at 5% a year, not at 7%."},
+     {t:"About 49 years", why:"You multiplied 7 by 7. The rule divides 70 by the yearly rate."}]},
    {id:"e2u15-cp06", lesson:"e2u15-l6", level:1, q:"An analyst wants to compare how productive workers are in two countries where working hours differ a lot. Which measure fits best?", options:[
      {t:"Total GDP, adjusted for inflation", why:"Total GDP also depends on how many people work and for how long."},
-     {t:"GDP per person", why:"GDP per person also depends on how many people work and their hours, so it mixes in other things."},
-     {t:"The unemployment rate in each country", why:"The unemployment rate measures who is looking for work, not output per hour."},
-     {t:"Real GDP per hour worked", ok:true, why:"Right. Output per hour compares like with like when hours differ."}]},
+     {t:"GDP per person", why:"GDP per person also depends on how many people work and on their hours, so it mixes in other things."},
+     {t:"The unemployment rate in each country", why:"The unemployment rate is about people who are looking for work. It doesn’t measure output per hour."},
+     {t:"Real GDP per hour worked", ok:true, why:"When working hours differ, output per hour gives you a fair comparison."}]},
    {id:"e2u15-cp07", lesson:"e2u15-l7", level:3, q:"A flash estimate shows real GDP falling for a second quarter in a row, and headlines say “technical recession”. Two months later, the revised figure shows that quarter grew 0.1%. What follows?", options:[
-     {t:"The recession still counts, because the first estimate is always the official figure that everyone uses", why:"Later vintages replace earlier ones. The first estimate is not the final word."},
-     {t:"No technical recession after all; this is one reason dating bodies wait for revised data", ok:true, why:"Correct. With only one falling quarter, the rule of thumb is not met, and committees such as the NBER weigh revised data on many measures."},
-     {t:"The statistics office made an error and its data should be ignored", why:"Revisions are normal: later estimates use more complete data."},
-     {t:"A recession is now certain, because revisions always point down", why:"Revisions can go either way; here it went up."}]},
+     {t:"The recession still counts, because the first estimate is always the official figure that everyone uses", why:"Later vintages replace earlier ones, so the first estimate isn’t the final word."},
+     {t:"No technical recession after all; this is one reason dating bodies wait for revised data", ok:true, why:"Only one quarter fell now, so the rule of thumb isn’t met. Committees such as the NBER’s wait and look at revised data on many measures."},
+     {t:"The statistics office made an error and its data should be ignored", why:"It’s normal that figures are revised. Later estimates use more complete data."},
+     {t:"A recession is now certain, because revisions always point down", why:"Revisions can go up or down, and this one went up."}]},
    {id:"e2u15-cp08", lesson:"e2u15-l8", level:2, q:"Say a survey of a village finds 500 people of working age: 300 employed, 20 unemployed and 180 outside the labor force. What is the unemployment rate?", options:[
-     {t:"About 6.7%", why:"This divides by the employed only (20 ÷ 300). The base is the labor force: 320."},
-     {t:"4%", why:"This divides by the whole working-age population (20 ÷ 500). The unemployment rate uses the labor force."},
-     {t:"6.25%", ok:true, why:"Right. Labor force = 300 + 20 = 320. 20 ÷ 320 × 100 = 6.25%."},
-     {t:"36%", why:"36% is the share of working-age people outside the labor force (180 ÷ 500). The unemployment rate divides the unemployed by the labor force."}]},
+     {t:"About 6.7%", why:"You divided by the employed only (20 ÷ 300). Divide by the labor force, which is 320."},
+     {t:"4%", why:"You divided by everyone of working age (20 ÷ 500). The unemployment rate uses the labor force."},
+     {t:"6.25%", ok:true, why:"The labor force is 300 + 20 = 320, and 20 ÷ 320 × 100 = 6.25%."},
+     {t:"36%", why:"36% is the share of working-age people outside the labor force (180 ÷ 500). For the unemployment rate, divide the unemployed by the labor force."}]},
    {id:"e2u15-cp09", lesson:"e2u15-l9", level:3, q:"During a deep recession, unemployment rises from 5% to 9% in a year. Economists estimate the natural rate at about 5%. A minister says, “This is all structural, so only retraining will help.” What is the best assessment?", options:[
-     {t:"Agree: recessions mainly cause structural unemployment", why:"Recessions mainly raise cyclical unemployment, caused by too little total spending."},
-     {t:"Agree: the natural rate must have jumped to 9% this year", why:"The natural rate changes slowly; a 4-point jump in one recession year is far more likely to be cyclical."},
-     {t:"Disagree: most of the rise is probably cyclical, so supporting demand matters too", ok:true, why:"Right. The 4 points above the natural rate are probably cyclical. Retraining is aimed at a mismatch of skills."},
-     {t:"Disagree: none of the rise can be reduced by any policy, so nothing should be done", why:"Jobs lost to weak demand come back when demand recovers, and policy may help. Training can help with a mismatch of skills."}]},
+     {t:"Agree: recessions mainly cause structural unemployment", why:"In a recession, total spending is too low. That mainly raises cyclical unemployment."},
+     {t:"Agree: the natural rate must have jumped to 9% this year", why:"The natural rate changes slowly. When unemployment jumps 4 points in one year of recession, it’s far more likely to be cyclical."},
+     {t:"Disagree: most of the rise is probably cyclical, so supporting demand matters too", ok:true, why:"The 4 points above the natural rate are probably cyclical. Retraining helps when people’s skills don’t match the jobs."},
+     {t:"Disagree: none of the rise can be reduced by any policy, so nothing should be done", why:"When demand recovers, jobs that were lost to weak demand come back, and policy may help. Training can help when skills don’t match."}]},
    {id:"e2u15-cp10", lesson:"e2u15-l10", level:1, q:"A central bank says it watches “core inflation”. What does that measure usually leave out?", options:[
-     {t:"Rents and housing costs", why:"Housing is usually included. Core inflation leaves out the most changeable items."},
-     {t:"Food and energy prices", ok:true, why:"Correct. Food and energy prices jump up and down a lot, so core inflation excludes them to show the trend."},
-     {t:"All imported goods", why:"Core inflation is not about where goods come from."},
-     {t:"Services such as haircuts", why:"Services are included in core inflation."}]},
+     {t:"Rents and housing costs", why:"Core inflation usually includes housing. It leaves out the items whose prices change the most."},
+     {t:"Food and energy prices", ok:true, why:"Food and energy prices jump up and down a lot. Without them, core inflation shows the trend."},
+     {t:"All imported goods", why:"For core inflation, it doesn’t matter where goods come from."},
+     {t:"Services such as haircuts", why:"Core inflation includes services."}]},
    {id:"e2u15-cp11", lesson:"e2u15-l11", level:2, q:"World oil prices fall sharply and stay low. For a country that imports most of its oil, what does the AD/AS model predict?", options:[
-     {t:"Output rises and inflation falls", ok:true, why:"Right. Cheaper energy is a good supply shock: firms can produce more at lower cost, so output rises and prices rise more slowly or fall."},
-     {t:"Output falls and inflation rises", why:"That is a bad supply shock, such as an oil price jump."},
-     {t:"Output and inflation both fall", why:"That pattern comes from a fall in demand, not from cheaper inputs."},
-     {t:"Nothing changes, because oil is imported", why:"Imported oil is an input for transport and factories, so its price affects costs at home."}]},
+     {t:"Output rises and inflation falls", ok:true, why:"Cheaper energy is a good supply shock. Firms can produce more at lower cost, so output rises, and prices fall or rise more slowly."},
+     {t:"Output falls and inflation rises", why:"A bad supply shock has this effect, for example when the oil price jumps."},
+     {t:"Output and inflation both fall", why:"Both would fall if demand fell. Cheaper inputs work differently."},
+     {t:"Nothing changes, because oil is imported", why:"Transport and factories need the imported oil, so its price affects costs at home."}]},
    {id:"e2u15-cp12", lesson:"e2u15-l12", level:3, q:"Imagine a country where the unadjusted unemployment rate jumps every July, when students finish school. This July it rose from 6% to 7.5%. A post says, “Unemployment up 25%: the economy is collapsing!” What is the best response?", options:[
-     {t:"The post is right, because a 25% rise always signals a collapse", why:"The 25% describes the rate’s change, but a July jump happens every year here, so it may be the season."},
-     {t:"Check the adjusted rate or last July’s; part of the 1.5-point (25%) rise may be seasonal", ok:true, why:"Correct. The arithmetic is right, but the comparison ignores the usual July pattern."},
-     {t:"The post is wrong, because the rise is 1.5% and not 25%", why:"The rise is 1.5 percentage points, which is a 25% increase in the rate. The problem is the season, not the arithmetic."},
-     {t:"Students are outside the labor force, so school leavers cannot change the unemployment rate at all", why:"Students who finish school and start looking for work join the labor force as unemployed."}]}
+     {t:"The post is right, because a 25% rise always signals a collapse", why:"The rate did rise by 25%. But it jumps every July here, so it may only be the season."},
+     {t:"Check the adjusted rate or last July’s; part of the 1.5-point (25%) rise may be seasonal", ok:true, why:"The post did the math right, but it ignores what usually happens every July."},
+     {t:"The post is wrong, because the rise is 1.5% and not 25%", why:"The rise is 1.5 percentage points, and that’s a 25% increase in the rate. The math is fine. The problem is the season."},
+     {t:"Students are outside the labor force, so school leavers cannot change the unemployment rate at all", why:"When students finish school and start looking for work, they join the labor force as unemployed."}]}
   ],
   codex:[
    {id:"circular-flow-model", title:"The circular flow of income and spending", aka:["circular flow","circular flow diagram","leakages and injections"], tags:["economics","macroeconomics"],
@@ -1842,375 +1842,375 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 (e2u15-l1) ---- */
    {id:"e2u15-q01", lesson:"e2u15-l1", level:1, q:"Which question belongs to **macroeconomics**?", options:[
-     {t:"How fast are prices rising across the whole country?", ok:true, why:"Right. The general rise in prices across an economy, inflation, is one of the three big macroeconomic measures."},
-     {t:"How should a bakery price its new cake?", why:"One firm’s pricing choice is a microeconomic question."},
-     {t:"Why did the price of rice rise at one market?", why:"One product in one market is microeconomics, even if the product is important."},
-     {t:"How many hours should a student work each week during the school year?", why:"One person’s choice about work is microeconomics."}]},
+     {t:"How fast are prices rising across the whole country?", ok:true, why:"When prices rise across a whole economy, that’s inflation. It’s one of the three big macroeconomic measures."},
+     {t:"How should a bakery price its new cake?", why:"One firm decides on a price here, so it’s a microeconomic question."},
+     {t:"Why did the price of rice rise at one market?", why:"Even if a product is important, one product in one market is microeconomics."},
+     {t:"How many hours should a student work each week during the school year?", why:"One person makes a choice about work here, so it’s microeconomics."}]},
    {id:"e2u15-q02", lesson:"e2u15-l1", level:1, q:"In the simple circular flow, what do households receive in the market for factors of production?", options:[
-     {t:"Goods and services such as food and haircuts", why:"Households get goods and services in the goods market, not the factor market."},
-     {t:"Income: wages, rent and profits", ok:true, why:"Correct. Households sell their work and rent out land or capital, and receive income in return."},
-     {t:"Sales revenue from customers", why:"Sales revenue goes to firms, in the goods market."},
-     {t:"New machines for their factories", why:"Machines are bought by firms as investment; households in this simple model own the factors and sell their services."}]},
+     {t:"Goods and services such as food and haircuts", why:"Households get goods and services in the goods market, not in the factor market."},
+     {t:"Income: wages, rent and profits", ok:true, why:"Households sell their work and rent out land or capital. In return, they receive income."},
+     {t:"Sales revenue from customers", why:"Firms get sales revenue, and they get it in the goods market."},
+     {t:"New machines for their factories", why:"Firms buy machines as investment. In this simple model, households own the factors and sell their services."}]},
    {id:"e2u15-q03", lesson:"e2u15-l1", level:2, q:"Which list contains only **injections** into the circular flow?", options:[
-     {t:"Saving, taxes and imports", why:"These are the three leakages: money leaving the domestic spending circle."},
-     {t:"Investment, taxes and exports", why:"Taxes are a leakage. The matching injection is government spending."},
-     {t:"Investment, government spending and exports", ok:true, why:"Right. Each adds spending to the circle: firms buying equipment, the government buying services, and foreign buyers buying exports."},
-     {t:"Consumption, saving and investment", why:"Saving is a leakage, and household consumption is part of the main circle, not an injection from outside it."}]},
+     {t:"Saving, taxes and imports", why:"These are the three leakages. Through them, money leaves the domestic spending circle."},
+     {t:"Investment, taxes and exports", why:"Taxes are a leakage. The injection that matches them is government spending."},
+     {t:"Investment, government spending and exports", ok:true, why:"All three add spending to the circle. Firms buy equipment, the government buys services, and foreign buyers buy exports."},
+     {t:"Consumption, saving and investment", why:"Saving is a leakage. Household consumption is part of the main circle and doesn’t come in from outside."}]},
    {id:"e2u15-q04", lesson:"e2u15-l1", level:2, q:"Practice figures. A country’s households spend 800 billion yen, firms invest 150 billion and the government buys 250 billion of goods and services. Ignoring trade, what is total income from producing these things?", options:[
-     {t:"800 billion yen", why:"That is household spending only. Investment and government purchases are also someone’s income."},
-     {t:"1,200 billion yen", ok:true, why:"Correct. Total spending is 800 + 150 + 250 = 1,200 billion yen, and every yen spent is someone’s income."},
-     {t:"2,400 billion yen", why:"This counts the same money twice. Spending and income are two views of one total."},
-     {t:"It cannot be known without wage data", why:"For the whole economy, total income equals total spending on new goods and services, so we can work it out."}]},
+     {t:"800 billion yen", why:"You only counted what households spend. Investment and government purchases are also someone’s income."},
+     {t:"1,200 billion yen", ok:true, why:"Total spending is 800 + 150 + 250 = 1,200 billion yen, and every yen that’s spent is someone’s income."},
+     {t:"2,400 billion yen", why:"You counted the same money twice. Spending and income are the same total, seen from two sides."},
+     {t:"It cannot be known without wage data", why:"For the whole economy, total income equals total spending on new goods and services, so you can work it out."}]},
    {id:"e2u15-q05", lesson:"e2u15-l1", level:3, q:"During a crisis, Priya’s town hears that a large factory may close. Almost every family decides to save more and spend less at the same time. What does the circular flow suggest could happen to the town’s total income?", options:[
-     {t:"It rises, because saving always makes a community richer", why:"Saving helps one family, but if everyone spends less at once, shops and firms earn less and pay out less income."},
-     {t:"It falls, because one family’s lower spending is another family’s lower income", ok:true, why:"Right. This is the chain reaction behind Keynes’s paradox of thrift: total spending falls, so incomes fall too."},
-     {t:"It stays the same, because the money saved is still in the town, in its banks and homes", why:"Money kept in savings is not spent on local goods, at least at first, so local firms earn less."},
+     {t:"It rises, because saving always makes a community richer", why:"Saving helps one family. But if everyone spends less at once, shops and firms earn less and pay out less income."},
+     {t:"It falls, because one family’s lower spending is another family’s lower income", ok:true, why:"This chain reaction is behind Keynes’s paradox of thrift. Total spending falls, so incomes fall too."},
+     {t:"It stays the same, because the money saved is still in the town, in its banks and homes", why:"People don’t spend their savings on local goods, at least at first, so local firms earn less."},
      {t:"It rises, because prices fall and everyone can buy more", why:"Lower spending may push some prices down, but it also cuts jobs and wages. Total income usually falls."}]},
    {id:"e2u15-q06", lesson:"e2u15-l1", level:3, q:"Tomás says: “Imports are a leakage from the circular flow, so a country should stop all imports.” What is the best reply?", options:[
-     {t:"He is right: leakages are always harmful", why:"“Leakage” only describes money leaving the domestic circle. Saving is also a leakage, and it pays for investment."},
-     {t:"He is right, because a country’s exports are not affected by its imports, so they will continue just as before even if imports stop", why:"Other countries can only buy our exports if they earn money too, often by selling to us. Trade runs both ways."},
-     {t:"“Leakage” only means money leaves the domestic circle; imports also bring goods people want, and trade partners buy exports", ok:true, why:"Correct. The word describes a direction of money, not a judgment. Lesson 11 and the trade lessons elsewhere show trade’s gains and costs."},
-     {t:"Imports are not part of the circular flow at all", why:"They are: imports are one of the three leakages, money paid to producers abroad."}]},
+     {t:"He is right: leakages are always harmful", why:"“Leakage” only means that money leaves the domestic circle. Saving is a leakage too, and it pays for investment."},
+     {t:"He is right, because a country’s exports are not affected by its imports, so they will continue just as before even if imports stop", why:"Other countries can only buy our exports if they earn money too, and they often earn it by selling to us."},
+     {t:"“Leakage” only means money leaves the domestic circle; imports also bring goods people want, and trade partners buy exports", ok:true, why:"The word only tells you which way the money goes. It doesn’t say whether that’s good or bad. Lesson 11 and the trade lessons elsewhere show the gains and costs of trade."},
+     {t:"Imports are not part of the circular flow at all", why:"Imports are one of the three leakages, because this money goes to producers abroad."}]},
    /* ---- Lesson 2 (e2u15-l2) ---- */
    {id:"e2u15-q07", lesson:"e2u15-l2", level:1, q:"Why does GDP count only **final** goods and services?", options:[
-     {t:"Because intermediate goods are made abroad", why:"Intermediate goods can be made at home or abroad. The reason is to avoid counting them twice."},
-     {t:"To avoid counting the same production twice", ok:true, why:"Right. The value of flour is already inside the price of bread, so counting both would double count."},
-     {t:"Because final goods are more important for well-being", why:"GDP is not a judgment about importance. It counts final goods to avoid double counting."},
-     {t:"Because intermediate goods are not sold for money", why:"They are sold, from one firm to another. That is exactly why they would be counted twice."}]},
+     {t:"Because intermediate goods are made abroad", why:"Intermediate goods can be made at home or abroad. They’re left out so that nothing is counted twice."},
+     {t:"To avoid counting the same production twice", ok:true, why:"The price of bread already includes the value of the flour. If you counted both, you’d count the flour twice."},
+     {t:"Because final goods are more important for well-being", why:"GDP doesn’t judge what’s important. It only counts final goods so that nothing is counted twice."},
+     {t:"Because intermediate goods are not sold for money", why:"One firm does sell them to another. If GDP counted those sales too, it would count the same goods twice."}]},
    {id:"e2u15-q08", lesson:"e2u15-l2", level:1, q:"In the expenditure approach, what does “investment” (I) mean?", options:[
-     {t:"Buying shares and bonds", why:"Financial purchases change ownership but produce nothing new, so they are not counted."},
-     {t:"Putting money in a savings account or a pension fund for later years", why:"Saving is not spending on goods; it is a leakage from the circular flow."},
-     {t:"Spending on new machines, buildings, software and homes", ok:true, why:"Correct. Investment in GDP means new physical and digital capital that helps produce more later, plus new homes."},
-     {t:"Government spending on schools", why:"That is government purchases (G), not investment by firms and households."}]},
+     {t:"Buying shares and bonds", why:"When you buy shares or bonds, you only become the new owner. Nothing new is produced, so GDP doesn’t count it."},
+     {t:"Putting money in a savings account or a pension fund for later years", why:"When you save, you don’t spend money on goods. Saving is a leakage from the circular flow."},
+     {t:"Spending on new machines, buildings, software and homes", ok:true, why:"In GDP, investment means new physical and digital capital that helps to produce more later. New homes count too."},
+     {t:"Government spending on schools", why:"Schools that the government pays for are government purchases (G). Investment comes from firms and households."}]},
    {id:"e2u15-q09", lesson:"e2u15-l2", level:2, q:"Practice figures. A sawmill buys logs for 200 pesos and sells planks for 500 pesos to a furniture maker. The furniture maker sells a table for 900 pesos. What is the furniture maker’s value added?", options:[
-     {t:"900 pesos", why:"900 is the table’s price. Value added subtracts what the maker bought from other producers."},
-     {t:"400 pesos", ok:true, why:"Right. 900 − 500 = 400 pesos: the value the furniture maker added to the planks."},
-     {t:"300 pesos", why:"300 is the sawmill’s value added (500 − 200), not the furniture maker’s."},
-     {t:"700 pesos", why:"This subtracts the logs (900 − 200) instead of the planks the furniture maker actually bought."}]},
+     {t:"900 pesos", why:"900 is the price of the table. To get value added, subtract what the maker bought from other producers."},
+     {t:"400 pesos", ok:true, why:"900 − 500 = 400 pesos. The furniture maker added this much value to the planks."},
+     {t:"300 pesos", why:"300 is the value that the sawmill added (500 − 200), not the furniture maker."},
+     {t:"700 pesos", why:"You subtracted the logs (900 − 200). The furniture maker bought the planks, so subtract their price."}]},
    {id:"e2u15-q10", lesson:"e2u15-l2", level:2, q:"Practice figures, in billions: C = 700, I = 250, G = 200, X = 150, M = 300. What is GDP?", options:[
-     {t:"1,600 billion", why:"This adds imports instead of subtracting them."},
-     {t:"1,150 billion", why:"This is C + I + G only. Net exports (150 − 300 = −150) must be added."},
-     {t:"1,000 billion", ok:true, why:"Correct. 700 + 250 + 200 + (150 − 300) = 1,150 − 150 = 1,000 billion."},
-     {t:"1,300 billion", why:"This adds exports but forgets to subtract imports."}]},
+     {t:"1,600 billion", why:"You added the imports. Subtract them instead."},
+     {t:"1,150 billion", why:"1,150 is only C + I + G. You still have to add net exports (150 − 300 = −150)."},
+     {t:"1,000 billion", ok:true, why:"700 + 250 + 200 + (150 − 300) = 1,150 − 150 = 1,000 billion."},
+     {t:"1,300 billion", why:"You added the exports but forgot to subtract the imports."}]},
    {id:"e2u15-q11", lesson:"e2u15-l2", level:3, q:"A Korean company opens a phone factory in Vietnam. In the national accounts, which country’s GDP does the factory’s production add to?", options:[
-     {t:"Korea’s, because a Korean company owns the factory and its profits", why:"GDP counts production by location, not by owner. Ownership matters for GNI, which counts residents’ income."},
-     {t:"Vietnam’s, because the production happens there", ok:true, why:"Right. GDP is production within a country’s borders, whoever owns the firm. Profits sent home to Korea affect GNI, not GDP."},
+     {t:"Korea’s, because a Korean company owns the factory and its profits", why:"GDP looks at where something is produced, not at who owns the firm. The owner matters for GNI, which counts residents’ income."},
+     {t:"Vietnam’s, because the production happens there", ok:true, why:"GDP is what is produced inside a country’s borders, whoever owns the firm. If profits go home to Korea, they affect GNI, not GDP."},
      {t:"Both countries’ GDP equally", why:"Production is counted once, in the country where it happens."},
-     {t:"Neither, until the phones are sold abroad", why:"Production counts when it happens, whether the phones are sold at home, exported or kept in stock."}]},
+     {t:"Neither, until the phones are sold abroad", why:"The phones count when they’re produced, whether they’re sold at home, exported or kept in stock."}]},
    {id:"e2u15-q12", lesson:"e2u15-l2", level:3, q:"A government raises pensions by 10 billion pesos this year. A news story says, “This adds 10 billion to GDP.” What is wrong with the claim?", options:[
-     {t:"Nothing: all government payments are part of G", why:"G counts government purchases of goods and services. A pension buys nothing, so it is a transfer, not part of G."},
-     {t:"Pensions are counted in investment, not GDP", why:"Pensions are not investment either; they are transfers."},
-     {t:"A pension is a transfer; GDP rises only by whatever new goods and services are produced when pensioners spend it", ok:true, why:"Correct. The transfer itself produces nothing. Its effect on GDP depends on how much is spent on new domestic output."},
-     {t:"Pensions reduce GDP instead, because money paid to pensioners is a leakage from the circular flow of spending and income", why:"Transfers are neither counted in GDP nor subtracted from it. Taxes, not pensions, are the leakage."}]},
+     {t:"Nothing: all government payments are part of G", why:"G counts the goods and services that the government buys. With a pension, the government doesn’t buy anything, so it’s a transfer."},
+     {t:"Pensions are counted in investment, not GDP", why:"Pensions aren’t investment either. They’re transfers."},
+     {t:"A pension is a transfer; GDP rises only by whatever new goods and services are produced when pensioners spend it", ok:true, why:"The transfer itself doesn’t produce anything. GDP only changes when pensioners spend the money on new goods and services from their own country."},
+     {t:"Pensions reduce GDP instead, because money paid to pensioners is a leakage from the circular flow of spending and income", why:"GDP doesn’t count transfers, and it doesn’t subtract them. The leakage is taxes, not pensions."}]},
    /* ---- Lesson 3 (e2u15-l3) ---- */
    {id:"e2u15-q13", lesson:"e2u15-l3", level:1, q:"What does **real** GDP measure?", options:[
-     {t:"Output valued at the prices of the year it was produced", why:"That is nominal GDP, at current prices."},
-     {t:"Output valued at the prices of a fixed base year", ok:true, why:"Correct. Fixed prices mean real GDP changes only when the amount produced changes."},
-     {t:"GDP after taxes are taken out", why:"Real GDP removes the effect of price changes, not taxes."},
-     {t:"GDP converted into US dollars", why:"Converting currencies is a different step. Real GDP is about removing price changes over time."}]},
+     {t:"Output valued at the prices of the year it was produced", why:"If you use the prices of the same year, you get nominal GDP."},
+     {t:"Output valued at the prices of a fixed base year", ok:true, why:"The prices are fixed, so real GDP only changes when a country produces more or less."},
+     {t:"GDP after taxes are taken out", why:"Real GDP takes out the effect of price changes, not taxes."},
+     {t:"GDP converted into US dollars", why:"Converting money into another currency is a different step. Real GDP takes out price changes over time."}]},
    {id:"e2u15-q14", lesson:"e2u15-l3", level:1, q:"In the base year, how do nominal GDP and real GDP compare?", options:[
-     {t:"Real GDP is always higher", why:"In the base year, both use the same prices, so they are equal."},
-     {t:"They are equal", ok:true, why:"Right. Real GDP uses base-year prices, and in the base year those are also the current prices."},
-     {t:"Nominal GDP is always higher", why:"Only after prices rise does nominal GDP move above real GDP."},
-     {t:"Real GDP is zero", why:"Real GDP in the base year is the value of that year’s output, not zero."}]},
+     {t:"Real GDP is always higher", why:"In the base year, both use the same prices, so they’re equal."},
+     {t:"They are equal", ok:true, why:"Real GDP uses the prices of the base year. In the base year, those are also the current prices."},
+     {t:"Nominal GDP is always higher", why:"Nominal GDP only moves above real GDP after prices rise."},
+     {t:"Real GDP is zero", why:"In the base year, real GDP is the value of that year’s output, so it can’t be zero."}]},
    {id:"e2u15-q15", lesson:"e2u15-l3", level:2, q:"Say a country’s nominal GDP rose 9% last year, and prices rose 4%. What is the best quick estimate of real growth?", options:[
-     {t:"About 13%", why:"Adding inflation goes the wrong way. Higher prices explain part of the nominal rise, so take them out."},
-     {t:"About 5%", ok:true, why:"Correct. Real growth is roughly nominal growth minus inflation: 9 − 4 = 5%. The exact figure is 1.09 ÷ 1.04 − 1 ≈ 4.8%."},
-     {t:"About 9%", why:"9% is nominal growth, which still includes the price rise."},
-     {t:"About 2.25%", why:"This divides 9 by 4. Real growth is roughly the difference, not the ratio."}]},
+     {t:"About 13%", why:"You added inflation. Higher prices explain part of the nominal rise, so take them out."},
+     {t:"About 5%", ok:true, why:"Real growth is roughly nominal growth minus inflation, so 9 − 4 = 5%. The exact figure is 1.09 ÷ 1.04 − 1 ≈ 4.8%."},
+     {t:"About 9%", why:"9% is nominal growth, and that still includes the price rise."},
+     {t:"About 2.25%", why:"You divided 9 by 4. Real growth is roughly the difference between them."}]},
    {id:"e2u15-q16", lesson:"e2u15-l3", level:2, q:"Suppose a country’s GDP deflator is 150 (base year = 100) and its nominal GDP is 600 billion. What is real GDP?", options:[
-     {t:"900 billion", why:"This multiplies by 1.5. To remove price rises, divide."},
-     {t:"300 billion", why:"This takes away 50% of 600. Dividing by 1.5 is not the same as subtracting half."},
-     {t:"400 billion", ok:true, why:"Right. 600 ÷ 1.5 = 400 billion in base-year prices."},
-     {t:"4 billion", why:"This divides by 150 without converting it to 1.5."}]},
+     {t:"900 billion", why:"You multiplied by 1.5. To take out the price rises, divide."},
+     {t:"300 billion", why:"You took away 50% of 600. When you divide by 1.5, you get a different number."},
+     {t:"400 billion", ok:true, why:"600 ÷ 1.5 = 400 billion in the prices of the base year."},
+     {t:"4 billion", why:"You divided by 150. Turn it into 1.5 first."}]},
    {id:"e2u15-q17", lesson:"e2u15-l3", level:3, q:"Country A reports nominal GDP growth of 25% with inflation of 22%. Country B reports nominal growth of 6% with inflation of 2%. Which grew faster in **real** terms?", options:[
-     {t:"Country A, because 25% is much higher than 6%", why:"Nominal growth includes price rises. A’s real growth is only about 1.25 ÷ 1.22 − 1 ≈ 2.5%."},
-     {t:"Country B, with real growth of about 3.9% against about 2.5% for A", ok:true, why:"Correct. B: 1.06 ÷ 1.02 − 1 ≈ 3.9%. A: 1.25 ÷ 1.22 − 1 ≈ 2.5%. B produced more extra output."},
-     {t:"They grew at the same real rate", why:"Working it out shows B grew faster: about 3.9% against about 2.5%."},
-     {t:"It is impossible to compare countries that have such different rates of inflation", why:"Real growth rates remove inflation, which is exactly what makes them comparable."}]},
+     {t:"Country A, because 25% is much higher than 6%", why:"Nominal growth includes the price rises. A’s real growth is only about 1.25 ÷ 1.22 − 1 ≈ 2.5%."},
+     {t:"Country B, with real growth of about 3.9% against about 2.5% for A", ok:true, why:"For B, 1.06 ÷ 1.02 − 1 ≈ 3.9%. For A, 1.25 ÷ 1.22 − 1 ≈ 2.5%. So B’s output grew by more."},
+     {t:"They grew at the same real rate", why:"If you work it out, B grew faster, at about 3.9% against about 2.5%."},
+     {t:"It is impossible to compare countries that have such different rates of inflation", why:"Real growth rates take out inflation, so you can compare them even when inflation is very different."}]},
    {id:"e2u15-q18", lesson:"e2u15-l3", level:3, q:"Mei reads that her country’s statistics office moved its real GDP series to a new, more recent base year. What should she expect?", options:[
-     {t:"The level of real GDP may change, while past growth rates usually change only a little", ok:true, why:"Right. A new base year changes the prices used for valuing output, so levels shift. Growth rates usually change only slightly, unless new industries were also added."},
+     {t:"The level of real GDP may change, while past growth rates usually change only a little", ok:true, why:"With a new base year, output is valued at different prices, so the level shifts. Growth rates usually change only slightly, unless new industries were added too."},
      {t:"The economy has really grown, because rebasing adds output", why:"Rebasing changes how output is measured, not how much was produced."},
-     {t:"Nothing at all can change, because quantities are the same", why:"Valuing the same quantities at different prices gives different levels, so figures do change."},
-     {t:"Nominal GDP for all of the past years will be rewritten using the new base year’s prices", why:"Nominal GDP is always at the prices of its own year. Rebasing affects the real, constant-price series (and coverage, if new industries are added)."}]},
+     {t:"Nothing at all can change, because quantities are the same", why:"If you value the same quantities at different prices, you get different levels. So the figures do change."},
+     {t:"Nominal GDP for all of the past years will be rewritten using the new base year’s prices", why:"Nominal GDP always uses the prices of its own year. Rebasing affects the real series at constant prices (and what’s covered, if new industries are added)."}]},
    /* ---- Lesson 4 (e2u15-l4) ---- */
    {id:"e2u15-q19", lesson:"e2u15-l4", level:1, q:"Why do economists use GDP **per person** to compare living standards?", options:[
-     {t:"Because it removes the effect of inflation", why:"Removing inflation is what real GDP does. Per person removes the effect of population size."},
-     {t:"Because total GDP is larger in countries with more people, even if each person has little", ok:true, why:"Right. Dividing by population shows how much is produced for the average person."},
-     {t:"Because it shows exactly what a typical person in the country earns in a year, after tax", why:"It is an average (mean). The typical (median) person may earn much less."},
-     {t:"Because it includes unpaid work", why:"Dividing by population does not add unpaid work. That is still mostly missing."}]},
+     {t:"Because it removes the effect of inflation", why:"Real GDP takes out inflation. “Per person” takes out the effect of population size."},
+     {t:"Because total GDP is larger in countries with more people, even if each person has little", ok:true, why:"When you divide by the population, you see how much is produced for the average person."},
+     {t:"Because it shows exactly what a typical person in the country earns in a year, after tax", why:"GDP per person is an average (mean). The typical (median) person may earn much less."},
+     {t:"Because it includes unpaid work", why:"Dividing by the population doesn’t add unpaid work. Most of it is still missing."}]},
    {id:"e2u15-q20", lesson:"e2u15-l4", level:1, q:"According to the ILO’s 2018 estimate, roughly what would unpaid care work be worth if valued at a minimum wage?", options:[
-     {t:"About 1% of world GDP", why:"Much too low. The ILO’s estimate was about 9%."},
-     {t:"About 9% of world GDP", ok:true, why:"Correct. The ILO estimated 16.4 billion hours a day of unpaid care work, worth about 9% of world GDP at a minimum wage."},
-     {t:"About 50% of world GDP", why:"Too high for this estimate. The ILO figure was about 9%; other methods give other values."},
-     {t:"Nothing, because it is not work", why:"Unpaid care is work: it takes time and produces valuable services. It is left out of GDP because it is not sold."}]},
+     {t:"About 1% of world GDP", why:"1% is much too low. The ILO’s estimate was about 9%."},
+     {t:"About 9% of world GDP", ok:true, why:"The ILO estimated 16.4 billion hours a day of unpaid care work. At a minimum wage, that’s worth about 9% of world GDP."},
+     {t:"About 50% of world GDP", why:"50% is too high for this estimate. The ILO’s figure was about 9%, and other methods give other values."},
+     {t:"Nothing, because it is not work", why:"Unpaid care takes time and gives people valuable services, so it is work. GDP leaves it out because nobody sells it."}]},
    {id:"e2u15-q21", lesson:"e2u15-l4", level:2, q:"Suppose five workers earn 20, 22, 24, 26 and 158 (thousand pesos a year). Which statement is true?", options:[
-     {t:"The mean is 50 and the median is 24", ok:true, why:"Right. Mean = 250 ÷ 5 = 50. Median = the middle value, 24. One very high income pulls the mean far above most workers."},
+     {t:"The mean is 50 and the median is 24", ok:true, why:"The mean is 250 ÷ 5 = 50, and the median is the middle value, 24. One very high income pulls the mean far above what most of the workers earn."},
      {t:"The mean and the median are both 24", why:"The median is 24, but the mean is (20 + 22 + 24 + 26 + 158) ÷ 5 = 50."},
-     {t:"The mean is 24 and the median is 50", why:"These are swapped. The median is the middle value; the mean is the total divided by five."},
-     {t:"The mean is 158 because it is the largest", why:"The largest value is the maximum, not the mean."}]},
+     {t:"The mean is 24 and the median is 50", why:"You swapped them. The median is the middle value, and the mean is the total divided by five."},
+     {t:"The mean is 158 because it is the largest", why:"The largest value is called the maximum, not the mean."}]},
    {id:"e2u15-q22", lesson:"e2u15-l4", level:2, q:"A cleaner is paid to clean an apartment. Later, the owner stops paying and cleans it herself. What happens to measured GDP?", options:[
-     {t:"It rises, because she now works more hours", why:"Her unpaid hours are not sold in a market, so GDP does not count them."},
-     {t:"It does not change, because exactly the same cleaning is done each week", why:"The cleaning is the same, but GDP only counted it when it was paid."},
-     {t:"It falls, because a paid service has become unpaid work", ok:true, why:"Correct. GDP counted the paid service. The same work done without pay is left out, so measured GDP falls."},
-     {t:"It is impossible to say", why:"GDP rules are clear: paid services count, unpaid household work does not."}]},
+     {t:"It rises, because she now works more hours", why:"Nobody pays the owner for these hours, so GDP doesn’t count them."},
+     {t:"It does not change, because exactly the same cleaning is done each week", why:"The apartment gets the same cleaning, but GDP only counted it while it was paid."},
+     {t:"It falls, because a paid service has become unpaid work", ok:true, why:"GDP counted the cleaning while it was a paid service. Now the owner does the same work without pay, so measured GDP falls."},
+     {t:"It is impossible to say", why:"The rules for GDP are clear. Paid services count, and unpaid household work doesn’t."}]},
    {id:"e2u15-q23", lesson:"e2u15-l4", level:3, q:"Imagine that after a big earthquake, a country spends heavily on rebuilding, and GDP grows 5% that year. A commentator says, “The earthquake was good for the economy.” What is the best reply?", options:[
-     {t:"The commentator is right, because GDP rose", why:"GDP counts the rebuilding, but not the loss of homes and roads. People are not better off than before the earthquake."},
-     {t:"GDP counts rebuilding but not the destruction, so a rise does not mean people are better off", ok:true, why:"Right. GDP measures new production in a period. It does not subtract the loss of things that already existed."},
-     {t:"GDP must have fallen after such a big earthquake, so the reported 5% growth figure is wrong", why:"Rebuilding is new production, so GDP can rise after a disaster. The issue is what GDP means, not whether the figure is wrong."},
-     {t:"Disasters never affect GDP", why:"They do: they can cut production at first and raise it later through rebuilding."}]},
+     {t:"The commentator is right, because GDP rose", why:"GDP counts the rebuilding, but not the homes and roads that were lost. People aren’t better off than before the earthquake."},
+     {t:"GDP counts rebuilding but not the destruction, so a rise does not mean people are better off", ok:true, why:"GDP measures what is newly produced in a period. It doesn’t subtract the loss of things that already existed."},
+     {t:"GDP must have fallen after such a big earthquake, so the reported 5% growth figure is wrong", why:"Rebuilding is new production, so GDP can rise after a disaster. The figure may well be right, but you need to know what GDP means."},
+     {t:"Disasters never affect GDP", why:"Disasters can cut production at first and raise it later through rebuilding."}]},
    {id:"e2u15-q24", lesson:"e2u15-l4", level:3, q:"A report compares two countries. Real GDP grew 4% in Country P and 2% in Country Q. P’s population grew 3.5%; Q’s fell 0.5%. Which country’s real GDP **per person** grew faster?", options:[
-     {t:"P, because its GDP grew faster", why:"P’s population grew almost as fast as its GDP, so per-person growth was only about 0.5%."},
-     {t:"Q, with about 2.5% per person against about 0.5% for P", ok:true, why:"Correct. P: 4 − 3.5 ≈ 0.5%. Q: 2 − (−0.5) ≈ 2.5%. Q’s output is shared among fewer people."},
-     {t:"They grew at the same rate per person", why:"Working it out gives about 0.5% for P and 2.5% for Q."},
-     {t:"Neither grew, because population growth cancels GDP growth", why:"Only when population grows exactly as fast as GDP does per-person growth stop."}]},
+     {t:"P, because its GDP grew faster", why:"P’s population grew almost as fast as its GDP, so growth per person was only about 0.5%."},
+     {t:"Q, with about 2.5% per person against about 0.5% for P", ok:true, why:"For P, 4 − 3.5 ≈ 0.5%. For Q, 2 − (−0.5) ≈ 2.5%. Fewer people share Q’s output."},
+     {t:"They grew at the same rate per person", why:"If you work it out, you get about 0.5% for P and 2.5% for Q."},
+     {t:"Neither grew, because population growth cancels GDP growth", why:"Growth per person is only zero when the population grows as fast as GDP."}]},
    /* ---- Lesson 5 (e2u15-l5) ---- */
    {id:"e2u15-q25", lesson:"e2u15-l5", level:1, q:"What does the rule of 70 estimate?", options:[
-     {t:"The growth rate needed to reach 70% employment", why:"The rule has nothing to do with employment. It estimates doubling time."},
-     {t:"How many years it takes for something growing at a steady rate to double", ok:true, why:"Correct. Divide 70 by the yearly growth rate in percent."},
-     {t:"How much GDP grows in 70 years", why:"It gives the time to double, not the growth over a fixed period."},
-     {t:"The share of a country’s GDP that comes from capital, such as machines and buildings", why:"That is a different question. The rule of 70 is about doubling time."}]},
+     {t:"The growth rate needed to reach 70% employment", why:"The rule isn’t about employment. It estimates how long something takes to double."},
+     {t:"How many years it takes for something growing at a steady rate to double", ok:true, why:"To use the rule, divide 70 by the yearly growth rate in percent."},
+     {t:"How much GDP grows in 70 years", why:"The rule gives you the time it takes to double, not the growth over a fixed period."},
+     {t:"The share of a country’s GDP that comes from capital, such as machines and buildings", why:"The rule of 70 doesn’t say anything about capital. It’s about the time it takes to double."}]},
    {id:"e2u15-q26", lesson:"e2u15-l5", level:1, q:"Which is an example of **human capital**?", options:[
-     {t:"A new railway line", why:"A railway is physical capital: a structure made by people."},
-     {t:"A nurse’s training and experience", ok:true, why:"Right. Human capital is the knowledge, skills and health of workers."},
+     {t:"A new railway line", why:"People built the railway, and it’s a structure, so it’s physical capital."},
+     {t:"A nurse’s training and experience", ok:true, why:"Human capital is the knowledge, skills and health of workers."},
      {t:"Oil under the ground", why:"Oil is a natural resource, not human capital."},
-     {t:"A factory’s robots", why:"Robots are machines, so they are physical capital."}]},
+     {t:"A factory’s robots", why:"Robots are machines, so they’re physical capital."}]},
    {id:"e2u15-q27", lesson:"e2u15-l5", level:2, q:"Suppose an economy’s GDP per person grows 5% a year. Using the rule of 70, about how long until it doubles?", options:[
-     {t:"About 5 years", why:"That would need growth of about 14% a year (70 ÷ 14 = 5)."},
-     {t:"About 14 years", ok:true, why:"Correct. 70 ÷ 5 = 14 years."},
-     {t:"About 20 years", why:"20 years is 100 ÷ 5, which ignores compounding. Use 70, not 100."},
-     {t:"About 35 years", why:"35 years is the doubling time at 2%, not at 5%."}]},
+     {t:"About 5 years", why:"To double in 5 years, GDP per person would have to grow about 14% a year (70 ÷ 14 = 5)."},
+     {t:"About 14 years", ok:true, why:"70 ÷ 5 = 14 years."},
+     {t:"About 20 years", why:"You divided 100 by 5, and that ignores compounding. Use 70, not 100."},
+     {t:"About 35 years", why:"It takes 35 years to double at 2%, not at 5%."}]},
    {id:"e2u15-q28", lesson:"e2u15-l5", level:2, q:"Why did Robert Solow’s growth model predict that growth from adding capital alone would slow down?", options:[
-     {t:"Because of diminishing returns: each extra machine adds less when workers and technology stay the same", ok:true, why:"Right. Without new technology, extra capital adds less and less output."},
+     {t:"Because of diminishing returns: each extra machine adds less when workers and technology stay the same", ok:true, why:"Without new technology, extra capital adds less and less output."},
      {t:"Because machines always break down after a few years, so firms must keep spending to replace the old ones", why:"Machines do wear out, but the key idea in the model is diminishing returns."},
-     {t:"Because governments tax investment", why:"Taxes are not the reason in the model. The reason is diminishing returns to capital."},
-     {t:"Because population always falls", why:"The model does not assume a falling population."}]},
+     {t:"Because governments tax investment", why:"The model doesn’t explain it with taxes. The reason is diminishing returns to capital."},
+     {t:"Because population always falls", why:"The model doesn’t assume that the population falls."}]},
    {id:"e2u15-q29", lesson:"e2u15-l5", level:3, q:"Kwame compares two imaginary countries with the same GDP per person today. Country R grows 1.5% a year; Country S grows 3.5% a year. If these rates continue for 40 years, roughly how will they compare?", options:[
-     {t:"About the same, because 2 percentage points is a small gap", why:"Compound growth makes small gaps large. S doubles about every 20 years; R about every 47 years."},
-     {t:"S will be about 4 times richer than today, R about 1.8 times, so S will be roughly twice as rich as R", ok:true, why:"Correct. 1.035 to the power 40 ≈ 3.96; 1.015 to the power 40 ≈ 1.81. S ends up about 2.2 times as rich as R."},
-     {t:"S will be about 80% richer than R, because the gap of 2 points a year × 40 years adds up to about 80%", why:"Adding up yearly gaps ignores compounding. Worked out properly, S ends about 2.2 times as rich as R, that is, about 120% richer."},
-     {t:"R will catch up, because slower growth lasts longer", why:"Nothing in the figures suggests R catches up. The faster rate compounds into a widening gap."}]},
+     {t:"About the same, because 2 percentage points is a small gap", why:"With compound growth, small gaps become large. S doubles about every 20 years, and R only about every 47 years."},
+     {t:"S will be about 4 times richer than today, R about 1.8 times, so S will be roughly twice as rich as R", ok:true, why:"1.035 to the power 40 ≈ 3.96, and 1.015 to the power 40 ≈ 1.81. S ends up about 2.2 times as rich as R."},
+     {t:"S will be about 80% richer than R, because the gap of 2 points a year × 40 years adds up to about 80%", why:"If you add up the yearly gaps, you ignore compounding. Worked out properly, S ends up about 2.2 times as rich as R, or about 120% richer."},
+     {t:"R will catch up, because slower growth lasts longer", why:"The figures don’t give any reason why R would catch up. S grows faster, so the gap gets wider every year."}]},
    {id:"e2u15-q30", lesson:"e2u15-l5", level:3, q:"A low-income country has received many new machines through aid, but growth stays slow. Investors say they fear their property could be taken and court cases take years. Which explanation from the lesson fits best?", options:[
      {t:"Diminishing returns: the country already has too much capital", why:"A low-income country usually has little capital, so new machines should add a lot. Something else is holding growth back."},
-     {t:"Geography: the climate stops machines from working", why:"Nothing in the scenario points to climate. The investors talk about property and courts."},
-     {t:"Weak institutions: insecure property rights and slow courts discourage investment", ok:true, why:"Right. Secure property rights and fair, working courts are institutions that encourage people to invest and use capital well."},
-     {t:"The rule of 70: the country is growing too fast", why:"The rule of 70 estimates doubling times. It does not explain slow growth."}]},
+     {t:"Geography: the climate stops machines from working", why:"The question doesn’t mention the climate. The investors talk about property and courts."},
+     {t:"Weak institutions: insecure property rights and slow courts discourage investment", ok:true, why:"People invest more and use capital better when their property is safe and the courts are fair and working."},
+     {t:"The rule of 70: the country is growing too fast", why:"The rule of 70 estimates how long it takes to double. It doesn’t explain why growth is slow."}]},
    /* ---- Lesson 6 (e2u15-l6) ---- */
    {id:"e2u15-q31", lesson:"e2u15-l6", level:1, q:"What is **labor productivity**?", options:[
-     {t:"The number of people who have jobs", why:"That is employment. Productivity is about how much each hour of work produces."},
-     {t:"Output per hour worked", ok:true, why:"Correct. It is output divided by hours worked. Sometimes it is given per worker."},
-     {t:"The total number of hours worked in a year", why:"Hours are the input. Productivity divides output by them."},
-     {t:"The wage paid per hour", why:"Wages and productivity are linked over the long run, but they are not the same thing."}]},
+     {t:"The number of people who have jobs", why:"The number of people with jobs is called employment. Productivity is about how much each hour of work produces."},
+     {t:"Output per hour worked", ok:true, why:"Labor productivity is output divided by the hours worked. Sometimes it’s given per worker."},
+     {t:"The total number of hours worked in a year", why:"The hours are only the input. For productivity, divide the output by them."},
+     {t:"The wage paid per hour", why:"Wages and productivity are linked over the long run, but they aren’t the same thing."}]},
    {id:"e2u15-q32", lesson:"e2u15-l6", level:1, q:"Why do economists usually compare output per **hour** rather than per worker?", options:[
-     {t:"Because hours worked differ a lot between countries and jobs", ok:true, why:"Right. Per hour compares like with like when some people work part-time or longer weeks."},
-     {t:"Because reliable data on the number of workers do not exist in most countries", why:"Worker numbers are widely available. Per hour is chosen because hours differ."},
-     {t:"Because per-hour figures are always larger", why:"Size is not the reason. The reason is a fair comparison."},
-     {t:"Because only full-time workers are counted", why:"Part-time workers are counted too; that is exactly why hours matter."}]},
+     {t:"Because hours worked differ a lot between countries and jobs", ok:true, why:"Some people work part-time, and others work long weeks. Output per hour makes the comparison fair."},
+     {t:"Because reliable data on the number of workers do not exist in most countries", why:"Most countries do know how many workers they have. Economists use hours because working hours differ."},
+     {t:"Because per-hour figures are always larger", why:"Nobody chooses the measure for its size. Output per hour makes the comparison fair."},
+     {t:"Because only full-time workers are counted", why:"Part-time workers are counted too, and that’s why the hours matter."}]},
    {id:"e2u15-q33", lesson:"e2u15-l6", level:2, q:"A team of 8 cleaners each works 30 hours a week and cleans 480 rooms. What is their productivity?", options:[
-     {t:"60 rooms per hour", why:"60 is rooms per cleaner per week (480 ÷ 8). Divide by total hours instead."},
-     {t:"16 rooms per hour", why:"16 is 480 ÷ 30, which ignores that 8 people each work 30 hours."},
-     {t:"2 rooms per hour", ok:true, why:"Correct. Hours = 8 × 30 = 240. Productivity = 480 ÷ 240 = 2 rooms per hour."},
-     {t:"0.5 rooms per hour", why:"This divides hours by rooms. Productivity is output divided by hours."}]},
+     {t:"60 rooms per hour", why:"You found the rooms per cleaner per week (480 ÷ 8). Divide by the total hours instead."},
+     {t:"16 rooms per hour", why:"You divided 480 by 30. But there are 8 people, and each of them works 30 hours."},
+     {t:"2 rooms per hour", ok:true, why:"The team works 8 × 30 = 240 hours. Productivity = 480 ÷ 240 = 2 rooms per hour."},
+     {t:"0.5 rooms per hour", why:"You divided the hours by the rooms. Productivity is output divided by hours."}]},
    {id:"e2u15-q34", lesson:"e2u15-l6", level:2, q:"Which change raises **labor productivity** rather than only total output?", options:[
      {t:"Shops stay open two hours longer every day", why:"Longer hours raise total output, but output per hour stays about the same."},
-     {t:"A port installs faster cranes, so the same dock workers load more containers each hour", ok:true, why:"Right. More output from the same hours of work is higher productivity."},
-     {t:"The population grows and more people find jobs in the country’s shops, offices and factories", why:"More workers raise total output, not output per hour."},
-     {t:"Workers give up a public holiday", why:"An extra working day adds hours, not output per hour."}]},
+     {t:"A port installs faster cranes, so the same dock workers load more containers each hour", ok:true, why:"The workers get more done in the same hours, so their productivity is higher."},
+     {t:"The population grows and more people find jobs in the country’s shops, offices and factories", why:"More workers raise total output, but not output per hour."},
+     {t:"Workers give up a public holiday", why:"An extra working day adds hours, but it doesn’t raise output per hour."}]},
    {id:"e2u15-q35", lesson:"e2u15-l6", level:3, q:"Imagine that over 20 years, a country’s average productivity rises fast. Studies show that productivity inside farms and inside factories hardly changed. What is the most likely explanation?", options:[
-     {t:"Workers moved from farm work into factory and service jobs that produce more per hour", ok:true, why:"Correct. Changing the mix of jobs raises the average, even with no change inside each activity."},
-     {t:"Workers worked much longer hours", why:"Longer hours raise total output, not output per hour."},
-     {t:"The statistics must be wrong, because average productivity can’t rise if no sector improves", why:"It can: the average depends on how many people work in each activity."},
-     {t:"Prices rose, which raised measured productivity", why:"Productivity is measured with real output, so price rises alone don’t raise it."}]},
+     {t:"Workers moved from farm work into factory and service jobs that produce more per hour", ok:true, why:"When more people do jobs with higher productivity, the average rises, even if nothing changes inside farms and factories."},
+     {t:"Workers worked much longer hours", why:"Longer hours raise total output, but not output per hour."},
+     {t:"The statistics must be wrong, because average productivity can’t rise if no sector improves", why:"The average can rise anyway, because it also depends on how many people work in each activity."},
+     {t:"Prices rose, which raised measured productivity", why:"Productivity is measured with real output, so it doesn’t rise just because prices do."}]},
    {id:"e2u15-q36", lesson:"e2u15-l6", level:3, q:"Diego says: “AI will make workers more productive, so total employment is sure to fall.” Based on the lesson, what is the most balanced reply?", options:[
-     {t:"He is right: higher productivity always means fewer jobs", why:"History shows otherwise. Farms needed far fewer workers, but new jobs appeared elsewhere, and total jobs grew."},
-     {t:"In the past, some jobs ended and new ones grew elsewhere, though the change was hard for many; economists disagree about AI", ok:true, why:"Right. This states the historical pattern, the real costs for affected workers, and the open debate."},
-     {t:"Productivity has no link to jobs at all", why:"It does: a machine can replace some tasks, so the link is real, even if total jobs have grown over time."},
-     {t:"Total employment will certainly rise, so no worker will be affected", why:"Even when total jobs grow, some workers lose jobs and may stay unemployed for a long time."}]},
+     {t:"He is right: higher productivity always means fewer jobs", why:"In the past, it went differently. Farms needed far fewer workers, but new jobs appeared elsewhere, and total jobs grew."},
+     {t:"In the past, some jobs ended and new ones grew elsewhere, though the change was hard for many; economists disagree about AI", ok:true, why:"This reply says what happened in the past, what it cost the workers, and that the debate about AI is still open."},
+     {t:"Productivity has no link to jobs at all", why:"A machine can take over some tasks, so there is a link, even if total jobs have grown over time."},
+     {t:"Total employment will certainly rise, so no worker will be affected", why:"Even when total jobs grow, some workers lose theirs and may stay unemployed for a long time."}]},
    /* ---- Lesson 7 (e2u15-l7) ---- */
    {id:"e2u15-q37", lesson:"e2u15-l7", level:1, q:"In the business cycle, what is a **trough**?", options:[
-     {t:"The highest point of activity, just before output and jobs begin to fall", why:"That is a peak."},
-     {t:"The lowest point of activity, after which an expansion begins", ok:true, why:"Correct. A contraction ends at the trough."},
-     {t:"A period of rising output and jobs", why:"That is an expansion."},
+     {t:"The highest point of activity, just before output and jobs begin to fall", why:"The highest point is called a peak."},
+     {t:"The lowest point of activity, after which an expansion begins", ok:true, why:"The contraction ends at the trough, and then activity grows again."},
+     {t:"A period of rising output and jobs", why:"A period of rising output and jobs is called an expansion."},
      {t:"The long-run trend of GDP", why:"The trend is the smooth path that the cycle moves around."}]},
    {id:"e2u15-q38", lesson:"e2u15-l7", level:1, q:"How does the NBER define a recession?", options:[
-     {t:"Two quarters in a row of falling real GDP", why:"That is the common rule of thumb, not the NBER’s definition."},
-     {t:"Any single month in which the unemployment rate rises by more than a very small amount", why:"The NBER needs a significant, widespread and lasting decline, not one month’s change in one measure."},
-     {t:"A big fall in activity, spread across the economy, that lasts more than a few months", ok:true, why:"Right. This is the NBER’s own wording."},
-     {t:"A year in which inflation is above 10%", why:"High inflation is a different problem. A recession is about falling activity."}]},
+     {t:"Two quarters in a row of falling real GDP", why:"This is the common rule of thumb. The NBER uses a different definition."},
+     {t:"Any single month in which the unemployment rate rises by more than a very small amount", why:"The NBER looks for a significant, widespread and lasting decline. One month’s change in one measure isn’t enough."},
+     {t:"A big fall in activity, spread across the economy, that lasts more than a few months", ok:true, why:"The NBER defines a recession in these words."},
+     {t:"A year in which inflation is above 10%", why:"High inflation is a different problem. In a recession, activity falls."}]},
    {id:"e2u15-q39", lesson:"e2u15-l7", level:2, q:"Quarterly real GDP growth in an imaginary country: +0.6%, −0.3%, −0.4%, −0.1%, +0.2%. Using the rule of thumb, when was the trough?", options:[
-     {t:"The second quarter", why:"The second quarter was the first fall. The trough is the last quarter of falling output."},
-     {t:"The fourth quarter", ok:true, why:"Correct. Output fell in the second, third and fourth quarters, then grew again, so the fourth quarter was the lowest point."},
-     {t:"The first quarter", why:"The first quarter was the peak: the last quarter before output started falling."},
-     {t:"The fifth quarter", why:"In the fifth quarter output grew again, so the expansion had already started."}]},
+     {t:"The second quarter", why:"Output fell for the first time in the second quarter. The trough is the last quarter of falling output."},
+     {t:"The fourth quarter", ok:true, why:"Output fell in the second, third and fourth quarters and then grew again. So it was lowest in the fourth quarter."},
+     {t:"The first quarter", why:"The first quarter was the peak, because after it output started falling."},
+     {t:"The fifth quarter", why:"Output grew again in the fifth quarter, so the expansion had already started."}]},
    {id:"e2u15-q40", lesson:"e2u15-l7", level:2, q:"Why are official recession dates, such as the NBER’s, often announced many months after the event?", options:[
-     {t:"Because the committees wait for revised data and evidence from many measures", ok:true, why:"Right. Early figures change, and the committees want to be sure the fall was deep, widespread and lasting."},
-     {t:"Because governments must approve the dates first", why:"The NBER is a private research organization; its committee does not need government approval."},
-     {t:"Because recessions can only be dated once the next recession begins", why:"They date each turning point once the evidence is clear, usually within months, not years."},
-     {t:"Because they use only yearly data", why:"The NBER uses monthly and quarterly data. The delay is about waiting for clear, revised evidence."}]},
+     {t:"Because the committees wait for revised data and evidence from many measures", ok:true, why:"Early figures change. The committees want to be sure that the fall was deep, widespread and lasting."},
+     {t:"Because governments must approve the dates first", why:"The NBER is a private research organization, and its committee doesn’t need the government’s approval."},
+     {t:"Because recessions can only be dated once the next recession begins", why:"The committees date each turning point once the evidence is clear. That usually takes months, not years."},
+     {t:"Because they use only yearly data", why:"The NBER uses monthly and quarterly data. It takes so long because the committee waits for clear, revised evidence."}]},
    {id:"e2u15-q41", lesson:"e2u15-l7", level:3, q:"Suppose the price of a country’s imported fuel doubles. Transport and factory costs jump, firms cut production, and real GDP falls for three quarters. What kind of shock started this recession?", options:[
-     {t:"A demand shock, because people bought less", why:"People may buy less later, but the trigger was a jump in firms’ costs."},
-     {t:"A supply shock, because a key input became much more expensive", ok:true, why:"Right. Higher input costs made firms produce less, like the oil price rises of the 1970s."},
-     {t:"A financial crisis, because firms had to pay much more for their fuel", why:"Nothing in the scenario involves banks or lending."},
-     {t:"No shock: recessions happen on a fixed schedule", why:"Business cycles are irregular; recessions follow shocks, not a timetable."}]},
+     {t:"A demand shock, because people bought less", why:"People may buy less later, but it all started when firms’ costs jumped."},
+     {t:"A supply shock, because a key input became much more expensive", ok:true, why:"Fuel got more expensive, so firms produced less. The same thing happened when oil prices rose in the 1970s."},
+     {t:"A financial crisis, because firms had to pay much more for their fuel", why:"The question doesn’t mention any problems with banks or lending."},
+     {t:"No shock: recessions happen on a fixed schedule", why:"Business cycles are irregular. Recessions follow shocks, not a timetable."}]},
    {id:"e2u15-q42", lesson:"e2u15-l7", level:3, q:"Sione finished school during a deep recession and took a part-time job while he looked for full-time work. Ten years later, his earnings are still below those of people who started work in better times. What does this illustrate?", options:[
-     {t:"Recessions affect everyone equally and briefly", why:"This case shows the opposite: some people feel effects for many years."},
-     {t:"Recessions can hurt some people for years, especially those starting their first job", ok:true, why:"Right. Research in several countries finds that starting work in a recession can lower earnings for years."},
-     {t:"Part-time work always raises earnings in the long run", why:"The scenario shows lower earnings, not higher ones."},
-     {t:"Recessions only affect GDP and other national totals, not the pay of individual workers", why:"Recessions affect people through lost jobs, fewer hours and lower pay."}]},
+     {t:"Recessions affect everyone equally and briefly", why:"Sione’s case shows the opposite, because some people feel the effects for many years."},
+     {t:"Recessions can hurt some people for years, especially those starting their first job", ok:true, why:"Research in several countries finds that people who start work in a recession can earn less for years."},
+     {t:"Part-time work always raises earnings in the long run", why:"Sione earns less than the others, not more."},
+     {t:"Recessions only affect GDP and other national totals, not the pay of individual workers", why:"Recessions also hit individual people, who lose jobs, get fewer hours or earn less."}]},
    /* ---- Lesson 8 (e2u15-l8) ---- */
    {id:"e2u15-q43", lesson:"e2u15-l8", level:1, q:"Under the ILO rules, which three tests must a person pass to count as unemployed?", options:[
-     {t:"No work, looking for work, and able to start soon", ok:true, why:"Correct. All three are needed: without work, actively seeking work, and available."},
-     {t:"No work, wanting work, and receiving benefits", why:"Benefits are not part of the ILO definition, and wanting work is not enough without looking."},
-     {t:"Under 65, no full-time job, and registered at an office", why:"Part-time work of one hour or more counts as employment, and registration is not required."},
-     {t:"No work for at least a year, and looking for work", why:"There is no one-year rule. The tests are no work in the reference week, looking, and available."}]},
+     {t:"No work, looking for work, and able to start soon", ok:true, why:"A person must pass all three tests. They have no work, they’re actively looking for it, and they’re available to start."},
+     {t:"No work, wanting work, and receiving benefits", why:"The ILO definition doesn’t mention benefits. It also isn’t enough to want work, because you have to look for it."},
+     {t:"Under 65, no full-time job, and registered at an office", why:"One hour of part-time work already counts as employment, and you don’t have to be registered."},
+     {t:"No work for at least a year, and looking for work", why:"There’s no rule about one year. You must have had no work in the reference week, be looking and be available."}]},
    {id:"e2u15-q44", lesson:"e2u15-l8", level:1, q:"The unemployment rate is the number of unemployed people divided by what?", options:[
-     {t:"The whole population", why:"Children, retirees and students would make the rate look smaller. The base is the labor force."},
-     {t:"The working-age population, ages 15 to 64", why:"That base is used for the participation rate, not the unemployment rate."},
-     {t:"The labor force: employed plus unemployed", ok:true, why:"Right. Unemployment rate = unemployed ÷ labor force × 100."},
-     {t:"The number of employed people", why:"Dividing by the employed only gives a slightly higher, incorrect figure."}]},
+     {t:"The whole population", why:"If you include children, retirees and students, the rate looks smaller. Divide by the labor force."},
+     {t:"The working-age population, ages 15 to 64", why:"You need the working-age population for the participation rate, not for the unemployment rate."},
+     {t:"The labor force: employed plus unemployed", ok:true, why:"Unemployment rate = unemployed ÷ labor force × 100."},
+     {t:"The number of employed people", why:"If you only divide by the employed, the figure comes out slightly too high."}]},
    {id:"e2u15-q45", lesson:"e2u15-l8", level:2, q:"Say a city has 450,000 employed and 50,000 unemployed people. What is its unemployment rate?", options:[
-     {t:"About 11.1%", why:"This divides by the employed only (50,000 ÷ 450,000). Use the labor force, 500,000."},
-     {t:"10%", ok:true, why:"Correct. Labor force = 500,000. 50,000 ÷ 500,000 × 100 = 10%."},
-     {t:"50%", why:"This is not a share of anything in the question. Divide the unemployed by the labor force."},
-     {t:"90%", why:"90% is the employed share of the labor force."}]},
+     {t:"About 11.1%", why:"You divided by the employed only (50,000 ÷ 450,000). Use the labor force, 500,000."},
+     {t:"10%", ok:true, why:"The labor force is 500,000, and 50,000 ÷ 500,000 × 100 = 10%."},
+     {t:"50%", why:"50% doesn’t match any share in this question. Divide the unemployed by the labor force."},
+     {t:"90%", why:"90% is the share of the labor force that has work."}]},
    {id:"e2u15-q46", lesson:"e2u15-l8", level:2, q:"Kofi drives a taxi for six hours a week and would like a full-time job. How does the labor force survey classify him?", options:[
-     {t:"Unemployed, because he wants more work", why:"He did at least one hour of paid work, so he is employed. Wanting more hours makes him underemployed."},
-     {t:"Employed, and also time-related underemployed", ok:true, why:"Right. One hour of paid work counts as employment, and wanting and being able to work more hours is underemployment."},
-     {t:"Outside the labor force", why:"He works for pay, so he is in the labor force."},
-     {t:"Not counted at all, because taxi work is informal", why:"Informal workers who work for pay are counted as employed in labor force surveys."}]},
+     {t:"Unemployed, because he wants more work", why:"Kofi did at least one hour of paid work, so he’s employed. He wants more hours, so he’s also underemployed."},
+     {t:"Employed, and also time-related underemployed", ok:true, why:"With one hour of paid work, Kofi already counts as employed. He wants to work more hours and could, so he’s also underemployed."},
+     {t:"Outside the labor force", why:"Kofi works for pay, so he’s in the labor force."},
+     {t:"Not counted at all, because taxi work is informal", why:"In labor force surveys, informal workers who work for pay count as employed."}]},
    {id:"e2u15-q47", lesson:"e2u15-l8", level:3, q:"In an imaginary country, 100,000 discouraged workers start looking for work again, but none finds a job yet. What happens to the unemployment rate and the participation rate?", options:[
-     {t:"Both fall", why:"People joining the labor force raise participation, not lower it."},
-     {t:"Unemployment rate rises; participation rate rises", ok:true, why:"Correct. They now count as unemployed, so the labor force and the number unemployed both grow, and both rates rise."},
-     {t:"Unemployment rate falls; participation rate rises", why:"Adding unemployed people to the labor force raises, not lowers, the unemployment rate."},
-     {t:"Neither changes, because no one found a job", why:"They move from outside the labor force into the unemployed group, so both rates change."}]},
+     {t:"Both fall", why:"When people join the labor force, participation goes up, not down."},
+     {t:"Unemployment rate rises; participation rate rises", ok:true, why:"These people now count as unemployed. The labor force and the number of unemployed people both grow, so both rates rise."},
+     {t:"Unemployment rate falls; participation rate rises", why:"More unemployed people in the labor force make the unemployment rate go up, not down."},
+     {t:"Neither changes, because no one found a job", why:"These people were outside the labor force, and now they count as unemployed. So both rates change."}]},
    {id:"e2u15-q48", lesson:"e2u15-l8", level:3, q:"A low-income country reports 3% unemployment, lower than many rich countries. Most workers are self-employed farmers and street traders without contracts. What is the most careful reading?", options:[
-     {t:"The country has a stronger job market than rich countries", why:"Low measured unemployment can hide low-paid informal work and underemployment."},
-     {t:"The survey must have been done badly", why:"The figure can be accurate under the ILO rules. The issue is what the rate does and does not measure."},
-     {t:"Few people can afford to have no work, so many take informal work; check underemployment and wider measures", ok:true, why:"Right. In economies with much informal work, the unemployment rate says little about the quality of jobs."},
-     {t:"Informal workers are counted as unemployed, so the true unemployment rate must be even lower than 3%", why:"Informal workers who work for pay are counted as employed, not unemployed."}]},
+     {t:"The country has a stronger job market than rich countries", why:"Low unemployment in the figures can hide low-paid informal work and underemployment."},
+     {t:"The survey must have been done badly", why:"The figure can be accurate under the ILO rules. You just have to know what the rate measures and what it doesn’t."},
+     {t:"Few people can afford to have no work, so many take informal work; check underemployment and wider measures", ok:true, why:"In economies with a lot of informal work, the unemployment rate says little about how good the jobs are."},
+     {t:"Informal workers are counted as unemployed, so the true unemployment rate must be even lower than 3%", why:"Informal workers who work for pay count as employed, not as unemployed."}]},
    /* ---- Lesson 9 (e2u15-l9) ---- */
    {id:"e2u15-q49", lesson:"e2u15-l9", level:1, q:"Which kind of unemployment is caused by the time workers and employers need to find each other, while jobs are available?", options:[
-     {t:"Cyclical", why:"Cyclical unemployment comes from too little total spending in a recession."},
-     {t:"Structural", why:"Structural unemployment is a lasting mismatch of skills or place."},
-     {t:"Frictional", ok:true, why:"Correct. Frictional unemployment is the time spent searching and matching."},
-     {t:"Discouraged", why:"Discouraged workers have stopped looking, so they are outside the labor force, not a kind of unemployment."}]},
+     {t:"Cyclical", why:"Cyclical unemployment happens when total spending is too low in a recession."},
+     {t:"Structural", why:"Structural unemployment is a lasting mismatch. People have the wrong skills or live in the wrong place for the jobs."},
+     {t:"Frictional", ok:true, why:"Frictional unemployment is the time that people spend searching for a job that fits."},
+     {t:"Discouraged", why:"Discouraged workers have stopped looking, so they’re outside the labor force. That isn’t a kind of unemployment."}]},
    {id:"e2u15-q50", lesson:"e2u15-l9", level:1, q:"The natural rate of unemployment is made up of which kinds?", options:[
-     {t:"Frictional and structural", ok:true, why:"Right. The natural rate is the rate with no cyclical unemployment."},
-     {t:"Cyclical and frictional", why:"Cyclical unemployment is exactly what the natural rate leaves out."},
-     {t:"Only cyclical", why:"The natural rate excludes cyclical unemployment."},
-     {t:"Structural and cyclical", why:"The natural rate excludes cyclical unemployment; it includes frictional and structural."}]},
+     {t:"Frictional and structural", ok:true, why:"The natural rate is the unemployment rate when there’s no cyclical unemployment."},
+     {t:"Cyclical and frictional", why:"The natural rate leaves out cyclical unemployment."},
+     {t:"Only cyclical", why:"The natural rate doesn’t include cyclical unemployment at all."},
+     {t:"Structural and cyclical", why:"The natural rate leaves out cyclical unemployment and includes frictional and structural unemployment."}]},
    {id:"e2u15-q51", lesson:"e2u15-l9", level:2, q:"A newspaper’s printing staff lose their jobs as readers move to online news. Which kind of unemployment is this, mainly?", options:[
-     {t:"Frictional, because they will find similar jobs quickly", why:"Printing jobs are shrinking for good, so similar jobs are scarce. This is more than a short search."},
-     {t:"Structural, because a lasting change in technology and habits removed the jobs", ok:true, why:"Correct. The jobs will not come back when the economy grows, so new skills or moves may be needed."},
-     {t:"Cyclical, because newspapers sell fewer copies and fewer adverts during recessions", why:"The cause here is a lasting move to online news, not a temporary fall in spending."},
-     {t:"Seasonal, because printing slows in summer", why:"Nothing in the case is about seasons."}]},
+     {t:"Frictional, because they will find similar jobs quickly", why:"Printing jobs are disappearing for good, so it’s hard to find a similar one. A short search won’t be enough."},
+     {t:"Structural, because a lasting change in technology and habits removed the jobs", ok:true, why:"The jobs won’t come back when the economy grows, so the workers may need new skills or have to move."},
+     {t:"Cyclical, because newspapers sell fewer copies and fewer adverts during recessions", why:"These jobs disappeared because readers moved online for good, not because spending fell for a while."},
+     {t:"Seasonal, because printing slows in summer", why:"The question doesn’t mention the seasons."}]},
    {id:"e2u15-q52", lesson:"e2u15-l9", level:2, q:"Suppose economists estimate a country’s natural rate at 5%. The actual rate is 6.2%. About how much cyclical unemployment is there?", options:[
-     {t:"11.2 percentage points", why:"This adds the two rates. Cyclical is the part above the natural rate."},
-     {t:"6.2 percentage points", why:"6.2% is the whole unemployment rate, which includes frictional and structural unemployment."},
-     {t:"1.2 percentage points", ok:true, why:"Right. 6.2 − 5 = 1.2 percentage points, as an estimate."},
-     {t:"None, because the natural rate is fixed", why:"The natural rate is an estimate, and the actual rate is above it, so there is some cyclical unemployment."}]},
+     {t:"11.2 percentage points", why:"You added the two rates. Cyclical unemployment is the part above the natural rate."},
+     {t:"6.2 percentage points", why:"6.2% is the whole unemployment rate, and it includes frictional and structural unemployment."},
+     {t:"1.2 percentage points", ok:true, why:"6.2 − 5 = 1.2 percentage points. Remember that this is an estimate."},
+     {t:"None, because the natural rate is fixed", why:"The natural rate is an estimate, and the actual rate is above it. So there is some cyclical unemployment."}]},
    {id:"e2u15-q53", lesson:"e2u15-l9", level:3, q:"During a deep recession, a government proposes only retraining programs to cut unemployment. An economist objects. What is her strongest argument?", options:[
-     {t:"Most of the new unemployment is cyclical, so the main problem is too little demand, which retraining does not fix", ok:true, why:"Right. Retraining fits structural unemployment. In a recession, many jobs are lost because spending fell, and they return when demand recovers."},
-     {t:"Retraining always fails, so it should never be used", why:"The evidence on training is mixed, not always negative. The issue is matching the response to the cause."},
-     {t:"Unemployment in recessions is mostly frictional, so nothing needs to be done, as people will soon find new jobs again", why:"Recessions raise cyclical unemployment, not mainly frictional unemployment."},
-     {t:"Retraining raises the natural rate", why:"Good training, if anything, lowers structural unemployment. The problem is that it doesn’t address cyclical unemployment."}]},
+     {t:"Most of the new unemployment is cyclical, so the main problem is too little demand, which retraining does not fix", ok:true, why:"Retraining helps with structural unemployment. In a recession, many jobs are lost because spending fell, and they return when demand recovers."},
+     {t:"Retraining always fails, so it should never be used", why:"Studies of training have mixed results, not only bad ones. What matters is that the response fits the cause."},
+     {t:"Unemployment in recessions is mostly frictional, so nothing needs to be done, as people will soon find new jobs again", why:"A recession mainly raises cyclical unemployment, not frictional unemployment."},
+     {t:"Retraining raises the natural rate", why:"If anything, good training lowers structural unemployment. The problem is that it doesn’t help with cyclical unemployment."}]},
    {id:"e2u15-q54", lesson:"e2u15-l9", level:3, q:"Two countries debate unemployment benefits. Country N gives long, generous benefits; Country P gives short, small ones. Which statement best reflects the evidence described in the lesson?", options:[
-     {t:"Benefits have no effect at all on how long people stay unemployed", why:"Some studies do find that more generous or longer benefits make spells of unemployment a little longer."},
-     {t:"Generous benefits always cause high unemployment, so they should be cut", why:"Other studies find the effect is smaller in recessions, and benefits support income and spending. The choice involves trade-offs."},
-     {t:"Studies differ: some find longer job search with generous benefits, others small effects; countries weigh income support against search", ok:true, why:"Right. This describes both sides of the evidence and the trade-off without taking a side."},
-     {t:"Benefits only affect structural unemployment", why:"Benefits affect people who are unemployed for any reason; the debate is about search time and income support."}]},
+     {t:"Benefits have no effect at all on how long people stay unemployed", why:"Some studies do find that people stay unemployed a little longer when benefits are more generous or last longer."},
+     {t:"Generous benefits always cause high unemployment, so they should be cut", why:"Other studies find that the effect is smaller in recessions, and benefits also support income and spending. So there are trade-offs."},
+     {t:"Studies differ: some find longer job search with generous benefits, others small effects; countries weigh income support against search", ok:true, why:"This statement describes both sides of the evidence and the trade-off, and it doesn’t take a side."},
+     {t:"Benefits only affect structural unemployment", why:"Benefits affect people who are unemployed for any reason. The debate is about how long they search and how much income support they get."}]},
    /* ---- Lesson 10 (e2u15-l10) ---- */
    {id:"e2u15-q55", lesson:"e2u15-l10", level:1, q:"What is **inflation**?", options:[
-     {t:"A rise in the price of one important product, such as fuel", why:"One price rising is a price change. Inflation is a general rise across many prices."},
-     {t:"A general rise in prices across the economy over time", ok:true, why:"Correct. It is usually measured as the yearly percentage change in a price index such as the CPI."},
-     {t:"A rise in the amount people earn", why:"Higher wages can feed inflation, but inflation itself is about prices."},
-     {t:"A fall in prices over time", why:"That is deflation, the opposite of inflation."}]},
+     {t:"A rise in the price of one important product, such as fuel", why:"When one product gets more expensive, that’s only a price change. Inflation means that many prices rise in general."},
+     {t:"A general rise in prices across the economy over time", ok:true, why:"Inflation is usually measured as the yearly percentage change in a price index such as the CPI."},
+     {t:"A rise in the amount people earn", why:"Higher wages can add to inflation, but inflation itself is about prices."},
+     {t:"A fall in prices over time", why:"Falling prices are called deflation, and that’s the opposite of inflation."}]},
    {id:"e2u15-q56", lesson:"e2u15-l10", level:1, q:"Inflation falls from 6% to 2%. What is happening to prices?", options:[
-     {t:"Prices are falling", why:"Falling prices would be deflation, a negative inflation rate."},
-     {t:"Prices are still rising, but more slowly", ok:true, why:"Right. This is disinflation: prices rise 2% a year instead of 6%."},
-     {t:"Prices are unchanged", why:"Inflation of 2% means prices are still rising, by 2% a year."},
-     {t:"Prices are rising faster than before", why:"A lower inflation rate means slower price rises, not faster."}]},
+     {t:"Prices are falling", why:"If prices were falling, the inflation rate would be negative. That’s called deflation."},
+     {t:"Prices are still rising, but more slowly", ok:true, why:"Prices now rise 2% a year instead of 6%. This is called disinflation."},
+     {t:"Prices are unchanged", why:"With 2% inflation, prices still rise by 2% a year."},
+     {t:"Prices are rising faster than before", why:"When the inflation rate is lower, prices rise more slowly, not faster."}]},
    {id:"e2u15-q57", lesson:"e2u15-l10", level:2, q:"Suppose the CPI is 150 one year and 159 the next. What is the inflation rate?", options:[
-     {t:"9%", why:"9 is the rise in index points. Divide by the starting index, 150."},
+     {t:"9%", why:"9 is the rise in index points. Divide it by the starting index, 150."},
      {t:"59%", why:"59 is the rise since the base year (100), not over the last year."},
-     {t:"6%", ok:true, why:"Correct. (159 − 150) ÷ 150 × 100 = 6%."},
-     {t:"About 5.7%", why:"This divides by the new index (159). Percentage changes divide by the old value."}]},
+     {t:"6%", ok:true, why:"(159 − 150) ÷ 150 × 100 = 6%."},
+     {t:"About 5.7%", why:"You divided by the new index (159). For a percentage change, divide by the old value."}]},
    {id:"e2u15-q58", lesson:"e2u15-l10", level:2, q:"Why does the CPI give each item a **weight**?", options:[
-     {t:"Because heavier goods cost more to transport", why:"“Weight” here means importance in spending, not physical weight."},
-     {t:"So that items households spend more on move the index more", ok:true, why:"Right. Weights come from household spending surveys, so rent counts more than salt."},
-     {t:"So that every item counts equally", why:"That is the opposite: weights make items count unequally, by their share of spending."},
-     {t:"To remove food and energy prices from the index, because they change so often", why:"That describes core inflation. Weights apply to all items in the basket."}]},
+     {t:"Because heavier goods cost more to transport", why:"“Weight” here means how important an item is in people’s spending. It doesn’t mean kilograms."},
+     {t:"So that items households spend more on move the index more", ok:true, why:"The weights come from surveys of household spending, so rent counts more than salt."},
+     {t:"So that every item counts equally", why:"It’s the opposite. The weights make items count differently, depending on their share of spending."},
+     {t:"To remove food and energy prices from the index, because they change so often", why:"Core inflation leaves out food and energy. The weights are for all the items in the basket."}]},
    {id:"e2u15-q59", lesson:"e2u15-l10", level:3, q:"Suppose that after a drought and a rise in world oil prices, a country has rising prices and falling output at the same time. What kind of inflation is this mainly?", options:[
-     {t:"Demand-pull, because people are spending too much", why:"Falling output does not fit too much spending. The trigger here is higher costs."},
-     {t:"Cost-push, because key inputs became more expensive", ok:true, why:"Correct. Higher food and energy costs push prices up and production down at the same time."},
+     {t:"Demand-pull, because people are spending too much", why:"If people were spending too much, output wouldn’t fall. Here, it started with higher costs."},
+     {t:"Cost-push, because key inputs became more expensive", ok:true, why:"When food and energy cost more, prices go up and production goes down at the same time."},
      {t:"Deflation, because output fell in the same period as the drought", why:"Prices are rising, so this is inflation, not deflation."},
-     {t:"Hyperinflation, because two shocks came together", why:"Hyperinflation means extremely fast price rises, often over 50% a month. Nothing suggests that here."}]},
+     {t:"Hyperinflation, because two shocks came together", why:"Hyperinflation means that prices rise extremely fast, often over 50% a month. The question doesn’t suggest anything like that."}]},
    {id:"e2u15-q60", lesson:"e2u15-l10", level:3, q:"Unexpected inflation of 10% hits an imaginary country. Pedro has cash savings; Grace has a large fixed-interest home loan; Wen receives a pension that is not adjusted for prices. Who is likely to gain, compared with what they expected?", options:[
-     {t:"Pedro, because his savings are safe in cash", why:"Cash loses purchasing power when prices rise, so Pedro loses."},
-     {t:"Wen, because pensions are steady", why:"A fixed pension buys less when prices rise, so Wen loses."},
-     {t:"Grace, because she repays a fixed amount of money that now buys less", ok:true, why:"Right. Unexpected inflation lowers the real value of fixed debts, so borrowers like Grace gain and lenders lose."},
-     {t:"All three lose equally", why:"Surprise inflation moves buying power between people. Borrowers with fixed rates can gain."}]},
+     {t:"Pedro, because his savings are safe in cash", why:"When prices rise, cash buys less, so Pedro loses."},
+     {t:"Wen, because pensions are steady", why:"When prices rise, a fixed pension buys less, so Wen loses."},
+     {t:"Grace, because she repays a fixed amount of money that now buys less", ok:true, why:"Unexpected inflation lowers the real value of fixed debts. Borrowers like Grace gain, and lenders lose."},
+     {t:"All three lose equally", why:"Surprise inflation moves buying power from some people to others. Borrowers with fixed rates can gain."}]},
    /* ---- Lesson 11 (e2u15-l11) ---- */
    {id:"e2u15-q61", lesson:"e2u15-l11", level:1, q:"What is **aggregate demand**?", options:[
-     {t:"The demand for one product in one market", why:"That is demand in a single market (Unit 17). Aggregate demand covers the whole economy."},
-     {t:"Total spending on a country’s goods and services at each overall price level", ok:true, why:"Correct. It is consumption + investment + government purchases + net exports."},
-     {t:"The total amount of goods and services that firms are willing to produce at each price level", why:"That is aggregate supply."},
-     {t:"The amount of money in the economy", why:"Money matters for spending, but aggregate demand is total spending on output."}]},
+     {t:"The demand for one product in one market", why:"That’s the demand in a single market (Unit 17). Aggregate demand covers the whole economy."},
+     {t:"Total spending on a country’s goods and services at each overall price level", ok:true, why:"To get aggregate demand, add consumption + investment + government purchases + net exports."},
+     {t:"The total amount of goods and services that firms are willing to produce at each price level", why:"What firms are willing to produce in total is called aggregate supply."},
+     {t:"The amount of money in the economy", why:"Money matters for spending, but aggregate demand is the total spending on output."}]},
    {id:"e2u15-q62", lesson:"e2u15-l11", level:1, q:"What is **stagflation**?", options:[
-     {t:"Falling prices and falling output", why:"Falling prices would be deflation. Stagflation has rising prices."},
-     {t:"Rising prices together with weak or falling output and high unemployment", ok:true, why:"Right. It often follows a bad supply shock, such as the oil shocks of the 1970s."},
-     {t:"Fast growth with low inflation", why:"That is the opposite of stagflation."},
-     {t:"Extremely fast price rises of over 50% a month, with money losing its value", why:"That is hyperinflation."}]},
+     {t:"Falling prices and falling output", why:"Falling prices would be deflation. In stagflation, prices rise."},
+     {t:"Rising prices together with weak or falling output and high unemployment", ok:true, why:"Stagflation often follows a bad supply shock, such as the oil shocks of the 1970s."},
+     {t:"Fast growth with low inflation", why:"Fast growth with low inflation is the opposite of stagflation."},
+     {t:"Extremely fast price rises of over 50% a month, with money losing its value", why:"When prices rise this fast, it’s called hyperinflation."}]},
    {id:"e2u15-q63", lesson:"e2u15-l11", level:2, q:"Suppose a government greatly raises spending while factories are already busy. What does the AD/AS model predict?", options:[
-     {t:"Output rises a little and inflation rises", ok:true, why:"Correct. Aggregate demand rises; with firms near their limit, much of the extra spending pushes up prices (demand-pull)."},
-     {t:"Output falls and inflation falls", why:"More spending raises aggregate demand, so output and prices tend to rise, not fall."},
-     {t:"Output falls and inflation rises", why:"That pattern comes from a bad supply shock, not a rise in demand."},
+     {t:"Output rises a little and inflation rises", ok:true, why:"Aggregate demand rises, but firms are already near their limit. So much of the extra spending pushes up prices (demand-pull)."},
+     {t:"Output falls and inflation falls", why:"More spending raises aggregate demand, so output and prices usually rise."},
+     {t:"Output falls and inflation rises", why:"A bad supply shock has this effect. Here, demand rises."},
      {t:"Nothing changes, because government spending is not part of demand", why:"Government purchases are one of the four parts of aggregate demand."}]},
    {id:"e2u15-q64", lesson:"e2u15-l11", level:2, q:"What did Phelps and Friedman argue about the Phillips curve in the late 1960s?", options:[
-     {t:"That there is a permanent menu of inflation and unemployment to choose from", why:"That was the view they challenged."},
-     {t:"That unemployment and inflation are never related", why:"They accepted a short-run link; they denied a lasting trade-off."},
-     {t:"That once people expect higher inflation, the trade-off ends in the long run and joblessness returns to its natural rate", ok:true, why:"Right. Expectations adjust, so keeping unemployment below the natural rate brings ever higher inflation."},
-     {t:"That supply shocks cannot affect inflation", why:"Their argument was about expectations, not about ruling out supply shocks."}]},
+     {t:"That there is a permanent menu of inflation and unemployment to choose from", why:"Phelps and Friedman argued against this view."},
+     {t:"That unemployment and inflation are never related", why:"Phelps and Friedman accepted that there’s a link in the short run. They said that there’s no lasting trade-off."},
+     {t:"That once people expect higher inflation, the trade-off ends in the long run and joblessness returns to its natural rate", ok:true, why:"People’s expectations adjust. If a government tries to keep unemployment below the natural rate, inflation gets higher and higher."},
+     {t:"That supply shocks cannot affect inflation", why:"Phelps and Friedman argued about expectations. They didn’t say that supply shocks can’t matter."}]},
    {id:"e2u15-q65", lesson:"e2u15-l11", level:3, q:"Suppose a country’s currency falls sharply. Exporters report more orders, while fuel and food imports become much more expensive. What is the most likely combined effect?", options:[
-     {t:"Higher demand for exports supports output and jobs, while dearer imports push inflation up", ok:true, why:"Correct. A weaker currency raises aggregate demand through exports and adds cost-push inflation through imports."},
-     {t:"Output and inflation both fall", why:"More export orders raise demand, and dearer imports raise prices, so neither is likely to fall."},
-     {t:"Only tourists are affected", why:"Exchange rates change the prices of all traded goods and services, including travel."},
-     {t:"Inflation falls, because imports cost more and people buy far fewer of them, so total spending drops", why:"Dearer imports raise prices, so they push inflation up, not down."}]},
+     {t:"Higher demand for exports supports output and jobs, while dearer imports push inflation up", ok:true, why:"With a weaker currency, more exports raise aggregate demand, and expensive imports add cost-push inflation."},
+     {t:"Output and inflation both fall", why:"More export orders raise demand, and more expensive imports raise prices. So neither one is likely to fall."},
+     {t:"Only tourists are affected", why:"Exchange rates change the prices of all goods and services that are traded, including travel."},
+     {t:"Inflation falls, because imports cost more and people buy far fewer of them, so total spending drops", why:"More expensive imports raise prices, so they push inflation up, not down."}]},
    {id:"e2u15-q66", lesson:"e2u15-l11", level:3, q:"Imagine a year in which a country has unemployment rising from 5% to 8% and inflation rising from 3% to 9%. A commentator says, “The Phillips curve proves this cannot happen.” What is the best reply?", options:[
-     {t:"The commentator is right, so the data must be wrong", why:"Rising inflation with rising unemployment is possible. It happened in the 1970s."},
-     {t:"A bad supply shock or rising expectations can raise both at once; the simple curve fits demand shocks", ok:true, why:"Right. This is stagflation. The simple Phillips curve pattern fits demand shocks, not bad supply shocks."},
-     {t:"This must be a demand shock, because inflation rose", why:"A demand rise would lower unemployment. Rising unemployment with rising inflation points to a supply shock or expectations."},
-     {t:"The Phillips curve says unemployment and inflation always rise together", why:"The simple curve shows the opposite: lower unemployment with higher inflation."}]},
+     {t:"The commentator is right, so the data must be wrong", why:"Inflation and unemployment can rise together. It happened in the 1970s."},
+     {t:"A bad supply shock or rising expectations can raise both at once; the simple curve fits demand shocks", ok:true, why:"When both rise at once, it’s called stagflation. The simple Phillips curve describes demand shocks, not bad supply shocks."},
+     {t:"This must be a demand shock, because inflation rose", why:"If demand had risen, unemployment would have fallen. When both rise, the cause is probably a supply shock or expectations."},
+     {t:"The Phillips curve says unemployment and inflation always rise together", why:"The simple curve shows the opposite. When unemployment is lower, inflation is higher."}]},
    /* ---- Lesson 12 (e2u15-l12) ---- */
    {id:"e2u15-q67", lesson:"e2u15-l12", level:1, q:"What is **seasonal adjustment**?", options:[
-     {t:"Changing the figures to make the government look good just before an election season, when voters are watching", why:"It is a standard method. It is done the same way every time, and the release notes explain it."},
-     {t:"A method that removes the usual seasonal pattern, so one period can be compared with the one before", ok:true, why:"Correct. It removes effects such as holiday shopping or harvest work that repeat every year."},
-     {t:"Converting quarterly figures into yearly ones", why:"That is annualizing, a different step."},
-     {t:"Updating the base year of an index", why:"That is rebasing, not seasonal adjustment."}]},
+     {t:"Changing the figures to make the government look good just before an election season, when voters are watching", why:"Seasonal adjustment is a standard method. It’s done the same way every time, and the release notes explain it."},
+     {t:"A method that removes the usual seasonal pattern, so one period can be compared with the one before", ok:true, why:"Some effects repeat every year, such as holiday shopping or harvest work. Seasonal adjustment removes them."},
+     {t:"Converting quarterly figures into yearly ones", why:"Turning quarterly figures into yearly ones is called annualizing."},
+     {t:"Updating the base year of an index", why:"Updating the base year is called rebasing."}]},
    {id:"e2u15-q68", lesson:"e2u15-l12", level:1, q:"Why do statistics offices publish early estimates and then revise them?", options:[
-     {t:"Because users want figures quickly, but complete data arrive months later", ok:true, why:"Right. Early estimates use the data available; later vintages add tax records, surveys and trade data."},
-     {t:"Because the first figures are only guesses, made before any data at all have arrived", why:"Early estimates use real data, just less complete data."},
-     {t:"Because the law requires every figure to change", why:"No such rule exists; figures change when better data arrive."},
-     {t:"To hide bad news until later", why:"Release calendars and published revision policies make the process open."}]},
+     {t:"Because users want figures quickly, but complete data arrive months later", ok:true, why:"Early estimates use the data that’s already there. Later vintages add tax records, surveys and trade data."},
+     {t:"Because the first figures are only guesses, made before any data at all have arrived", why:"Early estimates do use real data. It just isn’t complete yet."},
+     {t:"Because the law requires every figure to change", why:"There’s no such rule. The figures change when better data arrives."},
+     {t:"To hide bad news until later", why:"Offices publish their release calendars and their rules for revisions, so everyone can follow the process."}]},
    {id:"e2u15-q69", lesson:"e2u15-l12", level:2, q:"Quarterly real GDP growth is 1% compared with the previous quarter. About what is the annualized rate?", options:[
-     {t:"About 1%", why:"That is the quarter-on-quarter rate. Annualizing shows the yearly pace."},
-     {t:"About 0.25%", why:"This divides by four; annualizing goes the other way."},
-     {t:"About 4.1%", ok:true, why:"Correct. 1.01⁴ − 1 ≈ 0.0406, about 4.1% a year."},
-     {t:"About 12%", why:"This multiplies by twelve, as if the figure were monthly."}]},
+     {t:"About 1%", why:"1% is the growth from one quarter to the next. The annualized rate shows the pace for a whole year."},
+     {t:"About 0.25%", why:"You divided by four, but a year has four quarters of growth, so the yearly rate must be higher."},
+     {t:"About 4.1%", ok:true, why:"1.01⁴ − 1 ≈ 0.0406, so that’s about 4.1% a year."},
+     {t:"About 12%", why:"You multiplied by twelve, as if this were a monthly figure."}]},
    {id:"e2u15-q70", lesson:"e2u15-l12", level:2, q:"Inflation rises from 2% to 3%. Which description is accurate?", options:[
-     {t:"Inflation rose by 1%", why:"The rise is 1 percentage point. As a percentage of the old rate, it is 50%."},
-     {t:"Inflation rose by 1 percentage point, which is a 50% increase in the rate", ok:true, why:"Right. 3 − 2 = 1 point; 1 ÷ 2 × 100 = 50%."},
+     {t:"Inflation rose by 1%", why:"Inflation rose by 1 percentage point. As a percentage of the old rate, that’s 50%."},
+     {t:"Inflation rose by 1 percentage point, which is a 50% increase in the rate", ok:true, why:"3 − 2 = 1 point, and 1 ÷ 2 × 100 = 50%."},
      {t:"Inflation rose by 3 percentage points, from 2% to 3%, which is a 150% rise in the rate", why:"3% is the new rate, not the change."},
-     {t:"Inflation rose by about 33%", why:"This divides by the new rate (3). Percentage changes divide by the old value."}]},
+     {t:"Inflation rose by about 33%", why:"You divided by the new rate (3). For a percentage change, divide by the old value."}]},
    {id:"e2u15-q71", lesson:"e2u15-l12", level:3, q:"A headline says: “Retail sales soar 25% in December!” The figure compares unadjusted December sales with November’s. What is the most important check?", options:[
-     {t:"Is it adjusted for the season, or set against last December? Holiday shopping lifts every December", ok:true, why:"Correct. Without adjustment, the jump may be the normal season, not a boom."},
-     {t:"Whether the figure is nominal, because nominal figures are always wrong and should never be reported", why:"Nominal versus real matters, but nominal figures are not wrong. The bigger problem here is the season."},
-     {t:"Whether shops were open in November", why:"Shops were open; the issue is the usual holiday pattern."},
-     {t:"Nothing: a 25% rise always means a boom", why:"Seasonal patterns can create large swings that repeat every year."}]},
+     {t:"Is it adjusted for the season, or set against last December? Holiday shopping lifts every December", ok:true, why:"Without the adjustment, you can’t tell whether it’s a boom or just the normal season."},
+     {t:"Whether the figure is nominal, because nominal figures are always wrong and should never be reported", why:"It does matter whether a figure is nominal or real, but nominal figures aren’t wrong. The bigger problem here is the season."},
+     {t:"Whether shops were open in November", why:"The shops were open in November. The problem is that people always shop more for the holidays."},
+     {t:"Nothing: a 25% rise always means a boom", why:"Sales can go up and down a lot with the seasons, and this repeats every year."}]},
    {id:"e2u15-q72", lesson:"e2u15-l12", level:3, q:"Country A reports GDP growth of “2.0%” for a quarter; Country B reports “0.5%” for the same quarter. A reader says A is growing four times faster. What should the reader check first?", options:[
-     {t:"Whether A’s figure is annualized and B’s is quarter-on-quarter: if so, they describe about the same pace", ok:true, why:"Right. 0.5% a quarter annualizes to about 2.0% a year."},
-     {t:"Which country has the bigger population", why:"Population matters for per-person growth, but the first question is which kind of rate each figure is."},
-     {t:"Which country published first", why:"Release timing does not explain the gap. The comparison type does."},
-     {t:"Nothing: different numbers mean different speeds", why:"The same pace can be reported as 0.5% (quarterly) or 2.0% (annualized)."}]}
+     {t:"Whether A’s figure is annualized and B’s is quarter-on-quarter: if so, they describe about the same pace", ok:true, why:"If you annualize 0.5% a quarter, you get about 2.0% a year."},
+     {t:"Which country has the bigger population", why:"Population matters for growth per person. But first, the reader should find out what kind of rate each figure is."},
+     {t:"Which country published first", why:"It doesn’t matter who published first. The two figures may use different kinds of comparison."},
+     {t:"Nothing: different numbers mean different speeds", why:"The same pace can be reported as 0.5% (quarterly) or as 2.0% (annualized)."}]}
   ]
 });

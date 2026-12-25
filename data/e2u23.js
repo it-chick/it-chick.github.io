@@ -121,30 +121,30 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u23-l1-x1", after:1, type:"mcq", q:"Article 2 of the Charter bans the threat or use of force against other states. Which situation does the Charter itself accept as an exception?", options:[
-      {t:"A state defends itself against an armed attack, or uses force authorized by the Security Council", ok:true, why:"Right. Article 51 keeps the right of self-defense against an armed attack, and Chapter VII lets the Security Council authorize force. Those are the two exceptions the Charter names."},
-      {t:"A state uses force because the General Assembly passed a resolution that criticizes its neighbor", why:"General Assembly resolutions are recommendations. The Charter gives the Assembly no power to authorize force against a state."},
-      {t:"A state using force to collect an unpaid debt from another state", why:"Using force to collect debts is exactly the kind of force Article 2.4 forbids; it is not an exception."},
+      {t:"A state defends itself against an armed attack, or uses force authorized by the Security Council", ok:true, why:"The Charter names two exceptions. Article 51 keeps the right of self-defense against an armed attack, and Chapter VII lets the Security Council authorize force."},
+      {t:"A state uses force because the General Assembly passed a resolution that criticizes its neighbor", why:"General Assembly resolutions are recommendations. The Charter doesn’t give the Assembly any power to authorize force against a state."},
+      {t:"A state using force to collect an unpaid debt from another state", why:"Article 2.4 forbids this kind of force. The Charter makes no exception for collecting debts."},
       {t:"Any state using force as long as it informs the Secretary-General first", why:"Telling the Secretary-General doesn’t make force lawful. The Secretary-General has no power to allow force at all."}
     ]},
     {id:"e2u23-l1-x2", after:3, type:"match", q:"Match each UN organ with what it does.", pairs:[
       ["General Assembly","Every member has one vote; it debates, recommends and approves the budget","All 193 members sit in the Assembly with equal votes, and most of its resolutions are recommendations."],
-      ["Security Council","Can make decisions that bind every member on peace and security","Under Article 25, members agree to carry out the Council’s decisions."],
-      ["Secretariat","International staff who run the UN day to day","Led by the Secretary-General, the Secretariat is the UN’s administration."],
+      ["Security Council","Can make decisions that bind every member on peace and security","In Article 25, members agree to carry out the Council’s decisions."],
+      ["Secretariat","International staff who run the UN day to day","The Secretariat is the UN’s administration, and the Secretary-General leads it."],
       ["International Court of Justice","Settles legal disputes between states","The ICJ in The Hague hears cases between states, not individuals."],
-      ["Trusteeship Council","Supervised territories moving toward self-rule, now suspended","It suspended work in 1994 when Palau, the last trust territory, became independent."]
+      ["Trusteeship Council","Supervised territories moving toward self-rule, now suspended","The Trusteeship Council suspended its work in 1994, when Palau, the last trust territory, became independent."]
     ]},
-    {id:"e2u23-l1-x9", after:5, type:"number", q:"Suppose a General Assembly resolution on an important question gets 90 yes votes, 50 no votes and 50 abstentions. What percentage of the members present and voting said yes? Round to one decimal place.", answer:64.3, tol:0.1, unit:"%", why:"Abstentions don’t count as voting, so those voting are 90 + 50 = 140. Then 90 ÷ 140 × 100 = **64.3%**. That is less than two-thirds (66.7%), so the resolution **fails**, even though more states voted yes than no.", wrongs:[
-      {v:47.4, tol:0.1, why:"That divides by 190, which counts the abstentions. Under Article 18, abstaining states are not “present and voting”, so divide by 90 + 50 = 140."},
-      {v:35.7, tol:0.1, why:"That is the share of **no** votes (50 ÷ 140). The question asks for the yes share: 90 ÷ 140."},
-      {v:180, tol:0.5, why:"That divides 90 by 50. The yes share is yes votes divided by everyone voting: 90 ÷ (90 + 50) × 100."}
+    {id:"e2u23-l1-x9", after:5, type:"number", q:"Suppose a General Assembly resolution on an important question gets 90 yes votes, 50 no votes and 50 abstentions. What percentage of the members present and voting said yes? Round to one decimal place.", answer:64.3, tol:0.1, unit:"%", why:"Abstentions don’t count as voting, so 90 + 50 = 140 members voted. Then 90 ÷ 140 × 100 = **64.3%**. That is less than two-thirds (66.7%), so the resolution **fails**, even though more states voted yes than no.", wrongs:[
+      {v:47.4, tol:0.1, why:"You divided by 190, which includes the abstentions. Under Article 18, abstaining states are not “present and voting”, so divide by 90 + 50 = 140."},
+      {v:35.7, tol:0.1, why:"You worked out the share of **no** votes (50 ÷ 140). The question asks for the yes share, so start with 90 ÷ 140."},
+      {v:180, tol:0.5, why:"You divided 90 by 50, the yes votes by the no votes. For the yes share, divide by everyone who voted: 90 ÷ (90 + 50) × 100."}
     ], hint2:"Add the yes and no votes to find who is voting. Then divide the yes votes by that number and multiply by 100."},
     {id:"e2u23-l1-x10", after:6, type:"sort", q:"Who does each job in the UN system?", buckets:["Secretary-General","General Assembly","A specialized agency"], items:[
-      {t:"Warns the Security Council about a growing threat to peace", b:0, why:"Article 99 lets the Secretary-General bring threats to the Council’s attention."},
-      {t:"Leads the UN’s international staff", b:0, why:"The Secretary-General is the UN’s chief administrative officer."},
-      {t:"Approves the budget and decides each member’s share", b:1, why:"Budget decisions are the Assembly’s, and they bind members (Article 17)."},
-      {t:"Appoints a new Secretary-General after the Council recommends one", b:1, why:"Article 97: the Assembly appoints on the Council’s recommendation."},
-      {t:"Sets international rules for sending letters and parcels", b:2, why:"The Universal Postal Union, a specialized agency, does this."},
-      {t:"Gives health guidance to governments about a new virus", b:2, why:"The World Health Organization is a specialized agency with its own members and budget."}
+      {t:"Warns the Security Council about a growing threat to peace", b:0, why:"Under Article 99, the Secretary-General can bring threats to the Council’s attention."},
+      {t:"Leads the UN’s international staff", b:0, why:"The Secretary-General is the UN’s chief administrative officer and is in charge of the staff."},
+      {t:"Approves the budget and decides each member’s share", b:1, why:"The Assembly decides on the budget, and members are bound by its decision (Article 17)."},
+      {t:"Appoints a new Secretary-General after the Council recommends one", b:1, why:"Under Article 97, the Assembly appoints the Secretary-General on the Council’s recommendation."},
+      {t:"Sets international rules for sending letters and parcels", b:2, why:"The Universal Postal Union sets these rules. It’s one of the UN’s specialized agencies."},
+      {t:"Gives health guidance to governments about a new virus", b:2, why:"Governments get this guidance from the World Health Organization, a specialized agency with its own members and budget."}
     ]},
     {id:"e2u23-l1-x8", after:7, type:"explain", q:"A headline calls the UN ‘a world government that failed’. Explain why the UN is not a world government, using what the Charter lets it do and not do.", size:"4–5 sentences", model:"The UN is an intergovernmental organization. Its members are sovereign states, bound by the Charter, a treaty. It has no army of its own. It can’t tax anyone, and it can only do what its members allow. Most General Assembly resolutions are recommendations. Article 2(7) bars the UN from interfering in matters essentially within a state’s domestic jurisdiction. Only the Security Council can take binding decisions on peace and security. Any of its five permanent members can block them with a veto. So the UN works inside anarchy rather than abolishing it.", points:["Says the UN’s members are sovereign states bound by a treaty", "Notes it has no army of its own and can’t tax", "Explains that most General Assembly resolutions are recommendations", "Explains that only the Security Council can bind, subject to the veto"]}
    ],
@@ -260,46 +260,46 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u23-l1-x3", after:1, type:"mcq", q:"A draft Security Council resolution gets 12 votes in favor. One permanent member votes against, and two elected members abstain. What happens?", options:[
-      {t:"It fails, because a permanent member voted no", ok:true, why:"Correct. A substantive resolution needs nine yes votes and no “no” vote from a permanent member. The permanent member’s no vote is a veto."},
-      {t:"It passes, because 12 is more than the nine votes needed", why:"Nine votes are necessary but not enough: a “no” from any of the five permanent members blocks the resolution."},
-      {t:"It passes, because only abstentions by permanent members count as vetoes", why:"It’s the other way around. By long practice a permanent member’s abstention does not block a resolution; its “no” vote does."},
+      {t:"It fails, because a permanent member voted no", ok:true, why:"A substantive resolution needs nine yes votes and no “no” vote from a permanent member. Here a permanent member voted no, and that vote is a veto."},
+      {t:"It passes, because 12 is more than the nine votes needed", why:"A resolution does need nine votes, but nine aren’t always enough. A “no” from any of the five permanent members blocks it."},
+      {t:"It passes, because only abstentions by permanent members count as vetoes", why:"You have it the wrong way around. By long practice, a permanent member’s abstention doesn’t block a resolution, but its “no” vote does."},
       {t:"It goes to the General Assembly, which decides automatically", why:"Since 2022 the Assembly meets to debate a veto, but it doesn’t take over the decision. It can only recommend."}
     ]},
     {id:"e2u23-l1-x4", after:2, type:"sort", q:"Sort each item: does it legally bind the states concerned, or is it a recommendation or opinion?", buckets:["Legally binding","Recommendation or opinion"], items:[
-      {t:"A Security Council decision under Chapter VII imposing an arms embargo", b:0, why:"Chapter VII decisions bind all members under Article 25."},
-      {t:"A General Assembly resolution calling on states to protect migrant workers", b:1, why:"On matters like this the Assembly makes recommendations. They carry political weight but don’t bind."},
-      {t:"The General Assembly’s decision on how much each member pays to the regular budget", b:0, why:"Budget matters are the exception. Article 17 says members must pay what the Assembly shares out among them."},
-      {t:"A judgment of the International Court of Justice in a case between two states", b:0, why:"A judgment binds the parties to that case (Article 94 of the Charter, Article 59 of the Court’s Statute)."},
-      {t:"An advisory opinion of the International Court of Justice", b:1, why:"Advisory opinions are not binding as such, though they are treated as authoritative statements of the law."},
+      {t:"A Security Council decision under Chapter VII imposing an arms embargo", b:0, why:"Under Article 25, all members must carry out Chapter VII decisions like this one."},
+      {t:"A General Assembly resolution calling on states to protect migrant workers", b:1, why:"On matters like this, the Assembly makes recommendations. They carry political weight, but states aren’t legally bound by them."},
+      {t:"The General Assembly’s decision on how much each member pays to the regular budget", b:0, why:"Most Assembly resolutions don’t bind, but the budget is an exception. Article 17 says members must pay the shares that the Assembly sets."},
+      {t:"A judgment of the International Court of Justice in a case between two states", b:0, why:"The two states in the case are bound by the judgment (Article 94 of the Charter, Article 59 of the Court’s Statute)."},
+      {t:"An advisory opinion of the International Court of Justice", b:1, why:"Advisory opinions aren’t binding as such, though they’re treated as authoritative statements of the law."},
       {t:"A Secretary-General’s report recommending more aid for a region", b:1, why:"The Secretary-General can advise and warn, but has no power to bind states."}
     ]},
     {id:"e2u23-l1-x6", after:3, type:"spot", q:"A student wrote this news summary. Tap the claims that get the UN wrong.", ask:"gets the UN wrong", parts:[
       "“The UN, ",
-      {t:"which acts as the world’s government,", flag:true, why:"The UN is an organization of sovereign states with no power to tax, legislate for or command them. It is not a world government."},
+      {t:"which acts as the world’s government,", flag:true, why:"The UN is an organization of sovereign states. It can’t tax them, make laws for them or command them, so it isn’t a world government."},
       " has ",
-      {t:"193 member states.", flag:false, why:"Correct: South Sudan became the 193rd member in 2011."},
+      {t:"193 member states.", flag:false, why:"The number is right. South Sudan became the 193rd member in 2011."},
       " Yesterday ",
-      {t:"the General Assembly ordered both countries to withdraw their troops,", flag:true, why:"The Assembly can call on or recommend; it can’t order. Binding orders on peace and security come from the Security Council."},
+      {t:"the General Assembly ordered both countries to withdraw their troops,", flag:true, why:"The Assembly can call on states or recommend something, but it can’t give orders. Binding orders on peace and security come from the Security Council."},
       " and ",
       {t:"the Secretary-General vetoed a rival proposal.", flag:true, why:"The Secretary-General has no vote and no veto. Only the five permanent members of the Security Council have a veto."},
       " Earlier, a Security Council resolution ",
-      {t:"passed with nine votes in favor while two permanent members abstained.", flag:false, why:"This can be right: nine yes votes is enough, and by long practice an abstention by a permanent member isn’t a veto."},
+      {t:"passed with nine votes in favor while two permanent members abstained.", flag:false, why:"This can happen. Nine yes votes are enough, and by long practice an abstention by a permanent member isn’t a veto."},
       " The Council’s ",
-      {t:"five permanent members are China, France, Russia, the United Kingdom and the United States.", flag:false, why:"Correct. These are the P5."},
+      {t:"five permanent members are China, France, Russia, the United Kingdom and the United States.", flag:false, why:"These five countries are the permanent members, often called the P5."},
       "”"
     ]},
-    {id:"e2u23-l1-x5", after:4, type:"number", q:"Imagine (practice figures) that the UN regular budget for a year is US$3,200 million. A country’s assessed share is 0.5%. How much does it owe, in millions of US dollars?", answer:16, tol:0.01, unit:"million US$", why:"0.5% means 0.5 ÷ 100 = 0.005. Then 0.005 × 3,200 million = 16 million US dollars.", wrongs:[
-      {v:1600, tol:0.5, why:"That multiplies by 0.5 instead of 0.5%. A percentage must be divided by 100 first: 0.5% = 0.005."},
-      {v:160, tol:0.5, why:"That uses 5% (0.05) instead of 0.5% (0.005). Check the decimal point."},
-      {v:1.6, tol:0.01, why:"That uses 0.05% (0.0005). 0.5% is ten times larger: 0.005 × 3,200 = 16."}
+    {id:"e2u23-l1-x5", after:4, type:"number", q:"Imagine (practice figures) that the UN regular budget for a year is US$3,200 million. A country’s assessed share is 0.5%. How much does it owe, in millions of US dollars?", answer:16, tol:0.01, unit:"million US$", why:"First turn the percentage into a decimal: 0.5 ÷ 100 = 0.005. Then 0.005 × 3,200 million = 16 million US dollars.", wrongs:[
+      {v:1600, tol:0.5, why:"You multiplied by 0.5 instead of 0.5%. Divide a percentage by 100 first: 0.5% = 0.005."},
+      {v:160, tol:0.5, why:"You used 5% (0.05) instead of 0.5% (0.005). Check the decimal point."},
+      {v:1.6, tol:0.01, why:"You used 0.05% (0.0005). The share is 0.5%, which is ten times larger: 0.005 × 3,200 = 16."}
     ], hint2:"Turn the percentage into a decimal by dividing by 100, then multiply by the budget."},
     {id:"e2u23-l1-x7", after:6, type:"order", q:"Put these events in the order they happened.", items:[
-      {t:"The League of Nations is founded", why:"1920, after the First World War."},
-      {t:"The UN Charter is signed in San Francisco", why:"June 26, 1945."},
-      {t:"The Charter enters into force", why:"October 24, 1945, once enough states, including the five permanent members, had ratified it."},
-      {t:"The Security Council grows from 11 to 15 members", why:"1965, the Council’s only enlargement so far."},
-      {t:"The Trusteeship Council suspends its work", why:"1994, after Palau, the last trust territory, became independent."},
-      {t:"South Sudan becomes the 193rd member", why:"2011, the most recent new member."}
+      {t:"The League of Nations is founded", why:"The League was founded in 1920, after the First World War."},
+      {t:"The UN Charter is signed in San Francisco", why:"States signed the Charter on June 26, 1945."},
+      {t:"The Charter enters into force", why:"The Charter entered into force on October 24, 1945, once enough states had ratified it, including the five permanent members."},
+      {t:"The Security Council grows from 11 to 15 members", why:"The Council grew in 1965. It hasn’t been enlarged again so far."},
+      {t:"The Trusteeship Council suspends its work", why:"The Trusteeship Council stopped its work in 1994, after Palau, the last trust territory, became independent."},
+      {t:"South Sudan becomes the 193rd member", why:"South Sudan joined in 2011 and is the most recent new member."}
     ]}
    ],
    apply:{intro:"Watch the Council at work, and compare views on reform. The UN’s press and meetings pages are free and need no account.", tasks:[
@@ -410,30 +410,30 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u23-l2-x1", after:1, type:"sort", q:"Sort each feature. Is it typical of an intergovernmental design or a supranational one?", buckets:["Intergovernmental","Supranational"], items:[
-      {t:"Decisions are taken only when every member agrees", b:0, why:"Consensus gives each government a veto, so states keep control. This is the intergovernmental model."},
-      {t:"A regional court whose rulings override conflicting national law", b:1, why:"A court above national law is a classic supranational institution, as with the EU’s Court of Justice."},
-      {t:"A directly elected regional parliament that helps make binding laws", b:1, why:"Voters choose members who help make laws above the national level. That is above the states."},
-      {t:"Leaders meet once a year and issue a joint statement", b:0, why:"Summits and declarations keep decisions with governments. Nothing binds members against their will."},
-      {t:"A regional commission that proposes laws and checks members obey them", b:1, why:"A body that can act against a member’s wishes stands above the states, like the European Commission."},
-      {t:"A small secretariat that organizes meetings but cannot make rules", b:0, why:"A secretariat that serves governments and makes no rules leaves governments in charge, like ASEAN’s."}
+      {t:"Decisions are taken only when every member agrees", b:0, why:"When everyone must agree, each government has a veto, so the states keep control. This is the intergovernmental model."},
+      {t:"A regional court whose rulings override conflicting national law", b:1, why:"This court stands above national law, which makes it a classic supranational institution. The EU’s Court of Justice is an example."},
+      {t:"A directly elected regional parliament that helps make binding laws", b:1, why:"Voters choose members who help make binding laws above the national level, so this parliament stands above the states."},
+      {t:"Leaders meet once a year and issue a joint statement", b:0, why:"With summits and joint statements, governments keep the decisions in their own hands. No member is bound against its will."},
+      {t:"A regional commission that proposes laws and checks members obey them", b:1, why:"This commission can act against a member’s wishes, so it stands above the states. The European Commission is an example."},
+      {t:"A small secretariat that organizes meetings but cannot make rules", b:0, why:"This secretariat serves the governments and can’t make rules, so the governments stay in charge. ASEAN’s secretariat is like this."}
     ]},
     {id:"e2u23-l2-x2", after:2, type:"order", q:"Put the steps of economic integration in order, from least to most pooling.", items:[
-      {t:"Free trade area: no tariffs between members", why:"The first step: members drop tariffs on each other but keep their own outside tariffs."},
-      {t:"Customs union: plus a common tariff on outsiders", why:"Adds one shared tariff wall, so members must also negotiate with outsiders together."},
-      {t:"Common market: plus free movement of services, money and people", why:"Adds the free movement of the means of production, not just goods."},
-      {t:"Economic and monetary union: plus a shared currency", why:"The deepest step: a common currency and central bank, as in the euro area."}
+      {t:"Free trade area: no tariffs between members", why:"In this first step, members drop the tariffs on each other’s goods but keep their own tariffs on outsiders."},
+      {t:"Customs union: plus a common tariff on outsiders", why:"Members now share one tariff on goods from outside, so they must also negotiate with outsiders together."},
+      {t:"Common market: plus free movement of services, money and people", why:"Now services, money and people can move freely between members too, and not only goods."},
+      {t:"Economic and monetary union: plus a shared currency", why:"This step goes deepest. Members share a currency and a central bank, as in the euro area."}
     ]},
     {id:"e2u23-l2-x4", after:3, type:"mcq", q:"Countries P and Q remove all tariffs on each other’s goods. P charges 5% on imported bicycles from outside; Q charges 30%. Importers start shipping foreign bicycles into P and then trucking them to Q. What is going on, and what is a standard fix?", options:[
-      {t:"P and Q are a free trade area; rules of origin would stop it", ok:true, why:"Right. In a free trade area each member keeps its own outside tariffs, so goods enter through the cheapest door. Rules of origin limit tariff-free trade to goods really made inside; a common outside tariff (a customs union) would also remove the gap."},
-      {t:"P and Q are a monetary union; they should drop their shared currency", why:"Nothing here involves a shared currency. The problem is different outside tariffs."},
-      {t:"P and Q are a customs union; they should raise tariffs on each other", why:"A customs union would already have a common outside tariff, so the gap couldn’t exist."},
-      {t:"This is normal free trade and can’t be prevented", why:"It can be managed: that is exactly what rules of origin are for."}
+      {t:"P and Q are a free trade area; rules of origin would stop it", ok:true, why:"In a free trade area, each member keeps its own outside tariffs, so importers bring goods in where the tariff is lowest. Rules of origin limit tariff-free trade to goods really made inside the area. A common outside tariff (a customs union) would also remove the gap."},
+      {t:"P and Q are a monetary union; they should drop their shared currency", why:"P and Q don’t share a currency. The problem comes from their different outside tariffs."},
+      {t:"P and Q are a customs union; they should raise tariffs on each other", why:"In a customs union, P and Q would already have a common outside tariff, so there would be no gap to use."},
+      {t:"This is normal free trade and can’t be prevented", why:"Countries can prevent it. They use rules of origin for this."}
     ]},
     {id:"e2u23-l2-x8", after:4, type:"mcq", q:"Countries in one group share a single currency, and one central bank sets a single interest rate for all of them. Which step of the ladder have they reached?", options:[
-      {t:"Economic and monetary union", ok:true, why:"Right. A shared currency and a shared central bank are the top step, as in the euro area."},
-      {t:"A free trade area", why:"A free trade area only removes tariffs between members. Each keeps its own currency."},
-      {t:"A customs union", why:"A customs union adds a common outside tariff, but not a shared currency."},
-      {t:"A common market", why:"A common market frees the movement of goods, services, money and people. A shared currency is one step further."}
+      {t:"Economic and monetary union", ok:true, why:"A shared currency and a shared central bank are the top step of the ladder, as in the euro area."},
+      {t:"A free trade area", why:"In a free trade area, members only remove the tariffs between them. Each one keeps its own currency."},
+      {t:"A customs union", why:"A customs union adds a common outside tariff, but its members don’t share a currency."},
+      {t:"A common market", why:"In a common market, goods, services, money and people move freely. A shared currency is one step further."}
     ]},
     {id:"e2u23-l2-x9", after:5, type:"explain", q:"In the 1990s most EU members agreed to share one currency, the euro. Explain how a neofunctionalist and an intergovernmentalist would each explain this decision.", size:"3–5 sentences", model:"A neofunctionalist would point to spillover. After members built a single market, differences between their currencies made trade costly and uncertain. That created pressure for the next step, a shared currency, and EU institutions pushed for it. An intergovernmentalist would say the governments stayed in charge. Each one agreed to the euro only because it served its own national interests, and they bargained hard over the rules. Both views agree that the euro deepened pooled sovereignty.", points:["Describes the neofunctionalist idea of spillover from one area to the next", "Applies spillover to the single market and the currency", "Gives the other view: governments stayed in charge and chose what suited them", "Keeps the two explanations separate and fair"]}
    ],
@@ -546,38 +546,38 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u23-l7-x1", after:4, type:"mcq", q:"The African Union suspends governments that take power in a coup, and Mercosur suspended Venezuela under its democracy clause. What do these examples show?", options:[
-      {t:"Regional bodies sometimes take positions on members’ internal politics", ok:true, why:"Right. Both rules limit the old idea that a member’s internal politics is nobody else’s business. Members accepted these rules in their founding agreements."},
-      {t:"The AU and Mercosur have become supranational like the EU", why:"Suspension rules don’t put a body above its members. Both are still run mainly by governments, with no bodies that make binding laws."},
-      {t:"Regional bodies can remove a member’s government by force whenever they like", why:"Suspension means a government can’t take part in the body’s activities. It is not the use of force, and the AU’s right to intervene needs a decision of its Assembly in grave cases."},
+      {t:"Regional bodies sometimes take positions on members’ internal politics", ok:true, why:"Both rules limit the old idea that a member’s internal politics is nobody else’s business. Members accepted these rules in their founding agreements."},
+      {t:"The AU and Mercosur have become supranational like the EU", why:"A suspension rule doesn’t put a body above its members. Both are still run mainly by governments, and neither has bodies that make binding laws."},
+      {t:"Regional bodies can remove a member’s government by force whenever they like", why:"A suspended government can’t take part in the body’s activities, but no force is used against it. The AU’s right to intervene needs a decision of its Assembly in grave cases."},
       {t:"Non-interference has been abolished everywhere", why:"ASEAN still stresses non-interference, and even the AU uses its rules rarely. The picture is mixed."}
     ]},
     {id:"e2u23-l2-x3", after:4, type:"match", q:"Match each organization with a feature that belongs to it.", pairs:[
-      ["European Union","A court whose rulings on EU law take precedence over national law","The Court of Justice of the EU has held since the 1960s that EU law prevails where the treaties apply."],
-      ["African Union","A treaty right to intervene in a member state over genocide, war crimes and crimes against humanity","Article 4(h) of the AU’s Constitutive Act, adopted in 2000."],
-      ["ASEAN","Consensus, quiet diplomacy and non-interference, known as its “Way”","The “ASEAN Way” has guided the association since 1967."],
-      ["Mercosur","A customs union with a common external tariff","Created in 1991, it applies a common outside tariff, with exceptions."],
-      ["Pacific Islands Forum","Declares climate change the single greatest threat to its region","Its 2018 Boe Declaration says so."]
+      ["European Union","A court whose rulings on EU law take precedence over national law","Since the 1960s, the Court of Justice of the EU has held that EU law prevails where the treaties apply."],
+      ["African Union","A treaty right to intervene in a member state over genocide, war crimes and crimes against humanity","This right is in Article 4(h) of the AU’s Constitutive Act, adopted in 2000."],
+      ["ASEAN","Consensus, quiet diplomacy and non-interference, known as its “Way”","ASEAN calls this the “ASEAN Way”. It has guided the association since 1967."],
+      ["Mercosur","A customs union with a common external tariff","Mercosur was created in 1991. Its members apply a common outside tariff, with some exceptions."],
+      ["Pacific Islands Forum","Declares climate change the single greatest threat to its region","The Forum said this in its 2018 Boe Declaration."]
     ]},
     {id:"e2u23-l2-x6", after:4, type:"spot", q:"Tap the claims in this summary that are wrong.", ask:"is wrong", parts:[
       "“",
-      {t:"ASEAN was founded in 1967 by five states", flag:false, why:"Correct. Five states signed the Bangkok Declaration in 1967. They were Indonesia, Malaysia, the Philippines, Singapore and Thailand."},
+      {t:"ASEAN was founded in 1967 by five states", flag:false, why:"Five states signed the Bangkok Declaration in 1967: Indonesia, Malaysia, the Philippines, Singapore and Thailand."},
       " and ",
-      {t:"now has a shared currency like the euro.", flag:true, why:"ASEAN has no shared currency. Its members keep their own currencies."},
+      {t:"now has a shared currency like the euro.", flag:true, why:"ASEAN has no shared currency. Each member still uses its own."},
       " ",
-      {t:"The African Union replaced the Organisation of African Unity in 2002.", flag:false, why:"Correct: the AU was launched in Durban in 2002."},
+      {t:"The African Union replaced the Organisation of African Unity in 2002.", flag:false, why:"The AU was launched in Durban in 2002, so this sentence is right."},
       " ",
-      {t:"Mercosur is a military alliance of South American states.", flag:true, why:"Mercosur is a trade bloc, a customs union, not a military alliance."},
+      {t:"Mercosur is a military alliance of South American states.", flag:true, why:"Mercosur is a trade bloc and a customs union. It isn’t a military alliance."},
       " ",
-      {t:"The EU has 27 members.", flag:false, why:"Correct since the United Kingdom left in 2020."},
+      {t:"The EU has 27 members.", flag:false, why:"The EU has had 27 members since the United Kingdom left in 2020."},
       " ",
-      {t:"All regional organizations are slowly turning into copies of the EU.", flag:true, why:"Many members choose to keep looser designs on purpose. Not every region follows the same path."},
+      {t:"All regional organizations are slowly turning into copies of the EU.", flag:true, why:"Many members choose looser designs on purpose, so not every region follows the EU’s path."},
       "”"
     ]},
     {id:"e2u23-l2-x5", after:5, type:"mcq", q:"For decades ASEAN members avoided criticizing each other in public and built habits of consultation. Four scholars explain why members still haven’t gone to war with each other. Which explanation is constructivist?", options:[
-      {t:"Shared norms of consultation and restraint have become part of how members see themselves and each other", ok:true, why:"Correct. Constructivists explain behavior through norms and identity: what states come to believe is appropriate."},
-      {t:"No member is strong enough to defeat the others, and outside powers balance each other", why:"That explanation rests on the distribution of power: a realist argument."},
-      {t:"Members trade so much with each other that war would be too costly", why:"Interdependence raising the cost of war is a classic liberal argument."},
-      {t:"Ruling elites cooperate to protect their shared class interests and foreign investment", why:"This explains cooperation through class and through who owns money and businesses. That is a Marxist or critical argument."}
+      {t:"Shared norms of consultation and restraint have become part of how members see themselves and each other", ok:true, why:"Constructivists explain behavior through norms and identity. Here, states act on what they have come to believe is appropriate."},
+      {t:"No member is strong enough to defeat the others, and outside powers balance each other", why:"This explanation is about how power is distributed among states, so it’s a realist argument."},
+      {t:"Members trade so much with each other that war would be too costly", why:"This explanation says that interdependence makes war more expensive. Liberals often argue this way."},
+      {t:"Ruling elites cooperate to protect their shared class interests and foreign investment", why:"This explains cooperation through class and through who owns money and businesses, so it’s a Marxist or critical argument."}
     ]},
     {id:"e2u23-l2-x7", after:7, type:"explain", q:"Explain why the EU is far more supranational than ASEAN. Use at least two of history, power and ideas. Do not treat the EU as the model every region should follow.", size:"4–5 sentences", model:"The EU has institutions with real power above its members, such as the European Commission. Its rules bind member states, so members pool sovereignty. ASEAN follows the ‘ASEAN Way’: consultation, consensus and non-interference, with no supranational body. History helps explain the gap. Western Europe’s states pooled sovereignty after two terrible wars among themselves. Many ASEAN members had recently won independence, often after colonial rule, and guard sovereignty closely. Power mattered too: the US backed European unity during the Cold War. Judging other regions by the EU’s standard is a form of Eurocentrism. Many members prefer looser designs.", points:["Explains the difference between supranational and intergovernmental designs", "Gives a historical reason for the difference", "Gives a second reason, about power or ideas", "Says the EU is not the model every region should follow"]}
    ],
@@ -697,31 +697,31 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u23-l3-x2", after:2, type:"mcq", q:"For decades, nearly every state has sent condolence messages when another country’s head of state dies. No government thinks it is legally required. Is this customary international law?", options:[
-      {t:"No: there is practice but no opinio juris, so it is a courtesy, not custom", ok:true, why:"Correct. Custom needs both general practice and the belief that the practice is legally required. Without that belief, it is international courtesy (comity)."},
-      {t:"Yes: anything nearly every state does for decades becomes custom", why:"Practice alone isn’t enough. States must also act out of a sense of legal obligation."},
-      {t:"Yes, but only for states that have signed a treaty on it", why:"Custom is unwritten and doesn’t depend on signing anything. The issue here is the missing belief in obligation."},
-      {t:"No, because custom can only come from the General Assembly", why:"Custom comes from what states do and believe, not from Assembly votes."}
+      {t:"No: there is practice but no opinio juris, so it is a courtesy, not custom", ok:true, why:"Custom needs general practice and also the belief that the law requires it. No government believes that here, so the messages are international courtesy (comity)."},
+      {t:"Yes: anything nearly every state does for decades becomes custom", why:"Practice alone isn’t enough. States must also act because they feel legally obliged to."},
+      {t:"Yes, but only for states that have signed a treaty on it", why:"Custom is unwritten and doesn’t depend on signing anything. The problem here is that no state believes it has an obligation."},
+      {t:"No, because custom can only come from the General Assembly", why:"Custom comes from what states do and believe. Assembly votes don’t create it on their own."}
     ]},
     {id:"e2u23-l3-x1", after:3, type:"sort", q:"Sort each item by the category of Article 38(1) it belongs to.", buckets:["Treaty","Customary law","General principle","Helps identify the law"], items:[
-      {t:"The Vienna Convention on Diplomatic Relations (1961)", b:0, why:"A written agreement between states: a treaty."},
-      {t:"For centuries, states treated envoys as immune from arrest because they believed they had to", b:1, why:"A general practice, plus the belief that the law requires it (opinio juris), makes customary law."},
-      {t:"Good faith, a principle found in legal systems all over the world", b:2, why:"Principles shared across legal systems are general principles of law."},
-      {t:"An earlier ICJ judgment that a lawyer cites to show what the rule is", b:3, why:"Judicial decisions are subsidiary means: they help identify the law but are not a source themselves."},
-      {t:"A respected book on the law of the sea by a leading scholar", b:3, why:"Writings of highly qualified scholars are also subsidiary means."},
-      {t:"The UN Convention on the Law of the Sea (1982)", b:0, why:"Another written agreement: a treaty, binding on its parties."}
+      {t:"The Vienna Convention on Diplomatic Relations (1961)", b:0, why:"The Convention is a written agreement between states, so it’s a treaty."},
+      {t:"For centuries, states treated envoys as immune from arrest because they believed they had to", b:1, why:"States did this for centuries and also believed that the law required it (opinio juris). Together, these two things make customary law."},
+      {t:"Good faith, a principle found in legal systems all over the world", b:2, why:"Good faith is shared by legal systems around the world, so it counts as a general principle of law."},
+      {t:"An earlier ICJ judgment that a lawyer cites to show what the rule is", b:3, why:"Judicial decisions are “subsidiary means”. They help identify the law but are not a source themselves."},
+      {t:"A respected book on the law of the sea by a leading scholar", b:3, why:"The writings of highly qualified scholars are also “subsidiary means” that help identify the law."},
+      {t:"The UN Convention on the Law of the Sea (1982)", b:0, why:"This Convention is also a written agreement between states, so it’s a treaty. It binds its parties."}
     ]},
     {id:"e2u23-l3-x3", after:4, type:"order", q:"Put the steps of a multilateral treaty’s life cycle in order.", items:[
-      {t:"Diplomats negotiate the text", why:"Everything starts with agreeing what the treaty will say."},
-      {t:"The text is adopted and states sign it", why:"Signing shows an intention to join; it usually doesn’t yet bind."},
-      {t:"Each state approves it through its own procedure and deposits its ratification", why:"Ratification is the formal consent to be bound."},
-      {t:"Enough ratifications arrive and the treaty enters into force", why:"Many treaties set a threshold, such as a minimum number of parties."},
-      {t:"Parties change their laws, report and meet to review it", why:"Implementation and review keep the treaty working after it is in force."}
+      {t:"Diplomats negotiate the text", why:"Before anyone can sign, the states have to agree on what the treaty will say."},
+      {t:"The text is adopted and states sign it", why:"By signing, a state shows that it intends to join. Usually it isn’t bound yet."},
+      {t:"Each state approves it through its own procedure and deposits its ratification", why:"With ratification, a state formally agrees to be bound."},
+      {t:"Enough ratifications arrive and the treaty enters into force", why:"Many treaties only start to apply when they reach a threshold, such as a minimum number of parties."},
+      {t:"Parties change their laws, report and meet to review it", why:"Once the treaty is in force, the parties have to carry it out and check how well it’s working."}
     ]},
     {id:"e2u23-l3-x4", after:5, type:"mcq", q:"Country K signed a treaty two years ago but its parliament has not ratified it. Which statement is most accurate?", options:[
-      {t:"K isn’t bound yet, but shouldn’t undermine the treaty", ok:true, why:"Correct. Signature usually expresses intent only. Article 18 of the Vienna Convention adds a limited duty: while K hasn’t made clear it won’t join, it should not act to defeat the treaty’s main purpose."},
-      {t:"K is fully bound, because signing is the same as ratifying", why:"For most treaties, signature is subject to ratification. Only ratification, accession or a similar act binds."},
-      {t:"K can be taken to the ICJ for not ratifying", why:"There is no duty to ratify a treaty one has signed."},
-      {t:"The treaty is invalid for everyone until K ratifies", why:"A treaty’s entry into force depends on its own threshold, not on any single signatory."}
+      {t:"K isn’t bound yet, but shouldn’t undermine the treaty", ok:true, why:"Signing usually only shows intent. Article 18 of the Vienna Convention adds a limited duty: as long as K hasn’t made clear that it won’t join, it shouldn’t act to defeat the treaty’s main purpose."},
+      {t:"K is fully bound, because signing is the same as ratifying", why:"For most treaties, a signature still has to be ratified. A state is only bound by ratification, accession or a similar act."},
+      {t:"K can be taken to the ICJ for not ratifying", why:"States have no duty to ratify a treaty they have signed."},
+      {t:"The treaty is invalid for everyone until K ratifies", why:"A treaty enters into force when it reaches its own threshold. That doesn’t depend on any single state that signed it."}
     ]},
     {id:"e2u23-l3-x9", after:8, type:"explain", q:"Dunia never joined the Lake Treaty. Years later, almost every lake state follows the treaty’s ban on small nets and says the ban is now required by law. Explain whether Dunia could be bound by the ban, and why.", size:"3–5 sentences", model:"Dunia is not bound by the treaty itself, because a treaty binds only its parties and Dunia never agreed. But the same rule can also become customary international law. Custom needs a general and consistent state practice and opinio juris, the belief that the practice is legally required. Here almost every state follows the ban and says it is required, so both parts seem to be there. Custom binds all states, so Dunia could be bound by the ban as custom, even without joining the treaty.", points:["Says a treaty binds only its parties, so Dunia isn’t bound by the treaty itself", "Names the two parts of custom: state practice and opinio juris", "Applies both parts to the facts", "Concludes that Dunia could be bound through custom"]}
    ],
@@ -825,37 +825,37 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u23-l3-x7", after:0, type:"mcq", q:"Rules for sending mail between countries are almost never broken, even by states that break other rules. What best explains this?", options:[
-      {t:"The rules solve a coordination problem that benefits every state", ok:true, why:"Right. Every state gains from following the rules and would lose by breaking them. When a rule makes life easier for everyone and costs little, self-interest and reciprocity keep states in line without any police."},
-      {t:"A world police force inspects every post office", why:"There is no such force. Compliance here comes from shared benefit."},
-      {t:"The Security Council has imposed sanctions to enforce postal rules", why:"The Council deals with threats to peace and security, not mail."},
-      {t:"Postal rules are jus cogens norms that no state may break", why:"Jus cogens covers a small set of fundamental norms such as the ban on genocide. Postal rules are ordinary treaty rules."}
+      {t:"The rules solve a coordination problem that benefits every state", ok:true, why:"Every state gains from following these rules and would lose by breaking them. When a rule helps everyone and costs little, self-interest and reciprocity keep states in line without any police."},
+      {t:"A world police force inspects every post office", why:"No such police force exists. States follow postal rules because they all benefit."},
+      {t:"The Security Council has imposed sanctions to enforce postal rules", why:"The Security Council deals with threats to peace and security. Mail isn’t one of its topics."},
+      {t:"Postal rules are jus cogens norms that no state may break", why:"Jus cogens covers a small set of fundamental norms, such as the ban on genocide. Postal rules are ordinary treaty rules."}
     ]},
     {id:"e2u23-l3-x8", after:1, type:"explain", q:"No world police can arrest a state. Explain why states still follow international law most of the time, and how a realist would qualify your answer.", size:"4–5 sentences", model:"Several reasons work together. Reciprocity: a state that mistreats foreign diplomats can expect its own diplomats to be mistreated. Self-interest: many rules, such as air traffic or postal standards, simply make life easier. Reputation: a state known for breaking promises finds it harder to make deals. Many countries also build treaty rules into their own law, and officials come to see following them as what a respectable state does. A realist would add that law mirrors power: states obey when it suits them and may break it when vital interests are at stake.", points:["Gives one reason for compliance, such as reciprocity", "Gives a second reason, such as self-interest or reputation", "Gives a further reason, such as domestic law or habit and identity", "Adds the realist view that states may break law when vital interests are at stake"]},
     {id:"e2u23-l8-x1", after:3, type:"mcq", q:"State A wants to take State B to the ICJ over a fishing dispute. B has never accepted the Court’s jurisdiction, has no treaty that sends such disputes to the Court, and refuses to agree to this case. What happens?", options:[
-      {t:"The Court can’t hear the case unless B consents", ok:true, why:"Right. The ICJ hears cases only with the consent of the states involved, given by special agreement, a treaty clause or an advance declaration."},
-      {t:"The Court hears it anyway, because all UN members must accept it", why:"UN members are parties to the Court’s Statute, but that doesn’t mean they accept every case. Consent is still needed."},
-      {t:"The Security Council orders B to appear", why:"The Council doesn’t decide who appears before the ICJ. Consent is the basis of the Court’s jurisdiction."},
+      {t:"The Court can’t hear the case unless B consents", ok:true, why:"The ICJ hears cases only if the states involved consent. They can do that in a special agreement, a treaty clause or an advance declaration."},
+      {t:"The Court hears it anyway, because all UN members must accept it", why:"UN members are parties to the Court’s Statute, but they don’t automatically accept every case. The Court still needs their consent."},
+      {t:"The Security Council orders B to appear", why:"The Security Council doesn’t decide who appears before the ICJ. The Court’s jurisdiction is based on consent."},
       {t:"The ICC takes the case instead", why:"The ICC tries individuals for international crimes. It doesn’t hear disputes between states."}
     ]},
     {id:"e2u23-l3-x5", after:5, type:"match", q:"Which body would normally deal with each situation?", pairs:[
-      ["Two states disagree about where their sea border lies, and both accept the Court","International Court of Justice (a contentious case)","Disputes between consenting states are the ICJ’s core job."],
-      ["The General Assembly wants the law on states’ climate obligations clarified","International Court of Justice (an advisory opinion)","UN organs can ask for advisory opinions. The Assembly did exactly this, and the Court answered in 2025."],
-      ["A militia commander is accused of recruiting children under 15 as fighters, and no national court will act","International Criminal Court","It tries individuals for war crimes when national courts are unwilling or unable."],
-      ["A war crimes suspect is being genuinely prosecuted by their own country’s courts","National courts, with the ICC standing back","Complementarity: a genuine national case keeps the ICC out."]
+      ["Two states disagree about where their sea border lies, and both accept the Court","International Court of Justice (a contentious case)","The ICJ’s main job is to settle disputes between states that consent."],
+      ["The General Assembly wants the law on states’ climate obligations clarified","International Court of Justice (an advisory opinion)","UN organs can ask the ICJ for advisory opinions. The Assembly asked for one on climate obligations, and the Court answered in 2025."],
+      ["A militia commander is accused of recruiting children under 15 as fighters, and no national court will act","International Criminal Court","The ICC tries individuals for war crimes when national courts are unwilling or unable to do it."],
+      ["A war crimes suspect is being genuinely prosecuted by their own country’s courts","National courts, with the ICC standing back","Under the principle of complementarity, the ICC stays out when a country is genuinely prosecuting the case itself."]
     ]},
     {id:"e2u23-l3-x6", after:5, type:"spot", q:"Tap the mistakes in this opinion piece.", ask:"is a mistake", parts:[
       "“",
-      {t:"The International Criminal Court, the UN’s own court,", flag:true, why:"The ICC is an independent treaty body created by the Rome Statute, not a UN organ. The ICJ is the UN’s principal court."},
+      {t:"The International Criminal Court, the UN’s own court,", flag:true, why:"The ICC is an independent treaty body created by the Rome Statute, so it isn’t a UN organ. The UN’s principal court is the ICJ."},
       " ",
-      {t:"was created by the Rome Statute", flag:false, why:"Correct: adopted in 1998, in force since 2002."},
+      {t:"was created by the Rome Statute", flag:false, why:"The Rome Statute was adopted in 1998 and has been in force since 2002."},
       " and ",
-      {t:"can try anyone in the world for any crime.", flag:true, why:"It covers only four crimes, and only where it has jurisdiction. That means crimes on a member’s land or by a member’s citizens, or cases the Security Council sends it."},
+      {t:"can try anyone in the world for any crime.", flag:true, why:"The ICC covers only four crimes, and only where it has jurisdiction. That means crimes on a member’s land or by a member’s citizens, or cases the Security Council sends it."},
       " ",
-      {t:"It steps in only when national courts are unwilling or unable to act.", flag:false, why:"Correct: this is the principle of complementarity."},
+      {t:"It steps in only when national courts are unwilling or unable to act.", flag:false, why:"This is the principle of complementarity, and the writer describes it correctly."},
       " Meanwhile ",
-      {t:"the International Court of Justice sends convicted leaders to prison.", flag:true, why:"The ICJ judges disputes between states. It has no criminal jurisdiction over people."},
+      {t:"the International Court of Justice sends convicted leaders to prison.", flag:true, why:"The ICJ judges disputes between states. It can’t try people for crimes."},
       " ",
-      {t:"Its judgments bind the states that are parties to a case.", flag:false, why:"Correct: under the Charter and the Court’s Statute, parties must comply, even if enforcement is weak."},
+      {t:"Its judgments bind the states that are parties to a case.", flag:false, why:"Under the Charter and the Court’s Statute, the parties to a case must comply, even if enforcement is weak."},
       "”"
     ]}
    ],
@@ -975,38 +975,38 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u23-l4-x2", after:1, type:"sort", q:"Sort each right into the family it belongs to.", buckets:["Civil and political","Economic, social and cultural"], items:[
-      {t:"Freedom of expression", b:0, why:"A classic civil and political right, in the ICCPR."},
-      {t:"A fair trial before an independent court", b:0, why:"Due process is a civil and political right."},
-      {t:"Voting in genuine periodic elections", b:0, why:"Political participation is in the ICCPR."},
-      {t:"Free primary education", b:1, why:"Education is an economic, social and cultural right, in the ICESCR."},
-      {t:"Safe and healthy working conditions", b:1, why:"Rights at work belong to the ICESCR."},
+      {t:"Freedom of expression", b:0, why:"Freedom of expression is a classic civil and political right, and it’s in the ICCPR."},
+      {t:"A fair trial before an independent court", b:0, why:"Fair trials are part of due process, which is a civil and political right."},
+      {t:"Voting in genuine periodic elections", b:0, why:"Voting is a form of political participation, which is protected in the ICCPR."},
+      {t:"Free primary education", b:1, why:"Education is an economic, social and cultural right, so you’ll find it in the ICESCR."},
+      {t:"Safe and healthy working conditions", b:1, why:"Rights at work are in the ICESCR, with the other economic, social and cultural rights."},
       {t:"The highest attainable standard of health", b:1, why:"The right to health is in the ICESCR."}
     ]},
     {id:"e2u23-l4-x1", after:3, type:"order", q:"Put these milestones of the human rights system in order.", items:[
-      {t:"The UN Charter names human rights among the UN’s purposes", why:"1945: the starting point."},
-      {t:"The General Assembly adopts the Universal Declaration", why:"December 10, 1948, in Paris."},
-      {t:"The two International Covenants are adopted", why:"1966; they entered into force in 1976."},
-      {t:"The Convention on the Elimination of Discrimination against Women is adopted", why:"1979."},
-      {t:"The Convention on the Rights of the Child is adopted", why:"1989; it became the most widely ratified human rights treaty."},
-      {t:"The Human Rights Council replaces the Commission on Human Rights", why:"2006."}
+      {t:"The UN Charter names human rights among the UN’s purposes", why:"The UN Charter dates from 1945. The modern human rights system starts here."},
+      {t:"The General Assembly adopts the Universal Declaration", why:"The Assembly adopted the Declaration in Paris on December 10, 1948."},
+      {t:"The two International Covenants are adopted", why:"Both Covenants were adopted in 1966 and entered into force in 1976."},
+      {t:"The Convention on the Elimination of Discrimination against Women is adopted", why:"This Convention was adopted in 1979."},
+      {t:"The Convention on the Rights of the Child is adopted", why:"This Convention was adopted in 1989 and became the most widely ratified human rights treaty."},
+      {t:"The Human Rights Council replaces the Commission on Human Rights", why:"The Human Rights Council took over in 2006."}
     ]},
     {id:"e2u23-l4-x9", after:3, type:"mcq", q:"An expert committee meets in Geneva. It reads a state’s report on how it treats children, asks the state’s officials hard questions and then publishes recommendations. Which part of the UN system is this?", options:[
-      {t:"A treaty body, here for the Convention on the Rights of the Child", ok:true, why:"Right. Each core treaty has a committee of independent experts that reviews state reports and makes recommendations."},
+      {t:"A treaty body, here for the Convention on the Rights of the Child", ok:true, why:"Each core treaty has a committee of independent experts. It reviews the reports that states send in and makes recommendations."},
       {t:"The Universal Periodic Review", why:"In the UPR, other **states** review a country’s whole record. Here independent experts review one treaty."},
       {t:"The Security Council acting under Chapter VII", why:"The Security Council deals with peace and security, and it is made of states, not independent experts."},
       {t:"The International Criminal Court", why:"The ICC tries individuals for international crimes. It doesn’t review state reports."}
     ]},
     {id:"e2u23-l4-x3", after:4, type:"mcq", q:"Ana lives in a member state of the Council of Europe. She believes her trial was unfair and wants to take her case to the European Court of Human Rights. What must she normally do first?", options:[
-      {t:"Take her case through the available courts in her own country", ok:true, why:"Correct. International bodies normally require “exhaustion of domestic remedies”: national courts get the first chance to put things right."},
-      {t:"Ask the UN Security Council to refer her case", why:"The Security Council deals with peace and security. Individuals apply to the European Court directly."},
-      {t:"Persuade another state to sue her government at the ICJ for her", why:"Individuals can apply to the European Court themselves; the ICJ isn’t a human rights court for individuals."},
-      {t:"Get her government’s permission to apply", why:"The whole point of the system is that individuals can complain against their state; no permission is needed."}
+      {t:"Take her case through the available courts in her own country", ok:true, why:"International bodies normally require “exhaustion of domestic remedies”. This means that national courts get the first chance to put things right."},
+      {t:"Ask the UN Security Council to refer her case", why:"The Security Council deals with peace and security. Ana can apply to the European Court herself, without the Council."},
+      {t:"Persuade another state to sue her government at the ICJ for her", why:"Ana doesn’t need another state, because individuals can apply to the European Court themselves. The ICJ isn’t a human rights court for individuals."},
+      {t:"Get her government’s permission to apply", why:"Ana doesn’t need permission. The system exists so that individuals can complain against their own state."}
     ]},
     {id:"e2u23-l4-x4", after:4, type:"match", q:"Match each regional system with its feature.", pairs:[
-      ["Europe","A court in Strasbourg whose judgments bind the 46 member states of the Council of Europe","The European Court of Human Rights applies the 1950 Convention."],
-      ["The Americas","A commission in Washington and a court in San José","The Inter-American Commission and Court apply the American Convention."],
-      ["Africa","A charter that adds peoples’ rights and individual duties","The African Charter on Human and Peoples’ Rights (1981) is distinctive in this."],
-      ["Southeast Asia","A declaration and an intergovernmental commission, but no court","ASEAN adopted a Human Rights Declaration in 2012; its commission dates from 2009."]
+      ["Europe","A court in Strasbourg whose judgments bind the 46 member states of the Council of Europe","The court in Strasbourg is the European Court of Human Rights, which applies the 1950 Convention."],
+      ["The Americas","A commission in Washington and a court in San José","These are the Inter-American Commission and the Inter-American Court. They apply the American Convention."],
+      ["Africa","A charter that adds peoples’ rights and individual duties","The African Charter on Human and Peoples’ Rights (1981) stands out because it includes both of these."],
+      ["Southeast Asia","A declaration and an intergovernmental commission, but no court","ASEAN set up its commission in 2009 and adopted a Human Rights Declaration in 2012."]
     ]}
    ],
    apply:{intro:"Read human rights texts and records directly. They are free and need no account.", tasks:[
@@ -1093,40 +1093,40 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u23-l4-x5", after:3, type:"sort", q:"Under R2P, which pillar does each action belong to?", buckets:["Pillar 1: the state’s own duty","Pillar 2: helping states","Pillar 3: collective response"], items:[
-      {t:"A government passes laws against hate speech that incites violence and trains police to protect minorities", b:0, why:"A state protecting its own population is pillar one."},
-      {t:"Neighboring states fund an early-warning system that a country asked for", b:1, why:"Outside help for a state that wants to protect its people is pillar two."},
-      {t:"A UN team advises a government on preventing violence before an election", b:1, why:"Assistance and capacity-building are pillar two."},
-      {t:"The Security Council imposes targeted sanctions on leaders organizing mass killings", b:2, why:"When a state is manifestly failing, collective measures through the UN are pillar three."},
-      {t:"The Security Council authorizes force to protect civilians from imminent massacre", b:2, why:"The last-resort part of pillar three, which needs Council authorization."}
+      {t:"A government passes laws against hate speech that incites violence and trains police to protect minorities", b:0, why:"Under pillar one, a state must protect its own population, and this government is doing that."},
+      {t:"Neighboring states fund an early-warning system that a country asked for", b:1, why:"This country wants to protect its people, and its neighbors are helping. Outside help like this is pillar two."},
+      {t:"A UN team advises a government on preventing violence before an election", b:1, why:"The UN team is giving advice and helping the government prevent violence. Assistance and capacity-building are pillar two."},
+      {t:"The Security Council imposes targeted sanctions on leaders organizing mass killings", b:2, why:"When a state is manifestly failing to protect its people, other states can act together through the UN. This is pillar three."},
+      {t:"The Security Council authorizes force to protect civilians from imminent massacre", b:2, why:"Force is the last resort in pillar three, and it needs the Council’s authorization."}
     ]},
     {id:"e2u23-l9-x1", after:4, type:"order", q:"Put these events in the order they happened.", items:[
-      {t:"Genocide against the Tutsi in Rwanda", why:"1994, over about 100 days from April."},
-      {t:"Killings at Srebrenica, a UN “safe area”", why:"July 1995."},
-      {t:"NATO bombs Yugoslavia over Kosovo without Council authorization", why:"1999."},
-      {t:"The African Union’s founding Act gives it a right to intervene over grave crimes", why:"Adopted in 2000."},
-      {t:"World leaders endorse the responsibility to protect", why:"The 2005 World Summit, paragraphs 138 and 139."},
-      {t:"The Security Council authorizes “all necessary measures” in Libya", why:"Resolution 1973, March 2011."}
+      {t:"Genocide against the Tutsi in Rwanda", why:"The genocide began in April 1994 and lasted about 100 days."},
+      {t:"Killings at Srebrenica, a UN “safe area”", why:"The killings at Srebrenica took place in July 1995."},
+      {t:"NATO bombs Yugoslavia over Kosovo without Council authorization", why:"NATO’s bombing campaign over Kosovo was in 1999."},
+      {t:"The African Union’s founding Act gives it a right to intervene over grave crimes", why:"The African Union’s founding Act was adopted in 2000."},
+      {t:"World leaders endorse the responsibility to protect", why:"Leaders endorsed R2P at the 2005 World Summit, in paragraphs 138 and 139 of the outcome document."},
+      {t:"The Security Council authorizes “all necessary measures” in Libya", why:"The Council did this in Resolution 1973, in March 2011."}
     ]},
     {id:"e2u23-l4-x6", after:4, type:"spot", q:"Tap the claims in this column that are inaccurate.", ask:"is inaccurate", parts:[
       "“",
-      {t:"The responsibility to protect gives any state the right to invade a country to stop abuses.", flag:true, why:"R2P works within the Charter: force needs Security Council authorization, and it covers only four crimes."},
+      {t:"The responsibility to protect gives any state the right to invade a country to stop abuses.", flag:true, why:"R2P works within the Charter. The use of force needs Security Council authorization, and R2P covers only four crimes."},
       " ",
-      {t:"World leaders endorsed it at the 2005 World Summit.", flag:false, why:"Correct: paragraphs 138 and 139 of the Outcome Document."},
+      {t:"World leaders endorsed it at the 2005 World Summit.", flag:false, why:"The endorsement is in paragraphs 138 and 139 of the summit’s Outcome Document."},
       " ",
-      {t:"It covers genocide, war crimes, ethnic cleansing and crimes against humanity.", flag:false, why:"Correct: those are its four crimes."},
+      {t:"It covers genocide, war crimes, ethnic cleansing and crimes against humanity.", flag:false, why:"R2P covers these four crimes and no others."},
       " Like ",
-      {t:"the Universal Declaration of Human Rights, a binding treaty,", flag:true, why:"The UDHR is a declaration adopted by the General Assembly, not a treaty, though parts may now be customary law."},
+      {t:"the Universal Declaration of Human Rights, a binding treaty,", flag:true, why:"The UDHR is a declaration adopted by the General Assembly. It isn’t a treaty, though parts of it may now be customary law."},
       " R2P reflects a changed view of sovereignty. In Libya in 2011 ",
-      {t:"the Security Council authorized measures to protect civilians.", flag:false, why:"Correct: Resolution 1973."},
+      {t:"the Security Council authorized measures to protect civilians.", flag:false, why:"The Council did this in Resolution 1973."},
       " ",
-      {t:"Since then, R2P has been applied consistently in every crisis.", flag:true, why:"Supporters and critics agree it has been applied unevenly. Council divisions have blocked action in several crises."},
+      {t:"Since then, R2P has been applied consistently in every crisis.", flag:true, why:"Supporters and critics agree that R2P has been applied unevenly. Divisions in the Council have blocked action in several crises."},
       "”"
     ]},
     {id:"e2u23-l4-x7", after:5, type:"mcq", q:"An analyst says: “Since R2P, even governments accused of atrocities argue that they are protecting civilians, not that atrocities are their own business.” Which lens is she using?", options:[
-      {t:"Constructivism: a new norm has changed what states must say", ok:true, why:"Right. States must now speak in a certain way to be seen as legitimate. Constructivists study how norms change the language and expectations of states, even when behavior lags behind."},
-      {t:"Realism: power alone decides what states say", why:"A realist would stress interests and power, not the spread of a norm changing how states justify themselves."},
-      {t:"Liberalism: trade and institutions make cooperation cheaper", why:"Liberals stress interdependence and institutions. The analyst’s point is about a norm changing how states justify themselves."},
-      {t:"Neofunctionalism: cooperation spills over from one sector to others", why:"Neofunctionalism explains regional integration, not the spread of human rights norms."}
+      {t:"Constructivism: a new norm has changed what states must say", ok:true, why:"States must now speak in a certain way to be seen as legitimate. Constructivists study how norms change what states say and expect, even when their behavior lags behind."},
+      {t:"Realism: power alone decides what states say", why:"A realist would talk about interests and power. The analyst is describing how a new norm changes the way states justify themselves."},
+      {t:"Liberalism: trade and institutions make cooperation cheaper", why:"Liberals stress interdependence and institutions. The analyst is talking about a norm that changes how states justify themselves."},
+      {t:"Neofunctionalism: cooperation spills over from one sector to others", why:"Neofunctionalism explains how regions integrate. It doesn’t explain how human rights norms spread."}
     ]},
     {id:"e2u23-l4-x8", after:5, type:"explain", q:"In 2000 Kofi Annan asked how the world should respond to a Rwanda or a Srebrenica, if humanitarian intervention is an unacceptable attack on sovereignty. Explain how the responsibility to protect (R2P) tries to answer him. Explain why it is not a right to invade.", size:"4–5 sentences", model:"R2P builds on the idea of sovereignty as responsibility. Sovereignty is both a shield and a duty to protect one’s people. Endorsed in 2005, it covers four crimes: genocide, war crimes, ethnic cleansing and crimes against humanity. It has three pillars. Each state protects its own people. Others help states do this. If a state is manifestly failing, there should be timely, collective action through the UN. But R2P is a political commitment, not a new legal right. Force still needs Security Council approval and is a last resort. Supporters and critics both say it has been applied unevenly.", points:["Explains sovereignty as responsibility", "Names the four crimes or the three pillars", "Explains that collective action comes when a state manifestly fails", "Explains that force still needs Security Council approval, so it is not a right to invade"]}
    ],
@@ -1228,35 +1228,35 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u23-l5-x1", after:1, type:"number", q:"Using the practice figures from the lesson: in Coralia one worker-day makes 6 sacks of rice or 2 radios. How many sacks of rice does Coralia give up to make one radio?", answer:3, tol:0, unit:"sacks", why:"One day makes 6 sacks or 2 radios, so 2 radios cost 6 sacks: 1 radio costs 6 ÷ 2 = 3 sacks of rice. That is Coralia’s opportunity cost of a radio.", wrongs:[
-      {v:0.33, tol:0.01, why:"That is the cost of one sack of rice measured in radios (2 ÷ 6 = 1/3 radio). The question asks for the cost of one radio in sacks: 6 ÷ 2."},
-      {v:6, tol:0, why:"6 sacks is what Coralia gives up for 2 radios, not one. Divide by 2."},
-      {v:2, tol:0, why:"2 is the number of radios a day makes, not the rice given up per radio."}
+    {id:"e2u23-l5-x1", after:1, type:"number", q:"Using the practice figures from the lesson: in Coralia one worker-day makes 6 sacks of rice or 2 radios. How many sacks of rice does Coralia give up to make one radio?", answer:3, tol:0, unit:"sacks", why:"In one day Coralia makes 6 sacks or 2 radios, so 2 radios cost 6 sacks. One radio costs 6 ÷ 2 = 3 sacks of rice, and this is Coralia’s opportunity cost of a radio.", wrongs:[
+      {v:0.33, tol:0.01, why:"You found the cost of one sack of rice in radios (2 ÷ 6 = 1/3 radio). The question asks for the cost of one radio in sacks, so work out 6 ÷ 2."},
+      {v:6, tol:0, why:"Coralia gives up 6 sacks for 2 radios. For one radio, divide by 2."},
+      {v:2, tol:0, why:"Coralia makes 2 radios in a day. The question asks how much rice it gives up for each one."}
     ], hint2:"Divide the rice a worker could make (6) by the radios the same worker could make instead (2)."},
     {id:"e2u23-l5-x2", after:1, type:"mcq", q:"In the same example, Montaña makes 1 sack of rice or 1 radio a day. Which country has the comparative advantage in radios?", options:[
-      {t:"Montaña, because a radio costs it only 1 sack of rice, compared with 3 for Coralia", ok:true, why:"Correct. Comparative advantage is about the lower opportunity cost, not about being more productive."},
-      {t:"Coralia, because it makes more radios per worker", why:"That is absolute advantage. Coralia gives up more rice for each radio (3 sacks), so its comparative advantage is in rice."},
-      {t:"Neither: Coralia is better at everything, so trade can’t help", why:"This is the misconception Ricardo overturned. Different opportunity costs mean both can gain."},
-      {t:"Both equally, since each makes radios", why:"Their opportunity costs differ (1 sack against 3). So only one has the comparative advantage in radios."}
+      {t:"Montaña, because a radio costs it only 1 sack of rice, compared with 3 for Coralia", ok:true, why:"The country with the lower opportunity cost has the comparative advantage, even if it’s less productive."},
+      {t:"Coralia, because it makes more radios per worker", why:"Making more radios per worker is absolute advantage. Coralia gives up more rice for each radio (3 sacks), so its comparative advantage is in rice."},
+      {t:"Neither: Coralia is better at everything, so trade can’t help", why:"Many people think this, but Ricardo showed that it’s wrong. Because the opportunity costs are different, both countries can gain."},
+      {t:"Both equally, since each makes radios", why:"Their opportunity costs are different (1 sack against 3), so only one of them has the comparative advantage in radios."}
     ]},
     {id:"e2u23-l5-x8", after:2, type:"explain", q:"Use opportunity cost to explain why a country that is better at making everything can still gain from trade. Also explain why some people in that country may still lose.", size:"4–5 sentences", model:"Comparative advantage, from David Ricardo, rests on opportunity cost: what you give up to make something. A country may have an absolute advantage, making both goods more efficiently, like a lawyer who types faster than her assistant. But every hour she spends typing is an hour of legal work lost, so she gains by hiring the assistant. In the same way, each country gains by specializing in the good it gives up least to make and trading for the rest, and so does its partner. But gains for a country are not gains for everyone: workers in the shrinking industry may lose their jobs.", points:["Defines opportunity cost", "Tells absolute advantage from comparative advantage", "Explains that both countries can gain by specializing and trading", "Notes that some groups inside a country can lose"]},
-    {id:"e2u23-l5-x3", after:3, type:"number", q:"A café imports coffee machines valued at US$600 each. The tariff is 15%. How much tariff does the café pay on one machine, in US dollars? (Practice figures.)", answer:90, tol:0.01, unit:"US$", why:"15% = 0.15. 0.15 × 600 = US$90, paid by the importer (the café) to its own customs service.", wrongs:[
-      {v:690, tol:0.5, why:"US$690 is the machine plus the tariff. The question asks only for the tariff."},
-      {v:15, tol:0.01, why:"15 is the tariff rate in percent, not the amount. Multiply 0.15 by 600."},
-      {v:40, tol:0.01, why:"That divides 600 by 15. A 15% tariff means multiplying by 0.15."},
-      {v:9, tol:0.01, why:"That uses 1.5% (0.015). Check the decimal point: 15% = 0.15."}
+    {id:"e2u23-l5-x3", after:3, type:"number", q:"A café imports coffee machines valued at US$600 each. The tariff is 15%. How much tariff does the café pay on one machine, in US dollars? (Practice figures.)", answer:90, tol:0.01, unit:"US$", why:"15% is 0.15, and 0.15 × 600 = US$90. The importer (the café) pays this to its own country’s customs service.", wrongs:[
+      {v:690, tol:0.5, why:"US$690 is the price of the machine plus the tariff. The question asks only for the tariff."},
+      {v:15, tol:0.01, why:"15 is the tariff rate in percent. To get the amount, multiply 0.15 by 600."},
+      {v:40, tol:0.01, why:"You divided 600 by 15. For a 15% tariff, multiply by 0.15."},
+      {v:9, tol:0.01, why:"You used 1.5% (0.015). Check the decimal point: 15% = 0.15."}
     ], hint2:"Change 15% into a decimal and multiply by the value of the machine."},
     {id:"e2u23-l5-x9", after:3, type:"sort", q:"Which tool of protectionism is each imaginary policy?", buckets:["Tariff","Quota","Subsidy"], items:[
-      {t:"No more than 50,000 tons of sugar may be imported this year", b:1, why:"A limit on the amount of imports is a quota."},
-      {t:"Imported bicycles pay a tax of 12% of their value at the border", b:0, why:"A tax on imports at the border is a tariff."},
-      {t:"The government pays local rice farmers $100 for every ton they grow", b:2, why:"Government money that helps domestic producers is a subsidy."},
-      {t:"Only 2,000 foreign cars may enter the country each month", b:1, why:"A fixed limit on how many can come in is a quota."},
-      {t:"A state-owned bank gives the national airline cheap loans that private lenders wouldn’t", b:2, why:"Help from public money that lowers a domestic firm’s costs is a subsidy."}
+      {t:"No more than 50,000 tons of sugar may be imported this year", b:1, why:"This policy limits the amount that can be imported, so it’s a quota."},
+      {t:"Imported bicycles pay a tax of 12% of their value at the border", b:0, why:"Buyers of foreign bicycles pay a tax at the border, and a tax on imports is called a tariff."},
+      {t:"The government pays local rice farmers $100 for every ton they grow", b:2, why:"The government is giving money to domestic producers, so this is a subsidy."},
+      {t:"Only 2,000 foreign cars may enter the country each month", b:1, why:"Only a fixed number of cars can come in, so this is a quota."},
+      {t:"A state-owned bank gives the national airline cheap loans that private lenders wouldn’t", b:2, why:"The cheap loans come from public money and lower the airline’s costs, so they’re a subsidy."}
     ]},
     {id:"e2u23-l5-x10", after:4, type:"mcq", q:"Country A, a WTO member, requires imported toys to pass a safety test that local toys don’t need, although both kinds are made to the same standard. Which WTO rule is A most likely breaking?", options:[
-      {t:"National treatment", ok:true, why:"Right. Once imported goods are inside, they must be treated like local goods. A test only for imports treats them worse."},
-      {t:"Most-favored-nation treatment", why:"MFN is about treating all members’ goods equally with each other at the border. Here the problem is imports versus local goods."},
-      {t:"Rules of origin", why:"Rules of origin decide where a product was made, for tariff purposes. They are not about safety tests inside the country."},
+      {t:"National treatment", ok:true, why:"Once imported goods are inside the country, they must be treated like local goods. A test that only imports need treats them worse."},
+      {t:"Most-favored-nation treatment", why:"MFN means treating the goods of all WTO members equally at the border. Here the problem is that imports are treated differently from local goods."},
+      {t:"Rules of origin", why:"Rules of origin decide where a product was made, so that the right tariff can be charged. They have nothing to do with safety tests inside the country."},
       {t:"Consensus decision-making", why:"Consensus is how WTO members make decisions together. It isn’t a rule about how a member treats imports."}
     ]}
    ],
@@ -1353,30 +1353,30 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u23-l10-x1", after:0, type:"number", q:"Practice figures. A pharmacy imports a box of medicine priced at US$50. The exchange rate moves from 10 to 12 local units per US dollar. By how many local units does the price of one box rise?", answer:100, tol:0.01, unit:"local units", why:"Before: 50 × 10 = 500 local units. After: 50 × 12 = 600. The rise is 600 − 500 = **100** local units (a 20% rise), though the dollar price did not change.", wrongs:[
-      {v:2, tol:0.01, why:"2 is the change in the exchange rate (12 − 10). Multiply each rate by the US$50 price first."},
-      {v:600, tol:0.5, why:"600 is the new price. The question asks how much it **rose**: 600 − 500."},
+    {id:"e2u23-l10-x1", after:0, type:"number", q:"Practice figures. A pharmacy imports a box of medicine priced at US$50. The exchange rate moves from 10 to 12 local units per US dollar. By how many local units does the price of one box rise?", answer:100, tol:0.01, unit:"local units", why:"Before, a box cost 50 × 10 = 500 local units, and now it costs 50 × 12 = 600. The rise is 600 − 500 = **100** local units (20%), though the dollar price didn’t change.", wrongs:[
+      {v:2, tol:0.01, why:"2 is the change in the exchange rate (12 − 10). First multiply each rate by the price of US$50."},
+      {v:600, tol:0.5, why:"600 is the new price. The question asks how much it **rose**, so subtract the old price: 600 − 500."},
       {v:20, tol:0.01, why:"20 is the rise in **percent**. The question asks for the rise in local units: 600 − 500 = 100."}
     ], hint2:"Work out the price in local units before (50 × 10) and after (50 × 12), then subtract."},
     {id:"e2u23-l10-x3", after:0, type:"mcq", q:"A country’s currency falls sharply against the US dollar. Which group is most likely to gain?", options:[
-      {t:"Firms that sell their goods abroad", ok:true, why:"Right. Their goods are now cheaper for foreign buyers, so they may sell more."},
-      {t:"Families who buy imported food and fuel", why:"Imports now cost more in the local currency, so these families pay more."},
-      {t:"A government with large debts in US dollars", why:"It now needs more local currency to repay each dollar, so its debt is harder to pay."},
-      {t:"Students paying fees at a university abroad", why:"Fees in foreign currency now cost more in their own currency."}
+      {t:"Firms that sell their goods abroad", ok:true, why:"These firms’ goods are now cheaper for foreign buyers, so they may sell more."},
+      {t:"Families who buy imported food and fuel", why:"Imports now cost more in the local currency, so these families have to pay more."},
+      {t:"A government with large debts in US dollars", why:"This government now needs more local currency to repay each dollar, so its debt is harder to pay."},
+      {t:"Students paying fees at a university abroad", why:"The fees are in a foreign currency, so they now cost these students more in their own currency."}
     ]},
     {id:"e2u23-l10-x4", after:2, type:"sort", q:"Which institution would you most likely turn to in each practice case?", buckets:["IMF","World Bank"], items:[
-      {t:"A government can’t pay for fuel imports and needs a loan this month", b:0, why:"Short-term balance-of-payments crises are the IMF’s core lending job."},
-      {t:"A poor country wants a grant to build rural clinics over ten years", b:1, why:"Long-term development projects, with grants for the poorest through IDA, are the World Bank’s job."},
-      {t:"Finance ministers want an outside check on risks in their economy", b:0, why:"Watching members’ economies and giving advice (surveillance) is an IMF job."},
-      {t:"A country needs a 25-year loan to build a power plant", b:1, why:"Long-term infrastructure finance is World Bank work."}
+      {t:"A government can’t pay for fuel imports and needs a loan this month", b:0, why:"The IMF mainly lends to countries in a short-term balance-of-payments crisis like this one."},
+      {t:"A poor country wants a grant to build rural clinics over ten years", b:1, why:"The World Bank pays for long-term development projects. The poorest countries can get grants through IDA."},
+      {t:"Finance ministers want an outside check on risks in their economy", b:0, why:"The IMF watches its members’ economies and gives them advice. This is called surveillance."},
+      {t:"A country needs a 25-year loan to build a power plant", b:1, why:"The World Bank gives long-term loans for infrastructure such as power plants."}
     ]},
     {id:"e2u23-l10-x2", after:5, type:"order", q:"Put these events in the order they happened.", items:[
-      {t:"The Bretton Woods conference creates the IMF and the World Bank", why:"July 1944."},
-      {t:"The United States ends the dollar’s link to gold", why:"August 1971."},
-      {t:"Mexico says it can’t pay its debts, and a debt crisis spreads", why:"1982."},
-      {t:"The Heavily Indebted Poor Countries initiative begins", why:"1996."},
-      {t:"The global financial crisis spreads from US housing loans", why:"2008."},
-      {t:"The G20 creates the Common Framework for debt", why:"2020."}
+      {t:"The Bretton Woods conference creates the IMF and the World Bank", why:"The conference took place in July 1944."},
+      {t:"The United States ends the dollar’s link to gold", why:"The United States ended the link in August 1971."},
+      {t:"Mexico says it can’t pay its debts, and a debt crisis spreads", why:"Mexico said this in 1982."},
+      {t:"The Heavily Indebted Poor Countries initiative begins", why:"This debt relief initiative began in 1996."},
+      {t:"The global financial crisis spreads from US housing loans", why:"The financial crisis spread around the world in 2008."},
+      {t:"The G20 creates the Common Framework for debt", why:"The G20 agreed on the Common Framework in 2020."}
     ]},
     {id:"e2u23-l10-x5", after:5, type:"explain", q:"A government borrowed US dollars when 1 dollar cost 4 units of its currency. Now 1 dollar costs 6 units. Explain why its debt has become harder to repay, and describe one way the poorest countries have received help with debts.", size:"3–5 sentences", model:"The government collects taxes in its own currency but must repay in dollars. Each dollar of debt used to cost 4 units and now costs 6, so the same debt costs 50% more in local money. That leaves less for schools, clinics and other spending, and the country may be unable to pay. For the poorest countries, schemes such as HIPC (1996) and the Multilateral Debt Relief Initiative (2005) canceled much of their debt. Since 2020 the G20’s Common Framework has tried to bring different lenders together to restructure debts.", points:["Explains that the debt is in dollars but income is in local currency", "Uses the numbers to show the debt now costs more (4 to 6 units, or 50% more)", "Says why this matters for the country", "Names one form of debt relief, such as HIPC, MDRI or the Common Framework"]}
    ],
@@ -1473,30 +1473,30 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u23-l11-x1", after:1, type:"mcq", q:"A minister says: “Our trade surplus grew again this year. That proves our nation is getting stronger.” Which view is the minister using?", options:[
-      {t:"Mercantilism: a surplus is a sign of national power", ok:true, why:"Right. Treating a surplus as national strength is the classic mercantilist idea."},
-      {t:"Economic liberalism: both sides gain from trade", why:"Liberals see trade as shared gains and don’t treat a surplus as proof of strength."},
-      {t:"Structuralism: the core gains at the periphery’s expense", why:"Structuralists look at a country’s place in the world economy, core or periphery. They don’t treat a surplus as proof of strength."},
-      {t:"Comparative advantage: specialize in the lowest opportunity cost", why:"Comparative advantage is the liberal case for specialization. It says nothing about a surplus proving strength."}
+      {t:"Mercantilism: a surplus is a sign of national power", ok:true, why:"The minister treats a surplus as national strength, which is the classic mercantilist idea."},
+      {t:"Economic liberalism: both sides gain from trade", why:"Liberals believe that both sides gain from trade. They don’t treat a surplus as proof of strength."},
+      {t:"Structuralism: the core gains at the periphery’s expense", why:"Structuralists look at whether a country is in the core or the periphery of the world economy. They don’t treat a surplus as proof of strength."},
+      {t:"Comparative advantage: specialize in the lowest opportunity cost", why:"Comparative advantage is the liberal argument for specializing. It doesn’t say that a surplus proves strength."}
     ]},
     {id:"e2u23-l5-x5", after:4, type:"sort", q:"Which IPE view does each statement express?", buckets:["Mercantilist","Liberal","Structuralist"], items:[
-      {t:"“We must make our own steel. A country that can’t is at the mercy of others in a crisis.”", b:0, why:"National strength and independence first: economic nationalism."},
-      {t:"“Lower tariffs on both sides would let each country do what it does best, and both would be richer.”", b:1, why:"Mutual gains from specialization and open markets: the liberal view."},
-      {t:"“Countries that export only coffee and copper stay poor because the system rewards those who make the machines.”", b:2, why:"A structure that favors the industrial core over the countries that export raw materials is structuralism."},
-      {t:"“Shared trade rules and a neutral dispute system make cooperation easier for everyone.”", b:1, why:"Institutions that reduce uncertainty and enable cooperation are a liberal theme."},
-      {t:"“Rich countries protected their industries while growing, then wrote rules stopping others from doing the same.”", b:2, why:"This argument, made by Ha-Joon Chang and others, highlights how global rules can lock in an unequal structure."},
-      {t:"“A trade surplus is a sign of national power, so we should export more than we import.”", b:0, why:"Treating a surplus as strength is a classic mercantilist idea."}
+      {t:"“We must make our own steel. A country that can’t is at the mercy of others in a crisis.”", b:0, why:"The speaker puts national strength and independence first. This is economic nationalism, a mercantilist view."},
+      {t:"“Lower tariffs on both sides would let each country do what it does best, and both would be richer.”", b:1, why:"Liberals believe that both sides gain when countries specialize and open their markets."},
+      {t:"“Countries that export only coffee and copper stay poor because the system rewards those who make the machines.”", b:2, why:"The speaker says the system favors the industrial core over the countries that export raw materials. Structuralists make this argument."},
+      {t:"“Shared trade rules and a neutral dispute system make cooperation easier for everyone.”", b:1, why:"Liberals often say that institutions reduce uncertainty and help countries cooperate."},
+      {t:"“Rich countries protected their industries while growing, then wrote rules stopping others from doing the same.”", b:2, why:"Ha-Joon Chang and others make this argument. It shows how global rules can lock in an unequal structure."},
+      {t:"“A trade surplus is a sign of national power, so we should export more than we import.”", b:0, why:"Mercantilists have traditionally treated a trade surplus as a sign of strength."}
     ]},
     {id:"e2u23-l11-x2", after:3, type:"mcq", q:"In the 1960s a country puts high tariffs on imported refrigerators and gives cheap loans to local firms, so that refrigerators are made at home instead. What is this strategy called?", options:[
-      {t:"Import substitution", ok:true, why:"Right. Protecting new domestic industries so the country makes goods it used to import is import substitution."},
-      {t:"Comparative advantage", why:"Comparative advantage is the liberal case for specializing and trading, not for making imports at home."},
-      {t:"Structural adjustment", why:"Structural adjustment (Lesson 10) went the other way: cutting budgets and opening markets."},
-      {t:"Most-favored-nation treatment", why:"MFN is a WTO rule about treating all members equally at the border, not a development strategy."}
+      {t:"Import substitution", ok:true, why:"The country protects its new industries so that it can make goods it used to import. This is called import substitution."},
+      {t:"Comparative advantage", why:"Comparative advantage is the liberal argument for specializing and trading. It doesn’t support making imported goods at home."},
+      {t:"Structural adjustment", why:"Structural adjustment (Lesson 10) went the other way. Countries cut their budgets and opened their markets."},
+      {t:"Most-favored-nation treatment", why:"MFN is a WTO rule about treating all members equally at the border. It isn’t a development strategy."}
     ]},
     {id:"e2u23-l11-x3", after:4, type:"match", q:"Match each thinker with the argument linked to them.", pairs:[
-      ["Friedrich List (1841)","New industries need protection before they can compete","List, like Hamilton before him, argued for infant-industry protection."],
-      ["David Ricardo (1817)","Both countries can gain from trade, even if one is better at everything","Ricardo’s comparative advantage is the core of the liberal case."],
-      ["Raúl Prebisch and Hans Singer (1950)","Raw-material exporters face falling terms of trade","Their argument is a founding idea of structuralism."],
-      ["Ha-Joon Chang (2002)","Rich countries protected their industries, then wrote rules stopping others from doing so","His *Kicking Away the Ladder* makes this argument."]
+      ["Friedrich List (1841)","New industries need protection before they can compete","List argued that infant industries need protection, as Hamilton had argued before him."],
+      ["David Ricardo (1817)","Both countries can gain from trade, even if one is better at everything","Ricardo’s idea of comparative advantage is at the center of the liberal argument for trade."],
+      ["Raúl Prebisch and Hans Singer (1950)","Raw-material exporters face falling terms of trade","Prebisch and Singer’s argument is one of the founding ideas of structuralism."],
+      ["Ha-Joon Chang (2002)","Rich countries protected their industries, then wrote rules stopping others from doing so","Chang makes this argument in his book *Kicking Away the Ladder*."]
     ]},
     {id:"e2u23-l11-x4", after:4, type:"explain", q:"A government protects a new electric-car industry with tariffs for ten years. Explain how a mercantilist and a liberal would each judge this policy, using one idea from this lesson for each.", size:"3–5 sentences", model:"A mercantilist would support it as infant-industry protection. Like Hamilton and List argued, a new industry may need time behind tariffs to grow strong enough to compete, and it brings jobs, skills and independence. A liberal would worry about the costs. Buyers pay more for cars, partners may retaliate, and money goes into an industry where the country may not have a comparative advantage. The liberal would also ask whether the protection will really end after ten years.", points:["Gives the mercantilist judgment, using infant-industry protection", "Gives the liberal judgment, using costs, retaliation or comparative advantage", "Keeps the two views separate", "Stays neutral"]}
    ],
@@ -1590,37 +1590,37 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u23-l5-x7", after:2, type:"mcq", q:"The UN’s 2026 report found that 36% of the 139 assessable SDG targets were on track or making moderate progress, and 15% had gone backwards. Which conclusion does that support?", options:[
-      {t:"About a third are progressing well enough; most are not", ok:true, why:"Correct. 36% on track or moderate leaves 64% moving too slowly or going backwards."},
-      {t:"36% of the world’s people have reached the goals", why:"The figures are about targets, not people."},
-      {t:"All 169 targets were measured, and most of them have been met", why:"Only 139 of 169 could be assessed, and only 36% were on track or making moderate progress; 15% had gone backwards."},
-      {t:"The SDGs have been abandoned", why:"Slow progress isn’t abandonment: the goals remain the agreed framework to 2030."}
+      {t:"About a third are progressing well enough; most are not", ok:true, why:"36% of the targets are on track or making moderate progress. The other 64% are moving too slowly or going backwards."},
+      {t:"36% of the world’s people have reached the goals", why:"The 36% is a share of the targets. It doesn’t tell you anything about the number of people."},
+      {t:"All 169 targets were measured, and most of them have been met", why:"Only 139 of the 169 targets could be assessed. Of those, only 36% were on track or making moderate progress, and 15% had gone backwards."},
+      {t:"The SDGs have been abandoned", why:"Progress is slow, but nobody has given up the goals. They remain the agreed framework to 2030."}
     ]},
     {id:"e2u23-l5-x6", after:3, type:"spot", q:"Tap the mistakes in this explainer.", ask:"is a mistake", parts:[
       "“",
-      {t:"The Sustainable Development Goals, 17 goals adopted in 2015,", flag:false, why:"Correct: adopted on September 25, 2015."},
+      {t:"The Sustainable Development Goals, 17 goals adopted in 2015,", flag:false, why:"The 17 goals were adopted on September 25, 2015."},
       " ",
-      {t:"apply only to poor countries.", flag:true, why:"The SDGs are universal: they apply to every country. That was a key difference from the MDGs."},
+      {t:"apply only to poor countries.", flag:true, why:"The SDGs apply to every country. This was a key difference from the MDGs."},
       " ",
-      {t:"In 1970 the UN set a target for rich countries to give 0.7% of their national income in aid,", flag:false, why:"Correct: a General Assembly resolution of 1970."},
+      {t:"In 1970 the UN set a target for rich countries to give 0.7% of their national income in aid,", flag:false, why:"The target comes from a General Assembly resolution of 1970."},
       " ",
-      {t:"and most of them now meet it.", flag:true, why:"Only a handful do: four OECD donors met it in 2025 according to preliminary OECD data."},
+      {t:"and most of them now meet it.", flag:true, why:"Only a handful of countries meet it. According to preliminary OECD data, four OECD donors did in 2025."},
       " ",
-      {t:"The Bretton Woods conference of 1944 created the WTO.", flag:true, why:"Bretton Woods created the IMF and the World Bank. The WTO began in 1995, growing out of GATT (1947)."},
+      {t:"The Bretton Woods conference of 1944 created the WTO.", flag:true, why:"Bretton Woods created the IMF and the World Bank. The WTO began in 1995 and grew out of GATT (1947)."},
       " ",
-      {t:"IMF loans usually come with policy conditions.", flag:false, why:"Correct: this is called conditionality."},
+      {t:"IMF loans usually come with policy conditions.", flag:false, why:"IMF loans do usually come with conditions. This is called conditionality."},
       "”"
     ]},
     {id:"e2u23-l5-x4", after:3, type:"match", q:"Match each institution with its main job.", pairs:[
       ["International Monetary Fund","Lends to countries that can’t pay for imports or defend their currency, and watches the world economy","The IMF deals with financial stability and balance-of-payments crises."],
-      ["World Bank","Finances long-term development projects, with grants and cheap loans for the poorest","The Bank, through the IBRD and IDA, focuses on development."],
-      ["World Trade Organization","Sets trade rules and settles trade disputes between members","The WTO, since 1995, runs the rules that began with GATT."],
-      ["UNCTAD","A UN body on trade and development created in 1964 to voice developing countries’ concerns","Raúl Prebisch was its first Secretary-General."],
-      ["OECD Development Assistance Committee","Defines what counts as official development assistance and reports donors’ figures","Its definition and data are the standard source for aid statistics."]
+      ["World Bank","Finances long-term development projects, with grants and cheap loans for the poorest","The World Bank focuses on development and works through the IBRD and IDA."],
+      ["World Trade Organization","Sets trade rules and settles trade disputes between members","The WTO has existed since 1995. It runs the trade rules that began with GATT."],
+      ["UNCTAD","A UN body on trade and development created in 1964 to voice developing countries’ concerns","UNCTAD’s first Secretary-General was Raúl Prebisch."],
+      ["OECD Development Assistance Committee","Defines what counts as official development assistance and reports donors’ figures","The Committee’s definition and data are the standard source for aid statistics."]
     ]},
-    {id:"e2u23-l12-x1", after:3, type:"number", q:"Practice figures. A donor’s gross national income is US$400 billion. How much aid, in billions of US dollars, would it need to give to meet the 0.7% target exactly?", answer:2.8, tol:0.01, unit:"billion US$", why:"0.7% = 0.7 ÷ 100 = 0.007. Then 0.007 × 400 = **US$2.8 billion**.", wrongs:[
-      {v:280, tol:0.5, why:"That multiplies by 0.7 instead of 0.7%. Divide 0.7 by 100 first: 0.007 × 400 = 2.8."},
-      {v:28, tol:0.05, why:"That uses 7% (0.07). The target is 0.7%, ten times smaller: 0.007 × 400 = 2.8."},
-      {v:0.28, tol:0.005, why:"That uses 0.07% (0.0007). 0.7% is 0.007, so 0.007 × 400 = 2.8."}
+    {id:"e2u23-l12-x1", after:3, type:"number", q:"Practice figures. A donor’s gross national income is US$400 billion. How much aid, in billions of US dollars, would it need to give to meet the 0.7% target exactly?", answer:2.8, tol:0.01, unit:"billion US$", why:"First, 0.7% = 0.7 ÷ 100 = 0.007. Then 0.007 × 400 = **US$2.8 billion**.", wrongs:[
+      {v:280, tol:0.5, why:"You multiplied by 0.7 instead of 0.7%. Divide 0.7 by 100 first: 0.007 × 400 = 2.8."},
+      {v:28, tol:0.05, why:"You used 7% (0.07). The target is 0.7%, which is ten times smaller: 0.007 × 400 = 2.8."},
+      {v:0.28, tol:0.005, why:"You used 0.07% (0.0007). 0.7% is 0.007, so 0.007 × 400 = 2.8."}
     ], hint2:"Turn 0.7% into a decimal by dividing by 100, then multiply by the GNI."},
     {id:"e2u23-l12-x2", after:4, type:"explain", q:"A news headline says: “Aid hits a record low.” Using this lesson, explain what you would check before accepting the headline, and why remittances and taxes matter to the story.", size:"3–5 sentences", model:"I would check whether the figure is in real terms, adjusted for prices and exchange rates, so that years can be compared fairly. I would check whether it is preliminary, because early figures are revised. I would also check what is being measured: the total in dollars, or aid as a share of donors’ GNI, which was about 0.26% in 2025. Finally, aid is only one source of development money. Taxes and remittances are often larger, so a fall in aid matters most in countries that depend on it heavily.", points:["Checks whether the figure is in real terms", "Checks whether it is preliminary", "Checks what is measured: the total or the share of GNI", "Says aid is one source among others, such as taxes and remittances"]}
    ],
@@ -1637,65 +1637,65 @@ ICA.addUnit({
   checkpoint:["e2u23-q04","e2u23-q02","e2u23-q12","e2u23-q15","e2u23-q20","e2u23-q23","e2u23-q31","e2u23-q36","e2u23-q38","e2u23-q62","e2u23-q40","e2u23-q44"],
   cpBank:[
    {id:"e2u23-cp01", lesson:"e2u23-l8", level:1, q:"A former defense minister is accused of crimes against humanity. Her country’s courts are unwilling to investigate. Her country is a party to the Rome Statute. Which court could try her?", options:[
-     {t:"The International Court of Justice", why:"The ICJ hears cases between states only. It does not try individuals."},
-     {t:"The UN Security Council", why:"The Security Council is a political body, not a court. It can refer situations to the ICC but doesn’t hold trials."},
-     {t:"The International Criminal Court", ok:true, why:"Correct. The ICC tries individuals, including senior officials, for crimes against humanity. National courts may be unwilling to act. Then complementarity allows the ICC to act."},
-     {t:"The Human Rights Council", why:"The Human Rights Council is made up of states and reviews records. It cannot try or sentence anyone."}]},
+     {t:"The International Court of Justice", why:"The ICJ only hears cases between states. It doesn’t try individuals."},
+     {t:"The UN Security Council", why:"The Security Council is a political body, not a court. It can refer situations to the ICC, but it doesn’t hold trials."},
+     {t:"The International Criminal Court", ok:true, why:"The ICC tries individuals, including senior officials, for crimes against humanity. Because her national courts are unwilling to act, complementarity allows the ICC to step in."},
+     {t:"The Human Rights Council", why:"The Human Rights Council is made up of states and reviews human rights records. It can’t try or sentence anyone."}]},
    {id:"e2u23-cp02", lesson:"e2u23-l5", level:1, q:"WTO member A cuts its tariff on rice from member B to 5%. A and B are not in a free trade area. Under the most-favored-nation rule, what must A do?", options:[
-     {t:"Nothing more: the cut applies only to B", why:"That is exactly what the most-favored-nation rule forbids. A lower tariff given to one member must be given to all."},
-     {t:"Offer the same 5% tariff on rice to all WTO members", ok:true, why:"Right. Non-discrimination means a lower tariff for one member goes to every member, with exceptions such as free trade areas."},
-     {t:"Raise its tariffs on all other goods from B to balance the cut", why:"The rule doesn’t require raising tariffs. It requires extending the lower tariff to everyone."},
-     {t:"Treat imported rice better than local rice", why:"National treatment means imports, once inside, are treated like local goods, not better. And the question is about the tariff itself."}]},
+     {t:"Nothing more: the cut applies only to B", why:"The most-favored-nation rule forbids this. If A gives one member a lower tariff, it must give it to all of them."},
+     {t:"Offer the same 5% tariff on rice to all WTO members", ok:true, why:"The rule is about non-discrimination, so a lower tariff for one member goes to every member. There are exceptions, such as free trade areas."},
+     {t:"Raise its tariffs on all other goods from B to balance the cut", why:"A doesn’t have to raise any tariffs. The rule says that it must give the lower tariff to everyone."},
+     {t:"Treat imported rice better than local rice", why:"Under national treatment, imports inside the country are treated like local goods, not better. The question is about the tariff itself, so a different rule applies."}]},
    {id:"e2u23-cp03", lesson:"e2u23-l4", level:1, q:"A private group threatens to attack a journalist, and the police step in to stop them. Which of the state’s human rights duties is it carrying out?", options:[
      {t:"Respect", why:"The duty to respect means the state itself must not violate rights. Here the threat comes from a private group."},
-     {t:"Fulfill", why:"The duty to fulfill means taking steps so people can enjoy rights, like building schools. Stopping an attack by others is a different duty."},
-     {t:"Complementarity", why:"Complementarity is the ICC’s rule of acting only when national courts won’t. It isn’t a human rights duty of states."},
-     {t:"Protect", ok:true, why:"Yes. The duty to protect means stopping others from violating people’s rights, as the police do here."}]},
+     {t:"Fulfill", why:"To fulfill rights, a state takes steps so that people can enjoy them, like building schools. Stopping an attack by others is a different duty."},
+     {t:"Complementarity", why:"Complementarity means that the ICC acts only when national courts won’t. It isn’t a human rights duty of states."},
+     {t:"Protect", ok:true, why:"The duty to protect means stopping others from violating people’s rights, as the police do here."}]},
    {id:"e2u23-cp04", lesson:"e2u23-l6", level:2, q:"Four drafts go to the Security Council. Which vote result means the draft **fails**?", options:[
-     {t:"9 yes, 4 no from elected members, 2 abstentions", why:"This passes. It has the nine yes votes needed, and “no” votes from elected members are not vetoes."},
-     {t:"10 yes, no votes against, 5 abstentions including three permanent members", why:"This passes. Since the Council’s early years, a permanent member’s abstention has not been treated as a veto."},
-     {t:"14 yes and 1 no from an elected member", why:"This passes easily. Only a “no” from one of the five permanent members blocks a resolution; the Council doesn’t need unanimity."},
-     {t:"11 yes, 1 no from a permanent member, 3 abstentions", ok:true, why:"Correct. A substantive decision needs nine yes votes and no “no” from any permanent member. One permanent “no” is a veto, however many yes votes there are."}]},
+     {t:"9 yes, 4 no from elected members, 2 abstentions", why:"This draft passes. It has the nine yes votes it needs, and “no” votes from elected members aren’t vetoes."},
+     {t:"10 yes, no votes against, 5 abstentions including three permanent members", why:"This draft passes. Since the Council’s early years, a permanent member’s abstention hasn’t been treated as a veto."},
+     {t:"14 yes and 1 no from an elected member", why:"This draft passes easily. The Council doesn’t need everyone to agree, and only a “no” from one of the five permanent members blocks a resolution."},
+     {t:"11 yes, 1 no from a permanent member, 3 abstentions", ok:true, why:"A substantive decision needs nine yes votes and no “no” from any permanent member. One permanent “no” is a veto, however many yes votes there are."}]},
    {id:"e2u23-cp05", lesson:"e2u23-l2", level:2, q:"A historian argues that European governments stayed in charge throughout and pooled power only when it served their own national interests. Which explanation of European integration is this?", options:[
-     {t:"Neofunctionalism", why:"Neofunctionalists stress spillover. Cooperation in one sector creates pressure in the next, sometimes beyond what governments planned."},
-     {t:"Intergovernmentalism", ok:true, why:"Right. Intergovernmentalists say governments stayed in control. They pooled sovereignty only when it suited their national interests."},
-     {t:"Structuralism", why:"Structuralism is an IPE view that the world economy favors rich core countries. It isn’t an explanation of why Europe integrated."},
-     {t:"The responsibility to protect", why:"R2P is about protecting people from mass atrocities. It has nothing to do with explaining European integration."}]},
+     {t:"Neofunctionalism", why:"Neofunctionalists stress spillover. They say that cooperation in one sector creates pressure in the next, sometimes beyond what governments planned."},
+     {t:"Intergovernmentalism", ok:true, why:"Intergovernmentalists say that governments stayed in control and pooled sovereignty only when it suited their national interests."},
+     {t:"Structuralism", why:"Structuralism is an IPE view that the world economy favors rich core countries. It doesn’t explain why Europe integrated."},
+     {t:"The responsibility to protect", why:"R2P is about protecting people from mass atrocities. It doesn’t explain European integration."}]},
    {id:"e2u23-cp06", lesson:"e2u23-l3", level:2, q:"Many states sign a treaty banning a certain type of fishing net. Country Z never signs or joins it, and the rule has not become customary law. Is Z bound by the treaty?", options:[
-     {t:"Yes, because a treaty binds every state once enough states join", why:"A treaty binds only its parties. Entry into force makes it binding on those who joined, not on everyone."},
-     {t:"Yes, because any treaty adopted at the UN binds all members", why:"Being adopted at the UN doesn’t make a treaty bind non-parties. Consent is the starting point of international law."},
-     {t:"Only if the International Court of Justice orders it to be", why:"The ICJ applies the law; it can’t make a non-party a party. And it hears cases only with the states’ consent."},
-     {t:"No: a treaty binds only its parties, and Z has not consented", ok:true, why:"Correct. States are generally bound by rules they have accepted. A treaty binds its parties; only custom binds all states."}]},
+     {t:"Yes, because a treaty binds every state once enough states join", why:"A treaty binds only its parties. When it enters into force, it binds the states that joined, not everyone."},
+     {t:"Yes, because any treaty adopted at the UN binds all members", why:"A treaty adopted at the UN still doesn’t bind states that haven’t joined it. In international law, the starting point is consent."},
+     {t:"Only if the International Court of Justice orders it to be", why:"The ICJ applies the law, but it can’t turn a state into a party to a treaty. It also hears cases only with the states’ consent."},
+     {t:"No: a treaty binds only its parties, and Z has not consented", ok:true, why:"States are generally bound by the rules they have accepted. A treaty binds only its parties, while custom binds all states."}]},
    {id:"e2u23-cp07", lesson:"e2u23-l4", level:2, q:"A rural community argues that a mining project violates its collective right to development. Which regional human rights treaty is distinctive in naming such **peoples’ rights**?", options:[
-     {t:"The African Charter on Human and Peoples’ Rights", ok:true, why:"Yes. Besides the rights of each person, the African Charter names rights of whole peoples, such as development. It also names each person’s duties to family and community."},
-     {t:"The European Convention on Human Rights", why:"The European Convention focuses on individual civil and political rights, enforced by the Court in Strasbourg. Peoples’ rights are the African Charter’s distinctive feature."},
-     {t:"The ASEAN Human Rights Declaration", why:"ASEAN has a declaration and a commission, but no court, and peoples’ rights are not its distinctive feature."},
-     {t:"The American Convention on Human Rights", why:"The American Convention set up the Inter-American system. But the treaty known for naming peoples’ rights is the African Charter."}]},
+     {t:"The African Charter on Human and Peoples’ Rights", ok:true, why:"Besides the rights of each person, the African Charter names rights of whole peoples, such as development. It also names each person’s duties to family and community."},
+     {t:"The European Convention on Human Rights", why:"The European Convention focuses on individual civil and political rights, and the Court in Strasbourg enforces them. Peoples’ rights are what makes the African Charter different."},
+     {t:"The ASEAN Human Rights Declaration", why:"ASEAN has a declaration and a commission, but no court. Its declaration isn’t known for peoples’ rights."},
+     {t:"The American Convention on Human Rights", why:"The American Convention set up the Inter-American system, but the treaty known for naming peoples’ rights is the African Charter."}]},
    {id:"e2u23-cp08", lesson:"e2u23-l5", level:2, q:"Practice figures. In Aldo, one worker-day makes 4 cheeses or 2 bikes. In Brin, one worker-day makes 1 cheese or 1 bike. Which statement about comparative advantage is correct?", options:[
-     {t:"Aldo has it in both goods, because it is more productive at both", why:"Being more productive at both is absolute advantage. Comparative advantage depends on opportunity cost, which differs between the goods."},
-     {t:"Aldo has it in bikes and Brin in cheese", why:"This is reversed. A bike costs Aldo 2 cheeses but costs Brin only 1, so Brin has the comparative advantage in bikes."},
-     {t:"Brin has it in bikes and Aldo in cheese", ok:true, why:"Correct. A bike costs Brin 1 cheese but Aldo 2, so Brin should make bikes. A cheese costs Aldo half a bike but Brin a whole one, so Aldo should make cheese."},
-     {t:"Neither: trade can’t help when one country is better at everything", why:"Ricardo’s point is the opposite: both can gain from trade even when one country is better at making everything."}]},
+     {t:"Aldo has it in both goods, because it is more productive at both", why:"Being more productive at both is absolute advantage. Comparative advantage depends on opportunity cost, and that’s different for each good."},
+     {t:"Aldo has it in bikes and Brin in cheese", why:"You have them the wrong way around. A bike costs Aldo 2 cheeses but costs Brin only 1, so Brin has the comparative advantage in bikes."},
+     {t:"Brin has it in bikes and Aldo in cheese", ok:true, why:"A bike costs Brin 1 cheese but costs Aldo 2, so Brin should make bikes. A cheese costs Aldo half a bike but costs Brin a whole one, so Aldo should make cheese."},
+     {t:"Neither: trade can’t help when one country is better at everything", why:"Ricardo showed the opposite. Both countries can gain from trade even when one is better at making everything."}]},
    {id:"e2u23-cp09", lesson:"e2u23-l9", level:3, q:"Evidence of mass atrocities in a country grows. A draft Security Council resolution authorizing force to protect civilians gets 12 yes votes, but one permanent member votes no. A minister says: “R2P lets us send troops anyway.” What is the best response?", options:[
-     {t:"The resolution passed with 12 votes, so force is authorized", why:"A “no” from a permanent member is a veto. The resolution failed, however many yes votes it had."},
-     {t:"R2P lets any state intervene by force once atrocities are proven", why:"R2P is a political commitment, not a new legal right to invade. Force still needs Security Council authorization."},
-     {t:"After a veto, the General Assembly can order force that binds all members", why:"Under “Uniting for Peace” the Assembly can only recommend collective action. Its resolutions on such matters don’t bind states."},
-     {t:"The veto blocked the resolution. R2P doesn’t override the Charter. But diplomacy, sanctions and Assembly debate remain possible", ok:true, why:"Right. The vote failed because of the veto. R2P works within the Charter, and its third pillar also includes peaceful tools, not only force."}]},
+     {t:"The resolution passed with 12 votes, so force is authorized", why:"A “no” from a permanent member is a veto, so the resolution failed, however many yes votes it had."},
+     {t:"R2P lets any state intervene by force once atrocities are proven", why:"R2P is a political commitment. It doesn’t create a new legal right to invade, so force still needs Security Council authorization."},
+     {t:"After a veto, the General Assembly can order force that binds all members", why:"Under “Uniting for Peace”, the Assembly can only recommend collective action. Its resolutions on such matters don’t bind states."},
+     {t:"The veto blocked the resolution. R2P doesn’t override the Charter. But diplomacy, sanctions and Assembly debate remain possible", ok:true, why:"The vote failed because of the veto. R2P works within the Charter, and its third pillar includes peaceful tools as well as force."}]},
    {id:"e2u23-cp10", lesson:"e2u23-l7", level:3, q:"Which statement about the African Union’s founding Act and the responsibility to protect is correct?", options:[
-     {t:"The AU copied R2P into its Act after world leaders endorsed it in 2005", why:"The order is reversed. The AU’s Constitutive Act was adopted in 2000, five years before the 2005 World Summit."},
-     {t:"The AU wrote a right to intervene over grave crimes into its treaty in 2000, before world leaders endorsed R2P in 2005", ok:true, why:"Correct. Article 4(h) allows the AU, by decision of its Assembly, to intervene over war crimes, genocide and crimes against humanity. This is a shift from non-interference to non-indifference."},
-     {t:"The AU Act keeps the OAU’s strict rule of non-interference, so it rejects R2P’s ideas", why:"The AU replaced the OAU partly to move away from strict non-interference after the tragedies of the 1990s."},
-     {t:"Article 4(h) lets any single member state invade a neighbor on its own decision", why:"Intervention under Article 4(h) needs a decision of the AU Assembly. It is not a right for one state acting alone."}]},
+     {t:"The AU copied R2P into its Act after world leaders endorsed it in 2005", why:"The order is the other way around. The AU’s Constitutive Act was adopted in 2000, five years before the 2005 World Summit."},
+     {t:"The AU wrote a right to intervene over grave crimes into its treaty in 2000, before world leaders endorsed R2P in 2005", ok:true, why:"Under Article 4(h), the AU can intervene over war crimes, genocide and crimes against humanity if its Assembly decides to. This is a shift from non-interference to non-indifference."},
+     {t:"The AU Act keeps the OAU’s strict rule of non-interference, so it rejects R2P’s ideas", why:"The AU replaced the OAU partly because its members wanted to move away from strict non-interference after the tragedies of the 1990s."},
+     {t:"Article 4(h) lets any single member state invade a neighbor on its own decision", why:"Intervention under Article 4(h) needs a decision of the AU Assembly. A single state can’t use it to act alone."}]},
    {id:"e2u23-cp11", lesson:"e2u23-l8", level:3, q:"Country P wins a WTO case showing that Country Q’s subsidies break the rules. Q does not change its policy, so P raises tariffs on some of Q’s goods, as the rules allow. What does this show about how international rules are enforced?", options:[
-     {t:"The WTO has its own police force that fines countries", why:"No international body has a police force. Enforcement depends on states themselves."},
-     {t:"Enforcement is decentralized. The wronged state itself takes permitted steps to push the other to comply", ok:true, why:"Right. In the WTO the winner may retaliate if the loser doesn’t comply, and in international law generally wronged states use countermeasures. There is no world police."},
-     {t:"The International Criminal Court will now prosecute Q’s trade minister", why:"The ICC tries individuals for genocide, crimes against humanity, war crimes and aggression. It does not try trade disputes."},
-     {t:"P’s tariffs are illegal unless the Security Council authorizes them", why:"The Security Council deals with threats to peace. WTO retaliation after a ruling is allowed under the trade rules themselves."}]},
+     {t:"The WTO has its own police force that fines countries", why:"No international body has its own police force. States themselves have to enforce the rules."},
+     {t:"Enforcement is decentralized. The wronged state itself takes permitted steps to push the other to comply", ok:true, why:"In the WTO, the winner may retaliate if the loser doesn’t comply. In international law generally, wronged states use countermeasures, because there’s no world police."},
+     {t:"The International Criminal Court will now prosecute Q’s trade minister", why:"The ICC tries individuals for genocide, crimes against humanity, war crimes and aggression. It doesn’t deal with trade disputes."},
+     {t:"P’s tariffs are illegal unless the Security Council authorizes them", why:"The Security Council deals with threats to peace. The trade rules themselves allow a state to retaliate after a WTO ruling."}]},
    {id:"e2u23-cp12", lesson:"e2u23-l10", level:3, q:"A small state notices that in the UN General Assembly its vote counts the same as the largest economy’s, but at the IMF its voice is tiny. What explains the difference?", options:[
-     {t:"The Assembly gives each sovereign state one vote. IMF votes follow financial contributions", ok:true, why:"Correct. The principle of sovereign equality gives every member one vote in the Assembly. At the IMF, voting power depends on each member’s financial contribution, so large contributors have far more say."},
+     {t:"The Assembly gives each sovereign state one vote. IMF votes follow financial contributions", ok:true, why:"In the Assembly, sovereign equality gives every member one vote. At the IMF, voting power depends on each member’s financial contribution, so large contributors have far more say."},
      {t:"Both bodies use one state, one vote; the small state is mistaken", why:"The IMF doesn’t use one state, one vote. Voting power there depends on each member’s financial contribution."},
-     {t:"In both bodies votes follow payments, so its UN budget share of 0.001% gives it a tiny Assembly vote", why:"UN budget shares follow ability to pay but don’t buy votes. In the Assembly every member has exactly one vote."},
-     {t:"The IMF gives the Security Council’s five permanent members a veto", why:"The P5 veto belongs to the Security Council only. At the IMF, voting power comes from financial contributions."}]}
+     {t:"In both bodies votes follow payments, so its UN budget share of 0.001% gives it a tiny Assembly vote", why:"UN budget shares depend on what each member can afford, but they don’t buy votes. In the Assembly, every member has one vote."},
+     {t:"The IMF gives the Security Council’s five permanent members a veto", why:"Only the Security Council has the P5 veto. At the IMF, voting power comes from financial contributions."}]}
   ],
   codex:[
    {id:"united-nations", title:"The United Nations", aka:["UN","UN Charter","UN system"], tags:["international relations","international organizations"],
@@ -2126,441 +2126,441 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"e2u23-q01", lesson:"e2u23-l1", level:1, q:"When did the UN Charter enter into force?", options:[
-     {t:"October 24, 1945", ok:true, why:"Correct. It was signed on June 26, 1945, and entered into force on October 24, now United Nations Day."},
-     {t:"June 26, 1945", why:"That is when it was signed in San Francisco. It entered into force once enough states had ratified it."},
-     {t:"1920", why:"1920 is when the League of Nations, the UN’s predecessor, was founded."},
-     {t:"December 10, 1948", why:"That is the day, three years later, when the General Assembly adopted the Universal Declaration of Human Rights."}
+     {t:"October 24, 1945", ok:true, why:"The Charter was signed on June 26, 1945, and entered into force on October 24, which is now United Nations Day."},
+     {t:"June 26, 1945", why:"On this day the Charter was signed in San Francisco. It entered into force later, once enough states had ratified it."},
+     {t:"1920", why:"The League of Nations, which came before the UN, was founded in 1920."},
+     {t:"December 10, 1948", why:"On this day, three years later, the General Assembly adopted the Universal Declaration of Human Rights."}
    ]},
    {id:"e2u23-q02", lesson:"e2u23-l6", level:2, q:"A draft Security Council resolution gets 8 votes in favor, none against and 7 abstentions, including all five permanent members. What happens?", options:[
-     {t:"It fails, because it has fewer than nine yes votes", ok:true, why:"Correct. A decision needs nine yes votes and no permanent “no”. There is no veto here, but 8 yes votes are not enough."},
-     {t:"It passes, because no permanent member voted no", why:"There is no veto, but the nine yes votes are also needed. With 8, it fails."},
-     {t:"It fails, because five permanent abstentions count as five vetoes", why:"By long practice an abstention is not a veto. It fails only because it has 8 yes votes, not 9."},
+     {t:"It fails, because it has fewer than nine yes votes", ok:true, why:"A decision needs nine yes votes and no permanent “no”. Nobody used a veto here, but 8 yes votes aren’t enough."},
+     {t:"It passes, because no permanent member voted no", why:"There’s no veto, but a resolution also needs nine yes votes. This one has only 8, so it fails."},
+     {t:"It fails, because five permanent abstentions count as five vetoes", why:"By long practice, an abstention isn’t a veto. The draft fails only because it has 8 yes votes, not 9."},
      {t:"It passes, because more members voted yes than no", why:"The Council doesn’t use a simple majority of those voting. Article 27 requires nine yes votes."}
    ]},
    {id:"e2u23-q03", lesson:"e2u23-l1", level:1, q:"Which UN organ includes all 193 members, each with one vote?", options:[
-     {t:"The General Assembly", ok:true, why:"Correct. Every member, large or small, has one vote there."},
-     {t:"The Security Council", why:"The Council has only 15 members."},
-     {t:"The Economic and Social Council", why:"ECOSOC has 54 members elected by the Assembly."},
-     {t:"The Secretariat", why:"The Secretariat is the UN’s staff, not a body of member states."}
+     {t:"The General Assembly", ok:true, why:"Every member, large or small, has one vote in the General Assembly."},
+     {t:"The Security Council", why:"The Security Council has only 15 members."},
+     {t:"The Economic and Social Council", why:"ECOSOC has only 54 members, and the Assembly elects them."},
+     {t:"The Secretariat", why:"The Secretariat is the UN’s staff. Member states don’t sit or vote in it."}
    ]},
    {id:"e2u23-q04", lesson:"e2u23-l1", level:2, q:"Kenji reads a headline: “UN demands ceasefire”. The article says the General Assembly passed the resolution by a large majority. What is the most accurate reading?", options:[
-     {t:"A recommendation with political weight, not a legal order", ok:true, why:"Correct. It doesn’t legally bind the states involved. On peace and security, Assembly resolutions are recommendations; only the Security Council can bind all members."},
-     {t:"The states involved are legally required to stop fighting immediately", why:"That would need a binding Security Council decision. The Assembly recommends."},
-     {t:"UN troops will now enforce the ceasefire", why:"The Assembly cannot order enforcement, and the UN has no standing army of its own."},
+     {t:"A recommendation with political weight, not a legal order", ok:true, why:"On peace and security, Assembly resolutions are recommendations, so this one doesn’t legally bind the states involved. Only the Security Council can bind all members."},
+     {t:"The states involved are legally required to stop fighting immediately", why:"Only a binding Security Council decision could require this. The Assembly can only recommend it."},
+     {t:"UN troops will now enforce the ceasefire", why:"The Assembly can’t order enforcement, and the UN has no standing army of its own."},
      {t:"The resolution is meaningless because the Assembly has no power at all", why:"Assembly resolutions can matter a great deal politically. Sometimes they matter legally too, as evidence of states’ views."}
    ]},
    {id:"e2u23-q05", lesson:"e2u23-l6", level:3, q:"Which explanation for giving the five permanent members a veto fits the history of the UN’s founding best?", options:[
-     {t:"The great powers would only join if it couldn’t act against them", ok:true, why:"Correct. The great powers of 1945 wanted protection for their vital interests, and the League had failed partly because major powers stayed out or left. The veto was a bargain to keep the strongest states inside, a point realists stress."},
-     {t:"The five were the only states that had paid their UN dues in full", why:"Budget payments have nothing to do with the veto; assessments don’t buy votes."},
-     {t:"The five were chosen by a vote of all the world’s peoples", why:"There was no such vote; the five were the main Allied powers of the Second World War."},
-     {t:"The veto was added in 1965 when the Council was enlarged", why:"The veto was in the Charter from 1945; the 1965 change only added elected seats."}
+     {t:"The great powers would only join if it couldn’t act against them", ok:true, why:"The great powers of 1945 wanted protection for their vital interests, and the League had failed partly because major powers stayed out or left. The veto was a bargain to keep the strongest states inside, as realists point out."},
+     {t:"The five were the only states that had paid their UN dues in full", why:"Budget payments have nothing to do with the veto. Members can’t buy votes with their dues."},
+     {t:"The five were chosen by a vote of all the world’s peoples", why:"The world’s peoples never voted on this. The five were the main Allied powers of the Second World War."},
+     {t:"The veto was added in 1965 when the Council was enlarged", why:"The veto was in the Charter from 1945. The change in 1965 only added elected seats."}
    ]},
    {id:"e2u23-q06", lesson:"e2u23-l1", level:1, q:"What happened to the Trusteeship Council?", options:[
-     {t:"It suspended work in 1994, its job done", ok:true, why:"Correct. Palau, the last trust territory, became independent in 1994. Its job of supervising territories on the way to self-rule was finished."},
-     {t:"It became the Human Rights Council", why:"The Human Rights Council replaced the Commission on Human Rights in 2006."},
-     {t:"It merged with the Security Council in 1965", why:"The 1965 change enlarged the Security Council; it didn’t merge any organs."},
-     {t:"It still governs about a dozen territories", why:"No trust territories remain."}
+     {t:"It suspended work in 1994, its job done", ok:true, why:"Palau, the last trust territory, became independent in 1994. The Council’s job was to supervise territories on the way to self-rule, so that work was finished."},
+     {t:"It became the Human Rights Council", why:"The Human Rights Council did replace another body in 2006, but it was the Commission on Human Rights."},
+     {t:"It merged with the Security Council in 1965", why:"The change in 1965 enlarged the Security Council. It didn’t merge any organs."},
+     {t:"It still governs about a dozen territories", why:"There are no trust territories left to govern."}
    ]},
    {id:"e2u23-q07", lesson:"e2u23-l1", level:1, q:"Which statement about the UN’s specialized agencies, such as WHO and the ILO, is accurate?", options:[
-     {t:"They are separate bodies linked to the UN by agreements", ok:true, why:"Correct. They have their own members, budgets and governing bodies. That is what makes them “specialized agencies” rather than parts of the Secretariat."},
-     {t:"They are departments of the Security Council", why:"They are independent organizations, not parts of the Council."},
-     {t:"All of them were created after 1945", why:"Some are older: the ITU dates from 1865, the UPU from 1874 and the ILO from 1919."},
-     {t:"They can impose binding sanctions on states that break rules", why:"Binding sanctions on peace and security come from the Security Council."}
+     {t:"They are separate bodies linked to the UN by agreements", ok:true, why:"The specialized agencies have their own members, budgets and governing bodies. This makes them different from the parts of the Secretariat."},
+     {t:"They are departments of the Security Council", why:"The agencies are independent organizations. They don’t belong to the Security Council."},
+     {t:"All of them were created after 1945", why:"Some agencies are older. The ITU dates from 1865, the UPU from 1874 and the ILO from 1919."},
+     {t:"They can impose binding sanctions on states that break rules", why:"Only the Security Council can impose binding sanctions on peace and security."}
    ]},
    {id:"e2u23-q08", lesson:"e2u23-l6", level:3, q:"Fatima argues that adding new permanent seats to the Security Council will be very hard. Which fact supports her argument most directly?", options:[
-     {t:"Amendments need ratification by all five permanent members", ok:true, why:"Correct. A Charter amendment must be ratified by two-thirds of members, including all five. Under Article 108 each of the five can block any amendment, including one that changes the Council."},
-     {t:"The General Assembly has 193 members", why:"Size alone doesn’t explain the difficulty; the ratification rule does."},
+     {t:"Amendments need ratification by all five permanent members", ok:true, why:"Under Article 108, two-thirds of members must ratify a Charter amendment, including all five permanent members. So each of the five can block any amendment, including one that changes the Council."},
+     {t:"The General Assembly has 193 members", why:"The size of the Assembly alone doesn’t explain why reform is so hard. The ratification rule does."},
      {t:"The Secretary-General is appointed for five-year terms", why:"The Secretary-General’s term has nothing to do with Charter amendments."},
-     {t:"The UN’s regular budget is shared by a scale of assessments", why:"Budget rules don’t govern Council reform."}
+     {t:"The UN’s regular budget is shared by a scale of assessments", why:"The budget rules have no effect on whether the Council can be reformed."}
    ]},
    {id:"e2u23-q09", lesson:"e2u23-l6", level:2, q:"Sione’s country pays the minimum share of the UN regular budget, 0.001%. What does that mean for its voice in the General Assembly?", options:[
-     {t:"It still has one vote, exactly like the country paying 22%", ok:true, why:"Correct. Sovereign equality means one state, one vote, whatever a member pays."},
-     {t:"Its vote counts for 0.001% of a full vote", why:"Votes aren’t weighted by payments in the Assembly. (They are at the IMF, which is a different organization.)"},
-     {t:"It cannot vote until it pays more", why:"Paying the assessed share keeps full voting rights; only serious arrears can suspend an Assembly vote (Article 19)."},
-     {t:"It can only vote on budget questions", why:"Every member votes on every Assembly question."}
+     {t:"It still has one vote, exactly like the country paying 22%", ok:true, why:"Under sovereign equality, each state has one vote, whatever it pays."},
+     {t:"Its vote counts for 0.001% of a full vote", why:"In the Assembly, votes aren’t weighted by payments. (They are at the IMF, which is a different organization.)"},
+     {t:"It cannot vote until it pays more", why:"A member that pays its assessed share keeps full voting rights. Only serious arrears can suspend its vote in the Assembly (Article 19)."},
+     {t:"It can only vote on budget questions", why:"Every member can vote on every question in the Assembly."}
    ]},
    /* ---- Lesson 2 ---- */
    {id:"e2u23-q10", lesson:"e2u23-l2", level:1, q:"Which feature makes a regional organization supranational?", options:[
-     {t:"Institutions above the states that can make binding rules", ok:true, why:"Correct. These institutions make or enforce rules binding on members. Pooling sovereignty in shared institutions is what “supranational” means."},
-     {t:"Annual summits where leaders issue joint statements and plans", why:"Summits keep decisions with governments: an intergovernmental feature."},
-     {t:"Decisions taken only by consensus", why:"Consensus gives each member a veto, the opposite of supranational design."},
-     {t:"A secretariat that organizes meetings", why:"Almost every organization has one. A secretariat that makes no rules is not above the states."}
+     {t:"Institutions above the states that can make binding rules", ok:true, why:"These institutions make or enforce rules that bind the members. When states pool sovereignty in shared institutions like this, we call it “supranational”."},
+     {t:"Annual summits where leaders issue joint statements and plans", why:"At summits, the governments keep the decisions to themselves, so this is an intergovernmental feature."},
+     {t:"Decisions taken only by consensus", why:"With consensus, each member has a veto. A supranational design works the opposite way."},
+     {t:"A secretariat that organizes meetings", why:"Almost every organization has a secretariat. If it doesn’t make rules, it isn’t above the states."}
    ]},
    {id:"e2u23-q11", lesson:"e2u23-l7", level:1, q:"How was ASEAN founded?", options:[
-     {t:"By the Bangkok Declaration of 1967, signed by five states", ok:true, why:"Correct: August 8, 1967, signed by Indonesia, Malaysia, the Philippines, Singapore and Thailand."},
-     {t:"By a treaty of all ten Southeast Asian states, signed in 1999", why:"1999 is when ASEAN reached ten members, with Cambodia joining."},
-     {t:"By the UN Security Council in 1945", why:"ASEAN was created by its member states, not by the UN."},
-     {t:"As part of the European Union’s expansion", why:"ASEAN is a separate Southeast Asian organization with no link to the EU’s membership."}
+     {t:"By the Bangkok Declaration of 1967, signed by five states", ok:true, why:"Indonesia, Malaysia, the Philippines, Singapore and Thailand signed the declaration on August 8, 1967."},
+     {t:"By a treaty of all ten Southeast Asian states, signed in 1999", why:"In 1999 Cambodia joined, and ASEAN reached ten members. ASEAN itself is older."},
+     {t:"By the UN Security Council in 1945", why:"The member states created ASEAN themselves. The UN didn’t set it up."},
+     {t:"As part of the European Union’s expansion", why:"ASEAN is a separate Southeast Asian organization. It has no link to the EU’s membership."}
    ]},
    {id:"e2u23-q12", lesson:"e2u23-l2", level:2, q:"Four countries agree to remove tariffs on each other’s goods and to charge the same tariff on all goods from outside. What have they created?", options:[
-     {t:"A customs union", ok:true, why:"Correct. Free internal trade plus a common external tariff is a customs union."},
-     {t:"A free trade area", why:"In a free trade area each member keeps its own outside tariffs."},
-     {t:"A monetary union", why:"Nothing here involves a shared currency."},
-     {t:"A military alliance", why:"Trade rules don’t create mutual defense commitments."}
+     {t:"A customs union", ok:true, why:"These countries trade freely with each other and share an external tariff, so they have a customs union."},
+     {t:"A free trade area", why:"In a free trade area, each member keeps its own outside tariffs. These four share one."},
+     {t:"A monetary union", why:"The four countries agreed on tariffs, but they don’t share a currency."},
+     {t:"A military alliance", why:"The agreement is only about trade. The four countries haven’t promised to defend each other."}
    ]},
    {id:"e2u23-q13", lesson:"e2u23-l7", level:1, q:"What is distinctive about Article 4(h) of the African Union’s Constitutive Act?", options:[
-     {t:"It lets the Union intervene in a member over mass atrocities", ok:true, why:"Correct. The grounds are war crimes, genocide and crimes against humanity. Adopted in 2000, it marked a move from non-interference toward non-indifference."},
-     {t:"It creates a single African currency", why:"There is no single AU currency."},
-     {t:"It bans members from ever suspending another member government", why:"In fact the AU suspends governments that take power unconstitutionally."},
-     {t:"It makes the AU part of the United Nations", why:"The AU is a separate regional organization."}
+     {t:"It lets the Union intervene in a member over mass atrocities", ok:true, why:"The AU can intervene over war crimes, genocide and crimes against humanity. The Act was adopted in 2000 and marked a move from non-interference toward non-indifference."},
+     {t:"It creates a single African currency", why:"The AU doesn’t have a single currency."},
+     {t:"It bans members from ever suspending another member government", why:"The AU does suspend governments that take power unconstitutionally."},
+     {t:"It makes the AU part of the United Nations", why:"The AU is a separate regional organization. It isn’t part of the UN."}
    ]},
    {id:"e2u23-q14", lesson:"e2u23-l2", level:3, q:"A scholar argues: “Once European countries shared rules on coal and steel, they found they also needed shared rules on transport, competition and money.” Which theory is this?", options:[
-     {t:"Neofunctionalism: cooperation spills over from one sector to the next", ok:true, why:"Correct. Spillover is the core idea of Ernst Haas’s neofunctionalism."},
-     {t:"Intergovernmentalism: governments only pool power when it serves national interests", why:"Intergovernmentalists stress governments’ choices, not automatic spillover."},
-     {t:"Realism: European states united only to balance a rival power", why:"That is a power-based explanation. The scholar describes cooperation in one area creating pressure in the next: spillover."},
-     {t:"Supranationalism: institutions stand above the states", why:"Supranationalism describes a design, not a theory of why integration happened."}
+     {t:"Neofunctionalism: cooperation spills over from one sector to the next", ok:true, why:"The scholar describes spillover, which is the main idea of Ernst Haas’s neofunctionalism."},
+     {t:"Intergovernmentalism: governments only pool power when it serves national interests", why:"Intergovernmentalists stress the choices of governments. They don’t believe in automatic spillover."},
+     {t:"Realism: European states united only to balance a rival power", why:"Realists would explain this through power. The scholar says that cooperation in one area created pressure in the next, which is called spillover."},
+     {t:"Supranationalism: institutions stand above the states", why:"Supranationalism describes how an organization is designed. It isn’t a theory of why integration happened."}
    ]},
    {id:"e2u23-q15", lesson:"e2u23-l7", level:3, q:"Priya writes: “ASEAN is a failure because it still has no parliament or court like the EU.” What is the strongest criticism of her argument?", options:[
-     {t:"It judges ASEAN by an EU yardstick it never chose", ok:true, why:"Correct. ASEAN’s members deliberately chose a consensus design for their own reasons. Regional organizations should be judged against their own aims; treating the EU as the model is a Eurocentric assumption."},
-     {t:"ASEAN does have a directly elected parliament", why:"It doesn’t. The problem with the argument is its yardstick, not its facts."},
-     {t:"The EU has no court either", why:"The EU has the Court of Justice of the EU."},
-     {t:"ASEAN’s secretariat already makes binding laws for members", why:"ASEAN’s secretariat organizes meetings and makes no binding laws. The problem with the argument is its yardstick."}
+     {t:"It judges ASEAN by an EU yardstick it never chose", ok:true, why:"ASEAN’s members deliberately chose a consensus design for their own reasons, so it’s fairer to judge ASEAN by its own aims. Treating the EU as the model is a Eurocentric assumption."},
+     {t:"ASEAN does have a directly elected parliament", why:"ASEAN doesn’t have one, so Priya’s facts are fine. The problem is the yardstick she uses."},
+     {t:"The EU has no court either", why:"The EU does have a court. It’s called the Court of Justice of the EU."},
+     {t:"ASEAN’s secretariat already makes binding laws for members", why:"ASEAN’s secretariat organizes meetings and doesn’t make binding laws. The problem with Priya’s argument is the yardstick she uses."}
    ]},
    {id:"e2u23-q16", lesson:"e2u23-l7", level:1, q:"What does the Pacific Islands Forum’s 2018 Boe Declaration call the single greatest threat to the region?", options:[
-     {t:"Climate change", ok:true, why:"Correct. For low-lying island states, rising seas and stronger storms threaten livelihoods and security."},
-     {t:"Trade tariffs", why:"Trade matters, but the Boe Declaration names climate change as the greatest threat."},
-     {t:"Cyber attacks", why:"Cybersecurity is mentioned in regional security work. But climate change is named as the greatest threat."},
-     {t:"Piracy", why:"Not the threat the declaration singles out."}
+     {t:"Climate change", ok:true, why:"Many of these island states are low-lying, so rising seas and stronger storms threaten people’s livelihoods and security."},
+     {t:"Trade tariffs", why:"Trade matters to the region, but the Boe Declaration names climate change as the greatest threat."},
+     {t:"Cyber attacks", why:"Regional security work does mention cybersecurity, but the declaration names climate change as the greatest threat."},
+     {t:"Piracy", why:"The declaration doesn’t name piracy as the greatest threat."}
    ]},
    {id:"e2u23-q17", lesson:"e2u23-l7", level:1, q:"Which description of Mercosur is accurate?", options:[
-     {t:"A South American customs union founded in 1991", ok:true, why:"Correct. It was founded by the Treaty of Asunción. Argentina, Brazil, Paraguay and Uruguay founded it; Bolivia joined as a full member in 2024."},
-     {t:"A military alliance formed during the Cold War", why:"Mercosur is a trade bloc founded after the Cold War."},
-     {t:"A currency union using one South American currency", why:"Mercosur members keep their own currencies."},
-     {t:"The trade arm of the Organization of American States", why:"Mercosur is a separate organization."}
+     {t:"A South American customs union founded in 1991", ok:true, why:"Argentina, Brazil, Paraguay and Uruguay founded Mercosur with the Treaty of Asunción. Bolivia joined as a full member in 2024."},
+     {t:"A military alliance formed during the Cold War", why:"Mercosur is a trade bloc, and it was founded after the Cold War."},
+     {t:"A currency union using one South American currency", why:"The members of Mercosur keep their own currencies."},
+     {t:"The trade arm of the Organization of American States", why:"Mercosur is a separate organization. It isn’t part of the Organization of American States."}
    ]},
    {id:"e2u23-q18", lesson:"e2u23-l7", level:2, q:"Tomás is updating an old textbook that says “ASEAN has ten members”. What should the update say?", options:[
-     {t:"ASEAN has eleven members since Timor-Leste joined in October 2025", ok:true, why:"Correct. Timor-Leste was admitted as the eleventh member at the October 2025 summit."},
-     {t:"ASEAN has five members, its founders", why:"ASEAN grew from five founders to ten by 1999, then eleven."},
-     {t:"ASEAN has 27 members", why:"27 is the EU’s membership."},
-     {t:"ASEAN has 55 members", why:"55 is the African Union’s membership."}
+     {t:"ASEAN has eleven members since Timor-Leste joined in October 2025", ok:true, why:"ASEAN admitted Timor-Leste as its eleventh member at its summit in October 2025."},
+     {t:"ASEAN has five members, its founders", why:"ASEAN started with five founders, but it had grown to ten members by 1999. Now it has eleven."},
+     {t:"ASEAN has 27 members", why:"The EU has 27 members, not ASEAN."},
+     {t:"ASEAN has 55 members", why:"The African Union has 55 members, not ASEAN."}
    ]},
    /* ---- Lesson 3 ---- */
    {id:"e2u23-q19", lesson:"e2u23-l3", level:1, q:"What two elements does customary international law require?", options:[
-     {t:"General state practice and opinio juris", ok:true, why:"Correct. Opinio juris is the belief that the practice is legally required. Without the belief in legal obligation, a practice is only courtesy."},
-     {t:"A signed treaty and a Security Council vote", why:"Custom is unwritten and needs neither."},
-     {t:"An ICJ judgment and a General Assembly resolution", why:"These can be evidence of custom, but custom comes from practice plus opinio juris."},
-     {t:"Ratification by all five permanent members", why:"Ratification belongs to treaties, not custom."}
+     {t:"General state practice and opinio juris", ok:true, why:"Opinio juris is the belief that the practice is legally required. Without this belief, a practice is only courtesy."},
+     {t:"A signed treaty and a Security Council vote", why:"Custom is unwritten. It doesn’t need a treaty or a vote."},
+     {t:"An ICJ judgment and a General Assembly resolution", why:"A judgment or a resolution can be evidence of custom, but custom itself comes from practice plus opinio juris."},
+     {t:"Ratification by all five permanent members", why:"States ratify treaties. Custom doesn’t need to be ratified."}
    ]},
    {id:"e2u23-q20", lesson:"e2u23-l3", level:2, q:"Country M ratified a treaty ten years ago. A new government says: “We never agreed to this treaty, so we aren’t bound by it.” What is the most accurate response?", options:[
-     {t:"M is still bound; to leave, it must withdraw under the treaty’s own rules", ok:true, why:"Correct. The state, not the government of the day, consented by ratifying. Treaties must be kept in good faith (pacta sunt servanda), and leaving needs a lawful withdrawal."},
-     {t:"M is right: a new government may ignore its predecessors’ treaties", why:"Treaties bind the state. A change of government doesn’t cancel its obligations."},
-     {t:"M is bound only if the ICJ orders it to be", why:"Ratification already binds M. The ICJ applies the law; it doesn’t make treaties binding."},
-     {t:"M is bound forever and can never leave", why:"Many treaties allow withdrawal under their own rules. Until M withdraws lawfully, though, it is bound."}
+     {t:"M is still bound; to leave, it must withdraw under the treaty’s own rules", ok:true, why:"When M ratified, the state itself agreed, not only the government of that time. Treaties must be kept in good faith (pacta sunt servanda), and M can only leave through a lawful withdrawal."},
+     {t:"M is right: a new government may ignore its predecessors’ treaties", why:"A treaty binds the state. Its obligations don’t end when the government changes."},
+     {t:"M is bound only if the ICJ orders it to be", why:"M has been bound since it ratified the treaty. The ICJ applies the law, but it isn’t needed to make a treaty binding."},
+     {t:"M is bound forever and can never leave", why:"Many treaties let states withdraw under certain rules. Until M withdraws lawfully, though, it’s bound."}
    ]},
    {id:"e2u23-q21", lesson:"e2u23-l3", level:1, q:"Which of these is a jus cogens norm that no treaty can override?", options:[
-     {t:"The ban on torture", ok:true, why:"Correct. It is among the peremptory norms widely recognized, with the bans on genocide, slavery and aggression."},
-     {t:"The rule that states pay UN dues on time", why:"That is an ordinary Charter obligation, not a peremptory norm."},
-     {t:"A trade agreement’s tariff schedule", why:"Treaty tariff rules can be changed by agreement; jus cogens cannot."},
-     {t:"The custom of saluting foreign ships", why:"That is a courtesy, not even a legal rule."}
+     {t:"The ban on torture", ok:true, why:"The ban on torture is widely recognized as a peremptory norm, like the bans on genocide, slavery and aggression."},
+     {t:"The rule that states pay UN dues on time", why:"Paying dues is an ordinary obligation under the Charter. It isn’t a peremptory norm."},
+     {t:"A trade agreement’s tariff schedule", why:"States can agree to change the tariffs in a treaty. They can’t do that with jus cogens."},
+     {t:"The custom of saluting foreign ships", why:"Saluting foreign ships is a courtesy. It isn’t even a legal rule."}
    ]},
    {id:"e2u23-q22", lesson:"e2u23-l8", level:1, q:"Who can be a party to a contentious case at the International Court of Justice?", options:[
-     {t:"Only states", ok:true, why:"Correct. Individuals, companies and NGOs can’t bring or face cases there."},
-     {t:"Any individual whose rights were violated", why:"Individuals go to regional human rights courts or UN treaty bodies, not the ICJ."},
-     {t:"Individuals accused of war crimes", why:"They are tried by the ICC, special tribunals or national courts."},
-     {t:"Multinational companies", why:"Companies can’t be parties at the ICJ; their home state might bring a claim on their behalf."}
+     {t:"Only states", ok:true, why:"Individuals, companies and NGOs can’t bring a case to the ICJ or be sued there."},
+     {t:"Any individual whose rights were violated", why:"Individuals can go to regional human rights courts or UN treaty bodies, but not to the ICJ."},
+     {t:"Individuals accused of war crimes", why:"People accused of war crimes are tried by the ICC, special tribunals or national courts."},
+     {t:"Multinational companies", why:"Companies can’t be parties at the ICJ, though their home state might bring a claim on their behalf."}
    ]},
    {id:"e2u23-q23", lesson:"e2u23-l8", level:3, q:"A militia leader from a Rome Statute state party is accused of war crimes. Her own country’s courts have opened a genuine, well-run prosecution. What does this mean for the ICC?", options:[
-     {t:"The ICC should not take the case, because of complementarity", ok:true, why:"Correct. The ICC is a court of last resort and steps back when national courts genuinely act."},
-     {t:"The ICC must take over, because international courts always come first", why:"It’s the reverse: national courts have the first responsibility."},
-     {t:"The ICJ will try her instead", why:"The ICJ hears cases between states, not criminal cases against people."},
-     {t:"Nobody can try her, because she is a national of a state party", why:"Being from a state party is what gives the ICC potential jurisdiction; here the national court is acting."}
+     {t:"The ICC should not take the case, because of complementarity", ok:true, why:"The ICC is a court of last resort. It steps back when national courts genuinely act, as they do here."},
+     {t:"The ICC must take over, because international courts always come first", why:"National courts come first. They have the main responsibility for trying these crimes."},
+     {t:"The ICJ will try her instead", why:"The ICJ hears cases between states. It doesn’t try people for crimes."},
+     {t:"Nobody can try her, because she is a national of a state party", why:"Because she’s from a state party, the ICC could have jurisdiction over her. But her own country’s courts are already prosecuting her."}
    ]},
    {id:"e2u23-q24", lesson:"e2u23-l3", level:2, q:"The Paris climate agreement was adopted in December 2015 but entered into force only on November 4, 2016. Why the gap?", options:[
-     {t:"Enough parties, covering enough global emissions, had to ratify or join first", ok:true, why:"Correct. It needed at least 55 parties covering at least 55% of global emissions. Many treaties set a threshold before they enter into force."},
-     {t:"The Security Council had to approve it first, as it must for every major treaty on climate", why:"Treaties don’t need Council approval to enter into force."},
-     {t:"All UN members had to ratify it first", why:"The threshold was 55 parties and 55% of emissions, not every member."},
-     {t:"The ICJ had to declare it valid", why:"Courts don’t approve treaties before they enter into force."}
+     {t:"Enough parties, covering enough global emissions, had to ratify or join first", ok:true, why:"The agreement needed at least 55 parties covering at least 55% of global emissions. Many treaties set a threshold like this before they enter into force."},
+     {t:"The Security Council had to approve it first, as it must for every major treaty on climate", why:"Treaties can enter into force without the Security Council’s approval."},
+     {t:"All UN members had to ratify it first", why:"The agreement needed 55 parties and 55% of emissions. It didn’t need every UN member."},
+     {t:"The ICJ had to declare it valid", why:"Treaties enter into force without a court’s approval."}
    ]},
    {id:"e2u23-q25", lesson:"e2u23-l8", level:2, q:"Which statement best expresses a realist view of international law?", options:[
-     {t:"States follow it when it suits them; the powerful break it", ok:true, why:"Correct. Powerful states break it when vital interests are at stake. Realists see law as reflecting the distribution of power."},
-     {t:"Legal rules reduce uncertainty, so states have good reasons to keep them", why:"That is the liberal institutionalist view."},
-     {t:"Legal norms shape what states see as legitimate and who they think they are", why:"That is a constructivist view."},
-     {t:"International law grew out of colonial encounters and is applied selectively", why:"That is the TWAIL and postcolonial critique."}
+     {t:"States follow it when it suits them; the powerful break it", ok:true, why:"Realists believe that law reflects the distribution of power, so powerful states break it when their vital interests are at stake."},
+     {t:"Legal rules reduce uncertainty, so states have good reasons to keep them", why:"Liberal institutionalists see law this way. They stress that rules reduce uncertainty."},
+     {t:"Legal norms shape what states see as legitimate and who they think they are", why:"Constructivists see law this way. They stress norms, legitimacy and identity."},
+     {t:"International law grew out of colonial encounters and is applied selectively", why:"This is the critique made by TWAIL and postcolonial scholars."}
    ]},
    {id:"e2u23-q26", lesson:"e2u23-l8", level:2, q:"After State B harasses State A’s diplomats, State A restricts B’s diplomats in the same way until the harassment stops. Which mechanism of compliance is this?", options:[
-     {t:"Reciprocity", ok:true, why:"Correct. Each state treats the other as it is treated, which gives both a reason to keep the rules."},
-     {t:"Jus cogens", why:"Jus cogens is a category of fundamental norms, not a way of enforcing them."},
-     {t:"Complementarity", why:"Complementarity governs when the ICC acts."},
-     {t:"An advisory opinion", why:"Advisory opinions come from the ICJ, at the request of UN bodies."}
+     {t:"Reciprocity", ok:true, why:"Each state treats the other the way it is treated, so both have a reason to keep the rules."},
+     {t:"Jus cogens", why:"Jus cogens is a category of fundamental norms. It isn’t a way to make states follow them."},
+     {t:"Complementarity", why:"Complementarity decides when the ICC can act. State A is responding to B by itself."},
+     {t:"An advisory opinion", why:"The ICJ gives advisory opinions when UN bodies ask for them. No court is involved here."}
    ]},
    {id:"e2u23-q27", lesson:"e2u23-l8", level:3, q:"Which claim would a scholar in the Third World Approaches to International Law (TWAIL) movement most likely make?", options:[
-     {t:"International law took shape under colonialism", ok:true, why:"Correct. It is often enforced selectively, though newer states have also used it to win rights. TWAIL scholars such as Antony Anghie study these colonial roots and the uses of law by formerly colonized states."},
-     {t:"International law is a neutral science untouched by history", why:"TWAIL argues precisely the opposite."},
-     {t:"Only great powers should make international law", why:"TWAIL criticizes great-power dominance of law-making."},
-     {t:"Customary law has no role today", why:"TWAIL doesn’t claim custom is irrelevant; it examines whose practice formed it."}
+     {t:"International law took shape under colonialism", ok:true, why:"TWAIL scholars such as Antony Anghie study the colonial roots of international law. They say it’s often enforced selectively, though formerly colonized states have also used it to win rights."},
+     {t:"International law is a neutral science untouched by history", why:"TWAIL scholars argue the opposite. They say that history has shaped international law."},
+     {t:"Only great powers should make international law", why:"TWAIL scholars criticize how much great powers control the making of law."},
+     {t:"Customary law has no role today", why:"TWAIL scholars don’t say that custom is irrelevant. They ask whose practice formed it."}
    ]},
    /* ---- Lesson 4 ---- */
    {id:"e2u23-q28", lesson:"e2u23-l4", level:1, q:"Who adopted the Universal Declaration of Human Rights, and when?", options:[
-     {t:"The General Assembly, in Paris, on December 10, 1948", ok:true, why:"Correct: the UN General Assembly adopted it with 48 votes in favor, none against, 8 abstentions."},
-     {t:"The Security Council, in New York, in 1945", why:"1945 is the Charter; the Security Council didn’t adopt the UDHR."},
-     {t:"The Council of Europe, in Strasbourg, in November 1950", why:"In 1950 the Council of Europe adopted the European Convention on Human Rights."},
-     {t:"The International Court of Justice, in 1966", why:"1966 is when the two Covenants were adopted; courts don’t adopt declarations."}
+     {t:"The General Assembly, in Paris, on December 10, 1948", ok:true, why:"The UN General Assembly adopted it with 48 votes in favor, none against and 8 abstentions."},
+     {t:"The Security Council, in New York, in 1945", why:"The UN Charter dates from 1945. The UDHR came later, and the Security Council didn’t adopt it."},
+     {t:"The Council of Europe, in Strasbourg, in November 1950", why:"In 1950 the Council of Europe adopted a different text, the European Convention on Human Rights."},
+     {t:"The International Court of Justice, in 1966", why:"The two Covenants were adopted in 1966. Courts don’t adopt declarations."}
    ]},
    {id:"e2u23-q29", lesson:"e2u23-l4", level:1, q:"What is the legal status of the Universal Declaration of Human Rights?", options:[
-     {t:"A declaration, not a treaty", ok:true, why:"Correct. Binding obligations come from later treaties and, for some rights, customary law. Its ideas were made binding in the Covenants and other treaties."},
-     {t:"A treaty ratified by every state", why:"It was never a treaty open to ratification."},
-     {t:"A Security Council resolution binding all members", why:"It was adopted by the General Assembly."},
-     {t:"A judgment of the ICJ", why:"The ICJ didn’t create it."}
+     {t:"A declaration, not a treaty", ok:true, why:"The Declaration’s ideas were made binding later, in the Covenants and other treaties. Some of its rights are also binding as customary law."},
+     {t:"A treaty ratified by every state", why:"The Declaration was never a treaty, so states couldn’t ratify it."},
+     {t:"A Security Council resolution binding all members", why:"The General Assembly adopted the Declaration, not the Security Council."},
+     {t:"A judgment of the ICJ", why:"The ICJ didn’t write or adopt the Declaration."}
    ]},
    {id:"e2u23-q30", lesson:"e2u23-l4", level:1, q:"Which process reviews the human rights record of every UN member state?", options:[
-     {t:"The Universal Periodic Review of the Human Rights Council", ok:true, why:"Correct. Every member is reviewed by other states every few years."},
-     {t:"The Security Council’s annual human rights vote", why:"There is no such vote."},
-     {t:"The ICC’s annual audit of states", why:"The ICC tries individuals; it doesn’t review states’ records."},
-     {t:"The World Bank’s country reports", why:"The World Bank reports on development, not a review of human rights records."}
+     {t:"The Universal Periodic Review of the Human Rights Council", ok:true, why:"In this review, every UN member is reviewed by other states every few years."},
+     {t:"The Security Council’s annual human rights vote", why:"The Security Council doesn’t hold a vote like this."},
+     {t:"The ICC’s annual audit of states", why:"The ICC tries individuals. It doesn’t review the records of states."},
+     {t:"The World Bank’s country reports", why:"The World Bank’s reports are about development. They don’t review human rights records."}
    ]},
    {id:"e2u23-q31", lesson:"e2u23-l4", level:3, q:"Which statement describes the 1993 debate about universal human rights fairly?", options:[
-     {t:"Bangkok stressed context and Vienna universality; both have support", ok:true, why:"Correct. The Bangkok Declaration stressed regional differences and non-interference. The Vienna Declaration called all rights universal, indivisible and interdependent. Scholars from many regions argue both sides. This answer presents both positions and who held them, without taking sides."},
-     {t:"Asian states rejected human rights entirely in 1993", why:"This goes too far. The Bangkok Declaration accepted universal rights, but stressed local context."},
-     {t:"The Vienna conference proved that human rights are only a Western idea", why:"The conference said rights are universal. The claim also ignores the many drafters from outside the West."},
-     {t:"The debate ended in 1993 and nobody discusses it now", why:"It remains an active discussion in scholarship and diplomacy."}
+     {t:"Bangkok stressed context and Vienna universality; both have support", ok:true, why:"The Bangkok Declaration stressed regional differences and non-interference. The Vienna Declaration called all rights universal, indivisible and interdependent. Scholars from many regions argue both sides, and this answer presents both positions without choosing one."},
+     {t:"Asian states rejected human rights entirely in 1993", why:"This goes too far. The Bangkok Declaration accepted universal rights but stressed local context."},
+     {t:"The Vienna conference proved that human rights are only a Western idea", why:"The conference said that rights are universal. This claim also ignores the many drafters from outside the West."},
+     {t:"The debate ended in 1993 and nobody discusses it now", why:"Scholars and diplomats still discuss this question today."}
    ]},
    {id:"e2u23-q32", lesson:"e2u23-l9", level:1, q:"Which four crimes does the responsibility to protect cover?", options:[
-     {t:"Genocide, war crimes, ethnic cleansing and crimes against humanity", ok:true, why:"Correct, as set out in paragraphs 138–139 of the 2005 World Summit Outcome."},
-     {t:"Genocide, terrorism, corruption and piracy", why:"R2P is limited to mass-atrocity crimes. Terrorism, corruption and piracy aren’t among them."},
-     {t:"Any human rights violation", why:"R2P was deliberately limited to four crimes."},
-     {t:"Aggression, drug trafficking, cybercrime and large-scale financial fraud", why:"None of these is part of R2P’s scope."}
+     {t:"Genocide, war crimes, ethnic cleansing and crimes against humanity", ok:true, why:"These four crimes are listed in paragraphs 138–139 of the 2005 World Summit Outcome."},
+     {t:"Genocide, terrorism, corruption and piracy", why:"R2P covers only mass-atrocity crimes. Terrorism, corruption and piracy aren’t among them."},
+     {t:"Any human rights violation", why:"R2P was deliberately limited to four crimes, so it doesn’t cover every violation."},
+     {t:"Aggression, drug trafficking, cybercrime and large-scale financial fraud", why:"R2P doesn’t cover any of these crimes."}
    ]},
    {id:"e2u23-q33", lesson:"e2u23-l9", level:2, q:"A government ignores repeated warnings while its forces attack villages. The Security Council sends a mediator and threatens targeted sanctions on the leaders responsible. Under R2P, which pillar is this?", options:[
-     {t:"Pillar three, using peaceful tools first", ok:true, why:"Correct. The state is clearly failing, so this is a collective response through the UN. Pillar three starts with diplomacy and sanctions; force is a last resort."},
-     {t:"Pillar two: helping a state that asked for help", why:"Pillar two is help a state wants. This government ignored warnings and is itself the threat."},
-     {t:"Pillar one: the state protecting its own people", why:"Pillar one is the state’s own duty. Here the state’s forces are attacking villages."},
-     {t:"It isn’t R2P, because no force is used", why:"Most R2P action is not military. Mediation and sanctions are part of pillar three."}
+     {t:"Pillar three, using peaceful tools first", ok:true, why:"The state is clearly failing to protect its people, so the UN responds collectively. Pillar three starts with diplomacy and sanctions, and force is a last resort."},
+     {t:"Pillar two: helping a state that asked for help", why:"Pillar two is for states that want help. This government ignored the warnings, and its own forces are the threat."},
+     {t:"Pillar one: the state protecting its own people", why:"Pillar one is the state’s own duty to protect its people. Here the state’s forces are attacking villages."},
+     {t:"It isn’t R2P, because no force is used", why:"Most R2P action isn’t military. Mediation and sanctions are part of pillar three."}
    ]},
    {id:"e2u23-q34", lesson:"e2u23-l9", level:3, q:"Why is Libya in 2011 a turning point in debates about R2P?", options:[
-     {t:"Critics said a civilian-protection mandate became regime change", ok:true, why:"Correct. The Council authorized measures to protect civilians, but critics argued the operation went on to change the regime, which made several states wary of later R2P mandates. Resolution 1973 passed with five abstentions, and the debate about how it was carried out still shapes R2P discussions."},
-     {t:"It was the first time R2P was used without any Security Council vote", why:"Resolution 1973 was a Council decision."},
-     {t:"All five permanent members voted against it", why:"No permanent member voted against; China and Russia abstained."},
-     {t:"It ended all debate about R2P", why:"It intensified the debate."}
+     {t:"Critics said a civilian-protection mandate became regime change", ok:true, why:"The Council authorized measures to protect civilians in Resolution 1973, which passed with five abstentions. Critics argued that the operation went on to change the regime. This made several states wary of later R2P mandates, and it still shapes the debate."},
+     {t:"It was the first time R2P was used without any Security Council vote", why:"The Security Council did vote on it, and the result was Resolution 1973."},
+     {t:"All five permanent members voted against it", why:"No permanent member voted against it. China and Russia abstained."},
+     {t:"It ended all debate about R2P", why:"The debate about R2P became more intense after Libya."}
    ]},
    {id:"e2u23-q35", lesson:"e2u23-l4", level:1, q:"Which region has no region-wide human rights court?", options:[
-     {t:"Asia and the Pacific", ok:true, why:"Correct. ASEAN has a declaration and a commission, but there is no region-wide court in Asia or the Pacific."},
+     {t:"Asia and the Pacific", ok:true, why:"ASEAN has a declaration and a commission, but there’s no region-wide court in Asia or the Pacific."},
      {t:"Europe", why:"Europe has the European Court of Human Rights in Strasbourg."},
      {t:"The Americas", why:"The Americas have the Inter-American Court in San José."},
      {t:"Africa", why:"Africa has the African Court on Human and Peoples’ Rights in Arusha."}
    ]},
    {id:"e2u23-q36", lesson:"e2u23-l9", level:3, q:"Mei reads a blog claiming “NATO used the responsibility to protect to justify bombing Kosovo in 1999.” What is wrong with this?", options:[
-     {t:"R2P did not exist yet; it was endorsed in 2005", ok:true, why:"Correct. The commission’s report came in 2001 and leaders endorsed R2P in 2005; the Kosovo debate helped inspire it. The controversy over action without Council authorization was one reason the R2P idea was developed."},
-     {t:"Nothing: R2P was agreed in 1945", why:"R2P dates from 2001–2005, not the Charter."},
-     {t:"Kosovo was authorized by the Security Council under R2P", why:"There was no Council authorization, which is why the action was so debated."},
+     {t:"R2P did not exist yet; it was endorsed in 2005", ok:true, why:"The commission’s report came out in 2001, and leaders endorsed R2P in 2005. The controversy over Kosovo, where NATO acted without Council authorization, was one reason the idea was developed."},
+     {t:"Nothing: R2P was agreed in 1945", why:"R2P dates from 2001–2005. It wasn’t part of the Charter in 1945."},
+     {t:"Kosovo was authorized by the Security Council under R2P", why:"The Council didn’t authorize the action, which is why people debated it so much."},
      {t:"NATO is part of the UN, so it didn’t need justification", why:"NATO is a separate alliance, and any use of force needs a legal basis."}
    ]},
    /* ---- Lesson 5 ---- */
    {id:"e2u23-q37", lesson:"e2u23-l5", level:1, q:"What does comparative advantage depend on?", options:[
-     {t:"Which producer has the lower opportunity cost", ok:true, why:"Correct. Even a less productive country can have a comparative advantage."},
-     {t:"Which producer makes more of the good per worker", why:"That is absolute advantage."},
-     {t:"Which country pays lower wages", why:"Wages affect costs, but comparative advantage depends on opportunity cost: what each country gives up to make the good."},
-     {t:"Which country has more WTO votes", why:"WTO decisions are by consensus; votes don’t define comparative advantage."}
+     {t:"Which producer has the lower opportunity cost", ok:true, why:"The producer with the lower opportunity cost has the advantage, so even a less productive country can have one."},
+     {t:"Which producer makes more of the good per worker", why:"Making more per worker is called absolute advantage."},
+     {t:"Which country pays lower wages", why:"Wages affect costs, but comparative advantage depends on opportunity cost, which is what each country gives up to make the good."},
+     {t:"Which country has more WTO votes", why:"WTO votes have nothing to do with comparative advantage. WTO members decide by consensus anyway."}
    ]},
    {id:"e2u23-q38", lesson:"e2u23-l5", level:2, q:"Amara’s store paid US$30 in tariff on an imported bicycle valued at US$200. What was the tariff rate? (Practice figures.)", options:[
-     {t:"15%", ok:true, why:"Correct: 30 ÷ 200 = 0.15, and 0.15 × 100 = 15%."},
-     {t:"30%", why:"30 is the tariff in dollars, not the rate. Divide it by the value: 30 ÷ 200."},
-     {t:"6.7%", why:"That divides 200 by 30 and then by 100. The rate is tariff ÷ value: 30 ÷ 200 = 15%."},
-     {t:"0.15%", why:"0.15 is the decimal. Multiply by 100 to get the percentage: 15%."}
+     {t:"15%", ok:true, why:"Divide the tariff by the value: 30 ÷ 200 = 0.15. Then 0.15 × 100 = 15%."},
+     {t:"30%", why:"30 is the tariff in dollars. To find the rate, divide it by the value: 30 ÷ 200."},
+     {t:"6.7%", why:"You divided 200 by 30, which is the wrong way around. The rate is tariff ÷ value: 30 ÷ 200 = 15%."},
+     {t:"0.15%", why:"0.15 is the rate as a decimal. Multiply by 100 to get the percentage: 15%."}
    ]},
    {id:"e2u23-q39", lesson:"e2u23-l5", level:1, q:"When did the World Trade Organization begin, and what did it grow out of?", options:[
-     {t:"1995, growing out of the GATT", ok:true, why:"Correct. It began on January 1, 1995, growing out of the GATT of 1947. The Uruguay Round of GATT talks created the WTO."},
-     {t:"1944, at the Bretton Woods conference", why:"Bretton Woods created the IMF and the World Bank."},
-     {t:"1957, with the Treaties of Rome", why:"The Treaties of Rome created the European Economic Community."},
-     {t:"2015, with the SDGs", why:"The SDGs are development goals, not the WTO."}
+     {t:"1995, growing out of the GATT", ok:true, why:"The WTO began on January 1, 1995. It was created in the Uruguay Round of talks under the GATT, which dates from 1947."},
+     {t:"1944, at the Bretton Woods conference", why:"The Bretton Woods conference created the IMF and the World Bank, but not the WTO."},
+     {t:"1957, with the Treaties of Rome", why:"The Treaties of Rome created the European Economic Community, not the WTO."},
+     {t:"2015, with the SDGs", why:"The SDGs are development goals from 2015. They didn’t create the WTO."}
    ]},
    {id:"e2u23-q40", lesson:"e2u23-l11", level:3, q:"An economist argues: “The prices of coffee and copper tend to fall over time compared with the prices of machines. So countries that export raw materials keep falling behind.” Which perspective, and whose idea, is this?", options:[
-     {t:"Structuralism: the Prebisch–Singer argument from 1950", ok:true, why:"Correct. Raúl Prebisch and Hans Singer argued that the terms of trade move against raw-material exporters."},
-     {t:"Liberalism: Ricardo’s comparative advantage", why:"Ricardo argued that both sides gain from specialization. This argument says that specializing in raw materials is a trap."},
-     {t:"Mercantilism: Alexander Hamilton’s report on manufactures", why:"Hamilton argued for protecting infant industry. But the terms-of-trade argument is Prebisch and Singer’s."},
-     {t:"Neofunctionalism: Ernst Haas", why:"Haas studied European integration, not commodity prices."}
+     {t:"Structuralism: the Prebisch–Singer argument from 1950", ok:true, why:"Raúl Prebisch and Hans Singer argued that the terms of trade move against countries that export raw materials."},
+     {t:"Liberalism: Ricardo’s comparative advantage", why:"Ricardo argued that both sides gain from specialization. This economist says that specializing in raw materials is a trap."},
+     {t:"Mercantilism: Alexander Hamilton’s report on manufactures", why:"Hamilton argued for protecting infant industries. The argument about the terms of trade comes from Prebisch and Singer."},
+     {t:"Neofunctionalism: Ernst Haas", why:"Haas studied European integration. He didn’t write about commodity prices."}
    ]},
    {id:"e2u23-q41", lesson:"e2u23-l10", level:1, q:"Which institutions were created at the Bretton Woods conference in 1944?", options:[
-     {t:"The International Monetary Fund and the World Bank", ok:true, why:"Correct. They are still called the Bretton Woods institutions."},
+     {t:"The International Monetary Fund and the World Bank", ok:true, why:"The IMF and the World Bank are still called the Bretton Woods institutions."},
      {t:"The UN and the Security Council", why:"The UN was founded by the Charter in 1945."},
-     {t:"The WTO and UNCTAD", why:"UNCTAD began in 1964 and the WTO in 1995."},
-     {t:"The European Union and the euro", why:"These came much later, from European treaties."}
+     {t:"The WTO and UNCTAD", why:"UNCTAD began in 1964 and the WTO in 1995, long after the conference."},
+     {t:"The European Union and the euro", why:"The EU and the euro came much later and were created by European treaties."}
    ]},
    {id:"e2u23-q42", lesson:"e2u23-l10", level:2, q:"A country’s currency is collapsing and it can’t pay for essential imports. It asks for a short-term loan and is told the loan comes with policy conditions. Which institution is it most likely dealing with?", options:[
-     {t:"The International Monetary Fund", ok:true, why:"Correct. Balance-of-payments crises are the IMF’s core lending role, and its loans carry conditionality."},
-     {t:"The World Trade Organization", why:"The WTO sets trade rules; it doesn’t lend money."},
-     {t:"The International Court of Justice", why:"The ICJ settles legal disputes; it has no money to lend."},
-     {t:"The Human Rights Council", why:"The Council deals with human rights, not loans."}
+     {t:"The International Monetary Fund", ok:true, why:"The IMF mainly lends to countries in a balance-of-payments crisis, and its loans come with conditions."},
+     {t:"The World Trade Organization", why:"The WTO sets trade rules. It doesn’t lend money."},
+     {t:"The International Court of Justice", why:"The ICJ settles legal disputes. It has no money to lend."},
+     {t:"The Human Rights Council", why:"The Human Rights Council deals with human rights. It doesn’t give loans."}
    ]},
    {id:"e2u23-q43", lesson:"e2u23-l12", level:1, q:"Which statement about the Sustainable Development Goals is accurate?", options:[
-     {t:"There are 17 goals for every country", ok:true, why:"Correct. The 17 goals have 169 targets for 2030. They were adopted by all UN members on September 25, 2015."},
-     {t:"There are 8 goals, for poor countries only", why:"That describes the Millennium Development Goals (2000–2015)."},
-     {t:"They are a binding treaty enforced by the ICJ", why:"The SDGs are a political commitment adopted by the General Assembly, not a treaty."},
-     {t:"They were achieved in 2015", why:"2015 is when they were adopted; their deadline is 2030."}
+     {t:"There are 17 goals for every country", ok:true, why:"All UN members adopted the 17 goals on September 25, 2015. The goals have 169 targets for 2030."},
+     {t:"There are 8 goals, for poor countries only", why:"The Millennium Development Goals (2000–2015) were like this. The SDGs came after them."},
+     {t:"They are a binding treaty enforced by the ICJ", why:"The General Assembly adopted the SDGs as a political commitment. They aren’t a treaty."},
+     {t:"They were achieved in 2015", why:"The goals were adopted in 2015, and their deadline is 2030."}
    ]},
    {id:"e2u23-q44", lesson:"e2u23-l12", level:2, q:"Practice figures: a donor country’s gross national income is US$500 billion and it gives US$2 billion in official aid. What share of GNI is that, compared with the UN’s 0.7% target?", options:[
-     {t:"0.4%, below the 0.7% target", ok:true, why:"Correct: 2 ÷ 500 = 0.004 = 0.4%."},
-     {t:"4%, well above the target", why:"2 ÷ 500 is 0.004, which is 0.4%, not 4%."},
-     {t:"0.04%, far below the target", why:"That is ten times too small: 0.004 × 100 = 0.4%."},
-     {t:"2.5%, above the target", why:"The share is aid ÷ GNI: 2 ÷ 500 = 0.004, which is 0.4%, not 2.5%."}
+     {t:"0.4%, below the 0.7% target", ok:true, why:"Divide the aid by the GNI: 2 ÷ 500 = 0.004, which is 0.4%."},
+     {t:"4%, well above the target", why:"2 ÷ 500 is 0.004. As a percentage, that’s 0.4%, not 4%."},
+     {t:"0.04%, far below the target", why:"Your answer is ten times too small. Multiply the decimal by 100: 0.004 × 100 = 0.4%."},
+     {t:"2.5%, above the target", why:"To find the share, divide aid by GNI: 2 ÷ 500 = 0.004, which is 0.4%, not 2.5%."}
    ]},
    {id:"e2u23-q45", lesson:"e2u23-l12", level:3, q:"The OECD reports that aid fell by 23.1% “in real terms” in 2025 (preliminary data). What does “in real terms” mean, and why does “preliminary” matter?", options:[
-     {t:"It is adjusted for prices, and preliminary figures may change", ok:true, why:"Correct. The figure is adjusted for price changes and exchange rates. Real terms compare like with like over time; preliminary data are first estimates."},
-     {t:"It counts only aid that really arrived, and preliminary means final", why:"“Real terms” is about adjusting for prices, and preliminary means not final."},
-     {t:"It is the figure in US dollars of the day, with no adjustment", why:"That would be “nominal” or “current” terms."},
-     {t:"It includes private charity, and preliminary means estimated by journalists", why:"ODA is government aid, and preliminary figures come from the OECD itself."}
+     {t:"It is adjusted for prices, and preliminary figures may change", ok:true, why:"The figure is adjusted for changes in prices and exchange rates, so you can compare one year fairly with another. Preliminary data are first estimates."},
+     {t:"It counts only aid that really arrived, and preliminary means final", why:"“Real terms” means that the figure is adjusted for prices, and preliminary data aren’t final yet."},
+     {t:"It is the figure in US dollars of the day, with no adjustment", why:"A figure without any adjustment is given in “nominal” or “current” terms."},
+     {t:"It includes private charity, and preliminary means estimated by journalists", why:"ODA is government aid, and the preliminary figures come from the OECD itself."}
    ]},
    /* ---- Added in the December 2026 redo ---- */
    {id:"e2u23-q46", lesson:"e2u23-l1", level:2, q:"Lucía reads that the General Assembly adopted a resolution “by consensus”. What does that mean?", options:[
-     {t:"It was adopted without a vote, because no member asked for one", ok:true, why:"Correct. Many Assembly resolutions pass by consensus: no state objects strongly enough to call a vote."},
-     {t:"Every member voted yes in a recorded vote", why:"A unanimous recorded vote is different. Consensus means no vote was taken."},
-     {t:"It now binds every member as law", why:"Consensus is about how it was adopted. Most Assembly resolutions are still only recommendations."},
-     {t:"The Security Council approved it first", why:"Assembly resolutions don’t need Council approval."}
+     {t:"It was adopted without a vote, because no member asked for one", ok:true, why:"Many Assembly resolutions pass by consensus. This means that no state objects strongly enough to call a vote."},
+     {t:"Every member voted yes in a recorded vote", why:"A unanimous recorded vote is something different. With consensus, no vote is taken."},
+     {t:"It now binds every member as law", why:"Consensus only tells you how the resolution was adopted. Most Assembly resolutions are still only recommendations."},
+     {t:"The Security Council approved it first", why:"The Assembly can adopt resolutions without the Council’s approval."}
    ]},
    {id:"e2u23-q47", lesson:"e2u23-l6", level:1, q:"Which chapter of the UN Charter lets the Security Council order sanctions and authorize force?", options:[
-     {t:"Chapter VII", ok:true, why:"Correct. Chapter VII covers threats to the peace (Article 39), measures without force such as sanctions (Article 41) and force (Article 42)."},
-     {t:"Chapter VI", why:"Chapter VI is about peaceful settlement: talks, mediation and investigation."},
-     {t:"Chapter VIII", why:"Chapter VIII is about regional arrangements."},
+     {t:"Chapter VII", ok:true, why:"Chapter VII covers threats to the peace (Article 39), measures without force such as sanctions (Article 41) and the use of force (Article 42)."},
+     {t:"Chapter VI", why:"Chapter VI is about settling disputes peacefully through talks, mediation and investigation."},
+     {t:"Chapter VIII", why:"Chapter VIII is about regional arrangements, not sanctions and force."},
      {t:"Article 2.7", why:"Article 2.7 says the UN must not interfere in a state’s own business. It names Chapter VII as the exception."}
    ]},
    {id:"e2u23-q48", lesson:"e2u23-l6", level:3, q:"Hana says: “Permanent members cast only a few vetoes a year now, so the veto hardly matters.” What is the strongest reply?", options:[
-     {t:"The threat of a veto often stops drafts from reaching a vote at all", ok:true, why:"Correct. This is sometimes called the “hidden veto”. Counting vetoes cast understates their effect."},
-     {t:"The veto was abolished in 2022", why:"It wasn’t. Since 2022 the General Assembly meets to debate each veto, but the veto itself remains."},
+     {t:"The threat of a veto often stops drafts from reaching a vote at all", ok:true, why:"This is sometimes called the “hidden veto”. If you only count the vetoes that are cast, you underestimate their effect."},
+     {t:"The veto was abolished in 2022", why:"The veto still exists. Since 2022 the General Assembly has met to debate each one, but it hasn’t been abolished."},
      {t:"Elected members also have a veto, so there are more than it seems", why:"Only the five permanent members have a veto."},
-     {t:"Vetoes are recorded only in secret", why:"Vetoes are cast in public votes. The point is that threats can stop drafts before any vote."}
+     {t:"Vetoes are recorded only in secret", why:"Vetoes are cast in public votes. But the threat of one can stop a draft before any vote."}
    ]},
    {id:"e2u23-q49", lesson:"e2u23-l2", level:1, q:"What does it mean when members of an organization “pool sovereignty”?", options:[
-     {t:"They share some decisions they used to make alone", ok:true, why:"Correct. Shared institutions take some decisions that members once made on their own."},
-     {t:"They give up being states", why:"Members remain sovereign states; they share some decisions, not their statehood."},
-     {t:"They merge their armies into one", why:"Pooling usually covers rules and policies, such as trade. Armies usually stay national."},
-     {t:"They decide everything by consensus", why:"Consensus lets each government block a decision. That keeps power at home, so it isn’t pooling."}
+     {t:"They share some decisions they used to make alone", ok:true, why:"The members’ shared institutions now take some decisions that each member once made on its own."},
+     {t:"They give up being states", why:"The members are still sovereign states. They share some decisions, but they don’t give up being states."},
+     {t:"They merge their armies into one", why:"States usually pool rules and policies, such as trade. Their armies usually stay national."},
+     {t:"They decide everything by consensus", why:"With consensus, each government can block a decision. The power stays at home, so it isn’t pooled."}
    ]},
    {id:"e2u23-q50", lesson:"e2u23-l2", level:2, q:"Dmitri’s country moves from a free trade area into a customs union with its neighbors. What can it no longer do on its own?", options:[
-     {t:"Set its own tariffs on goods from outside the union", ok:true, why:"Correct. A customs union has one common outside tariff, so members also negotiate with outsiders together."},
-     {t:"Trade with its neighbors without tariffs", why:"It can still do that: tariff-free trade inside is kept from the free trade area."},
-     {t:"Keep its own currency", why:"A shared currency comes with a monetary union, two steps higher."},
-     {t:"Hold its own elections", why:"Trade agreements don’t affect national elections."}
+     {t:"Set its own tariffs on goods from outside the union", ok:true, why:"A customs union has one common outside tariff, so members also negotiate with outsiders together."},
+     {t:"Trade with its neighbors without tariffs", why:"Dmitri’s country can still do this. A customs union keeps the tariff-free trade of the free trade area."},
+     {t:"Keep its own currency", why:"Members only share a currency in a monetary union, which is two steps higher."},
+     {t:"Hold its own elections", why:"Trade agreements don’t affect national elections, so his country still holds its own."}
    ]},
    {id:"e2u23-q51", lesson:"e2u23-l2", level:1, q:"How did the path to today’s European Union begin?", options:[
-     {t:"With a 1950 plan to pool French and German coal and steel", ok:true, why:"Correct. The plan put them under a shared authority. The Schuman Declaration led to the European Coal and Steel Community of six states in 1951."},
-     {t:"With the euro in 1999", why:"The euro came almost 50 years later."},
+     {t:"With a 1950 plan to pool French and German coal and steel", ok:true, why:"The plan was the Schuman Declaration, which put coal and steel under a shared authority. It led to the European Coal and Steel Community of six states in 1951."},
+     {t:"With the euro in 1999", why:"The euro came almost 50 years after the first step."},
      {t:"With the Maastricht Treaty in 1992", why:"Maastricht created the EU’s current form, but the path began in 1950–1951."},
-     {t:"With a UN Security Council resolution on Europe’s future in 1945", why:"European integration was created by European states’ own treaties."}
+     {t:"With a UN Security Council resolution on Europe’s future in 1945", why:"European states started their integration themselves, with their own treaties."}
    ]},
    {id:"e2u23-q52", lesson:"e2u23-l3", level:2, q:"A treaty says it will enter into force after 30 ratifications. So far 45 states have signed it and 29 have ratified it. Is it in force?", options:[
-     {t:"No: it needs 30 ratifications, and signatures don’t count toward that", ok:true, why:"Correct. Entry into force depends on the treaty’s own threshold, here 30 ratifications."},
-     {t:"Yes: 45 signatures are more than 30", why:"Signing usually shows intent only. The threshold counts ratifications."},
-     {t:"Yes, for the 29 states that ratified it", why:"Until the threshold is reached, the treaty isn’t in force for anyone."},
-     {t:"Only if the General Assembly approves it", why:"Entry into force follows the treaty’s own rules, not an Assembly vote."}
+     {t:"No: it needs 30 ratifications, and signatures don’t count toward that", ok:true, why:"The treaty’s own threshold decides when it enters into force. Here that’s 30 ratifications, and there are only 29."},
+     {t:"Yes: 45 signatures are more than 30", why:"Signing usually only shows intent. For the threshold, you count ratifications."},
+     {t:"Yes, for the 29 states that ratified it", why:"Until the threshold is reached, the treaty isn’t in force for anyone, including these 29 states."},
+     {t:"Only if the General Assembly approves it", why:"The treaty’s own rules decide when it enters into force. The Assembly doesn’t vote on it."}
    ]},
    {id:"e2u23-q53", lesson:"e2u23-l3", level:1, q:"What does the rule *pacta sunt servanda* say?", options:[
-     {t:"Treaties must be kept in good faith", ok:true, why:"Correct. It is Latin for “agreements must be kept”, and the Vienna Convention on the Law of Treaties writes it down."},
-     {t:"Treaties bind every state in the world", why:"Treaties bind only their parties."},
-     {t:"Custom always comes before treaties", why:"The rule is about keeping treaties, not about ranking sources."},
-     {t:"Treaties can be broken if a new government disagrees", why:"That is exactly what the rule forbids."}
+     {t:"Treaties must be kept in good faith", ok:true, why:"The Latin means “agreements must be kept”. The rule is written down in the Vienna Convention on the Law of Treaties."},
+     {t:"Treaties bind every state in the world", why:"Treaties bind only their parties, not every state."},
+     {t:"Custom always comes before treaties", why:"The rule is about keeping treaties. It doesn’t say which source of law comes first."},
+     {t:"Treaties can be broken if a new government disagrees", why:"The rule forbids this. A treaty still binds the state after a change of government."}
    ]},
    {id:"e2u23-q54", lesson:"e2u23-l8", level:2, q:"State A breaks a trade promise it made to State B. B then suspends a similar benefit it owed to A, and says it will restore it once A complies. What is B using?", options:[
-     {t:"A countermeasure", ok:true, why:"Correct. A countermeasure is a step a wronged state takes to push the wrongdoer to comply, in proportion and reversible."},
-     {t:"Complementarity", why:"Complementarity is about when the ICC acts, not about states answering each other."},
-     {t:"An advisory opinion", why:"Advisory opinions come from the ICJ at the request of UN bodies."},
-     {t:"Jus cogens", why:"Jus cogens is a category of basic norms, not a way of answering a breach."}
+     {t:"A countermeasure", ok:true, why:"With a countermeasure, a wronged state pushes the wrongdoer to comply. The step must be in proportion and reversible."},
+     {t:"Complementarity", why:"Complementarity is about when the ICC acts. It has nothing to do with how states answer each other."},
+     {t:"An advisory opinion", why:"The ICJ gives advisory opinions when UN bodies ask for them. B is acting on its own."},
+     {t:"Jus cogens", why:"Jus cogens is a category of basic norms. It isn’t a way to answer a broken promise."}
    ]},
    {id:"e2u23-q55", lesson:"e2u23-l4", level:1, q:"With the Universal Declaration, which two treaties make up the “International Bill of Human Rights”?", options:[
-     {t:"The two 1966 Covenants: on civil and political rights, and on economic, social and cultural rights", ok:true, why:"Correct. They were adopted in 1966 and entered into force in 1976."},
-     {t:"The UN Charter and the Rome Statute", why:"The Charter founded the UN and the Rome Statute the ICC. Neither is part of the Bill."},
-     {t:"The European Convention and the African Charter", why:"Those are regional treaties, not the UN’s International Bill."},
-     {t:"The Convention on the Rights of the Child and the Vienna Convention", why:"The CRC is a core treaty, but not one of the two Covenants. The Vienna Convention is about treaties in general."}
+     {t:"The two 1966 Covenants: on civil and political rights, and on economic, social and cultural rights", ok:true, why:"Both Covenants were adopted in 1966 and entered into force in 1976."},
+     {t:"The UN Charter and the Rome Statute", why:"The Charter founded the UN, and the Rome Statute founded the ICC. Neither belongs to the International Bill of Human Rights."},
+     {t:"The European Convention and the African Charter", why:"These are regional treaties. The International Bill of Human Rights contains only UN texts."},
+     {t:"The Convention on the Rights of the Child and the Vienna Convention", why:"The CRC is a core treaty, but it isn’t one of the two Covenants. The Vienna Convention is about treaties in general."}
    ]},
    {id:"e2u23-q56", lesson:"e2u23-l9", level:1, q:"The 2001 commission proposed the responsibility to protect. Which older idea did it build on?", options:[
-     {t:"Sovereignty as responsibility: a state has a duty to protect its people", ok:true, why:"Correct. Francis Deng and colleagues developed this idea, and the commission built R2P on it."},
-     {t:"Sovereignty as absolute: no outsider may ever comment", why:"That is the view R2P tried to move beyond."},
-     {t:"Comparative advantage", why:"That is a trade idea from David Ricardo."},
-     {t:"Spillover from one sector to another", why:"That is neofunctionalism, a theory of regional integration."}
+     {t:"Sovereignty as responsibility: a state has a duty to protect its people", ok:true, why:"Francis Deng and colleagues developed this idea, and the commission built R2P on it."},
+     {t:"Sovereignty as absolute: no outsider may ever comment", why:"R2P tried to move beyond this view of sovereignty."},
+     {t:"Comparative advantage", why:"Comparative advantage is a trade idea from David Ricardo."},
+     {t:"Spillover from one sector to another", why:"Spillover belongs to neofunctionalism, a theory of regional integration."}
    ]},
    {id:"e2u23-q57", lesson:"e2u23-l9", level:2, q:"Why did NATO’s 1999 bombing over Kosovo cause such sharp debate?", options:[
-     {t:"It used force to stop abuses without Security Council authorization", ok:true, why:"Correct. Supporters called it a necessary rescue; critics called it an illegal use of force. A commission called it “illegal but legitimate”."},
-     {t:"It was authorized under R2P, which critics opposed", why:"R2P did not exist yet. It was endorsed in 2005."},
-     {t:"The Security Council had voted for it unanimously", why:"There was no Council authorization, which is why it was debated."},
-     {t:"It was carried out by the African Union", why:"It was a NATO operation."}
+     {t:"It used force to stop abuses without Security Council authorization", ok:true, why:"Supporters called the bombing a necessary rescue, and critics called it an illegal use of force. A commission called it “illegal but legitimate”."},
+     {t:"It was authorized under R2P, which critics opposed", why:"R2P didn’t exist yet in 1999. Leaders endorsed it in 2005."},
+     {t:"The Security Council had voted for it unanimously", why:"The Council never authorized the bombing, which is why people debated it."},
+     {t:"It was carried out by the African Union", why:"NATO carried out the bombing, not the African Union."}
    ]},
    {id:"e2u23-q58", lesson:"e2u23-l5", level:1, q:"What does the WTO’s national treatment rule require?", options:[
-     {t:"Once imported goods are inside a country, they are treated like local goods", ok:true, why:"Correct. For example, imports can’t face higher sales taxes than the same local goods."},
-     {t:"Every member’s goods get the same tariff at the border", why:"That is most-favored-nation treatment."},
-     {t:"Every country must make its own products", why:"That would be the opposite of trade rules. National treatment is about equal treatment inside."},
-     {t:"Imports must be treated better than local goods", why:"Equal, not better, treatment is required."}
+     {t:"Once imported goods are inside a country, they are treated like local goods", ok:true, why:"For example, a country can’t charge higher sales taxes on imports than on the same local goods."},
+     {t:"Every member’s goods get the same tariff at the border", why:"This is the most-favored-nation rule. It’s about tariffs at the border."},
+     {t:"Every country must make its own products", why:"If every country did this, there’d be no trade. National treatment is about equal treatment inside the country."},
+     {t:"Imports must be treated better than local goods", why:"National treatment requires equal treatment. Imports don’t have to be treated better."}
    ]},
    {id:"e2u23-q59", lesson:"e2u23-l5", level:3, q:"A union says a tariff on imported tires saved 1,000 jobs. An economist says the same tariff made tires more expensive for drivers and trucking firms. Which statement fits the lesson best?", options:[
-     {t:"Both can be true: protection helps some groups and costs others", ok:true, why:"Correct. Gains for protected workers and costs for buyers can happen at once. That is why trade policy is political."},
-     {t:"Only the union can be right, because jobs matter most", why:"The lesson doesn’t rank the groups. It shows that a tariff has winners and losers."},
+     {t:"Both can be true: protection helps some groups and costs others", ok:true, why:"A tariff can help protected workers and cost buyers money at the same time. This is why trade policy is political."},
+     {t:"Only the union can be right, because jobs matter most", why:"The lesson doesn’t say whose interests matter most. It shows that a tariff has winners and losers."},
      {t:"Only the economist can be right, because tariffs never save jobs", why:"Protection can save some jobs in the protected industry, at a cost to others."},
      {t:"Neither: tariffs have no effect on prices or jobs", why:"Tariffs usually raise prices for buyers and can shield producers."}
    ]},
    {id:"e2u23-q60", lesson:"e2u23-l5", level:2, q:"Why has the WTO’s Appellate Body been unable to hear new appeals since December 2019?", options:[
-     {t:"The appointment of its members has been blocked", ok:true, why:"Correct. Without members, it can’t hear appeals. Some members use an interim appeal arrangement instead."},
-     {t:"The WTO closed in 2019", why:"The WTO still exists, with 166 members at the time of writing."},
+     {t:"The appointment of its members has been blocked", ok:true, why:"Without members, the Appellate Body can’t hear appeals. Some WTO members use an interim appeal arrangement instead."},
+     {t:"The WTO closed in 2019", why:"The WTO still exists. It has 166 members at the time of writing."},
      {t:"The ICJ took over trade appeals", why:"The ICJ doesn’t hear WTO appeals."},
-     {t:"Members voted to end all trade disputes", why:"Disputes continue. The problem is the blocked appointments."}
+     {t:"Members voted to end all trade disputes", why:"WTO members still have trade disputes. The Appellate Body can’t work because appointments have been blocked."}
    ]},
    {id:"e2u23-q61", lesson:"e2u23-l10", level:1, q:"How were exchange rates set under the Bretton Woods system?", options:[
-     {t:"Currencies were fixed to the US dollar, which could be exchanged for gold", ok:true, why:"Correct. The rate was US$35 an ounce. The system lasted until the US ended the gold link in 1971; by 1973 major currencies floated."},
-     {t:"Markets set all exchange rates freely every day, just as they do for most currencies now", why:"That describes floating rates, after 1973."},
-     {t:"Every country used one world currency", why:"There was no world currency; national currencies were fixed to the dollar."},
-     {t:"The WTO set the rates each year", why:"The WTO began in 1995 and doesn’t set exchange rates."}
+     {t:"Currencies were fixed to the US dollar, which could be exchanged for gold", ok:true, why:"The gold rate was US$35 an ounce. The system lasted until the US ended the gold link in 1971, and by 1973 major currencies floated."},
+     {t:"Markets set all exchange rates freely every day, just as they do for most currencies now", why:"Markets set floating rates like this, but that came after 1973."},
+     {t:"Every country used one world currency", why:"There was no world currency. Countries kept their national currencies and fixed them to the dollar."},
+     {t:"The WTO set the rates each year", why:"The WTO only began in 1995, and it doesn’t set exchange rates."}
    ]},
    {id:"e2u23-q62", lesson:"e2u23-l10", level:2, q:"Tomás reads that a country is in a “balance-of-payments crisis”. What does that most likely mean?", options:[
-     {t:"It is running short of foreign money to pay for imports and debts", ok:true, why:"Correct. This is the kind of crisis in which countries often turn to the IMF."},
-     {t:"Its government budget has a small deficit", why:"A budget deficit is about the government’s own spending and taxes, not foreign money."},
-     {t:"Its exports are growing faster than its imports", why:"That would bring in more foreign money, the opposite of a crisis."},
-     {t:"It owes money to its own citizens", why:"The crisis is about money owed to, or needed from, the rest of the world."}
+     {t:"It is running short of foreign money to pay for imports and debts", ok:true, why:"A country needs foreign money to pay for imports and foreign debts. When it runs short, it often turns to the IMF."},
+     {t:"Its government budget has a small deficit", why:"A budget deficit is about the government’s own spending and taxes. A balance-of-payments crisis is about foreign money."},
+     {t:"Its exports are growing faster than its imports", why:"Growing exports would bring in more foreign money, so this is the opposite of a crisis."},
+     {t:"It owes money to its own citizens", why:"The crisis is about money that the country owes to the rest of the world or needs from it."}
    ]},
    {id:"e2u23-q63", lesson:"e2u23-l10", level:3, q:"Mei says IMF votes are unfair: every country should have one vote, as in the UN General Assembly. Tomás says the countries that provide the money should have more say. Which statement describes this debate fairly?", options:[
-     {t:"IMF votes follow contributions; some defend this, others want more say for the Global South", ok:true, why:"Correct. This states the rule and both positions without taking sides."},
-     {t:"Mei is wrong, because the IMF already uses one state, one vote", why:"The IMF doesn’t. Voting power follows contributions."},
-     {t:"Tomás is wrong, because contributions have nothing at all to do with how IMF votes are shared", why:"They do: voting power depends mainly on contributions."},
+     {t:"IMF votes follow contributions; some defend this, others want more say for the Global South", ok:true, why:"This answer states the rule and gives both positions without taking sides."},
+     {t:"Mei is wrong, because the IMF already uses one state, one vote", why:"The IMF doesn’t use this rule. Voting power there follows contributions."},
+     {t:"Tomás is wrong, because contributions have nothing at all to do with how IMF votes are shared", why:"Contributions do matter. Voting power at the IMF depends mainly on them."},
      {t:"The debate ended when the US gave up its votes", why:"The US still holds just over 16% of the votes."}
    ]},
    {id:"e2u23-q64", lesson:"e2u23-l10", level:2, q:"What was the “Washington Consensus”?", options:[
-     {t:"John Williamson’s 1989 name for a list of pro-market policies", ok:true, why:"Correct. The name was later used for the whole loan package. It included budget discipline, privatization and opening markets."},
-     {t:"An agreement among all UN members on aid levels, signed in Washington", why:"The 0.7% aid target comes from a 1970 vote in the General Assembly, not from this list."},
-     {t:"The 1944 agreement that created the IMF", why:"That was the Bretton Woods conference."},
-     {t:"A decision by the Security Council on debt", why:"The Security Council deals with peace and war, not lists of economic policies."}
+     {t:"John Williamson’s 1989 name for a list of pro-market policies", ok:true, why:"Williamson’s list included budget discipline, privatization and opening markets. Later, people used the name for the whole loan package."},
+     {t:"An agreement among all UN members on aid levels, signed in Washington", why:"The 0.7% aid target comes from a vote in the General Assembly in 1970. It isn’t on this list."},
+     {t:"The 1944 agreement that created the IMF", why:"The IMF was created at the Bretton Woods conference, long before this name was used."},
+     {t:"A decision by the Security Council on debt", why:"The Security Council deals with peace and war. It doesn’t write lists of economic policies."}
    ]},
    {id:"e2u23-q65", lesson:"e2u23-l11", level:1, q:"What is infant-industry protection?", options:[
-     {t:"Shielding a new industry from foreign competition until it can compete", ok:true, why:"Correct. Hamilton (1791) and List (1841) argued for it."},
-     {t:"Rules that protect children working in factories", why:"Child labor rules matter, but “infant industry” means a young industry."},
-     {t:"Aid given to the poorest countries", why:"That is official development assistance."},
-     {t:"A WTO rule that bans all tariffs on new products", why:"No such rule exists; infant-industry protection usually uses tariffs."}
+     {t:"Shielding a new industry from foreign competition until it can compete", ok:true, why:"Hamilton (1791) and List (1841) argued that new industries need this kind of protection."},
+     {t:"Rules that protect children working in factories", why:"Child labor rules matter, but an “infant industry” is a young industry."},
+     {t:"Aid given to the poorest countries", why:"Aid for poorer countries is called official development assistance."},
+     {t:"A WTO rule that bans all tariffs on new products", why:"The WTO has no such rule. Infant-industry protection usually uses tariffs."}
    ]},
    {id:"e2u23-q66", lesson:"e2u23-l11", level:1, q:"What did the 1974 New International Economic Order call for?", options:[
-     {t:"Fairer rules for poorer countries on trade, raw materials, money and technology", ok:true, why:"Correct. Developing countries pushed this General Assembly declaration."},
-     {t:"The end of the IMF and the World Bank", why:"It called for changing the rules, not for closing these institutions."},
-     {t:"A single world currency", why:"That was not part of the declaration."},
-     {t:"Free trade with no exceptions for developing countries", why:"It asked for better terms for developing countries, not the removal of special treatment."}
+     {t:"Fairer rules for poorer countries on trade, raw materials, money and technology", ok:true, why:"Developing countries pushed for this declaration, and the General Assembly adopted it in 1974."},
+     {t:"The end of the IMF and the World Bank", why:"The declaration called for changing the rules, not for closing these institutions."},
+     {t:"A single world currency", why:"The declaration didn’t ask for a world currency."},
+     {t:"Free trade with no exceptions for developing countries", why:"The declaration asked for better terms for developing countries. It didn’t want to remove their special treatment."}
    ]},
    {id:"e2u23-q67", lesson:"e2u23-l11", level:2, q:"A country’s export prices rise by 10%, while the prices of what it imports stay the same. What happens to its terms of trade?", options:[
-     {t:"They improve: its exports now buy more imports", ok:true, why:"Correct. The index (export prices ÷ import prices × 100) rises from 100 to 110."},
-     {t:"They get worse", why:"They get worse when export prices fall compared with import prices. Here the opposite happened."},
+     {t:"They improve: its exports now buy more imports", ok:true, why:"The index is export prices ÷ import prices × 100, so it rises from 100 to 110."},
+     {t:"They get worse", why:"The terms of trade get worse when export prices fall compared with import prices. Here the opposite happened."},
      {t:"They stay the same, because import prices didn’t change", why:"The terms of trade compare the two prices, so a rise in export prices alone changes them."},
-     {t:"They can’t be measured without GDP figures", why:"The index needs only export and import prices."}
+     {t:"They can’t be measured without GDP figures", why:"You only need export and import prices to work out the index."}
    ]},
    {id:"e2u23-q68", lesson:"e2u23-l11", level:1, q:"Which pairing of an IPE view with its cousin in IR theory is correct?", options:[
-     {t:"Mercantilism and realism", ok:true, why:"Correct. Both put state power and national interest first."},
-     {t:"Economic liberalism and realism", why:"Economic liberalism’s cousin is liberalism in IR."},
-     {t:"Structuralism and liberalism", why:"Structuralism’s cousins are Marxist and critical theories."},
+     {t:"Mercantilism and realism", ok:true, why:"Mercantilists and realists both put state power and the national interest first."},
+     {t:"Economic liberalism and realism", why:"The two don’t fit together. The IR cousin of economic liberalism is liberalism."},
+     {t:"Structuralism and liberalism", why:"Structuralism is closer to Marxist and critical theories in IR."},
      {t:"Mercantilism and constructivism", why:"Mercantilism’s cousin is realism, because both stress power."}
    ]},
    {id:"e2u23-q69", lesson:"e2u23-l11", level:3, q:"A writer argues that the Republic of Korea grew fast because its government guided and protected chosen industries for years, not only because it opened to world markets. How does this argument fit the debate?", options:[
-     {t:"It challenges a purely liberal account and supports infant-industry protection", ok:true, why:"Correct. Liberals stress openness and exports; this writer stresses state guidance and infant-industry protection. The evidence is debated."},
-     {t:"It proves that open trade always fails", why:"The argument is that both openness and guidance mattered, not that trade fails."},
-     {t:"It is a structuralist claim that the rich core always exploits the poor periphery", why:"It is about a government’s strategy for growth, closer to the mercantilist and infant-industry view."},
-     {t:"It shows that comparative advantage can never change", why:"It suggests the opposite: policy can help a country build new advantages."}
+     {t:"It challenges a purely liberal account and supports infant-industry protection", ok:true, why:"Liberals stress openness and exports, while this writer stresses state guidance and infant-industry protection. The evidence is debated."},
+     {t:"It proves that open trade always fails", why:"The writer says that openness and guidance both mattered. That doesn’t mean trade always fails."},
+     {t:"It is a structuralist claim that the rich core always exploits the poor periphery", why:"The writer is talking about a government’s strategy for growth, which is closer to the mercantilist and infant-industry view."},
+     {t:"It shows that comparative advantage can never change", why:"The writer suggests the opposite. With the right policy, a country can build new advantages."}
    ]},
    {id:"e2u23-q70", lesson:"e2u23-l12", level:1, q:"According to Amartya Sen, what does development mean?", options:[
-     {t:"Expanding people’s real freedoms to live the lives they value", ok:true, why:"Correct. Examples are being healthy, being educated and being able to shape your own life. His *Development as Freedom* (1999) lies behind human development measures."},
-     {t:"Only rising income per person", why:"Sen argued that income is a means, not the whole of development."},
-     {t:"Building as many factories, roads and power plants as possible, as fast as possible", why:"That is closer to a narrow industrial view, not Sen’s."},
-     {t:"Receiving more foreign aid", why:"Aid is one tool; Sen defined development by people’s freedoms."}
+     {t:"Expanding people’s real freedoms to live the lives they value", ok:true, why:"Examples are being healthy, being educated and being able to shape your own life. Sen explained this in *Development as Freedom* (1999), and his ideas lie behind human development measures."},
+     {t:"Only rising income per person", why:"Sen saw income as a means to development, not the whole of it."},
+     {t:"Building as many factories, roads and power plants as possible, as fast as possible", why:"Sen didn’t define development this way. This is closer to a narrow industrial view."},
+     {t:"Receiving more foreign aid", why:"Aid can help, but Sen defined development by people’s freedoms."}
    ]},
    {id:"e2u23-q71", lesson:"e2u23-l12", level:2, q:"The UN’s 2026 SDG report judged 139 of the 169 targets. Why not all of them?", options:[
-     {t:"The other targets didn’t have enough data to judge progress", ok:true, why:"Correct. Progress reports cover only targets with enough trend data, which is one reason to read them carefully."},
-     {t:"The other 30 targets had already been met", why:"Missing from the assessment means missing data, not success."},
-     {t:"Rich countries refused to report", why:"The reason given is lack of trend data, not refusal by one group."},
-     {t:"The SDGs have only 139 targets", why:"There are 169 targets in total."}
+     {t:"The other targets didn’t have enough data to judge progress", ok:true, why:"Progress reports cover only targets with enough trend data. This is one reason to read them carefully."},
+     {t:"The other 30 targets had already been met", why:"These 30 targets were left out because data was missing. That doesn’t mean they were met."},
+     {t:"Rich countries refused to report", why:"The report gives a lack of trend data as the reason. It doesn’t say that one group refused to report."},
+     {t:"The SDGs have only 139 targets", why:"The SDGs have 169 targets in total. The report could judge 139 of them."}
    ]},
    {id:"e2u23-q72", lesson:"e2u23-l12", level:2, q:"Fatima’s family abroad sends money home every month. For many low- and middle-income countries, how does this kind of money compare with official aid?", options:[
-     {t:"Remittances are larger than official aid", ok:true, why:"Correct. Money sent home by migrant workers now exceeds official aid for many low- and middle-income countries."},
-     {t:"Remittances are always tiny compared with aid", why:"For many countries, the reverse is true."},
-     {t:"Remittances count as official aid", why:"Official aid comes from governments. Remittances are private money sent by migrants."},
-     {t:"Remittances are banned by the WTO", why:"No such ban exists."}
+     {t:"Remittances are larger than official aid", ok:true, why:"Migrant workers now send home more money than official aid brings in for many low- and middle-income countries."},
+     {t:"Remittances are always tiny compared with aid", why:"For many countries, it’s the other way around."},
+     {t:"Remittances count as official aid", why:"Official aid comes from governments. Remittances are private money that migrants send home."},
+     {t:"Remittances are banned by the WTO", why:"The WTO hasn’t banned remittances."}
    ]}
   ]
 });

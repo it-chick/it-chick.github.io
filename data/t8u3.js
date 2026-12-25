@@ -37,20 +37,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "One neural network for the whole sentence",
-     "why": "That’s the newest of the three."
+     "why": "Neural networks for whole sentences are the newest of these ideas."
     },
     {
      "t": "Counting words in millions of translated sentences",
-     "why": "That came around 1990."
+     "why": "Researchers started counting words in translated sentences around 1990. One of these ideas is older."
     },
     {
      "t": "Rules and dictionaries written by people",
      "ok": true,
-     "why": "The systems of the 1950s worked this way."
+     "why": "In the 1950s, people wrote the rules and dictionaries for the computer by hand."
     },
     {
      "t": "Asking many users to vote for the best sentence",
-     "why": "That was never the main method."
+     "why": "Voting by users was never the main method of machine translation."
     }
    ]
   },
@@ -63,19 +63,19 @@ ICA.addUnit({
     {
      "t": "A system learns the habits of the texts it has seen",
      "ok": true,
-     "why": "In that room, both words do the same job."
+     "why": "In parliament, people call out *hear* in English where they’d call out *bravo* in French. The system learned this habit from its texts."
     },
     {
      "t": "The programmers wanted to be funny",
-     "why": "Nobody planned it."
+     "why": "Nobody planned this translation. The system picked it up from its training texts."
     },
     {
      "t": "French has no word for *hear*",
-     "why": "It has one: *entendre*."
+     "why": "French has a word for *hear*: *entendre*."
     },
     {
      "t": "The computer had listened to the speeches and heard the applause",
-     "why": "It compared written records."
+     "why": "The system never heard any speeches or applause. It compared written records."
     }
    ]
   },
@@ -87,20 +87,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A love poem",
-     "why": "Sound, images and double meanings: an open world."
+     "why": "A poem uses sounds, images and double meanings, and anything can come up in it. That’s very hard for a translation tool."
     },
     {
      "t": "A joke for a birthday card",
-     "why": "It depends on wordplay."
+     "why": "A joke often depends on wordplay, and wordplay gets lost easily in translation."
     },
     {
      "t": "A long letter of apology to a friend from school days",
-     "why": "Tone is everything here."
+     "why": "In an apology, the tone matters most. A tool can easily get it wrong."
     },
     {
      "t": "A daily list of water levels at five bridges",
      "ok": true,
-     "why": "Few words, a fixed pattern, and numbers."
+     "why": "The list uses only a few words, follows a fixed pattern and is mostly numbers."
     }
    ]
   },
@@ -112,20 +112,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The first version that a machine produces",
-     "why": "That’s what’s being tested."
+     "why": "The machine’s version is the text that you want to test."
     },
     {
      "t": "A human translation used for comparison",
      "ok": true,
-     "why": "The machine’s text is measured against it."
+     "why": "People compare the machine’s text with this human translation to see how close it is."
     },
     {
      "t": "A list of books about the topic",
-     "why": "That’s a bibliography."
+     "why": "A list of books about a topic is called a bibliography."
     },
     {
      "t": "The original text",
-     "why": "The original is the source."
+     "why": "The original text is called the source."
     }
    ]
   },
@@ -138,19 +138,19 @@ ICA.addUnit({
     {
      "t": "“Ten languages, whole pages of patient leaflets, marked by professional translators for each language”",
      "ok": true,
-     "why": "It names the languages, the texts and the judges."
+     "why": "The answer tells you which languages and texts were tested, and who judged the translations."
     },
     {
      "t": "“Our score rose by six points in only one year of very hard work”",
-     "why": "Compared with what, and on which test?"
+     "why": "You don’t know which test they used or what they compared the score with."
     },
     {
      "t": "“Thousands of customers are happy”",
-     "why": "They may never have seen the original."
+     "why": "Happy customers may never have seen the original, so they can’t tell if the translation is right."
     },
     {
      "t": "“We use the newest neural network”",
-     "why": "The method isn’t the result."
+     "why": "A new method doesn’t tell you how good the translations are."
     }
    ]
   },
@@ -162,20 +162,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "one added word",
-     "why": "The number of words stays the same."
+     "why": "There’s still one word in that place, so the number of words stays the same."
     },
     {
      "t": "one changed word",
      "ok": true,
-     "why": "One word took the place of another."
+     "why": "The system wrote one word in place of another, so one word was changed."
     },
     {
      "t": "one word left out",
-     "why": "A word is there, only the wrong one."
+     "why": "The system did write a word there, but it’s the wrong one."
     },
     {
      "t": "three errors, because the mistake is serious",
-     "why": "The rate counts every word as equal."
+     "why": "The mistake may be serious, but the word error rate counts every word the same."
     }
    ]
   },
@@ -187,20 +187,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "People speak in another language on the phone",
-     "why": "The line itself is the reason."
+     "why": "The language doesn’t matter here. The problem is what the phone line does to the sound."
     },
     {
      "t": "Phones add extra words to every sentence that’s said",
-     "why": "Lines don’t add words."
+     "why": "A phone line changes the sound, but it can’t add words."
     },
     {
      "t": "A classic line leaves out the higher tones",
      "ok": true,
-     "why": "That’s where these two sounds differ most."
+     "why": "The sounds *f* and *s* differ most in the higher tones, so you can’t tell them apart easily without those tones."
     },
     {
      "t": "The letters look alike",
-     "why": "The system works with sound, not with letters."
+     "why": "A speech system works with sounds. It never sees the letters."
     }
    ]
   },
@@ -212,20 +212,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Publish the average, because it’s correct",
-     "why": "It’s correct, and it hides the problem."
+     "why": "The average is correct, but it hides how badly the system works for one group."
     },
     {
      "t": "Ask that group to speak like the others",
-     "why": "The service should fit the people."
+     "why": "People shouldn’t have to change how they speak. The service should fit them."
     },
     {
      "t": "Remove that group from the test so that the average gets better",
-     "why": "The people would still call."
+     "why": "If you leave the group out, the average looks better. But these people will still call, and the system still won’t understand them."
     },
     {
      "t": "Collect more speech from that group, with permission, and test again",
      "ok": true,
-     "why": "The system needs to hear them."
+     "why": "The system can only learn how this group speaks if it hears more of their speech."
     }
    ]
   },
@@ -238,19 +238,19 @@ ICA.addUnit({
     {
      "t": "A separate permission from the actor",
      "ok": true,
-     "why": "The recording and the synthetic voice are two different things."
+     "why": "The actor agreed to an audiobook. A synthetic voice is something different, so the publisher has to ask again."
     },
     {
      "t": "Only a faster computer",
-     "why": "The question is about rights."
+     "why": "The publisher needs the right to use the voice. A faster computer can’t give it that."
     },
     {
      "t": "Nothing, since the book was paid for",
-     "why": "The payment covered the audiobook."
+     "why": "The publisher paid for the audiobook only. The payment didn’t include an AI voice."
     },
     {
      "t": "The permission of the author of the book, who wrote every word of it",
-     "why": "The author owns the text, and not the voice."
+     "why": "The author owns the text of the book, but not the voice of the actor."
     }
    ]
   },
@@ -262,20 +262,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A shop copies a radio host’s voice, because everybody knows it",
-     "why": "That’s why it’s valuable, and nobody asked."
+     "why": "The voice is valuable because everybody knows it, and nobody asked the radio host for permission."
     },
     {
      "t": "A son makes a surprise message in his father’s voice",
-     "why": "A surprise means that the father wasn’t asked."
+     "why": "If the message is a surprise, nobody has asked the father for permission."
     },
     {
      "t": "A bus line uses a voice whose owner agreed, and says that it’s a computer",
      "ok": true,
-     "why": "Permission on one side, honesty on the other."
+     "why": "The owner of the voice agreed, and passengers know that they’re listening to a computer."
     },
     {
      "t": "A hotline hides that the friendly voice is a machine, so that callers feel better",
-     "why": "Callers have a right to know."
+     "why": "Callers have a right to know that they’re talking to a machine."
     }
    ]
   },
@@ -287,20 +287,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The feet",
-     "why": "They have no such role."
+     "why": "Sign languages don’t use the feet for grammar."
     },
     {
      "t": "The face",
      "ok": true,
-     "why": "Eyebrows can turn a statement into a question."
+     "why": "The face is part of the grammar. Raised eyebrows, for example, can turn a statement into a question."
     },
     {
      "t": "The ears",
-     "why": "Nobody signs with them."
+     "why": "Signers don’t use their ears, so the ears play no part in the grammar."
     },
     {
      "t": "The hair",
-     "why": "It carries no grammar."
+     "why": "The hair carries no grammar in sign languages."
     }
    ]
   },
@@ -312,20 +312,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It’s fine if the avatar looks friendly",
-     "why": "Looks don’t protect a patient."
+     "why": "A friendly look doesn’t protect a patient from a wrong translation."
     },
     {
      "t": "It’s fine if a nurse watches the talk from the door",
-     "why": "A nurse can’t check the signing."
+     "why": "A nurse who doesn’t know sign language can’t tell if the avatar signs correctly."
     },
     {
      "t": "It’s fine after a test period of two weeks with a few volunteers",
-     "why": "For health care, a test doesn’t change the rule."
+     "why": "The guidelines make no exception after a test period. In health care, the rule stays the same."
     },
     {
      "t": "In health care, AI can’t take the place of a qualified interpreter",
      "ok": true,
-     "why": "The risk is too high."
+     "why": "A mistake in an operation talk could harm the patient, so the risk is too high."
     }
    ]
   }
@@ -543,23 +543,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "A computer shows sixty Russian sentences in English",
-       "why": "1954. It had 250 words and six rules."
+       "why": "This happened in 1954. The computer had 250 words and six rules."
       },
       {
        "t": "A committee advises against paying for more research",
-       "why": "1966. In the United States, the work almost stopped."
+       "why": "This happened in 1966. After the committee’s report, the work almost stopped in the United States."
       },
       {
        "t": "A system starts translating Canadian weather reports",
-       "why": "The mid-1970s. A small world, and a lasting success."
+       "why": "This was in the mid-1970s. Weather reports are a small world, and the system was a success for a long time."
       },
       {
        "t": "A team counts words in the records of a parliament",
-       "why": "Around 1990. No grammar rules, only pairs."
+       "why": "This was around 1990. The team used no grammar rules, only pairs of sentences."
       },
       {
        "t": "The transformer design is tested on translation",
-       "why": "2017. Later it was used for chatbots too."
+       "why": "This was in 2017. Later, the same design was used for chatbots too."
       }
      ]
     },
@@ -572,17 +572,17 @@ ICA.addUnit({
       [
        "“I couldn’t translate this. No rule fits.”",
        "Hand-written rules",
-       "Without a rule, the system has nothing to go on."
+       "A system with hand-written rules can’t translate a sentence if none of its rules fits."
       ],
       [
        "*Hear* becomes *bravo*, because the training texts came from a parliament",
        "Counting in pairs",
-       "The numbers were right for those texts only."
+       "The system had counted correctly, but its numbers only fit texts from a parliament."
       ],
       [
        "An elegant sentence in which “not required” has turned into “required”",
        "A neural network",
-       "The grammar is fine. The meaning isn’t, and that’s hard to notice."
+       "The grammar is fine but the meaning is wrong. You don’t notice that easily, because the sentence sounds good."
       ]
      ]
     },
@@ -594,20 +594,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "A small house",
-       "why": "*Kursi* isn’t in the lines about houses, and *besar* isn’t *small*."
+       "why": "*Kursi* doesn’t appear in the lines about houses, and *besar* doesn’t mean *small*."
       },
       {
        "t": "A chair",
-       "why": "That’s only half of it. *Besar* adds something."
+       "why": "You’ve got *kursi*, but *besar* adds something to it."
       },
       {
        "t": "A big chair",
        "ok": true,
-       "why": "*Kursi* is the new word for *chair*, and *besar* came with *big*."
+       "why": "*Kursi* is the new word for *chair*, and in the lesson *besar* always came with *big*."
       },
       {
        "t": "A big book",
-       "why": "*Besar* is right. But *book* was *buku*."
+       "why": "You’re right about *besar*, but the word for *book* was *buku*."
       }
      ]
     },
@@ -621,42 +621,42 @@ ICA.addUnit({
       {
        "t": "The library opens at nine.",
        "flag": false,
-       "why": "Each word has its usual meaning."
+       "why": "Each word has its usual meaning here, so a word-by-word translation works."
       },
       " ",
       {
        "t": "Drop us a line",
        "flag": true,
-       "why": "Nobody drops anything. It means: write to us."
+       "why": "*Drop us a line* means that you should write to us. A machine would translate it as if you had to drop something."
       },
       " ",
       {
        "t": "if you need a larger table.",
        "flag": false,
-       "why": "Plain words. A simple system could manage."
+       "why": "These are plain words with their usual meaning. Even a simple system could translate them."
       },
       " ",
       {
        "t": "The repair evening was a piece of cake",
        "flag": true,
-       "why": "It means that it was easy. There was no cake."
+       "why": "*A piece of cake* means that something was easy. A machine would write about real cake."
       },
       {
        "t": ", and we’d like to do it again in May.",
        "flag": false,
-       "why": "The words mean what they say."
+       "why": "These words have their usual meaning, so a machine could translate them one by one."
       },
       " ",
       {
        "t": "Bring a lamp or a radio.",
        "flag": false,
-       "why": "Two objects and a clear verb."
+       "why": "The sentence has two objects and a clear verb, so a machine could translate it word by word."
       },
       " ",
       {
        "t": "We’re all ears!",
        "flag": true,
-       "why": "It means: we’re listening."
+       "why": "*We’re all ears* means that we’re listening. Word by word, the sentence makes no sense."
       }
      ]
     },
@@ -673,32 +673,32 @@ ICA.addUnit({
       {
        "t": "“Train 40 is running 10 minutes late”",
        "b": 0,
-       "why": "One pattern. Only the numbers change."
+       "why": "The announcement always follows the same pattern, and only the numbers change."
       },
       {
        "t": "A letter from a grandmother",
        "b": 1,
-       "why": "Anything can come up: health, cats, 1974."
+       "why": "A grandmother can write about anything: her health, her cats or the year 1974."
       },
       {
        "t": "Avalanche warnings with five fixed danger levels",
        "b": 0,
-       "why": "Few words, and they’re defined."
+       "why": "The warnings use only a few words, and each level has a fixed meaning."
       },
       {
        "t": "A comedian’s evening show",
        "b": 1,
-       "why": "It depends on surprise and double meanings."
+       "why": "Comedy depends on surprises and double meanings, so you never know what comes next."
       },
       {
        "t": "“Item in stock: 12”",
        "b": 0,
-       "why": "The same line again and again."
+       "why": "The store uses the same line again and again, and only the number changes."
       },
       {
        "t": "Comments under a football video",
        "b": 1,
-       "why": "Slang, names, irony and half sentences."
+       "why": "People write comments with slang, names, irony and half sentences."
       }
      ]
     },
@@ -710,20 +710,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "It refuses, because sport is not allowed",
-       "why": "It has no such rule. It will write something."
+       "why": "The system has no rule against sport. It’ll write something, right or wrong."
       },
       {
        "t": "It chooses the word for mixing eggs",
        "ok": true,
-       "why": "In its texts, *beat* nearly always meant that."
+       "why": "In cookbooks, *beat* nearly always means mixing eggs, so the system expects that meaning."
       },
       {
        "t": "It corrects the sentence to “They won against us” before it starts",
-       "why": "For that, it would need to know the meaning from sport."
+       "why": "The system would have to know what *beat* means in sport, and cookbooks don’t teach it that."
       },
       {
        "t": "It gets the number wrong",
-       "why": "Numbers are common in cookbooks, so *three* is an easy word for it."
+       "why": "Cookbooks are full of numbers, so *three* is an easy word for this system."
       }
      ]
     },
@@ -1022,22 +1022,22 @@ ICA.addUnit({
      "answer": 83.3,
      "tol": 0.8,
      "unit": "%",
-     "why": "The machine wrote 6 words: *bring, your, old, lamp, on, Friday*. Five of them are in the reference. 5 ÷ 6 = 0.833, so 83.3%. The missing word, *broken*, was the point of the sentence.",
+     "why": "The machine wrote 6 words: *bring, your, old, lamp, on, Friday*. Five of them are in the reference, and 5 ÷ 6 = 0.833, so 83.3%. The word that’s missing is *broken*, and it was the most important one.",
      "wrongs": [
       {
        "v": 16.7,
        "tol": 0.8,
-       "why": "That’s the share that does **not** match: 1 ÷ 6."
+       "why": "You found the share of words that do **not** match: 1 ÷ 6."
       },
       {
        "v": 100,
        "tol": 0.5,
-       "why": "*Old* isn’t in the reference. It says *broken*."
+       "why": "One word is different. The machine wrote *old*, but the reference says *broken*."
       },
       {
        "v": 5,
        "tol": 0.1,
-       "why": "That’s the number of matching words. Divide it by 6 and multiply by 100."
+       "why": "You counted the matching words. Now divide by 6 and multiply by 100."
       }
      ]
     },
@@ -1054,32 +1054,32 @@ ICA.addUnit({
       {
        "t": "“Children under 21 need an adult”",
        "b": 0,
-       "why": "Two digits changed places, and students stay at home."
+       "why": "The two digits changed places. Now students think that they need an adult, and some will stay at home."
       },
       {
        "t": "A capital letter is missing at the start",
        "b": 1,
-       "why": "Untidy. Nobody acts differently."
+       "why": "A small first letter looks untidy, but nobody will do anything different because of it."
       },
       {
        "t": "“Free” is missing",
        "b": 0,
-       "why": "Some people won’t come, because they expect to pay."
+       "why": "Some people won’t come, because they think that they have to pay."
       },
       {
        "t": "“Evening” is translated with a slightly old-fashioned word",
        "b": 1,
-       "why": "It sounds odd, and everybody still understands it."
+       "why": "The word sounds a little odd, but everybody still understands it."
       },
       {
        "t": "“June 7” has become “July 7”",
        "b": 0,
-       "why": "The hall will be empty in June and full in July."
+       "why": "People will come in July instead of June, and the hall will be empty on the right day."
       },
       {
        "t": "There are two spaces before “Children”",
        "b": 1,
-       "why": "You need good eyes to see it."
+       "why": "Most readers won’t even notice the extra space."
       }
      ]
     },
@@ -1091,20 +1091,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "It will work for our patient letters, because news is harder than letters",
-       "why": "Letters have other words and other risks. Nobody tested them."
+       "why": "Letters to patients use other words, and mistakes in them are more dangerous. Nobody tested the system with them."
       },
       {
        "t": "For those sentences and that pair, judges saw little difference",
        "ok": true,
-       "why": "That’s what the test looked at, and it’s still an interesting result."
+       "why": "The test looked only at these sentences and this language pair. It’s still an interesting result."
       },
       {
        "t": "The test is worthless, because machines can never translate",
-       "why": "The result counts for something. It’s just narrower than the headline."
+       "why": "The result does tell you something, but not as much as the headline says."
       },
       {
        "t": "The result is true for whole books as well",
-       "why": "Longer texts showed differences that single sentences had hidden."
+       "why": "With longer texts, judges saw differences that you can’t see in single sentences."
       }
      ]
     },
@@ -1116,23 +1116,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Choose ten sentences from your own page",
-       "why": "Start from what your readers will need."
+       "why": "Start with your own page, because your readers will need these sentences."
       },
       {
        "t": "Mark the facts that must survive",
-       "why": "You can do this before any translation exists."
+       "why": "Next, mark the important facts. You can do this before you have any translation."
       },
       {
        "t": "Write down the limit: what passes, what fails?",
-       "why": "If you decide later, you’ll be tempted to be kind to your favorite."
+       "why": "Set the limit before you see the results. If you do it later, you may be too kind to your favorite."
       },
       {
        "t": "Let two readers mark mistakes, each one alone",
-       "why": "Alone first, so that one doesn’t influence the other."
+       "why": "Each reader works alone, so that one doesn’t influence the other."
       },
       {
        "t": "Compare the marks with your limit, and decide",
-       "why": "Now the decision is easy to explain."
+       "why": "Compare the marks with your limit at the end. Now you can easily explain your decision."
       }
      ]
     },
@@ -1144,20 +1144,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "“Is this translation good?”",
-       "why": "A polite person says yes."
+       "why": "Many people will say yes to be polite, so you don’t learn much."
       },
       {
        "t": "“Would you say that the style is elegant, and is the grammar correct everywhere?”",
-       "why": "Useful later. It doesn’t show whether the message arrived."
+       "why": "You can ask about style and grammar later. The answer doesn’t show whether the reader understood the message."
       },
       {
        "t": "“Does it sound like a machine?”",
-       "why": "A human can sound stiff, and a machine can sound lovely."
+       "why": "Human texts can sound stiff, and machine texts can sound lovely. So the answer doesn’t show you if the text is right."
       },
       {
        "t": "“When would you come, and what would you bring?”",
        "ok": true,
-       "why": "The answer shows what the text really says to a reader."
+       "why": "From the answer, you can see what the text really tells a reader to do."
       }
      ]
     },
@@ -1169,20 +1169,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Four more sentences in every hundred are now correct",
-       "why": "The score counts matching words. It isn’t a share of correct sentences."
+       "why": "BLEU counts matching words. It doesn’t tell you how many sentences are correct."
       },
       {
        "t": "The system is now better than one that reached 32 in another language",
-       "why": "Scores in different languages can’t be compared."
+       "why": "You can’t compare BLEU scores from different languages."
       },
       {
        "t": "On this test, its output is now closer to the reference",
        "ok": true,
-       "why": "That’s what the number measures. Human judges come next."
+       "why": "BLEU measures how close the output is to the reference. After that, people still have to judge it."
       },
       {
        "t": "Human checks are no longer needed",
-       "why": "Automatic winners have done worse with human judges."
+       "why": "You still need human checks. Systems with the best automatic scores have done worse when people judged them."
       }
      ]
     },
@@ -1448,22 +1448,22 @@ ICA.addUnit({
      "answer": 16.7,
      "tol": 0.8,
      "unit": "%",
-     "why": "One word was changed: *after* became *at*. 1 ÷ 6 = 0.167, so 16.7%. It’s a low number for a mistake that means a missed call.",
+     "why": "The system changed one word: *after* became *at*. 1 ÷ 6 = 0.167, so the rate is 16.7%. That’s a low number, but because of this mistake somebody could miss a call.",
      "wrongs": [
       {
        "v": 83.3,
        "tol": 0.8,
-       "why": "That’s the share of words that are right: 5 ÷ 6."
+       "why": "You found the share of words that are right: 5 ÷ 6."
       },
       {
        "v": 1,
        "tol": 0.05,
-       "why": "That’s the number of errors. Divide it by 6 and multiply by 100."
+       "why": "You counted the errors. Now divide by 6 and multiply by 100."
       },
       {
        "v": 20,
        "tol": 0.5,
-       "why": "That’s 1 ÷ 5. Divide by all the words that were said, and that’s 6."
+       "why": "You divided 1 by 5. The person said 6 words, so divide by 6."
       }
      ]
     },
@@ -1475,23 +1475,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "The air moves",
-       "why": "Everything starts with sound."
+       "why": "When you speak, you move the air. Everything else starts with this sound."
       },
       {
        "t": "A microphone measures it thousands of times a second",
-       "why": "Now the sound is a row of numbers."
+       "why": "The microphone turns the sound into a long row of numbers."
       },
       {
        "t": "The numbers become a picture of tones",
-       "why": "This is the spectrogram."
+       "why": "This picture of tones is called a spectrogram."
       },
       {
        "t": "The system compares possible words",
-       "why": "Which ones fit the sound, and which ones fit each other?"
+       "why": "The system looks for words that fit the sound and also fit each other."
       },
       {
        "t": "One text appears on the screen",
-       "why": "You see only the winner. You don’t see the doubts."
+       "why": "You see only the text that the system chose. It doesn’t show you where it was unsure."
       }
      ]
     },
@@ -1503,20 +1503,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "The recordings of one group were too short",
-       "why": "The phrases were the same. Their length doesn’t explain the gap."
+       "why": "Both groups said the same phrases, so the length can’t explain the gap."
       },
       {
        "t": "Grammar was the main reason for the gap",
-       "why": "With identical phrases, the grammar is identical too."
+       "why": "When everybody says the same phrases, the grammar is the same too. It can’t explain the gap."
       },
       {
        "t": "The systems had learned too little about how one group sounds",
        "ok": true,
-       "why": "Same words, different results. Only the sound is left."
+       "why": "The words were the same, but the results were different. So the gap must come from the way the speakers sound."
       },
       {
        "t": "The speakers of one group should have practiced reading the phrases more carefully",
-       "why": "The study is about the systems. Everybody spoke in their normal way."
+       "why": "The speakers did nothing wrong and spoke in their normal way. The study tested the systems."
       }
      ]
     },
@@ -1533,32 +1533,32 @@ ICA.addUnit({
       {
        "t": "“Book number 50” instead of “15”",
        "b": 0,
-       "why": "Somebody goes to the wrong shelf."
+       "why": "Somebody will go to the shelf for book 50 and bring the wrong book."
       },
       {
        "t": "“Libary” instead of “library”",
        "b": 1,
-       "why": "One letter is missing, and nobody is lost."
+       "why": "One letter is missing, but everybody knows what it means."
       },
       {
        "t": "“I can come” instead of “I can’t come”",
        "b": 0,
-       "why": "One small sound, the opposite meaning."
+       "why": "Only one small sound is missing, but now the message says the opposite."
       },
       {
        "t": "“Thank you” written twice",
        "b": 1,
-       "why": "Polite, and harmless."
+       "why": "The second “thank you” isn’t needed, but it does no harm."
       },
       {
        "t": "“Their open” instead of “they’re open”",
        "b": 1,
-       "why": "Same sound, and the meaning is clear."
+       "why": "The two words sound the same, and the staff will still understand the sentence."
       },
       {
        "t": "“June” instead of “July”",
        "b": 0,
-       "why": "A month too early."
+       "why": "The library would plan everything a month too early."
       }
      ]
     },
@@ -1571,19 +1571,19 @@ ICA.addUnit({
       {
        "t": "The person who was there reads the notes, and the recording is kept until then",
        "ok": true,
-       "why": "Made-up phrases look like all the others. Only a comparison finds them."
+       "why": "Made-up phrases look like all the others. You only find them if you compare the notes with what was really said."
       },
       {
        "t": "Patients should speak without pauses",
-       "why": "Some can’t, and they’re the ones who need good notes most."
+       "why": "Some patients can’t speak without pauses, and they often need good notes the most."
       },
       {
        "t": "If the text has no spelling mistakes, it can go into the file",
-       "why": "Made-up phrases are spelled perfectly."
+       "why": "A made-up phrase can be spelled perfectly, so correct spelling doesn’t prove that the text is true."
       },
       {
        "t": "One recording in 100 is too few to matter, so no check is needed at all",
-       "why": "A clinic has hundreds of talks a week. Some patients would have false notes."
+       "why": "A clinic has hundreds of talks a week. Even with one false recording in 100, some patients would get false notes."
       }
      ]
     },
@@ -1597,37 +1597,37 @@ ICA.addUnit({
       {
        "t": "“It understands 98 percent of all words.",
        "flag": false,
-       "why": "An average, and we don’t know whose words."
+       "why": "98 percent is an average. You don’t know which callers it was measured with."
       },
       " ",
       {
        "t": "We tested it with callers aged 12 to 85.",
        "flag": true,
-       "why": "Age changes voices. You can ask for the results."
+       "why": "Voices change with age, so it helps to know that they tested this. You can ask for the results."
       },
       " ",
       {
        "t": "Our customers love the friendly melody.",
        "flag": false,
-       "why": "Nice. It says nothing about recognition."
+       "why": "A friendly melody is nice, but it doesn’t show how well the system understands callers."
       },
       " ",
       {
        "t": "For people who learned the language later, the error rate is 9 percent.",
        "flag": true,
-       "why": "A number for one group, and an honest one."
+       "why": "The company gives a separate number for one group of callers, and it doesn’t hide that the rate is higher."
       },
       " ",
       {
        "t": "It uses the latest AI.",
        "flag": false,
-       "why": "New systems can still know some voices better than others."
+       "why": "A new system can still understand some voices better than others."
       },
       " ",
       {
        "t": "Press 0 at any time to speak with a person.”",
        "flag": true,
-       "why": "There’s a way out for everybody whom it doesn’t understand."
+       "why": "If the system doesn’t understand a caller, that person can still reach a human."
       }
      ]
     },
@@ -1918,22 +1918,22 @@ ICA.addUnit({
       [
        "“Dr. Diaz has moved to 12 Harbor Dr.”",
        "The same short form stands for two words",
-       "First *Doctor*, then *Drive*."
+       "The first *Dr.* means *Doctor*, and the second one means *Drive*."
       ],
       [
        "“I read it yesterday, and I read every day.”",
        "One spelling has two sounds",
-       "Only the rest of the sentence shows which one."
+       "*Read* sounds different in the past and in the present. The machine needs the rest of the sentence to know which one it is."
       ],
       [
        "“The meeting is on 5/4.”",
        "The figures can mean two dates",
-       "May 4 or April 5, depending on the country."
+       "The date is May 4 in some countries and April 5 in others."
       ],
       [
        "“You’re coming tomorrow?”",
        "The melody has to rise",
-       "Without the question in the voice, it sounds like an order."
+       "If the voice doesn’t rise at the end, the question sounds like an order."
       ]
      ]
     },
@@ -1945,20 +1945,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "A recording is old technology, and a synthetic voice is the modern form of it",
-       "why": "Both exist side by side. Their age isn’t the point."
+       "why": "People use both today, so the difference isn’t which one is more modern."
       },
       {
        "t": "A recording repeats what the person said, and a synthetic voice can say new things",
        "ok": true,
-       "why": "That’s why each one needs its own permission."
+       "why": "A synthetic voice can say things that the person never said. So a permission for the recording isn’t enough."
       },
       {
        "t": "A recording belongs to a company, and a synthetic voice belongs to nobody",
-       "why": "In the Beijing case, the person had rights in both."
+       "why": "In the Beijing case, the voice artist had rights in both the recording and the synthetic voice."
       },
       {
        "t": "A recording sounds human, and a synthetic voice never does",
-       "why": "Listeners often can’t tell them apart."
+       "why": "Many synthetic voices sound human today, and listeners often can’t tell the difference."
       }
      ]
     },
@@ -1972,36 +1972,36 @@ ICA.addUnit({
       {
        "t": "The artist reads 40 pages for a museum guide.",
        "flag": false,
-       "why": "A clear task."
+       "why": "The task is clear: 40 pages for a museum guide."
       },
       " ",
       {
        "t": "The company may process the recordings with any present or future technology",
        "flag": true,
-       "why": "That could include an AI voice, and much more."
+       "why": "“Any present or future technology” could include an AI voice, and much more."
       },
       {
        "t": " and share them with partners.",
        "flag": true,
-       "why": "Which partners? In the Beijing case, the trouble began when recordings were passed on."
+       "why": "The contract doesn’t say who the partners are. In the Beijing case, the trouble began when the recordings were passed on."
       },
       " ",
       {
        "t": "The recording takes place on March 3 in Lima.",
        "flag": false,
-       "why": "A date and a place, nothing hidden."
+       "why": "The contract gives a clear date and place, so there’s no hidden risk here."
       },
       " ",
       {
        "t": "This permission has no end date.",
        "flag": true,
-       "why": "Ask for a date, or for a way to stop it."
+       "why": "Without an end date, the permission never stops. The artist should ask for a date, or for a way to stop it."
       },
       " ",
       {
        "t": "The fee will be paid within 30 days.",
        "flag": false,
-       "why": "Good to have in writing."
+       "why": "It’s good to have the payment date in writing, and there’s no problem with it."
       }
      ]
     },
@@ -2018,32 +2018,32 @@ ICA.addUnit({
       {
        "t": "“You may use my synthetic voice for the bus stops on line 6 until June 2028.”",
        "b": 0,
-       "why": "A use, a place and an end."
+       "why": "The person says what the voice is for, where it will be used and when the permission ends."
       },
       {
        "t": "“She left us a voice message, so we have her voice.”",
        "b": 1,
-       "why": "A message was meant for a reply, and not for a copy."
+       "why": "She left the message so that somebody would call back. She didn’t agree to a copy of her voice."
       },
       {
        "t": "“He said yes to an interview for the radio.”",
        "b": 1,
-       "why": "That covers the interview. A synthetic voice is another matter."
+       "why": "He agreed to an interview. For a synthetic voice, you’d have to ask him again."
       },
       {
        "t": "“I’ve heard the finished voice, and I agree that my daughter’s tablet uses it.”",
        "b": 0,
-       "why": "The person knows the result, the use and the place."
+       "why": "This person has heard the voice, and knows who will use it and on which device."
       },
       {
        "t": "“His family thinks that he’d like it.”",
        "b": 1,
-       "why": "If he can be asked, ask him."
+       "why": "The family is only guessing. If somebody can ask him, they should ask him."
       },
       {
        "t": "“I agree to the phone line only. I can stop it at any time by email.”",
        "b": 0,
-       "why": "Limited, and easy to take back."
+       "why": "The permission is only for the phone line, and the person can easily take it back."
       }
      ]
     },
@@ -2056,19 +2056,19 @@ ICA.addUnit({
       {
        "t": "Tell people about voice banks early, while they can still record",
        "ok": true,
-       "why": "Fewer than half had been told, and those who had a voice used it."
+       "why": "Fewer than half of the patients had been told about voice banks. Those who had a voice made used it."
       },
       {
        "t": "Build voices for all patients, whether they ask for one or not",
-       "why": "It’s the person’s choice. The review is about being told."
+       "why": "Every patient should decide for themselves. The review says that they should at least hear about voice banks."
       },
       {
        "t": "Wait until the speech has changed, because the need is clearer then",
-       "why": "By then, it may be too late for good recordings."
+       "why": "When the speech has already changed, it may be too late to make good recordings."
       },
       {
        "t": "Stop the service, because so few people had finished a voice",
-       "why": "The finished voices were used and liked. The offer was the weak point."
+       "why": "The patients who had a finished voice used it and liked it. The problem was that too few people had been told about it."
       }
      ]
     },
@@ -2080,22 +2080,22 @@ ICA.addUnit({
      "answer": 20,
      "tol": 0.4,
      "unit": "voices",
-     "why": "60% of 50 is 30, so you catch 30. The other 20 pass as human. By guessing alone, you’d miss about 25.",
+     "why": "60% of 50 is 30, so you recognize 30 as AI. You take the other 20 for real voices. If you only guessed, you’d miss about 25.",
      "wrongs": [
       {
        "v": 30,
        "tol": 0.4,
-       "why": "That’s the number that you recognize. The question asks about the others."
+       "why": "You found the number of voices that you recognize as AI. The question asks about the others."
       },
       {
        "v": 40,
        "tol": 0.4,
-       "why": "40 is the percentage that you miss. Take 40% of 50."
+       "why": "40 is the percentage of voices that you miss. Take 40% of 50."
       },
       {
        "v": 25,
        "tol": 0.4,
-       "why": "That’s what guessing would give."
+       "why": "You’d miss 25 if you only guessed. In this test, you do a little better."
       }
      ]
     },
@@ -2422,22 +2422,22 @@ ICA.addUnit({
       [
        "You sign one word to your phone, and it shows an entry in a dictionary",
        "Recognition",
-       "It finds out which sign you made."
+       "The computer has to find out which sign you made. That’s recognition."
       ],
       [
        "A figure on a screen signs that platform 3 is closed",
        "Generation",
-       "A computer produces the signing."
+       "The computer makes the signing itself, so its job is generation."
       ],
       [
        "A signed question turns into a written one",
        "Translation",
-       "The meaning moves from one language into another."
+       "The computer carries the meaning from a sign language into a written one. That’s translation."
       ],
       [
        "A video call notices that somebody has begun to sign",
        "Detection",
-       "It doesn’t understand anything. It only notices."
+       "The computer doesn’t understand the signs. It only notices that somebody is signing."
       ]
      ]
     },
@@ -2450,19 +2450,19 @@ ICA.addUnit({
       {
        "t": "One of them is asking a question",
        "ok": true,
-       "why": "Eyebrows, eyes and body mark a yes-or-no question."
+       "why": "In American Sign Language, you show a yes-or-no question with your eyebrows, eyes and body."
       },
       {
        "t": "One of them is angry and wants the other person to stop at once",
-       "why": "The face shows feelings too, but here it carries grammar."
+       "why": "The face can show feelings too, but here it’s part of the grammar."
       },
       {
        "t": "One of them is using British Sign Language",
-       "why": "A different language has other words and rules. One look doesn’t change the language."
+       "why": "British Sign Language has other words and other rules. The raised eyebrows don’t change one language into another."
       },
       {
        "t": "There’s no difference, because only the hands count",
-       "why": "The face and the body are part of the language."
+       "why": "The face and the body are part of a sign language, so they can change the meaning."
       }
      ]
     },
@@ -2479,32 +2479,32 @@ ICA.addUnit({
       {
        "t": "A labeled avatar in a funny clip that you can skip",
        "b": 0,
-       "why": "Little risk, a label and a choice."
+       "why": "The clip has a label, and you can skip it. If the avatar makes a mistake, it does little harm."
       },
       {
        "t": "A talk with a doctor about an operation",
        "b": 1,
-       "why": "A mistake can do harm."
+       "why": "A mistake in a talk about an operation can harm the patient."
       },
       {
        "t": "A recorded museum text, checked by deaf reviewers",
        "b": 0,
-       "why": "Prepared information, and somebody qualified has checked it."
+       "why": "The text was prepared in advance, and qualified people have checked the signing."
       },
       {
        "t": "A hearing in court",
        "b": 1,
-       "why": "Freedom, money or children may depend on one sentence."
+       "why": "In court, somebody’s freedom, money or children may depend on one sentence."
       },
       {
        "t": "A live warning about a flood",
        "b": 1,
-       "why": "There’s no time to correct a mistake."
+       "why": "During a flood, nobody has time to correct a mistake."
       },
       {
        "t": "A private chat between two friends who both like the tool",
        "b": 0,
-       "why": "They chose it, and they can ask each other."
+       "why": "Both friends chose the tool. If something is unclear, they can ask each other."
       }
      ]
     },
@@ -2516,20 +2516,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Television pictures are too small for computers",
-       "why": "Size can be a problem, but it isn’t their point."
+       "why": "The size of the picture can be a problem, but the researchers worry about something else."
       },
       {
        "t": "Interpreters use a secret set of signs that the public can’t learn",
-       "why": "They use the language of the community, in a special situation."
+       "why": "Interpreters don’t use secret signs. They use the language of the community, but in a special situation."
       },
       {
        "t": "It’s forbidden to use television in research",
-       "why": "Rules differ, and this isn’t their argument."
+       "why": "The rules for using television are different from place to place. The researchers don’t argue about that."
       },
       {
        "t": "It teaches the system a way of signing that Deaf people may not use themselves",
        "ok": true,
-       "why": "Most interpreters are hearing, and they work live, under pressure."
+       "why": "Most television interpreters are hearing, and they work live and under pressure. So their signing may be different from the way Deaf people sign."
       }
      ]
     },
@@ -2543,37 +2543,37 @@ ICA.addUnit({
       {
        "t": "Three of the five people who lead the project are Deaf.",
        "flag": true,
-       "why": "They decide, and aren’t only asked at the end."
+       "why": "Deaf people make decisions in this project. They aren’t only asked for their opinion at the end."
       },
       " ",
       {
        "t": "The avatar is so real that you won’t notice it’s a computer.",
        "flag": false,
-       "why": "Computer-made signing should be labeled."
+       "why": "People should know that they’re watching a computer, so the avatar needs a label."
       },
       " ",
       {
        "t": "All 80 signers were paid, and they can withdraw their videos.",
        "flag": true,
-       "why": "Permission, payment and a way back."
+       "why": "The signers were paid, and they can still take their videos back."
       },
       " ",
       {
        "t": "It works for every country.",
        "flag": false,
-       "why": "There are more than 200 sign languages. Which ones does it know?"
+       "why": "There are more than 200 sign languages. The page doesn’t say which ones the product knows."
       },
       " ",
       {
        "t": "In hospitals, it supports the interpreter and doesn’t replace them.",
        "flag": true,
-       "why": "A person stays responsible."
+       "why": "The interpreter is still there and stays responsible."
       },
       " ",
       {
        "t": "We won a prize for design.",
        "flag": false,
-       "why": "Pleasant, and no answer to the question of whether people understand it."
+       "why": "A design prize is nice, but it doesn’t show whether people understand the signing."
       }
      ]
     },
@@ -2585,22 +2585,22 @@ ICA.addUnit({
      "answer": 18,
      "tol": 0.4,
      "unit": "signs",
-     "why": "91% of 200 is 182. 200 − 182 = 18. For a dictionary, that’s useful. For a doctor’s sentence, it wouldn’t be.",
+     "why": "91% of 200 is 182, and 200 − 182 = 18. For a dictionary, that’s a useful result. For what a doctor says to a patient, it wouldn’t be good enough.",
      "wrongs": [
       {
        "v": 182,
        "tol": 0.4,
-       "why": "That’s how many were found. The question asks about the rest."
+       "why": "You found the number of signs that the user did find. The question asks about the rest."
       },
       {
        "v": 9,
        "tol": 0.4,
-       "why": "9 is the percentage. Take 9% of 200."
+       "why": "9 is the percentage of signs that weren’t found. Take 9% of 200."
       },
       {
        "v": 74,
        "tol": 0.4,
-       "why": "That’s 37% of 200, the result for the first suggestion alone."
+       "why": "You took 37% of 200, which is the result for the first suggestion alone."
       }
      ]
     },
@@ -2684,20 +2684,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Every word of a large Russian dictionary",
-     "why": "It had 250 words, far from a full dictionary."
+     "why": "A large dictionary has far more than the 250 words that this computer had."
     },
     {
      "t": "About 250 words and six rules",
      "ok": true,
-     "why": "It was a small demonstration with a big effect."
+     "why": "It was only a small demonstration, but it had a big effect."
     },
     {
      "t": "Thousands of translated books",
-     "why": "Learning from translated texts came decades later."
+     "why": "Computers started to learn from translated texts decades later."
     },
     {
      "t": "No Russian words, only their sounds",
-     "why": "The sentences were punched into cards. Nobody spoke to it."
+     "why": "The Russian sentences were punched into cards. Nobody spoke to the computer."
     }
    ]
   },
@@ -2709,20 +2709,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Two texts that were written on the same day",
-     "why": "The day doesn’t matter."
+     "why": "It doesn’t matter when the texts were written."
     },
     {
      "t": "A text that’s printed in two columns to save paper",
-     "why": "Columns are only a way to show it."
+     "why": "You can print parallel text in two columns, but that’s only one way to show it."
     },
     {
      "t": "The same content in two languages",
      "ok": true,
-     "why": "Computers compare such pairs to learn."
+     "why": "Computers compare texts like these to learn which words belong together."
     },
     {
      "t": "Two translations by the same machine",
-     "why": "Then both sides would come from one source."
+     "why": "If one machine made both translations, you wouldn’t have an original and its translation."
     }
    ]
   },
@@ -2734,20 +2734,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It had the largest computer of its time",
-     "why": "The size of the machine isn’t the reason."
+     "why": "The system didn’t work well because of the size of the computer."
     },
     {
      "t": "Weather reports use few words and fixed patterns",
      "ok": true,
-     "why": "A small world is easier to handle."
+     "why": "When a text uses only a few words in fixed patterns, a computer can handle it much more easily."
     },
     {
      "t": "Meteorologists corrected each word in every single report by hand for years",
-     "why": "The point was that the system saved work on regular texts."
+     "why": "The system was useful because it saved people work. If somebody had to correct every word, it wouldn’t have helped."
     },
     {
      "t": "English and French have the same grammar",
-     "why": "They don’t. That’s why translation is needed."
+     "why": "English and French have different grammar."
     }
    ]
   },
@@ -2759,20 +2759,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It stops, because no rule fits",
-     "why": "That’s how the older kind failed."
+     "why": "The older systems with rules stopped when no rule fit. A neural system will still write something."
     },
     {
      "t": "It writes the words in exactly the same order as the original",
-     "why": "Typical for simple word-by-word systems."
+     "why": "A simple word-by-word system makes this mistake."
     },
     {
      "t": "It prints the grammar rule next to the sentence",
-     "why": "Neural systems have no such list of rules."
+     "why": "A neural system doesn’t have a list of grammar rules, so it can’t print them."
     },
     {
      "t": "It writes a natural sentence with a different meaning",
      "ok": true,
-     "why": "Smooth and wrong is the hard combination."
+     "why": "A neural system often writes sentences that sound good. If the meaning is wrong, you may not notice it."
     }
    ]
   },
@@ -2785,19 +2785,19 @@ ICA.addUnit({
     {
      "t": "*Door*",
      "ok": true,
-     "why": "*C* appears only with *door*, and *B* appears with *red* both times."
+     "why": "*C* appears only in the pair with *door*, and *B* appears both times, together with *red*."
     },
     {
      "t": "*Red*",
-     "why": "*Red* is in both pairs, and so is *B*. *C* is only in one."
+     "why": "*Red* is in both pairs, but *C* is only in one of them. *B* is in both."
     },
     {
      "t": "*Car*",
-     "why": "*Car* belongs to the pair with *A*."
+     "why": "*Car* appears only in the pair with *A*."
     },
     {
      "t": "It can’t be known without a grammar book of the language",
-     "why": "Comparing the pairs is enough for a first guess."
+     "why": "You don’t need a grammar book for a first guess. You can compare the two pairs."
     }
    ]
   },
@@ -2809,20 +2809,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A perfect letter, because laws are harder than letters",
-     "why": "Harder isn’t the same as similar. The letter is another world."
+     "why": "Laws may be harder, but they’re very different from a letter to a neighbor. The tool hasn’t seen many texts like that."
     },
     {
      "t": "An error message, because letters aren’t allowed",
-     "why": "It’ll write something in any case."
+     "why": "The tool has no rule against letters. It’ll write something in any case."
     },
     {
      "t": "A stiff letter with legal words",
      "ok": true,
-     "why": "It has learned the habits of its texts."
+     "why": "The tool has learned the style of laws and contracts, so it’ll use that style in your letter too."
     },
     {
      "t": "A letter without any names",
-     "why": "Names appear in contracts too."
+     "why": "Contracts have names in them too, so the tool has seen many."
     }
    ]
   },
@@ -2834,20 +2834,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "How many readers like the text",
-     "why": "No reader is asked."
+     "why": "BLEU doesn’t ask any readers."
     },
     {
      "t": "How many mistakes a professional translator marks",
-     "why": "That’s human evaluation."
+     "why": "When a translator marks mistakes, that’s human evaluation. BLEU is calculated by a program."
     },
     {
      "t": "How long the machine needed",
-     "why": "Speed isn’t part of it."
+     "why": "BLEU doesn’t measure how fast the machine is."
     },
     {
      "t": "How many words match a human version",
      "ok": true,
-     "why": "It’s a count of what’s the same."
+     "why": "BLEU compares the machine’s text with a human translation and counts the words that are the same."
     }
    ]
   },
@@ -2860,19 +2860,19 @@ ICA.addUnit({
     {
      "t": "Accuracy",
      "ok": true,
-     "why": "The meaning isn’t fully there."
+     "why": "A wrong date changes the meaning, so the translation isn’t accurate."
     },
     {
      "t": "Fluency",
-     "why": "It reads well, so fluency is fine."
+     "why": "The translation reads well, so its fluency is fine."
     },
     {
      "t": "Both in the same way",
-     "why": "The language is good. Only the content is wrong."
+     "why": "The language is good, and only the content is wrong. So the two aren’t equally bad."
     },
     {
      "t": "Neither, if the reader is happy",
-     "why": "The reader will be less happy on the wrong day."
+     "why": "The reader may be happy at first, but not after arriving on the wrong day."
     }
    ]
   },
@@ -2884,20 +2884,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Because the best possible score is 35",
-     "why": "Scores can go much higher."
+     "why": "A BLEU score can be much higher than 35."
     },
     {
      "t": "Because it measures matching words, and not correct sentences",
      "ok": true,
-     "why": "A right sentence with other words gets few points."
+     "why": "A correct sentence gets only a few points if it uses other words than the reference."
     },
     {
      "t": "Because only whole books can be scored, and never single pages of text",
-     "why": "A test set can consist of sentences or pages."
+     "why": "You can use BLEU for a test with sentences or with whole pages."
     },
     {
      "t": "Because it’s made by people who guess",
-     "why": "A program calculates it."
+     "why": "Nobody has to guess, because a program calculates the score."
     }
    ]
   },
@@ -2909,20 +2909,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "So that the readers finish sooner",
-     "why": "It doesn’t change their speed."
+     "why": "The readers need the same time, whether you have a limit or not."
     },
     {
      "t": "So that you can choose easier sentences afterward",
-     "why": "That would make the test worthless."
+     "why": "If you chose easier sentences after seeing the results, the test would be worthless."
     },
     {
      "t": "So that you judge your favorite fairly",
      "ok": true,
-     "why": "The rule comes first, and then the result."
+     "why": "If the limit is already fixed, you can’t change it later to help your favorite."
     },
     {
      "t": "Because the tool needs the number to work",
-     "why": "The tool knows nothing about your limit."
+     "why": "The tool doesn’t know your limit, and it doesn’t need it."
     }
    ]
   },
@@ -2935,19 +2935,19 @@ ICA.addUnit({
     {
      "t": "Some problems only show when sentences stand together",
      "ok": true,
-     "why": "Names, *he* and *she*, or terms can change on the way."
+     "why": "In a whole article, names, terms or *he* and *she* can change from one sentence to the next. You can’t see that in a single sentence."
     },
     {
      "t": "Judges get tired, so they always choose the human one in the end",
-     "why": "They don’t know which version is which."
+     "why": "The judges don’t know which version is human, so they can’t choose it on purpose."
     },
     {
      "t": "Single sentences are harder to translate than articles",
-     "why": "Then the machine would look worse there, and not better."
+     "why": "If single sentences were harder, the machine would do worse there, not better."
     },
     {
      "t": "The articles were in another language",
-     "why": "The texts and languages were the same."
+     "why": "The texts and the languages were the same in both parts."
     }
    ]
   },
@@ -2959,20 +2959,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "B is better, because one mistake is less than four",
-     "why": "Count the weights: 5 against 4."
+     "why": "Compare the points, not the number of mistakes: B loses 5 and A loses 4."
     },
     {
      "t": "Both are equal, since a mistake is a mistake",
-     "why": "For the patient, they aren’t equal."
+     "why": "A minor mistake doesn’t hurt the patient, but a wrong instruction about medicine can."
     },
     {
      "t": "A can’t be used at all, because four mistakes are too many for any text",
-     "why": "Four small ones can be corrected in a minute."
+     "why": "You can correct four minor mistakes in a minute, so A is still useful."
     },
     {
      "t": "A is safer, and B fails because of its meaning",
      "ok": true,
-     "why": "A loses 4 points and B 5, and B could make somebody ill."
+     "why": "A loses 4 points and B loses 5. The mistake in B could also make somebody ill."
     }
    ]
   },
@@ -2984,20 +2984,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "How many words a person knows",
-     "why": "It shows sound, not knowledge."
+     "why": "A spectrogram is a picture of sound. It can’t show what a person knows."
     },
     {
      "t": "Which tones are strong at which moment",
      "ok": true,
-     "why": "Time runs along one side, and tones along the other."
+     "why": "In a spectrogram, time runs along one side and the tones run along the other."
     },
     {
      "t": "The spelling of each word",
-     "why": "The text comes later."
+     "why": "The system works out the words later. A spectrogram only shows the sound."
     },
     {
      "t": "The distance between the speaker and the microphone",
-     "why": "That may change the sound, but the picture doesn’t name it."
+     "why": "The distance may change the sound, but you can’t read it from the picture."
     }
    ]
   },
@@ -3010,19 +3010,19 @@ ICA.addUnit({
     {
      "t": "Changed, left out and added words",
      "ok": true,
-     "why": "Together, divided by the words that were said."
+     "why": "Add up these three kinds of errors and divide by the number of words that were said."
     },
     {
      "t": "Mistakes in spelling, in grammar and in commas",
-     "why": "That’s a school test. Here, words are compared."
+     "why": "A teacher might count mistakes like these at school. The word error rate compares the words themselves."
     },
     {
      "t": "Slow, fast and unclear words",
-     "why": "Speed isn’t counted."
+     "why": "The word error rate doesn’t look at how fast or how clearly somebody speaks."
     },
     {
      "t": "Rude, wrong and foreign words",
-     "why": "The rate doesn’t judge the kind of word."
+     "why": "The word error rate doesn’t care what kind of word it is."
     }
    ]
   },
@@ -3034,20 +3034,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "5 percent",
-     "why": "5 is the number of errors. Divide it by 25."
+     "why": "5 is the number of errors. Divide it by the 25 words."
     },
     {
      "t": "8 percent",
-     "why": "That’s only the 2 changed words out of 25."
+     "why": "You counted only the 2 changed words. Left out and added words are errors too."
     },
     {
      "t": "20 percent",
      "ok": true,
-     "why": "2 + 1 + 2 = 5, and 5 ÷ 25 = 0.2."
+     "why": "Add up the errors: 2 + 1 + 2 = 5. Then divide by the words that were said: 5 ÷ 25 = 0.2."
     },
     {
      "t": "12 percent",
-     "why": "That leaves out the 2 added words."
+     "why": "You forgot the 2 words that the system added. They’re errors too."
     }
    ]
   },
@@ -3059,20 +3059,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "They read more slowly than all the other groups in the study",
-     "why": "That isn’t what the study found."
+     "why": "The study didn’t find that these children read more slowly."
     },
     {
      "t": "It had learned from speech in the Netherlands",
      "ok": true,
-     "why": "Their way of speaking was hardly in its lessons."
+     "why": "The system had heard very little speech like theirs when it learned Dutch."
     },
     {
      "t": "Flemish has no fixed spelling",
-     "why": "The words are Dutch, with the same spelling."
+     "why": "Flemish children use Dutch words with the same spelling."
     },
     {
      "t": "They were learning Dutch as a new language",
-     "why": "It’s their first language."
+     "why": "Dutch is the first language of these children."
     }
    ]
   },
@@ -3084,20 +3084,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“Which colors can the captions have?”",
-     "why": "Good for reading, but it doesn’t test the number."
+     "why": "Good colors help people read the captions, but they don’t tell you how correct the captions are."
     },
     {
      "t": "“How many languages do you plan to add next year, and in what order?”",
-     "why": "That’s the future. You want to know about now."
+     "why": "The company’s plans are about the future. You want to know how well the service works now."
     },
     {
      "t": "“Is it cheaper for a whole year?”",
-     "why": "The price doesn’t say who’s understood."
+     "why": "The price doesn’t tell you which speakers the service understands."
     },
     {
      "t": "“What’s the rate for older callers and for other accents?”",
      "ok": true,
-     "why": "An average can hide a large gap."
+     "why": "The average can be low even when the service works badly for one group."
     }
    ]
   },
@@ -3110,19 +3110,19 @@ ICA.addUnit({
     {
      "t": "The system filled the silence with likely words",
      "ok": true,
-     "why": "A known mistake of some newer systems, above all in pauses."
+     "why": "Some newer systems are known to do this. They make up words, above all when somebody pauses."
     },
     {
      "t": "The microphone recorded another room",
-     "why": "Possible in theory, but the known problem is a simpler explanation."
+     "why": "That’s possible in theory, but the known problem with pauses is a simpler explanation."
     },
     {
      "t": "The system corrected a mistake by the doctor",
-     "why": "It doesn’t know what’s medically right."
+     "why": "The system doesn’t know what’s medically right, so it can’t correct a doctor."
     },
     {
      "t": "Someone must have changed the text by hand after the recording was over",
-     "why": "There’s no sign of that. Systems do this on their own."
+     "why": "You don’t need another person to explain this. Some systems make up sentences on their own."
     }
    ]
   },
@@ -3134,20 +3134,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "To pay by voice",
-     "why": "That would be a security question. Here, *bank* means a store."
+     "why": "If you paid with your voice, it would be part of a security check. A voice bank is a store for voices."
     },
     {
      "t": "To keep a person’s own voice for later",
      "ok": true,
-     "why": "A device can then use a similar voice."
+     "why": "If the person can’t speak later, a device can use a voice that’s similar to theirs."
     },
     {
      "t": "To collect the best singers of a country",
-     "why": "It’s for the person’s own use."
+     "why": "A voice bank isn’t a collection of singers. People store their voice there for their own use."
     },
     {
      "t": "To store phone calls for the police",
-     "why": "That’s something else entirely."
+     "why": "A voice bank has nothing to do with the police or with phone calls."
     }
    ]
   },
@@ -3159,20 +3159,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It writes down what you say",
-     "why": "That’s speech recognition."
+     "why": "When a computer writes down what you say, that’s speech recognition."
     },
     {
      "t": "It translates speech",
-     "why": "It can be part of that, but it’s a separate step."
+     "why": "Translating speech is a different step. Text-to-speech can be used after it to read out the result."
     },
     {
      "t": "It reads a written text aloud",
      "ok": true,
-     "why": "From letters to sound."
+     "why": "Text-to-speech starts with written words and turns them into sound."
     },
     {
      "t": "It removes noise from a recording",
-     "why": "A useful tool, with another name."
+     "why": "There are tools that remove noise, but they have another name."
     }
    ]
   },
@@ -3184,20 +3184,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The artist’s name was written on the product",
-     "why": "The name wasn’t the reason."
+     "why": "The court didn’t decide this because of the artist’s name."
     },
     {
      "t": "The recordings were older than ten years",
-     "why": "Their age played no role."
+     "why": "It didn’t matter to the court how old the recordings were."
     },
     {
      "t": "AI voices are forbidden in China in all cases, with or without a yes",
-     "why": "With permission, they’re possible."
+     "why": "AI voices are possible in China if the person agrees."
     },
     {
      "t": "Listeners could recognize him, and he hadn’t agreed to an AI voice",
      "ok": true,
-     "why": "His rights covered the synthetic voice as well."
+     "why": "The court said that his rights also cover a synthetic voice, because listeners could recognize him in it."
     }
    ]
   },
@@ -3210,19 +3210,19 @@ ICA.addUnit({
     {
      "t": "Which words the two short forms stand for",
      "ok": true,
-     "why": "*Saint* the first time, *Street* the second time."
+     "why": "The first *St.* means *Saint*, and the second one means *Street*."
     },
     {
      "t": "Whether the listener is at home",
-     "why": "That doesn’t change the words."
+     "why": "The words stay the same, wherever the listener is."
     },
     {
      "t": "Whether the speaker is a man or a woman",
-     "why": "The voice is chosen separately."
+     "why": "You choose the voice separately. It doesn’t change which words the machine has to read."
     },
     {
      "t": "How long the street is",
-     "why": "Not needed for reading aloud."
+     "why": "The machine can read the sentence aloud without knowing how long the street is."
     }
    ]
   },
@@ -3234,20 +3234,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“You may use my voice for all purposes, now and in the future.”",
-     "why": "No limit, no end and no way back."
+     "why": "This permission has no limit and no end, and the person can’t take it back."
     },
     {
      "t": "“My voice may read the bus stops on line 4 until the end of 2028.”",
      "ok": true,
-     "why": "A use, a place and an end."
+     "why": "The sentence says what the voice may be used for, where, and until when."
     },
     {
      "t": "“I like the idea of a computer voice.”",
-     "why": "Friendly, but it permits nothing in particular."
+     "why": "It’s a friendly sentence, but it doesn’t say what the company may do."
     },
     {
      "t": "“The company knows best what my voice can be used for, and I trust it completely.”",
-     "why": "Trust is good. A clear note keeps it alive."
+     "why": "Even if you trust the company, write down clearly what it may do with your voice. Then you can go on trusting each other."
     }
    ]
   },
@@ -3259,20 +3259,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A better microphone",
-     "why": "The sound isn’t the problem."
+     "why": "The museum doesn’t have a problem with the sound."
     },
     {
      "t": "More fans who agree",
-     "why": "They can’t decide for her."
+     "why": "Fans can’t decide this for the actor, no matter how many of them agree."
     },
     {
      "t": "Permission from those who may legally decide, and a label for visitors",
      "ok": true,
-     "why": "Both the right to use it and honesty toward listeners."
+     "why": "The museum needs the legal right to use the voice, and visitors should know that it isn’t a real recording."
     },
     {
      "t": "Nothing, because the dead have no rights anywhere in the world",
-     "why": "In some places, protection continues. Tennessee’s law speaks of heirs, for example."
+     "why": "In some places, a person’s voice is still protected after death. Tennessee’s law, for example, speaks of heirs."
     }
    ]
   },
@@ -3285,19 +3285,19 @@ ICA.addUnit({
     {
      "t": "They’re full languages, and different in each community",
      "ok": true,
-     "why": "There are more than 200."
+     "why": "There are more than 200 sign languages, and each one is a full language."
     },
     {
      "t": "There’s one sign language for the whole world, and only the accents differ",
-     "why": "A common belief, and it’s wrong."
+     "why": "Many people believe this, but it’s wrong. Different communities have different sign languages."
     },
     {
      "t": "They’re spoken languages shown with the hands",
-     "why": "They have their own grammar."
+     "why": "Sign languages have their own grammar. They don’t copy a spoken language."
     },
     {
      "t": "They were designed by engineers",
-     "why": "They grew among people who used them."
+     "why": "Nobody designed them. They developed among the people who used them."
     }
    ]
   },
@@ -3309,20 +3309,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A person who interprets on television",
-     "why": "That’s an interpreter."
+     "why": "A person who signs on television is an interpreter."
     },
     {
      "t": "A glove with sensors",
-     "why": "That’s a device that measures hands."
+     "why": "A glove with sensors is a device that measures how the hands move."
     },
     {
      "t": "A written form of signs",
-     "why": "A notation such as SignWriting."
+     "why": "To write signs down, you use a notation such as SignWriting."
     },
     {
      "t": "A computer figure that signs",
      "ok": true,
-     "why": "It’s made by a program, and it should be labeled."
+     "why": "A computer program makes the figure and its signs, so there should be a label that says so."
     }
    ]
   },
@@ -3334,20 +3334,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Because gloves are always too warm",
-     "why": "Perhaps, but that isn’t the point."
+     "why": "A glove may be warm, but that doesn’t stop it from catching signs."
     },
     {
      "t": "Because signs are too fast for any computer to follow in real time",
-     "why": "Speed can be measured. Something else is missing."
+     "why": "A glove can measure fast movements too. It misses something else."
     },
     {
      "t": "Because the face and the body carry part of the grammar",
      "ok": true,
-     "why": "A glove knows nothing about eyebrows."
+     "why": "Eyebrows, for example, can mark a question, and a glove can’t notice them."
     },
     {
      "t": "Because each signer needs a glove in another color",
-     "why": "Color has nothing to do with it."
+     "why": "The color of the glove makes no difference."
     }
    ]
   },
@@ -3359,20 +3359,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Nothing, because buses aren’t dangerous",
-     "why": "It’s public information, and people plan their day with it."
+     "why": "People plan their day with this information, so mistakes matter here too."
     },
     {
      "t": "A check by qualified deaf reviewers first",
      "ok": true,
-     "why": "That’s the rule for prepared public information."
+     "why": "For public information that’s prepared in advance, the guidelines ask for this check."
     },
     {
      "t": "A ban on every kind of avatar",
-     "why": "The guidelines allow some uses, with conditions."
+     "why": "The guidelines don’t ban all avatars. They allow some uses, with conditions."
     },
     {
      "t": "A written text that explains what the avatar is wearing",
-     "why": "A label that it’s computer-made is what counts."
+     "why": "Nobody needs to know what the avatar is wearing. A label should say that it’s made by a computer."
     }
    ]
   },
@@ -3384,20 +3384,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Public videos have poor light",
-     "why": "Sometimes, but the main problem isn’t the light."
+     "why": "Some videos do have poor light, but there’s a bigger problem."
     },
     {
      "t": "Videos from phones can’t be read by computers",
-     "why": "They can, and that’s why the plan is possible at all."
+     "why": "Computers can read videos from phones. Otherwise the team couldn’t even plan this."
     },
     {
      "t": "There are too few of them on the web",
-     "why": "There are a lot. The question is who said yes."
+     "why": "There are a lot of sign language videos on the web. The team has another problem."
     },
     {
      "t": "The people in them never agreed to this use",
      "ok": true,
-     "why": "Public isn’t permission, and a signing person can be recognized."
+     "why": "These people made their videos public, but they didn’t agree to train a system. Anyone can recognize a person who signs, because you see their face."
     }
    ]
   },
@@ -3410,19 +3410,19 @@ ICA.addUnit({
     {
      "t": "Finding single signs is a much smaller task",
      "ok": true,
-     "why": "A conversation has grammar, faces, names and context."
+     "why": "In a conversation, the system would also have to understand grammar, faces, names and context."
     },
     {
      "t": "91 percent is too low for a dictionary",
-     "why": "For a dictionary with ten suggestions, it’s useful."
+     "why": "When a dictionary shows you ten suggestions, 91 percent is a useful result."
     },
     {
      "t": "Conversations are easier, so the number should be 100",
-     "why": "They’re much harder."
+     "why": "Conversations are much harder than single signs, not easier."
     },
     {
      "t": "The number must be false, because computers can’t see hands",
-     "why": "They can analyze video. The jump to conversations is the problem."
+     "why": "Computers can analyze video, so the number may well be true. The company’s conclusion is the problem."
     }
    ]
   }

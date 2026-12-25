@@ -43,20 +43,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "How long the course page says it takes",
-     "why": "It’s a guess about somebody else."
+     "why": "The course page can only guess, and the guess is about somebody else."
     },
     {
      "t": "How long you needed for a task like it last time",
      "ok": true,
-     "why": "Your own past times are the best guide."
+     "why": "You’ve done a task like this before, and your own past times are the best guide."
     },
     {
      "t": "How long you’d like it to take on a good day",
-     "why": "That’s how the planning fallacy begins."
+     "why": "When you plan with the time you’d like to need, you’re on the way to the planning fallacy."
     },
     {
      "t": "How long the fastest person in the class needs for it",
-     "why": "You aren’t planning that person’s week."
+     "why": "You’re planning your own week, not the week of the fastest person."
     }
    ]
   },
@@ -69,19 +69,19 @@ ICA.addUnit({
     {
      "t": "Choosing one thing to work on while others wait",
      "ok": true,
-     "why": "It’s limited, so the choice matters."
+     "why": "Your attention is limited, so it matters what you choose."
     },
     {
      "t": "Remembering a fact for many years",
-     "why": "That’s long-term memory."
+     "why": "When you remember a fact for years, you’re using long-term memory."
     },
     {
      "t": "Being polite to a teacher in class",
-     "why": "It’s a common phrase, but the unit means something else."
+     "why": "People do say “pay attention” in class, but the unit means something else."
     },
     {
      "t": "Doing as many things as possible at the same time",
-     "why": "Mostly, that’s switching."
+     "why": "When you try to do many things at once, you’re mostly switching between them."
     }
    ]
   },
@@ -93,20 +93,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The person’s character",
-     "why": "Nobody has to become someone else."
+     "why": "An adjustment doesn’t ask anyone to become a different person."
     },
     {
      "t": "The result that the person will get in the end",
-     "why": "Nobody can promise a result."
+     "why": "An adjustment may help, but nobody can promise a result."
     },
     {
      "t": "The truth about what was learned",
-     "why": "It changes the way in, and not the facts."
+     "why": "An adjustment changes how you get to the facts, but the facts stay the same."
     },
     {
      "t": "The how, when or where of learning",
      "ok": true,
-     "why": "The plan does the bending."
+     "why": "The plan changes so that it fits the person."
     }
    ]
   },
@@ -118,20 +118,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Write a longer speech with better jokes",
-     "why": "The jokes aren’t the difficulty."
+     "why": "He isn’t worried about his jokes. He hates hearing his voice."
     },
     {
      "t": "Book the largest room that he can find",
-     "why": "It makes the heavy part heavier."
+     "why": "In a large room, he’d hear himself even more."
     },
     {
      "t": "Say two sentences aloud while the shower is running",
      "ok": true,
-     "why": "He hardly hears himself, and he has begun."
+     "why": "With the shower running, he hardly hears himself, and he has made a start."
     },
     {
      "t": "Read five books on how to give good speeches",
-     "why": "It’s a pleasant way around the voice."
+     "why": "Reading about speeches is pleasant, but he still hasn’t used his voice."
     }
    ]
   },
@@ -144,19 +144,19 @@ ICA.addUnit({
     {
      "t": "Make a mark at the line where she stopped",
      "ok": true,
-     "why": "It’s quick, and it shows the way back."
+     "why": "A mark takes only a second, and it shows her where to go on."
     },
     {
      "t": "Finish the chapter first, and then go to the patient",
-     "why": "The patient comes first."
+     "why": "The patient can’t wait for the end of a chapter."
     },
     {
      "t": "Try to keep the last sentence in her head all the way",
-     "why": "It takes space that the patient needs."
+     "why": "She needs that space in her head for the patient."
     },
     {
      "t": "Close the book and hope to find the page again",
-     "why": "She may spend the next minutes looking for it."
+     "why": "She may lose the next few minutes looking for the page."
     }
    ]
   },
@@ -168,20 +168,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Checking the news, each on their own phone",
-     "why": "It’s more reading."
+     "why": "If they check the news, they’re reading again."
     },
     {
      "t": "Talking through the next chapter",
-     "why": "That’s more study."
+     "why": "If they talk about the next chapter, they’re still studying."
     },
     {
      "t": "Watching short videos until they get bored",
-     "why": "It has no clear end, and the eyes go on working."
+     "why": "The videos have no clear end, and their eyes go on working."
     },
     {
      "t": "Carrying the plates to the kitchen and stretching",
      "ok": true,
-     "why": "It’s different from the page, and it ends."
+     "why": "Carrying plates is very different from reading, and the break ends when the plates are in the kitchen."
     }
    ]
   },
@@ -193,20 +193,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A tournament on the same weekend",
-     "why": "It’s far above a first small step."
+     "why": "A tournament is much more than a small first step."
     },
     {
      "t": "Setting up the board and playing an opening from memory",
      "ok": true,
-     "why": "Recall shows her what’s still there."
+     "why": "When she plays from memory, she sees what she still knows."
     },
     {
      "t": "Reading her old chess book from the first page to the last",
-     "why": "It’s long, and it hides what she knows."
+     "why": "Reading the whole book takes long, and she won’t find out what she still knows."
     },
     {
      "t": "Counting how many games she has missed",
-     "why": "The number doesn’t help her to play."
+     "why": "She can’t play any better because she knows the number."
     }
    ]
   },
@@ -218,20 +218,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "If I’m a better person next week, then full",
-     "why": "Nobody can see when that has happened."
+     "why": "Nobody can see when you’ve become a better person."
     },
     {
      "t": "If it all feels a bit much, then perhaps less",
-     "why": "It’s hard to notice, and it decides nothing."
+     "why": "“A bit much” is hard to notice, and “perhaps less” doesn’t decide anything."
     },
     {
      "t": "If my parents are visiting, then medium",
      "ok": true,
-     "why": "It’s easy to see, and it names a size."
+     "why": "You can easily see when your parents are visiting, and the sentence names a size."
     },
     {
      "t": "If I study, then I’ll study more",
-     "why": "It doesn’t say when to change size."
+     "why": "The sentence doesn’t tell you when to change the size of your week."
     }
    ]
   },
@@ -243,20 +243,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "True, because every study found that breaks double the work",
-     "why": "No study in the unit says so."
+     "why": "No study in this unit found that breaks double the work."
     },
     {
      "t": "They may keep me fresher, but “twice” goes too far",
      "ok": true,
-     "why": "The review found a little more energy, and no clear gain in performance overall."
+     "why": "The review found a little more energy and no clear gain in performance overall."
     },
     {
      "t": "False, because breaks have been shown to harm people’s learning",
-     "why": "The unit has nothing like that."
+     "why": "Nothing in this unit shows that breaks harm learning."
     },
     {
      "t": "True, if the app uses exactly 25 minutes",
-     "why": "The 25 minutes are a handy tool, not a law."
+     "why": "The 25 minutes are a handy tool, but you don’t have to follow them."
     }
    ]
   },
@@ -269,19 +269,19 @@ ICA.addUnit({
     {
      "t": "“Could everyone have them early? If not, what could work instead?”",
      "ok": true,
-     "why": "It offers a fair way, and it asks for another idea."
+     "why": "You offer a solution that’s fair to everyone, and you also ask for other ideas."
     },
     {
      "t": "“Then I’ll stop asking, because it’s my problem alone.”",
-     "why": "It ends the talk before other ideas have been tried."
+     "why": "If you stop asking now, you’ll never hear the teacher’s other ideas."
     },
     {
      "t": "“You must do it, because a website told me so.”",
-     "why": "Rules differ from place to place, and this closes the door."
+     "why": "The rules are different from place to place, and a demand like this ends the talk."
     },
     {
      "t": "“Here’s my full medical history, so that you can see that I’m right.”",
-     "why": "Nobody has to share that to discuss the slides."
+     "why": "You don’t have to share your medical history to talk about slides."
     }
    ]
   },
@@ -293,20 +293,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It’s true, so he should cut his sleep to six hours",
-     "why": "Sleep is needed time, and it helps learning too."
+     "why": "People need sleep, and it helps them to learn too."
     },
     {
      "t": "It’s true, so he should study in every free minute",
-     "why": "He needs rest and people as well."
+     "why": "He needs time for rest and for people as well."
     },
     {
      "t": "The hours are the same, but open time isn’t shared equally",
      "ok": true,
-     "why": "His plan has to fit the week that he has."
+     "why": "He has to make a plan for the week that he really has."
     },
     {
      "t": "It’s false, because some days are longer than others",
-     "why": "The clock is the same. The demands aren’t."
+     "why": "Every day has 24 hours. But some people have many more demands on their time than others."
     }
    ]
   },
@@ -318,20 +318,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A double full week, to make up for the tiny one",
-     "why": "Nothing has to be made up."
+     "why": "They don’t owe anything for the tiny week, so they don’t need to make up for it."
     },
     {
      "t": "A full week, because feeling well is what counts",
-     "why": "Their own signal asks for a little patience."
+     "why": "It’s good that they feel well, but their own signal tells them to wait a little."
     },
     {
      "t": "Throw the plan away, because they don’t need it now",
-     "why": "It’s working, and it will be useful again."
+     "why": "The plan is working, and they may need it again."
     },
     {
      "t": "Another tiny week, until the signal comes",
      "ok": true,
-     "why": "They follow what they decided on a calm day."
+     "why": "They made this rule on a calm day, so it makes sense to follow it now."
     }
    ]
   }
@@ -594,19 +594,19 @@ ICA.addUnit({
       {
        "t": "Close it, and say the main point",
        "ok": true,
-       "why": "If it came to you slowly, that’s fine. Trying to remember is what helps."
+       "why": "It’s fine if the main point came to you slowly. Trying to remember is what helps."
       },
       {
        "t": "Read it again, twice as slowly",
-       "why": "It would feel easier, but you wouldn’t see what stayed."
+       "why": "A second reading would feel easier, but you wouldn’t find out what you remember."
       },
       {
        "t": "Mark all the important lines in yellow",
-       "why": "A yellow line doesn’t ask you anything."
+       "why": "You can mark lines in yellow without remembering any of them."
       },
       {
        "t": "Find a longer page about the same thing",
-       "why": "First find out what you kept from this one."
+       "why": "Find out what you’ve kept from this page before you read another one."
       }
      ]
     },
@@ -623,27 +623,27 @@ ICA.addUnit({
       {
        "t": "“The baby has a fever. I’ll do my lesson on Thursday.”",
        "b": 1,
-       "why": "They chose a new day for a clear reason."
+       "why": "They had a clear reason and chose a new day."
       },
       {
        "t": "“I meant to start again today. I don’t know where the evening went.”",
        "b": 0,
-       "why": "Nobody chose this. It happened."
+       "why": "This person didn’t choose to skip the lesson. It just happened."
       },
       {
        "t": "“I’m stopping the course until the harvest is over.”",
        "b": 1,
-       "why": "This is a plan with an end date."
+       "why": "They have a plan, and it says when the break will end."
       },
       {
        "t": "“I’ve sharpened all my pencils twice, and the book is still closed.”",
        "b": 0,
-       "why": "The pencils were a way around the book."
+       "why": "They sharpened the pencils to avoid opening the book."
       },
       {
        "t": "“I’ll do the listening today, and leave the essay for the long slot on Sunday.”",
        "b": 1,
-       "why": "Each task has been given its own time."
+       "why": "They’ve given each task its own time."
       }
      ]
     },
@@ -655,20 +655,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Procrastination is caused by a lack of interest",
-       "why": "People also put off things that they care about."
+       "why": "People also put off things that they really care about."
       },
       {
        "t": "Leaving a task brings quick relief, so we may do it again",
        "ok": true,
-       "why": "That’s the part about feelings in the newer work."
+       "why": "The newer research looks at feelings like this quick relief."
       },
       {
        "t": "It has been proved that far-off rewards cause every delay",
-       "why": "The review found links. It didn’t prove causes."
+       "why": "The review found links between the two, but it didn’t prove any causes."
       },
       {
        "t": "Being strict with yourself is the best cure for delay",
-       "why": "The newer work asks for a kinder view."
+       "why": "The newer research suggests that you should be kinder to yourself."
       }
      ]
     },
@@ -681,22 +681,22 @@ ICA.addUnit({
       [
        "“I’m scared that my accent sounds silly.”",
        "Record one sentence, listen once and delete it",
-       "Nobody else hears it, so there’s less to fear."
+       "If nobody else hears the recording, there’s less to be scared of."
       ],
       [
        "“There are 300 pages. Where do I even begin?”",
        "Write down only the next small thing to do",
-       "It answers the question “where?”"
+       "One small thing on paper tells you where to begin."
       ],
       [
        "“Copying these tables is so dull.”",
        "Do one table, with your favorite radio show on",
-       "It’s shorter, and it has something pleasant in it."
+       "One table is shorter, and the radio show makes it more pleasant."
       ],
       [
        "“I slept three hours last night.”",
        "Rest today, and write down a new day",
-       "A tired person needs rest more than a trick."
+       "When you’re this tired, you need rest more than a clever trick."
       ]
      ]
     },
@@ -710,31 +710,31 @@ ICA.addUnit({
       {
        "t": "If I’ve locked my bike at work, then I’ll say three new words aloud.",
        "flag": true,
-       "why": "The “if” is easy to notice, and the “then” is an action."
+       "why": "You’ll easily notice when your bike is locked, and you know what to do next."
       },
       " ",
       {
        "t": "If I feel really motivated, then I’ll work hard.",
        "flag": false,
-       "why": "You can’t count on the feeling, and “work hard” isn’t one clear action."
+       "why": "You may never feel motivated, and “work hard” isn’t one clear action."
       },
       " ",
       {
        "t": "If the timer for the bread starts, then I’ll do one math problem.",
        "flag": true,
-       "why": "You’ll hear or see the start, and the task is small."
+       "why": "You’ll hear or see the timer start, and one problem is a small task."
       },
       " ",
       {
        "t": "If there’s time at the end of the day, then I might study.",
        "flag": false,
-       "why": "Time doesn’t ring a bell, and “might” leaves it open."
+       "why": "You won’t notice the moment when “there’s time,” and “might” leaves it open."
       },
       " ",
       {
        "t": "If I reach for my phone at my desk, then I’ll read one more line first.",
        "flag": true,
-       "why": "This is a good plan for a bad moment."
+       "why": "This plan helps you at a moment when you’d usually stop."
       }
      ]
     },
@@ -746,19 +746,19 @@ ICA.addUnit({
      "items": [
       {
        "t": "Make the first step half as big",
-       "why": "It’s the smallest change, so it comes first."
+       "why": "A smaller step is the easiest change, so try it first."
       },
       {
        "t": "Tie the step to another moment of the day",
-       "why": "If the size is right, perhaps the moment is wrong."
+       "why": "If the step is small enough, you may have chosen the wrong moment for it."
       },
       {
        "t": "Tell a friend, or work in the same room as one",
-       "why": "Company helps when size and moment aren’t enough."
+       "why": "When a new size and a new moment aren’t enough, another person can help."
       },
       {
        "t": "Ask yourself whether you still want this goal",
-       "why": "This is a bigger question, so it comes after the simple changes."
+       "why": "This question is bigger, so try the simple changes before you ask it."
       }
      ]
     },
@@ -1027,20 +1027,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "If I feel ready…",
-       "why": "Feelings are hard to notice at the right moment, and this one may not come."
+       "why": "It’s hard to notice when you feel ready, and you may never feel that way."
       },
       {
        "t": "If I’ve hung up my work coat…",
        "ok": true,
-       "why": "It happens on every working day, and you can’t miss it."
+       "why": "You hang up your coat on every working day, and you can’t miss it."
       },
       {
        "t": "If there’s nothing else to do…",
-       "why": "There’s always something else to do."
+       "why": "You’ll always find something else to do."
       },
       {
        "t": "If I manage to find some time this week…",
-       "why": "Time doesn’t announce itself. An event does."
+       "why": "You won’t notice when you “find time.” You do notice an event."
       }
      ]
     },
@@ -1057,27 +1057,27 @@ ICA.addUnit({
       {
        "t": "Folding towels and listening to a story",
        "b": 0,
-       "why": "Folding needs little thought."
+       "why": "You can fold towels without thinking much, so you can still follow the story."
       },
       {
        "t": "Writing an email and following a lecture",
        "b": 1,
-       "why": "Both need words and decisions."
+       "why": "You need words and decisions for both of these."
       },
       {
        "t": "Walking a path you know well and saying new words aloud",
        "b": 0,
-       "why": "Your feet know the way."
+       "why": "You know the path, so you don’t have to think about walking."
       },
       {
        "t": "Reading a hard chapter and answering messages",
        "b": 1,
-       "why": "Each message pulls you off the page."
+       "why": "Every message pulls you away from the page."
       },
       {
        "t": "Doing a math problem and helping with homework",
        "b": 1,
-       "why": "Two sets of numbers want the same small desk."
+       "why": "You’d have two sets of numbers in your head, and there isn’t enough space for both."
       }
      ]
     },
@@ -1089,20 +1089,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Checking a phone makes everybody forgetful",
-       "why": "A diary shows a link, not a cause, and not for everybody."
+       "why": "A diary study shows a link but not a cause, and the link isn’t there for everybody."
       },
       {
        "t": "More hours on a screen always mean more slips",
-       "why": "Total screen time didn’t show that link."
+       "why": "The study didn’t find this link for total screen time."
       },
       {
        "t": "Phones have no connection with slips in daily life",
-       "why": "There was a connection with how often people checked."
+       "why": "The study did find a connection, but it was with how often people checked."
       },
       {
        "t": "On days with more checking, people noticed more small slips",
        "ok": true,
-       "why": "That’s the link, and the sentence claims no more."
+       "why": "The study found this link, and the sentence doesn’t claim any more than that."
       }
      ]
     },
@@ -1115,22 +1115,22 @@ ICA.addUnit({
       [
        "“Pay the water bill!” pops into your head in the middle of a page",
        "Write it on the scrap paper, and read on",
-       "It’s a thought, so paper catches it."
+       "The bill is only a thought, so write it down and go on reading."
       ],
       [
        "Eleven tabs are open, and three of them blink",
        "Keep one window, at full size",
-       "It’s the screen layer."
+       "The problem is on your screen, so you change something there."
       ],
       [
        "Your brother asks a question every few minutes",
        "Agree on a sign that means “back in ten minutes”",
-       "It’s the people layer, and it’s fair to both of you."
+       "The problem comes from another person, and a sign is fair to both of you."
       ],
       [
        "You reach for your phone each time a sentence is difficult",
        "Put it out of reach, and check it after the page",
-       "It’s the phone layer. You choose the moment."
+       "The problem is your phone. Now you decide when to look at it."
       ]
      ]
     },
@@ -1144,31 +1144,31 @@ ICA.addUnit({
       {
        "t": "Stopped after example 2. Next: try example 3 with the answer covered.",
        "flag": true,
-       "why": "It says where, and what comes next."
+       "why": "You can see where they stopped and what comes next."
       },
       " ",
       {
        "t": "Studied for a while today.",
        "flag": false,
-       "why": "It gives no place and no next step."
+       "why": "You can’t see where they stopped or what comes next."
       },
       " ",
       {
        "t": "This chapter is difficult.",
        "flag": false,
-       "why": "It may be true, but it doesn’t show the way back."
+       "why": "The chapter may be difficult, but the note doesn’t tell you where to go on."
       },
       " ",
       {
        "t": "Got to page 41. Next: find out what “net pay” means.",
        "flag": true,
-       "why": "You could begin in a few seconds."
+       "why": "With this note, you could start again in a few seconds."
       },
       " ",
       {
        "t": "Do more tomorrow!",
        "flag": false,
-       "why": "More of what? Tomorrow you’d have to work it out."
+       "why": "The note doesn’t say what to do more of, so you’d have to work it out tomorrow."
       }
      ]
     },
@@ -1180,23 +1180,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Finish the word that you’re writing",
-       "why": "It takes a second, and your line stays readable."
+       "why": "You only need a second for this, and you’ll still be able to read your line later."
       },
       {
        "t": "Write where you are and what comes next",
-       "why": "Do it before you stand up, while you still know."
+       "why": "Write the note before you stand up, while you still remember."
       },
       {
        "t": "Open the door, and give your neighbor your attention",
-       "why": "The note holds your place, so you can listen."
+       "why": "You’ve written down your place, so you can really listen to your neighbor."
       },
       {
        "t": "Sit down again and read the note",
-       "why": "It takes you straight back."
+       "why": "Your note tells you right away where you were."
       },
       {
        "t": "Do the step that the note names",
-       "why": "You go on without reading the whole page again."
+       "why": "You can go on without reading the whole page again."
       }
      ]
     },
@@ -1496,19 +1496,19 @@ ICA.addUnit({
       {
        "t": "Where I stopped, and what comes next",
        "ok": true,
-       "why": "That’s a next-step note, from the lesson on interruptions."
+       "why": "In the lesson on interruptions, we called this a next-step note."
       },
       {
        "t": "The time, and how long I worked",
-       "why": "It’s fine for a diary, but it doesn’t show the way back."
+       "why": "The time is fine for a diary, but it won’t help you to find your place."
       },
       {
        "t": "A summary of the whole chapter",
-       "why": "There’s no time for that when the doorbell rings."
+       "why": "When the doorbell rings, you don’t have time for a summary."
       },
       {
        "t": "A promise to work harder tomorrow",
-       "why": "It gives tomorrow’s you nothing to begin with."
+       "why": "With only a promise, you won’t know where to start tomorrow."
       }
      ]
     },
@@ -1520,20 +1520,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "You can learn new facts in your sleep from a recording",
-       "why": "Sleep helps to keep what you took in while you were awake."
+       "why": "You have to learn new facts while you’re awake. Sleep then helps you to keep them."
       },
       {
        "t": "If you sleep less than seven hours, you can’t learn",
-       "why": "Seven or more is general guidance. It isn’t a line where learning stops."
+       "why": "Seven hours or more is general guidance. You don’t stop learning if you sleep less."
       },
       {
        "t": "Sleep helps to keep memories of what you’ve learned",
        "ok": true,
-       "why": "That’s the main finding of the long review."
+       "why": "This sentence gives the main finding of the long review."
       },
       {
        "t": "Sleep matters for the body, but not for memory",
-       "why": "The review shows that it matters for memory too."
+       "why": "The review shows that sleep matters for memory too."
       }
      ]
     },
@@ -1546,22 +1546,22 @@ ICA.addUnit({
       [
        "A guard who came home from a night shift at 7:00",
        "Sleep first, and do the hard chapter after waking",
-       "New, hard things go after the main sleep."
+       "After a night shift, sleep comes first. New, hard work is easier when you’ve slept."
       ],
       [
        "A mother who was up four times with a baby",
        "Take the nap now, and review three cards later",
-       "When there’s a choice, the nap wins."
+       "She has had a bad night, so the nap is more important than the cards."
       ],
       [
        "A student who lies awake thinking about tomorrow’s tasks",
        "Write the first step on paper, and put the paper away",
-       "The plan is safe outside your head."
+       "Your plan is safe on the paper, so you don’t have to keep thinking about it."
       ],
       [
        "Three brothers in one bedroom with different hours",
        "Agree on quiet times, and use paper cards",
-       "Each of them gets some sleep and some study."
+       "With quiet times and paper cards, each brother can sleep and study."
       ]
      ]
     },
@@ -1573,19 +1573,19 @@ ICA.addUnit({
      "answer": 48,
      "tol": 0,
      "unit": "minutes",
-     "why": "Each round has 12 minutes of work, so 4 × 12 = 48 minutes. The rest adds 4 × 3 = 12 minutes, which makes an hour altogether.",
+     "why": "Each round has 12 minutes of work, so 4 × 12 = 48 minutes. The breaks add 4 × 3 = 12 minutes, so the whole plan takes an hour.",
      "wrongs": [
       {
        "v": 60,
-       "why": "That’s the whole hour, with the breaks in it."
+       "why": "60 minutes is the whole hour, and that includes the breaks."
       },
       {
        "v": 12,
-       "why": "That’s one round of work, or all four breaks. There are four rounds of work."
+       "why": "12 minutes is the work in one round, or all four breaks together. They do four rounds of work."
       },
       {
        "v": 15,
-       "why": "That’s one whole round, work and rest together."
+       "why": "15 minutes is one whole round, with the work and the rest."
       }
      ]
     },
@@ -1602,32 +1602,32 @@ ICA.addUnit({
       {
        "t": "Hanging up three shirts",
        "b": 0,
-       "why": "Hands and arms work, and your eyes can rest."
+       "why": "You use your hands and arms, and your eyes can rest."
       },
       {
        "t": "Reading an online argument",
        "b": 1,
-       "why": "It needs eyes, words and opinions, like the page did."
+       "why": "You’d need your eyes, words and opinions again, as you did for the page."
       },
       {
        "t": "Watching birds from the window",
        "b": 0,
-       "why": "Your eyes look far away, and nothing has to be decided."
+       "why": "Your eyes look into the distance, and you don’t have to decide anything."
       },
       {
        "t": "Comparing prices in six shops online",
        "b": 1,
-       "why": "It’s a lot of reading, with many small decisions."
+       "why": "You’d have to read a lot and make many small decisions."
       },
       {
        "t": "Humming a song while you stretch",
        "b": 0,
-       "why": "It’s easy, and it has an end."
+       "why": "Humming and stretching is easy, and the break ends with the song."
       },
       {
        "t": "Answering a long message about work",
        "b": 1,
-       "why": "Words and decisions again."
+       "why": "You’d have to work with words and make decisions again."
       }
      ]
     },
@@ -1641,7 +1641,7 @@ ICA.addUnit({
       {
        "t": "Short breaks can help you to feel a little fresher.",
        "flag": false,
-       "why": "That fits the review from 2022."
+       "why": "The review from 2022 found something like this too."
       },
       " ",
       {
@@ -1653,19 +1653,19 @@ ICA.addUnit({
       {
        "t": "Some people like 25 minutes of work and 5 of rest.",
        "flag": false,
-       "why": "It’s a description of a tool, with no promise."
+       "why": "The sentence only says what some people like. It doesn’t promise anything."
       },
       " ",
       {
        "t": "Any other rhythm will harm your learning.",
        "flag": true,
-       "why": "Nothing in this lesson supports that. In one study, 24 and 6 and also 12 and 3 went well."
+       "why": "Nothing in this lesson supports that claim. In one study, 24 and 6 and also 12 and 3 went well."
       },
       " ",
       {
        "t": "Try different lengths, and see what suits you.",
        "flag": false,
-       "why": "That’s fair advice."
+       "why": "The advice is fair, because different lengths suit different people."
       }
      ]
     },
@@ -1981,20 +1981,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Start the hardest page while there’s time",
-       "why": "Hard, new things wait for a clearer day."
+       "why": "When you’ve slept badly, leave hard, new things for a clearer day."
       },
       {
        "t": "Keep it tiny, and repeat something you know",
        "ok": true,
-       "why": "It’s light, and it keeps you in touch."
+       "why": "A tiny, easy session keeps you in touch with your subject."
       },
       {
        "t": "Study twice as long, to make up for the night",
-       "why": "It takes more from a tired person."
+       "why": "You’re already tired, and this would make you even more tired."
       },
       {
        "t": "Drop the course, because one bad night ruins it",
-       "why": "One night doesn’t wipe out what you’ve learned."
+       "why": "You don’t lose what you’ve learned because of one bad night."
       }
      ]
     },
@@ -2007,22 +2007,22 @@ ICA.addUnit({
       [
        "“I’ll listen to the chapter instead of reading it.”",
        "In what form?",
-       "The content is the same, and the way in is different."
+       "The content is the same, but you hear it instead of reading it."
       ],
       [
        "“On clinic days I do nothing, and that’s the plan.”",
        "How much?",
-       "Zero is an amount, and here it’s a wise one."
+       "Doing nothing is an amount too, and on a clinic day it’s a wise one."
       ],
       [
        "“My neighbor watches the children for an hour on Friday.”",
        "With whose help?",
-       "One person, one fixed hour."
+       "The neighbor helps for one fixed hour, so you can count on it."
       ],
       [
        "“I study when I’ve come home and washed.”",
        "When?",
-       "It’s tied to an event, so it moves with the shift."
+       "The plan starts after an event, so it still works when the shift changes."
       ]
      ]
     },
@@ -2039,32 +2039,32 @@ ICA.addUnit({
       {
        "t": "Going through ten word cards",
        "b": 0,
-       "why": "Put them down, and pick them up later."
+       "why": "The carer can put the cards down at any moment and pick them up later."
       },
       {
        "t": "A test with a time limit",
        "b": 1,
-       "why": "The clock goes on when you leave."
+       "why": "The clock keeps running while the carer is away."
       },
       {
        "t": "A live lesson with a teacher waiting",
        "b": 1,
-       "why": "Other people are there at the same moment."
+       "why": "The teacher is there at a fixed time and can’t wait for long."
       },
       {
        "t": "Copying one diagram and naming its parts",
        "b": 0,
-       "why": "Half a drawing is still there an hour later."
+       "why": "If the carer stops halfway, half a drawing will still be there an hour later."
       },
       {
        "t": "A recorded talk with a pause button",
        "b": 0,
-       "why": "The pause button is made for this."
+       "why": "The carer can press pause and go on later."
       },
       {
        "t": "The first reading of a long, difficult argument",
        "b": 1,
-       "why": "You’d lose the thread each time."
+       "why": "A long argument is hard to follow if you’re interrupted again and again."
       }
      ]
     },
@@ -2076,20 +2076,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "She should learn twice as much, to take her mind off it",
-       "why": "It adds load when there’s little space."
+       "why": "She has little space in her head this week, and this would fill it even more."
       },
       {
        "t": "She can’t learn anymore, and should accept it",
-       "why": "A hard week says nothing about her ability."
+       "why": "One hard week tells her nothing about her ability to learn."
       },
       {
        "t": "She should ignore the job problem until the course is over",
-       "why": "The real problem would keep taking up space."
+       "why": "She can’t just ignore it. The problem would keep taking up space in her head."
       },
       {
        "t": "She could review old material this week, and rest",
        "ok": true,
-       "why": "It lowers the load while there’s less space."
+       "why": "Old material and rest are easier for her while she has less space in her head."
       }
      ]
     },
@@ -2103,31 +2103,31 @@ ICA.addUnit({
       {
        "t": "The print on the worksheets is too small for me.",
        "flag": true,
-       "why": "It says what’s difficult, in one line."
+       "why": "In one line, the teacher learns what’s difficult."
       },
       " ",
       {
        "t": "I’m so sorry to be such a problem.",
        "flag": false,
-       "why": "There’s no need. Asking isn’t a problem."
+       "why": "Nobody has to apologize for asking. It isn’t a problem."
       },
       " ",
       {
        "t": "Could I have them as a file, so that I can make the letters bigger?",
        "flag": true,
-       "why": "It says exactly what would help."
+       "why": "The teacher knows what would help and why."
       },
       " ",
       {
        "t": "I’ve had many illnesses, and here is the full list.",
        "flag": false,
-       "why": "The teacher doesn’t need this to send a file."
+       "why": "The teacher doesn’t need a list of illnesses to send a file."
       },
       " ",
       {
        "t": "I’d like to try it from next Monday.",
        "flag": true,
-       "why": "It gives a time to begin."
+       "why": "The teacher knows when the change should begin."
       }
      ]
     },
@@ -2140,19 +2140,19 @@ ICA.addUnit({
       {
        "t": "Listening is one useful option, not a type of person",
        "ok": true,
-       "why": "Many dyslexic people read, listen or do both. They choose for each task."
+       "why": "Many dyslexic people read, listen or do both. They choose what suits each task."
       },
       {
        "t": "Dyslexic people should always read more, and never listen",
-       "why": "Listening while you read is one useful option."
+       "why": "Dyslexic people can listen too. Some find it useful to listen while they read."
       },
       {
        "t": "Listening has been shown to harm people’s reading in later life",
-       "why": "The lesson says nothing of the kind."
+       "why": "The lesson doesn’t say that listening harms anyone’s reading."
       },
       {
        "t": "Only a teacher may decide who can listen to a book",
-       "why": "You can choose this for yourself."
+       "why": "You can choose for yourself whether to listen to a book."
       }
      ]
     },
@@ -2460,20 +2460,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Everything will still be there, exactly as it was",
-       "why": "People had forgotten a lot. Only part of it stayed."
+       "why": "People in the study had forgotten a lot. They remembered only part of it."
       },
       {
        "t": "Everything will be gone, because two years is a long time",
-       "why": "Some of it was still there after far longer gaps."
+       "why": "Some people still remembered part of their Spanish after much longer gaps."
       },
       {
        "t": "Something may be left, so test it before you start again",
        "ok": true,
-       "why": "It fits the study, and it doesn’t promise too much."
+       "why": "This fits the study, and it doesn’t promise too much."
       },
       {
        "t": "Only Spanish can be remembered that long",
-       "why": "It was one subject. That’s a limit, and not a proof about others."
+       "why": "The study looked at only one subject, so it doesn’t tell us whether other subjects are different."
       }
      ]
     },
@@ -2485,19 +2485,19 @@ ICA.addUnit({
      "items": [
       {
        "t": "Close everything, and write what you remember",
-       "why": "Recall comes first, before anything looks familiar."
+       "why": "Try to remember first, before you see your notes and everything looks familiar."
       },
       {
        "t": "Open your notes, and mark what was right and what was missing",
-       "why": "Now you can compare."
+       "why": "Now you can compare your page with your notes."
       },
       {
        "t": "Choose one small step for the first hole that matters",
-       "why": "One is enough for today."
+       "why": "You only need one step for today."
       },
       {
        "t": "Write a start, a place and a task for next time",
-       "why": "The session ends with a door that’s open."
+       "why": "At the end, you know when, where and how you’ll go on."
       }
      ]
     },
@@ -2510,19 +2510,19 @@ ICA.addUnit({
       {
        "t": "Do ten today, and a few more on other days",
        "ok": true,
-       "why": "The pile will shrink, and she keeps her strength."
+       "why": "The pile gets smaller, and she still has strength left to get well."
       },
       {
        "t": "Do all 240 tonight, so that the count is back to zero",
-       "why": "The count isn’t the goal, and she’s still getting better."
+       "why": "She’s still getting better, and she doesn’t need to bring the count to zero."
       },
       {
        "t": "Delete everything, because the cards are out of date",
-       "why": "Many are probably still useful, and some she’ll remember."
+       "why": "Many of the cards are probably still useful, and she’ll remember some of them."
       },
       {
        "t": "Read all of them twice first, and test herself after that",
-       "why": "It takes long, and it hides what she still knows."
+       "why": "Reading them all twice takes long, and then she can’t see what she still knows."
       }
      ]
     },
@@ -2539,32 +2539,32 @@ ICA.addUnit({
       {
        "t": "Playing a tune that you used to find easy",
        "b": 0,
-       "why": "It wakes up your hands, and it’s pleasant."
+       "why": "An easy tune is pleasant to play, and your hands get used to it again."
       },
       {
        "t": "The hardest chapter, to prove that you’re serious",
        "b": 1,
-       "why": "You’ve nothing to prove. Warm up first."
+       "why": "You don’t have to prove anything. Start with something easy to warm up."
       },
       {
        "t": "Three quiz questions, to see what’s left",
        "b": 0,
-       "why": "It shows you where to go in."
+       "why": "The three answers show you where to start again."
       },
       {
        "t": "Watching all fourteen videos that you missed",
        "b": 1,
-       "why": "It’s a double load before you know what you need."
+       "why": "You’d have twice the work before you know what you really need."
       },
       {
        "t": "Writing down ten words that you still know",
        "b": 0,
-       "why": "You begin with what you have."
+       "why": "You start with something that you already have."
       },
       {
        "t": "A full practice exam under time pressure",
        "b": 1,
-       "why": "Useful one day, when some practice has come back."
+       "why": "A practice exam will be useful later, when you’ve had some practice again."
       }
      ]
     },
@@ -2577,22 +2577,22 @@ ICA.addUnit({
       [
        "“I love the piano, but I can’t stand this book.”",
        "Change the way",
-       "The subject stays, and the book goes."
+       "This person can keep the piano and look for another book."
       ],
       [
        "“I’ve thought about it all summer, and I want to go back.”",
        "Go on, with a smaller plan",
-       "The wish is there. A small plan protects it."
+       "This person really wants to go back, and a small plan makes that easier."
       ],
       [
        "“Honestly, I’m happier without the course.”",
        "Stop, on purpose",
-       "It’s a decision, and it frees time."
+       "This person has made a decision and now has more free time."
       ],
       [
        "“I want it, but the baby is due in May.”",
        "Choose a date to look again",
-       "It’s for a later season, and the date keeps it safe."
+       "May is the wrong time, but with a date this person won’t forget the goal."
       ]
      ]
     },
@@ -2606,31 +2606,31 @@ ICA.addUnit({
       {
        "t": "On Sunday I’ll write down what I remember.",
        "flag": false,
-       "why": "It’s a good start, and it’s short."
+       "why": "This is a good start, and it’s short."
       },
       " ",
       {
        "t": "Then I’ll study for three hours every day, to make up for the lost time.",
        "flag": true,
-       "why": "It’s much bigger than the plan that stopped."
+       "why": "The old plan stopped, and this one is much bigger."
       },
       " ",
       {
        "t": "If I’m tired, I’ll only listen to one song in Portuguese.",
        "flag": false,
-       "why": "This is a tiny size for a hard day."
+       "why": "One song is a tiny task, so it’s possible even on a hard day."
       },
       " ",
       {
        "t": "I’ll reread the whole book before I do any exercises.",
        "flag": true,
-       "why": "It’s long and dull, and it hides what’s left."
+       "why": "Rereading is long and dull, and it hides what the person still knows."
       },
       " ",
       {
        "t": "My next slot is Wednesday, on the ferry.",
        "flag": false,
-       "why": "It has a time and a place."
+       "why": "The next slot already has a time and a place."
       }
      ]
     }
@@ -2997,20 +2997,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Reading everything again from the beginning",
-       "why": "It hides what you still know."
+       "why": "If you read everything first, you can’t tell what you still know."
       },
       {
        "t": "A longer session than before, to catch up",
-       "why": "A bigger load makes a second break more likely."
+       "why": "With a bigger load, you’re more likely to stop again."
       },
       {
        "t": "A new course, because the old one didn’t work",
-       "why": "The gap says little about the course."
+       "why": "You had a gap, but that doesn’t mean that the course was bad."
       },
       {
        "t": "Recalling what you remember, before you look",
        "ok": true,
-       "why": "Then you know where to go in."
+       "why": "When you know what you remember, you also know where to start again."
       }
      ]
     },
@@ -3024,31 +3024,31 @@ ICA.addUnit({
       {
        "t": "On Monday, when I get off the train, I’ll sit on the bench and review ten words.",
        "flag": false,
-       "why": "Start, place and task are all there."
+       "why": "The plan has a start, a place and a task."
       },
       " ",
       {
        "t": "I’ll do more listening during the week.",
        "flag": true,
-       "why": "When? Where? How much? The plan doesn’t say."
+       "why": "The plan doesn’t say when, where or how much."
       },
       " ",
       {
        "t": "On Thursday at 19:00, at the library, I’ll do Exercise 4.",
        "flag": false,
-       "why": "It’s clear enough to follow when you’re tired."
+       "why": "Even when you’re tired, you’ll know what to do."
       },
       " ",
       {
        "t": "At some point I’ll get better at grammar.",
        "flag": true,
-       "why": "This is a hope. It has no start and no task."
+       "why": "You may hope for this, but you haven’t planned a start or a task."
       },
       " ",
       {
        "t": "Sunday after lunch is my spare slot.",
        "flag": false,
-       "why": "A spare slot has no task yet, and that’s its job."
+       "why": "A spare slot is meant to be empty, so it doesn’t need a task yet."
       }
      ]
     },
@@ -3060,19 +3060,19 @@ ICA.addUnit({
      "answer": 140,
      "tol": 0,
      "unit": "minutes",
-     "why": "One round is 20 + 25 + 10 = 55 minutes. Two rounds are 110 minutes. With the spare slot, that’s 110 + 30 = 140 minutes.",
+     "why": "Add up one round first: 20 + 25 + 10 = 55 minutes. Two rounds take 110 minutes. With the spare slot, that’s 110 + 30 = 140 minutes.",
      "wrongs": [
       {
        "v": 110,
-       "why": "That’s both rounds, but the spare slot is missing."
+       "why": "You have both rounds, but the spare slot is missing."
       },
       {
        "v": 85,
-       "why": "That’s one round and the spare slot. They want two rounds."
+       "why": "You have one round and the spare slot, but they want to do two rounds."
       },
       {
        "v": 170,
-       "why": "You counted the spare slot twice. There’s only one."
+       "why": "You counted the spare slot twice, but there’s only one."
       }
      ]
     },
@@ -3090,32 +3090,32 @@ ICA.addUnit({
       {
        "t": "Two evenings: learn to put in a zipper, and practice it on a new piece of cloth",
        "b": 0,
-       "why": "New, long and hard work needs an ordinary week."
+       "why": "A zipper is new and hard, and the practice takes long. You need an ordinary week for that."
       },
       {
        "t": "One evening: sew two straight seams on scrap cloth",
        "b": 1,
-       "why": "It’s practice of something useful, and nothing new."
+       "why": "You practice something useful and don’t have to learn anything new."
       },
       {
        "t": "Look at one photo of a zipper, and name its parts",
        "b": 2,
-       "why": "You can do it from bed."
+       "why": "You could do this even in bed."
       },
       {
        "t": "Three slots, with a new pattern in the longest one",
        "b": 0,
-       "why": "Three slots and something new make a full week."
+       "why": "A week with three slots and something new is a full week."
       },
       {
        "t": "Thread a needle once",
        "b": 2,
-       "why": "It takes a minute, and the box has been opened."
+       "why": "You need only a minute, and you’ve opened your sewing box again."
       },
       {
        "t": "One short slot to finish a hem that’s half done",
        "b": 1,
-       "why": "It’s one useful piece in a busy week."
+       "why": "In a busy week, you can still finish one useful thing."
       }
      ]
     },
@@ -3129,31 +3129,31 @@ ICA.addUnit({
       {
        "t": "If the harvest has started, then medium.",
        "flag": true,
-       "why": "You can see it from the window."
+       "why": "You can look out of the window and see whether the harvest has started."
       },
       " ",
       {
        "t": "If I’m not really in the mood, then maybe smaller.",
        "flag": false,
-       "why": "Moods change by the hour, and “maybe” decides nothing."
+       "why": "Your mood changes from hour to hour, and “maybe” doesn’t decide anything."
       },
       " ",
       {
        "t": "If I’ve missed two slots, then one size smaller.",
        "flag": true,
-       "why": "You can count to two, even on a bad day."
+       "why": "You can easily count two missed slots, even on a bad day."
       },
       " ",
       {
        "t": "If things get difficult, then I’ll see.",
        "flag": false,
-       "why": "What’s difficult? See what? It leaves all the work for later."
+       "why": "The signal doesn’t say what “difficult” means or what you’ll do. You’d still have to decide everything later."
       },
       " ",
       {
        "t": "If I’ve had a treatment day, then tiny.",
        "flag": true,
-       "why": "The date is on the calendar."
+       "why": "The treatment day is on your calendar, so you can’t be unsure about it."
       }
      ]
     },
@@ -3166,22 +3166,22 @@ ICA.addUnit({
       [
        "Tiny: study for 30 minutes a day",
        "Say three words, twice this week",
-       "Tiny has to work on the worst day."
+       "You need a tiny week that’s possible even on your worst day."
       ],
       [
        "Medium: do the full week, but faster",
        "Keep the speaking slot, and drop the video",
-       "Medium leaves something out."
+       "In a medium week, you do less. You don’t do the same things faster."
       ],
       [
        "Signal: when I feel that it’s too much",
        "If I have a night shift, then medium",
-       "The new signal is easy to notice."
+       "You always know whether you have a night shift, so this signal is easy to notice."
       ],
       [
        "After a gap: read the book from page 1",
        "Recall ten words, then look at the last lesson",
-       "The way back begins with what’s left."
+       "Start with what you still know, and go on from there."
       ]
      ]
     },
@@ -3263,20 +3263,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Planning so much that you never begin",
-     "why": "That can happen too, but the term means something else."
+     "why": "Some people do plan too much, but the term means something else."
     },
     {
      "t": "Expecting a task to take less time than it does",
      "ok": true,
-     "why": "It’s common, even with tasks that we know."
+     "why": "This happens often, even with tasks that we know well."
     },
     {
      "t": "Forgetting to write a plan down on paper or in a calendar",
-     "why": "That’s a missing note, not a wrong guess."
+     "why": "You could forget to write a plan down and still guess the time well."
     },
     {
      "t": "Making a plan for somebody else’s week",
-     "why": "The term is about how we guess time."
+     "why": "The term is about how we guess the time for a task."
     }
    ]
   },
@@ -3288,20 +3288,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A color, a title and a reward",
-     "why": "Pretty, but it doesn’t tell you when to begin."
+     "why": "A color or a title may look nice, but you still don’t know when to begin."
     },
     {
      "t": "A teacher, a book and a goal",
-     "why": "You may have these, and still not know when to start."
+     "why": "You may have all of these and still not know when to start."
     },
     {
      "t": "A calendar app, an alarm and a list of rules",
-     "why": "No app is needed. Paper works too."
+     "why": "You don’t need an app for a time slot. Paper works too."
     },
     {
      "t": "A start, a place and one task",
      "ok": true,
-     "why": "With these three, a tired person can simply begin."
+     "why": "If you know these three things, you can begin even when you’re tired."
     }
    ]
   },
@@ -3313,20 +3313,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Resting because you’re tired",
-     "why": "Rest is something people need."
+     "why": "People need rest, so it isn’t procrastination when you’re tired."
     },
     {
      "t": "Choosing a better day for a task, and writing the new day on the calendar",
-     "why": "That’s a decision."
+     "why": "If you choose a new day on purpose, you’ve made a decision."
     },
     {
      "t": "Putting off something you meant to do, though you expect the delay to cost you",
      "ok": true,
-     "why": "You didn’t want the delay, and it happened anyway."
+     "why": "You didn’t want to wait, but it happened anyway."
     },
     {
      "t": "Working slowly and carefully",
-     "why": "Slow work is still work."
+     "why": "You may work slowly, but you’re still working."
     }
    ]
   },
@@ -3339,19 +3339,19 @@ ICA.addUnit({
     {
      "t": "A moment you’ll notice and one action",
      "ok": true,
-     "why": "“If this happens, then I’ll do that.”"
+     "why": "You tell yourself, “If this happens, then I’ll do that.”"
     },
     {
      "t": "A big goal and a punishment for missing it",
-     "why": "There’s no punishment in the plan."
+     "why": "An if-then plan has no punishment in it."
     },
     {
      "t": "Two goals that you’d like to reach in the same year",
-     "why": "It’s about one moment and one step."
+     "why": "An if-then plan is about one moment and one small step."
     },
     {
      "t": "A question and its answer on a card",
-     "why": "That’s a flashcard."
+     "why": "A card with a question and its answer is a flashcard."
     }
    ]
   },
@@ -3363,20 +3363,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Finish the first chapter of the drawing book by tonight",
-     "why": "That’s a whole project for one evening."
+     "why": "You’d need much more than one small step to finish a chapter tonight."
     },
     {
      "t": "Decide what kind of artist to become",
-     "why": "It’s a big decision, and there’s nothing to do with your hands."
+     "why": "The question is very big, and you wouldn’t draw anything while you think about it."
     },
     {
      "t": "Buy better paper, pens and a desk lamp",
-     "why": "Shopping can be another way of not beginning."
+     "why": "If you go shopping first, you may just be putting off the drawing."
     },
     {
      "t": "Draw one circle on the back of an envelope",
      "ok": true,
-     "why": "It takes a minute, and nothing has to be decided first."
+     "why": "One circle takes a minute, and you don’t have to decide anything first."
     }
    ]
   },
@@ -3388,20 +3388,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Write it in capital letters",
-     "why": "Bigger letters don’t make the moment clearer."
+     "why": "The moment doesn’t get any clearer in big letters."
     },
     {
      "t": "Change the first half to “If I’ve fed the cat”",
      "ok": true,
-     "why": "That’s something you’ll notice each day."
+     "why": "You feed the cat every day, so you’ll notice this moment."
     },
     {
      "t": "Add “for at least two hours, without stopping” at the end",
-     "why": "The step gets bigger, and starting gets harder."
+     "why": "With a bigger step, it’s harder to start."
     },
     {
      "t": "Take out “if”, and write “I must practice”",
-     "why": "Then there’s no moment at all."
+     "why": "Without the “if,” the plan has no moment at all."
     }
    ]
   },
@@ -3414,19 +3414,19 @@ ICA.addUnit({
     {
      "t": "The steps are smaller, but the fear is still there",
      "ok": true,
-     "why": "A rough page that nobody will read would make *that* part lighter."
+     "why": "The size wasn’t her problem. If she wrote a rough page that nobody will read, *that* part would be lighter."
     },
     {
      "t": "She needs twenty steps, because ten isn’t enough",
-     "why": "More pieces don’t answer her worry."
+     "why": "She’d have more steps, but she’d still be just as worried."
     },
     {
      "t": "She should wait until she feels sure that the essay will be good",
-     "why": "That feeling may never come before she begins."
+     "why": "She may never feel sure before she begins."
     },
     {
      "t": "Essays can’t be divided into steps",
-     "why": "They can. In her case, size isn’t the heavy part."
+     "why": "You can divide an essay into steps. For her, the size isn’t the heavy part."
     }
    ]
   },
@@ -3438,20 +3438,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "No study has ever tested plans like these",
-     "why": "Researchers put together 94 tests."
+     "why": "Researchers put together 94 tests of plans like these."
     },
     {
      "t": "They work only for study, and the poster should say so",
-     "why": "The tests came from many parts of life."
+     "why": "The tests came from many parts of life, not only from studying."
     },
     {
      "t": "On average they helped, but not every person every time",
      "ok": true,
-     "why": "That’s what a result across 94 tests can tell you."
+     "why": "You can learn from 94 tests what happens on average, but not what will happen to each person."
     },
     {
      "t": "They work only if you say them aloud every morning",
-     "why": "The lesson says nothing like that."
+     "why": "The lesson doesn’t say that you have to repeat them aloud."
     }
    ]
   },
@@ -3464,19 +3464,19 @@ ICA.addUnit({
     {
      "t": "The extra time and mistakes when you move between tasks",
      "ok": true,
-     "why": "Your mind has to put one task away and find the other."
+     "why": "Your mind has to put one task away and then find the other one."
     },
     {
      "t": "The price of changing to another course or school",
-     "why": "That’s about money."
+     "why": "The term isn’t about the money that you pay for a course."
     },
     {
      "t": "The electricity that a computer uses while several programs are open",
-     "why": "That’s about machines."
+     "why": "The term is about people’s minds, not about computers."
     },
     {
      "t": "The tiredness that you feel after a long day of work",
-     "why": "That’s real too, but it isn’t about moving between tasks."
+     "why": "You may well be tired after work, but the term is about moving between tasks."
     }
    ]
   },
@@ -3488,20 +3488,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The date, and how you felt",
-     "why": "Nice for a diary, but it won’t help you to begin."
+     "why": "The date and your feelings are nice in a diary, but they won’t help you to begin."
     },
     {
      "t": "The title of the book, and its author",
-     "why": "You know that already."
+     "why": "You already know which book you’re reading."
     },
     {
      "t": "Where you stopped, and what comes next",
      "ok": true,
-     "why": "With both, you can go straight on."
+     "why": "If you know both, you can go straight on."
     },
     {
      "t": "What went wrong, and whose fault it was",
-     "why": "The note is a signpost. It doesn’t judge."
+     "why": "The note only shows you the way back. Nobody has to be blamed in it."
     }
    ]
   },
@@ -3513,20 +3513,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Order them now, so that it’s done",
-     "why": "Now you’re in a shop, and the page is far away."
+     "why": "If you order them now, you’re in an online shop and far away from your page."
     },
     {
      "t": "Write “batteries” on a piece of paper and read on",
      "ok": true,
-     "why": "The thought is safe, and so is your place."
+     "why": "You won’t forget the batteries, and you don’t lose your place on the page."
     },
     {
      "t": "Repeat “batteries” in your head until the end",
-     "why": "Then it takes up space on your small desk."
+     "why": "The word would take up space in your head while you’re reading."
     },
     {
      "t": "Tell yourself off for losing concentration",
-     "why": "That adds a second thought to the first one."
+     "why": "Now you’d have two thoughts that keep you from reading."
     }
    ]
   },
@@ -3538,20 +3538,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A long, difficult article that she’s reading for the first time",
-     "why": "Hard reading needs a quieter place."
+     "why": "You need a quieter place to read something hard for the first time."
     },
     {
      "t": "Planning and writing a whole essay from the first line",
-     "why": "It needs longer and calmer time."
+     "why": "She needs a longer and calmer time to write a whole essay."
     },
     {
      "t": "Nothing, because learning needs silence",
-     "why": "Some tasks survive noise quite well."
+     "why": "You can do some tasks quite well in a noisy room."
     },
     {
      "t": "Ten cards with words that she’s met before",
      "ok": true,
-     "why": "They’re short, and easy to stop and start."
+     "why": "The cards are short, and she can easily stop and start again."
     }
    ]
   },
@@ -3564,19 +3564,19 @@ ICA.addUnit({
     {
      "t": "It stretches one lab result about one task to everything",
      "ok": true,
-     "why": "Only mistakes in the order of steps doubled, in one kind of computer task."
+     "why": "In the study, only mistakes in the order of steps doubled, in one kind of computer task."
     },
     {
      "t": "Interruptions have never been studied",
-     "why": "They have, and quite often."
+     "why": "Researchers have studied interruptions quite often."
     },
     {
      "t": "Three seconds is a mistake, because it was three minutes",
-     "why": "It was about three seconds."
+     "why": "The study really was about three seconds."
     },
     {
      "t": "Phones can’t interrupt anybody if the sound is on",
-     "why": "They can, very easily."
+     "why": "A phone can interrupt you very easily when the sound is on."
     }
    ]
   },
@@ -3588,20 +3588,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Both should delete all their apps today",
-     "why": "The lesson asks for one or two small changes."
+     "why": "The lesson asks you for only one or two small changes."
     },
     {
      "t": "Neither can study until she’s down to one hour",
-     "why": "Total time wasn’t what the diary study linked with slips."
+     "why": "The diary study didn’t link slips with the total time on the phone."
     },
     {
      "t": "The second sister could choose set times to check",
      "ok": true,
-     "why": "Fewer checks means fewer switches."
+     "why": "If she checks her phone less often, she switches less often too."
     },
     {
      "t": "The first sister has the bigger problem with attention",
-     "why": "Her time comes in two pieces, so there are few switches."
+     "why": "She uses her phone in two long pieces, so she doesn’t switch often."
     }
    ]
   },
@@ -3613,20 +3613,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Dreams tell you what to study next",
-     "why": "The review isn’t about dreams as advice."
+     "why": "The review doesn’t say that dreams give you advice."
     },
     {
      "t": "Sleep is useful only for children who go to school",
-     "why": "Adults sleep and learn too."
+     "why": "Adults also sleep and learn."
     },
     {
      "t": "Memories fade faster while people are asleep than awake",
-     "why": "It found that sleep helps to keep them."
+     "why": "The review found that sleep helps people to keep their memories."
     },
     {
      "t": "Sleep helps to keep new memories",
      "ok": true,
-     "why": "It’s the main finding."
+     "why": "This is the main thing that the review found."
     }
    ]
   },
@@ -3638,20 +3638,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A day off after a hard week",
-     "why": "That’s rest too, but the word here means something smaller."
+     "why": "A day off is rest too, but “short break” means something smaller here."
     },
     {
      "t": "A pause of about ten minutes or less",
      "ok": true,
-     "why": "That’s the length in the review from 2022."
+     "why": "The review from 2022 looked at breaks of this length."
     },
     {
      "t": "The time between two courses, such as a month in summer",
-     "why": "That’s a gap. Lesson 6 is about those."
+     "why": "A month between two courses is called a gap. You’ll read about gaps in Lesson 6."
     },
     {
      "t": "A change from one subject to another",
-     "why": "That’s still study."
+     "why": "If you change to another subject, you’re still studying."
     }
    ]
   },
@@ -3664,19 +3664,19 @@ ICA.addUnit({
     {
      "t": "In the afternoon, when she has slept",
      "ok": true,
-     "why": "Plan by your own sleep, and not by other people’s mornings."
+     "why": "She should plan by her own sleep, even if other people learn in the morning."
     },
     {
      "t": "At 9:00, because morning classes are at that hour",
-     "why": "At 9:00 she’s asleep, and she needs it."
+     "why": "She’s asleep at 9:00, and she needs that sleep."
     },
     {
      "t": "Just before bed, after eight hours on her feet",
-     "why": "That’s a better time for light review."
+     "why": "After a long shift, it’s better to review something easy."
     },
     {
      "t": "Only on holidays, because her hours are unusual",
-     "why": "Unusual hours still have a clear moment in them."
+     "why": "Her hours are unusual, but she still has a time when her head is clear."
     }
    ]
   },
@@ -3688,20 +3688,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Read the news on the same screen",
-     "why": "Your eyes and words get no rest."
+     "why": "Your eyes are still on a screen, and you’re still reading words."
     },
     {
      "t": "Begin the next chapter, because it’s new",
-     "why": "That isn’t a break."
+     "why": "If you begin the next chapter, you aren’t taking a break."
     },
     {
      "t": "Take out the trash",
      "ok": true,
-     "why": "It’s different from reading, and it ends by itself."
+     "why": "You do something very different from reading, and the break ends when the trash is outside."
     },
     {
      "t": "Watch videos until you feel ready",
-     "why": "There’s no clear end, and your eyes keep working."
+     "why": "The videos have no clear end, and your eyes keep working."
     }
    ]
   },
@@ -3713,20 +3713,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "That’s right, because students are like all other people",
-     "why": "Students on one day can’t speak for every worker."
+     "why": "The study looked at students on one day. You can’t say from this what every worker needs."
     },
     {
      "t": "It was 87 students on one day, so let’s test it here",
      "ok": true,
-     "why": "It says who was studied, and it keeps the useful part."
+     "why": "You say who was studied, and you still use the good idea."
     },
     {
      "t": "The study is useless, because students aren’t workers",
-     "why": "It’s still a reason to try fixed breaks."
+     "why": "The study is still a good reason to try fixed breaks."
     },
     {
      "t": "The free breaks won in that study, so nobody should plan any",
-     "why": "The fixed breaks did better."
+     "why": "The fixed breaks did better in that study."
     }
    ]
   },
@@ -3738,20 +3738,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Study at night, when the twins are awake anyway",
-     "why": "He needs any sleep that he can get."
+     "why": "He should use every chance to sleep."
     },
     {
      "t": "Give up until the twins start school",
-     "why": "Small pieces may still suit him, if he wants them."
+     "why": "If he wants to go on, small pieces may still suit him."
     },
     {
      "t": "A strict plan of 25 minutes and 5 will replace the lost sleep",
-     "why": "No break plan does that."
+     "why": "No break plan can replace lost sleep."
     },
     {
      "t": "No method can. Keep study tiny, and ask for help at night",
      "ok": true,
-     "why": "It’s honest, and it points to the real difficulty."
+     "why": "You tell him the truth and talk about his real problem, the lost sleep."
     }
    ]
   },
@@ -3763,20 +3763,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A lower grade for people who study part-time",
-     "why": "It has nothing to do with grades."
+     "why": "An adjustment has nothing to do with grades."
     },
     {
      "t": "A test that shows how somebody’s brain works",
-     "why": "Adjustments need no brain test."
+     "why": "Nobody has to test your brain for an adjustment."
     },
     {
      "t": "A change to how, when or where you learn, so that it fits you",
      "ok": true,
-     "why": "The plan changes, and the person doesn’t have to."
+     "why": "You change the plan, and you don’t have to change yourself."
     },
     {
      "t": "A rule that everybody in a course must follow, whatever their needs",
-     "why": "It’s made for one person’s situation."
+     "why": "An adjustment is made for one person and their situation."
     }
    ]
   },
@@ -3789,19 +3789,19 @@ ICA.addUnit({
     {
      "t": "When? How much? In what form? With whose help?",
      "ok": true,
-     "why": "They work with or without a label."
+     "why": "You can ask these questions whether you have a label or not."
     },
     {
      "t": "Who? What? Where? Why?",
-     "why": "Good for a news story, but these aren’t the four."
+     "why": "A reporter could use these questions for a news story, but the lesson has four others."
     },
     {
      "t": "Why me? Why now? How long? Who’s to blame?",
-     "why": "The four questions look for changes, and not for causes."
+     "why": "The four questions help you to find changes. They don’t ask for causes or blame."
     },
     {
      "t": "Which app? Which price? Which color? Which size?",
-     "why": "You don’t need to buy anything."
+     "why": "You don’t have to buy anything to answer the four questions."
     }
    ]
   },
@@ -3813,20 +3813,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Whether he may pay less, since he misses classes",
-     "why": "It may be fair, but it doesn’t help him to learn."
+     "why": "He may have a point about the price, but it doesn’t help him to learn."
     },
     {
      "t": "Whether the other students could also work shifts",
-     "why": "That wouldn’t change his problem."
+     "why": "He’d still have the same problem with his own shifts."
     },
     {
      "t": "How the other students find the time to come each week",
-     "why": "Their weeks aren’t his."
+     "why": "The other students have different weeks, so their answers may not help him."
     },
     {
      "t": "Whether he can get recordings of the classes",
      "ok": true,
-     "why": "Then his study can move with his shifts."
+     "why": "With recordings, he can study at different times when his shifts change."
     }
    ]
   },
@@ -3838,20 +3838,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Do it all, because a good day may not come back soon",
-     "why": "The price may be paid tomorrow and the day after."
+     "why": "If she does too much today, she may feel worse tomorrow and the day after."
     },
     {
      "t": "Do one planned piece, and stop early",
      "ok": true,
-     "why": "It keeps some strength for the rest of the week."
+     "why": "She keeps some strength for the rest of the week."
     },
     {
      "t": "Do nothing on good days, and study on the bad ones instead",
-     "why": "Her good days are useful. She just needn’t empty them."
+     "why": "She can use her good days, but she shouldn’t use up all her strength on them."
     },
     {
      "t": "Do it all, but with loud music, to stay awake",
-     "why": "Music doesn’t change the cost of too much."
+     "why": "Even with music, she’d pay for doing too much."
     }
    ]
   },
@@ -3864,19 +3864,19 @@ ICA.addUnit({
     {
      "t": "Both may be right, so ask each person",
      "ok": true,
-     "why": "The same name doesn’t mean the same needs."
+     "why": "Two people can both be autistic and still need different things."
     },
     {
      "t": "Text, because all autistic people dislike speaking",
-     "why": "One of these two prefers speaking."
+     "why": "One of these two colleagues prefers to speak."
     },
     {
      "t": "Voice, because everyone should practice the same way",
-     "why": "It ignores what one of them has asked for."
+     "why": "The teacher would ignore what one of them has asked for."
     },
     {
      "t": "Neither, because the teacher should follow a fixed list",
-     "why": "A list can give ideas, but it can’t know the person."
+     "why": "A list can give the teacher ideas, but it doesn’t know these two people."
     }
    ]
   },
@@ -3888,20 +3888,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“This course is badly planned, and everyone thinks so.”",
-     "why": "It’s a complaint without a request."
+     "why": "The student complains but doesn’t ask for anything."
     },
     {
      "t": "“I’m sorry, it’s my fault, please forget that I wrote.”",
-     "why": "It takes the need away."
+     "why": "The student still needs help, but now the teacher thinks that everything is fine."
     },
     {
      "t": "“I look after my mother at night. Could I send the essay on Friday instead of Tuesday?”",
      "ok": true,
-     "why": "It has the difficulty, the change and the date."
+     "why": "The teacher learns what’s difficult, what should change and when."
     },
     {
      "t": "“Please read these nine pages about my family, and then decide what would help me.”",
-     "why": "The teacher has to guess the request, and private details aren’t needed."
+     "why": "The teacher has to guess what the student wants, and doesn’t need so many private details."
     }
    ]
   },
@@ -3913,20 +3913,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Reread the last three chapters",
-     "why": "Then everything looks familiar, and you can’t tell what you know."
+     "why": "When you reread first, everything looks familiar, and you can’t tell what you really know."
     },
     {
      "t": "Write or say what you remember, without looking",
      "ok": true,
-     "why": "It shows what’s still there."
+     "why": "You find out what you still remember."
     },
     {
      "t": "Buy a new notebook and new pens",
-     "why": "Lovely, but it isn’t a step of the return."
+     "why": "New pens are lovely, but you don’t need them for a return session."
     },
     {
      "t": "Work out how many days you’ve missed",
-     "why": "The number doesn’t tell you what to do."
+     "why": "The number of days doesn’t tell you what to do next."
     }
    ]
   },
@@ -3938,20 +3938,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Languages can be learned only while you’re at school",
-     "why": "Nothing in the study says so."
+     "why": "The study doesn’t say that people can learn languages only at school."
     },
     {
      "t": "Everything from school is gone after a single year",
-     "why": "Part of it stayed much longer."
+     "why": "People still remembered part of it much later."
     },
     {
      "t": "School Spanish stays complete and perfect for life",
-     "why": "People had forgotten a lot."
+     "why": "People in the study had forgotten a lot."
     },
     {
      "t": "Part of what was learned was still there decades later",
      "ok": true,
-     "why": "It’s even in the title: fifty years of memory."
+     "why": "Even the title of the study says it: fifty years of memory."
     }
    ]
   },
@@ -3964,19 +3964,19 @@ ICA.addUnit({
     {
      "t": "Do the quiz for Lesson 5 again, and look at your wrong answers",
      "ok": true,
-     "why": "It shows you which part needs a second look."
+     "why": "Your wrong answers show you which part you need to look at again."
     },
     {
      "t": "Read Lessons 1 to 6 again from the first word",
-     "why": "It takes long, and you may know much of it."
+     "why": "Reading six lessons takes long, and you may still know much of it."
     },
     {
      "t": "Go on with Lesson 9, because it’s more interesting",
-     "why": "There may be holes that make it confusing."
+     "why": "You haven’t done the lessons in between, so Lesson 9 may be confusing."
     },
     {
      "t": "Join a second course, so that you feel busy again",
-     "why": "Two courses are a bigger load than one."
+     "why": "Two courses are more work than one, and you’ve only just come back."
     }
    ]
   },
@@ -3988,20 +3988,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "People learn better in the morning than in the evening",
-     "why": "It isn’t about the time of day."
+     "why": "The effect isn’t about the time of day."
     },
     {
      "t": "New books are easier to understand than old ones",
-     "why": "It isn’t about books."
+     "why": "The effect has nothing to do with books."
     },
     {
      "t": "People often begin on a goal after a special date",
      "ok": true,
-     "why": "A new week, a new year or a birthday can work like this."
+     "why": "People may start after the beginning of a new week, a new year or a birthday, for example."
     },
     {
      "t": "A long break makes memory stronger",
-     "why": "It’s about beginning, and not about memory."
+     "why": "The effect is about beginning something, not about memory."
     }
    ]
   },
@@ -4014,19 +4014,19 @@ ICA.addUnit({
     {
      "t": "Ask the teacher which old piece the next class needs",
      "ok": true,
-     "why": "It clears the way without a double load."
+     "why": "He can follow the next class, and he doesn’t have to do a double load of homework."
     },
     {
      "t": "Do the old homework first, and miss two more classes",
-     "why": "The gap would grow."
+     "why": "He’d miss even more, and the gap would grow."
     },
     {
      "t": "Copy the old homework from a friend, so that nothing is missing",
-     "why": "The pages would be full, and he’d have learned little."
+     "why": "His pages would be full, but he wouldn’t have learned much."
     },
     {
      "t": "Wait for the next course, because six weeks can’t be repaired",
-     "why": "A few well-chosen pieces are often enough."
+     "why": "He often only needs a few well-chosen pieces to catch up."
     }
    ]
   },
@@ -4042,16 +4042,16 @@ ICA.addUnit({
     },
     {
      "t": "Nobody can remember anything after a gap",
-     "why": "Something often stays."
+     "why": "People often remember something, even after a gap."
     },
     {
      "t": "She should have read the notes aloud and more slowly",
-     "why": "Speed isn’t the difficulty here."
+     "why": "She can read slowly and aloud and still have the same problem."
     },
     {
      "t": "Notes can look familiar even when she couldn’t recall them",
      "ok": true,
-     "why": "She could close them and write down what she knows."
+     "why": "If she closes the notes and writes down what she remembers, she’ll see what she really knows."
     }
    ]
   },
@@ -4063,20 +4063,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Learning the hardest new topic quickly",
-     "why": "New, hard topics belong in a full week."
+     "why": "You need a full week for new, hard topics."
     },
     {
      "t": "Testing whether you’re serious about your goal",
-     "why": "It isn’t a test of you."
+     "why": "Nobody is testing you in a tiny week."
     },
     {
      "t": "Keeping in touch with your subject when life is hard",
      "ok": true,
-     "why": "It asks for a few minutes and nothing new."
+     "why": "In a tiny week, you study for a few minutes and don’t learn anything new."
     },
     {
      "t": "Making up for slots that you missed earlier",
-     "why": "Nothing has to be made up."
+     "why": "You don’t have to make up for the slots that you missed."
     }
    ]
   },
@@ -4089,19 +4089,19 @@ ICA.addUnit({
     {
      "t": "It tells you which size of week to use",
      "ok": true,
-     "why": "You choose it on a calm day, so there’s less to decide later."
+     "why": "You choose the signal on a calm day, so you have less to decide later."
     },
     {
      "t": "It wakes you up at the same time each morning",
-     "why": "That’s an alarm clock."
+     "why": "For that, you’d use an alarm clock."
     },
     {
      "t": "It reports your missed slots to a teacher",
-     "why": "The plan is private."
+     "why": "Your plan is private, and nobody gets a report."
     },
     {
      "t": "It shows how good you are at the subject by now",
-     "why": "A signal is about your week."
+     "why": "A signal tells you something about your week, not about your skills."
     }
    ]
   },
@@ -4113,20 +4113,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Learn the whole piece, but skip dinner on two days",
-     "why": "She’d be taking time from food and rest."
+     "why": "She needs that time to eat and rest."
     },
     {
      "t": "Sing the difficult page once, and review the first page once",
      "ok": true,
-     "why": "She keeps the most useful part."
+     "why": "She does less, but she keeps the most useful part."
     },
     {
      "t": "Learn a second piece, so that the week isn’t wasted",
-     "why": "It’s more, and not less."
+     "why": "A second piece would be more work, and she needs less."
     },
     {
      "t": "Do each task of the full week in half the time",
-     "why": "“The same, but faster” isn’t a smaller week."
+     "why": "A week isn’t smaller if she does the same tasks faster."
     }
    ]
   },
@@ -4138,20 +4138,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Watch a lecture, and write a one-page summary",
-     "why": "It’s a full session."
+     "why": "A lecture and a summary are a full session."
     },
     {
      "t": "Study for half an hour, but lying down",
-     "why": "The time is still too long for many people with a fever."
+     "why": "Half an hour is still too long for many people with a fever."
     },
     {
      "t": "Plan the next three months in detail",
-     "why": "It needs a clear head and many decisions."
+     "why": "You need a clear head for so many decisions."
     },
     {
      "t": "Read your last note, and close the book",
      "ok": true,
-     "why": "It takes a minute, and it keeps the door open."
+     "why": "You only need a minute, and it’s easier to go on when you’re well again."
     }
    ]
   },
@@ -4164,19 +4164,19 @@ ICA.addUnit({
     {
      "t": "The season is heavy, so tiny is the ordinary week for now",
      "ok": true,
-     "why": "The plan can be written again around that, and some help may be useful."
+     "why": "They can write the plan again to fit this season, and some help may be useful too."
     },
     {
      "t": "The signals must be wrong, because five weeks is too many",
-     "why": "They may be describing life quite well."
+     "why": "The signals may describe their life quite well."
     },
     {
      "t": "They should do five full weeks next, to get back on schedule again",
-     "why": "A debt like that makes stopping more likely."
+     "why": "If they have to pay back so much, they’re more likely to stop."
     },
     {
      "t": "The plan has failed, and a stricter one is needed",
-     "why": "It has done its job: the person is still in touch with the subject."
+     "why": "The person is still in touch with the subject, so the plan has worked."
     }
    ]
   },
@@ -4188,20 +4188,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It has more minutes of study in an ordinary week",
-     "why": "Plan A probably has more."
+     "why": "Plan A has six slots, so it probably has more minutes."
     },
     {
      "t": "It will surely lead to better results in the exam",
-     "why": "No plan can promise that."
+     "why": "No plan can promise a better result."
     },
     {
      "t": "It already knows what to do when a week goes wrong",
      "ok": true,
-     "why": "With Plan A, a bad week leaves you with nothing."
+     "why": "With Plan A, you have no plan for a bad week."
     },
     {
      "t": "It has more words on the page, and so it’s more complete",
-     "why": "Length doesn’t make a plan stronger."
+     "why": "A longer plan isn’t automatically a stronger one."
     }
    ]
   }

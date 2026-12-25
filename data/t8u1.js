@@ -37,20 +37,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A font with the letters of all languages",
-     "why": "It has no drawings."
+     "why": "UTF-8 is a way to store text, so it doesn’t contain any drawings of letters."
     },
     {
      "t": "The company that looks after Unicode",
-     "why": "A nonprofit organization does that, the Unicode Consortium."
+     "why": "A nonprofit organization, the Unicode Consortium, looks after Unicode."
     },
     {
      "t": "A way to save Unicode numbers as bytes",
      "ok": true,
-     "why": "Each character takes one to four bytes."
+     "why": "UTF-8 stores each character as one to four bytes."
     },
     {
      "t": "An older list with 128 letters and signs",
-     "why": "That’s ASCII, which is a part of it."
+     "why": "The older list with 128 letters and signs is ASCII. It’s a part of UTF-8."
     }
    ]
   },
@@ -63,19 +63,19 @@ ICA.addUnit({
     {
      "t": "A program couldn’t make sense of the bytes here",
      "ok": true,
-     "why": "It marks the place, so that you know something was there."
+     "why": "The sign marks the place, so that you know something was there."
     },
     {
      "t": "The writer wasn’t sure about a word",
-     "why": "Writers use an ordinary question mark for that."
+     "why": "If writers aren’t sure about a word, they use an ordinary question mark."
     },
     {
      "t": "The character is too new for your phone",
-     "why": "Then you’d usually see a box."
+     "why": "If your phone doesn’t have the character yet, you’d usually see a box."
     },
     {
      "t": "The text is protected by its author and can’t be copied",
-     "why": "It has nothing to do with rights."
+     "why": "The sign � has nothing to do with an author’s rights."
     }
    ]
   },
@@ -87,20 +87,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Hebrew",
-     "why": "It has spaces between words."
+     "why": "Hebrew has spaces between words."
     },
     {
      "t": "Hindi (Devanagari)",
-     "why": "It has spaces, and a line along the top of each word."
+     "why": "Hindi has spaces, and a line along the top of each word."
     },
     {
      "t": "Thai",
      "ok": true,
-     "why": "Spaces come at the end of a phrase or a sentence."
+     "why": "In Thai, you only find spaces at the end of a phrase or a sentence."
     },
     {
      "t": "Arabic",
-     "why": "It has spaces, although some letters inside a word don’t join."
+     "why": "Arabic has spaces, although some letters inside a word don’t join."
     }
    ]
   },
@@ -112,12 +112,12 @@ ICA.addUnit({
    "options": [
     {
      "t": "Everybody who has proposed an emoji",
-     "why": "Anybody may propose, but that brings no vote."
+     "why": "Anybody may propose an emoji, but you don’t get a vote for that."
     },
     {
      "t": "The full members, which were all companies in July 2026",
      "ok": true,
-     "why": "There were eight of them at that time."
+     "why": "There were eight full members at that time, and all of them were companies."
     },
     {
      "t": "Every country in the world, with one vote each",
@@ -125,7 +125,7 @@ ICA.addUnit({
     },
     {
      "t": "The first three founders",
-     "why": "The votes belong to members."
+     "why": "The votes belong to members, not to the people who started Unicode."
     }
    ]
   },
@@ -137,20 +137,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "101",
-     "why": "The € takes more than one byte."
+     "why": "You counted the € as one byte, but it takes more than that."
     },
     {
      "t": "102",
-     "why": "Many European letters take two. The € takes three."
+     "why": "Many European letters take two bytes, but the € takes three."
     },
     {
      "t": "202",
-     "why": "Plain letters take one byte each, and not two."
+     "why": "You counted two bytes for each plain letter, but they only take one."
     },
     {
      "t": "103",
      "ok": true,
-     "why": "100 × 1 + 3 = 103."
+     "why": "The letters need 100 × 1 bytes and the € needs 3, so 100 + 3 = 103."
     }
    ]
   },
@@ -162,20 +162,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "To open the message with another encoding",
-     "why": "Boxes don’t come from the encoding."
+     "why": "If the encoding were wrong, your colleague would see wrong characters and not boxes."
     },
     {
      "t": "To open it on a newer or updated device",
      "ok": true,
-     "why": "The characters are there, and a font is missing."
+     "why": "The characters have arrived, but your colleague’s device doesn’t have a font for them. A newer or updated one probably does."
     },
     {
      "t": "To reply, so that the text comes back",
-     "why": "It might help you to see that it’s complete, but your colleague still can’t read it."
+     "why": "A reply might show you that the text is complete, but your colleague still can’t read it."
     },
     {
      "t": "To delete it, because the text is damaged",
-     "why": "The text is complete."
+     "why": "The text isn’t damaged. All of its characters are there."
     }
    ]
   },
@@ -187,20 +187,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "`kr`",
-     "why": "That’s the label for Kanuri, a language in Africa."
+     "why": "`kr` is the label for Kanuri, a language in Africa."
     },
     {
      "t": "`ko-Hang-KR-Seoul`",
-     "why": "Longer than it needs to be, and the last part isn’t a registered label."
+     "why": "This label is longer than it needs to be, and the last part isn’t registered."
     },
     {
      "t": "`ko`",
      "ok": true,
-     "why": "As short as possible."
+     "why": "`ko` is the code for Korean. A label should be as short as possible, and this page doesn’t need more."
     },
     {
      "t": "`korean`",
-     "why": "Labels are short codes, not English words."
+     "why": "Language labels are short codes, not English words."
     }
    ]
   },
@@ -212,20 +212,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "One, for the new shape",
-     "why": "The shape is only a drawing."
+     "why": "You see one shape, but it’s only a drawing. The memory holds letters."
     },
     {
      "t": "Two, one for each letter",
      "ok": true,
-     "why": "The font joins them when it draws."
+     "why": "Both letters are stored, and the font joins them when it draws the text."
     },
     {
      "t": "Four, one for each possible form",
-     "why": "The forms of a letter aren’t stored."
+     "why": "An Arabic letter can have several forms, but the forms aren’t stored."
     },
     {
      "t": "None, as it’s a picture",
-     "why": "It’s text, and you can search for it."
+     "why": "لا is text and not a picture, so you can search for it."
     }
    ]
   },
@@ -237,20 +237,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The titles in one of the languages will turn into question marks as soon as somebody saves them",
-     "why": "All the characters have numbers, so nothing gets lost."
+     "why": "All the characters have Unicode numbers, so nothing gets lost when somebody saves them."
     },
     {
      "t": "The database will translate them into one language",
-     "why": "A database doesn’t translate by itself."
+     "why": "A database only stores the titles. It doesn’t translate them by itself."
     },
     {
      "t": "Every title is readable, but some shapes may look foreign to its readers",
      "ok": true,
-     "why": "Without a label, the device has to guess the font."
+     "why": "Without a language label, the device has to guess which font to use."
     },
     {
      "t": "Japanese titles will be sorted out as mistakes",
-     "why": "Nothing in them is a mistake."
+     "why": "The Japanese titles are written correctly, so there’s no mistake to find."
     }
    ]
   },
@@ -263,19 +263,19 @@ ICA.addUnit({
     {
      "t": "Tell the page that this sentence runs from right to left",
      "ok": true,
-     "why": "Then the neutral sign follows the right direction."
+     "why": "An exclamation mark has no direction of its own, so it follows the direction that you set."
     },
     {
      "t": "Delete the mark and type it at the beginning",
-     "why": "It looks right for the moment, and the stored text is then wrong."
+     "why": "It looks right for the moment, but now the stored text is wrong."
     },
     {
      "t": "Turn all the letters of the sentence around",
-     "why": "They’re in the correct order already."
+     "why": "The letters are already stored in the correct order, so don’t change them."
     },
     {
      "t": "Use a larger font for the sentence",
-     "why": "Size doesn’t change direction."
+     "why": "A larger font changes the size of the sentence, but not its direction."
     }
    ]
   },
@@ -287,20 +287,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The logo of a well-loved charity",
-     "why": "Logos are excluded."
+     "why": "The guidelines don’t allow logos, not even for a charity."
     },
     {
      "t": "A simple object that also stands for a feeling, with strong search numbers",
      "ok": true,
-     "why": "Several meanings and proof of use both help."
+     "why": "It helps an idea if it has several meanings and if you can prove that people would use it."
     },
     {
      "t": "A tenth kind of fish, because there are already nine, and this one is still missing",
-     "why": "“X exists, so Y” counts against it."
+     "why": "The guidelines count “X exists, so Y should too” against a proposal."
     },
     {
      "t": "The portrait of a president, for national holidays",
-     "why": "Particular people are excluded."
+     "why": "The guidelines don’t allow emoji of particular people."
     }
    ]
   },
@@ -312,20 +312,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“Good idea. It worked with *cafÃ©*, so it will work here.”",
-     "why": "There, the right bytes were still in the file."
+     "why": "With *cafÃ©*, the right bytes were still in the file. Here they aren’t."
     },
     {
      "t": "“First install a Greek font.”",
-     "why": "A font would only draw the question marks more beautifully."
+     "why": "The file has real question marks in it, so a Greek font would only draw nicer question marks."
     },
     {
      "t": "“Save it in the older format first.”",
-     "why": "Another format can’t bring back what was never stored."
+     "why": "The Greek letters were never stored, so another format can’t bring them back."
     },
     {
      "t": "“It won’t help. The file holds real question marks now.”",
      "ok": true,
-     "why": "Ask the people again, and repair the form."
+     "why": "The Greek letters are gone. Ask the people for their names again, and repair the form."
     }
    ]
   }
@@ -586,17 +586,17 @@ ICA.addUnit({
       {
        "v": 72,
        "tol": 0,
-       "why": "That’s H. G is the seventh letter, but it’s only six steps after A."
+       "why": "72 is H. G is the seventh letter, but it’s only six steps after A."
       },
       {
        "v": 7,
        "tol": 0,
-       "why": "That’s its place in the alphabet. The list starts capitals at 65."
+       "why": "G is the seventh letter of the alphabet, but the capitals in the list start at 65."
       },
       {
        "v": 103,
        "tol": 0,
-       "why": "That’s small g. Capitals and small letters have their own numbers."
+       "why": "103 is small g. Capitals and small letters have their own numbers."
       }
      ]
     },
@@ -621,7 +621,7 @@ ICA.addUnit({
       },
       {
        "t": "The computer had no font for French, so it chose another letter",
-       "why": "A missing font gives an empty box, and not a wrong letter."
+       "why": "If a font is missing, you see an empty box and not a wrong letter."
       }
      ]
     },
@@ -638,22 +638,22 @@ ICA.addUnit({
       {
        "t": "Greek Α and Latin A are two characters",
        "b": 0,
-       "why": "Which character it is belongs to the list."
+       "why": "Greek Α and Latin A look the same, but the list says that they’re two characters."
       },
       {
        "t": "The lines of the letter are thick",
        "b": 1,
-       "why": "Bold or light is a matter of drawing."
+       "why": "The font decides if a letter is drawn thick or thin."
       },
       {
        "t": "ह has the number U+0939",
        "b": 0,
-       "why": "Numbers are the main job of the list."
+       "why": "The list’s main job is to give each character a number."
       },
       {
        "t": "Zero has a small line through it",
        "b": 1,
-       "why": "Many fonts for programmers draw it like that. It’s still the same zero."
+       "why": "Many fonts for programmers draw zero like that, but it’s still the same zero."
       },
       {
        "t": "The small g has one loop or two",
@@ -676,22 +676,22 @@ ICA.addUnit({
       [
        "k",
        "One",
-       "It’s on the ASCII list, and those stay as small as they were."
+       "The letter k is on the ASCII list, and those characters still need only one byte."
       ],
       [
        "ñ",
        "Two",
-       "A Latin letter with a mark is outside ASCII."
+       "A Latin letter with a mark, like ñ, isn’t on the ASCII list, so it needs a second byte."
       ],
       [
        "館",
        "Three",
-       "Most Chinese characters need three."
+       "館 is a Chinese character, and most of those need three bytes."
       ],
       [
        "🙂",
        "Four",
-       "Most emoji have high numbers, so they need the most room."
+       "Most emoji have high numbers, so they need the most bytes."
       ]
      ]
     },
@@ -708,7 +708,7 @@ ICA.addUnit({
       {
        "v": 5,
        "tol": 0,
-       "why": "That’s the number of characters. Two of them need more than one byte."
+       "why": "You counted the characters. There are 5, but two of them need more than one byte."
       },
       {
        "v": 8,
@@ -730,23 +730,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "An internet document prints the ASCII table",
-       "why": "1969."
+       "why": "The document was printed in 1969."
       },
       {
        "t": "Joe Becker proposes Unicode",
-       "why": "1988. By then, there were many lists that didn’t match."
+       "why": "Joe Becker proposed it in 1988. By then, there were many lists that didn’t match."
       },
       {
        "t": "Ken Thompson works out UTF-8",
-       "why": "1992, a year after the first version of Unicode."
+       "why": "He worked it out in 1992, a year after the first version of Unicode."
       },
       {
        "t": "Cherokee and Ethiopic join the list",
-       "why": "1999."
+       "why": "Cherokee and Ethiopic joined the list in 1999."
       },
       {
        "t": "Adlam joins the list",
-       "why": "2016. Its two inventors were adults by then."
+       "why": "Adlam joined in 2016. Its two inventors were adults by then."
       }
      ]
     },
@@ -1034,22 +1034,22 @@ ICA.addUnit({
       [
        "Ã¼ in the place of ü",
        "UTF-8 text, opened with an old one-byte list",
-       "One letter has turned into two, and the first is Ã."
+       "One letter has turned into two, and the first one is Ã."
       ],
       [
        "□ in the place of a letter",
        "No font has a drawing for it",
-       "The number arrived, and only the picture is missing."
+       "The character’s number arrived, but the device has no picture for it."
       ],
       [
        "? in the place of each letter",
        "Saved with a list that lacked these letters",
-       "The program couldn’t write them down, so it wrote question marks."
+       "The program couldn’t save these letters, so it wrote question marks instead."
       ],
       [
        "n in the place of ñ",
        "Typed that way by a person",
-       "No program would remove a mark so neatly. Somebody didn’t have the key."
+       "No program would remove a mark so neatly. The person who typed it probably didn’t have the ñ key."
       ]
      ]
     },
@@ -1066,17 +1066,17 @@ ICA.addUnit({
       {
        "v": 5,
        "tol": 0,
-       "why": "That’s the healthy word. The ï has two bytes, and each byte becomes a character."
+       "why": "The correct word has 5 letters. But the ï has two bytes, and here each byte becomes a character."
       },
       {
        "v": 10,
        "tol": 0,
-       "why": "Only ï takes two bytes. The plain letters take one each."
+       "why": "You counted two bytes for every letter. Only ï takes two, and the plain letters take one each."
       },
       {
        "v": 7,
        "tol": 0,
-       "why": "ï has two bytes, not three."
+       "why": "You counted three bytes for the ï, but it only has two."
       }
      ]
     },
@@ -1091,37 +1091,37 @@ ICA.addUnit({
       {
        "t": "your book has arrived",
        "flag": false,
-       "why": "This part is fine."
+       "why": "These words have only plain letters, and nothing is wrong with them."
       },
       ". ",
       {
        "t": "Itâ€™s",
        "flag": true,
-       "why": "The curly ’ has three bytes, and each became a sign."
+       "why": "The curly ’ has three bytes, and each one turned into a separate sign."
       },
       " waiting at the desk in ",
       {
        "t": "the cafÃ©",
        "flag": true,
-       "why": "The two bytes of é became Ã and ©."
+       "why": "The é has two bytes, and they turned into Ã and ©."
       },
       ". You will ",
       {
        "t": "recieve",
        "flag": false,
-       "why": "That’s a spelling mistake (receive). A person typed it."
+       "why": "A person typed this spelling mistake. The word should be *receive*."
       },
       " a second book from ",
       {
        "t": "KrakÃ³w",
        "flag": true,
-       "why": "The ó has turned into Ã and ³."
+       "why": "The ó has two bytes, and they turned into Ã and ³."
       },
       " in ",
       {
        "t": "Febuary",
        "flag": false,
-       "why": "Another spelling mistake (February), and all its letters are plain ones."
+       "why": "This is a spelling mistake too (February). All its letters are plain, so the wrong list couldn’t change them."
       },
       "."
      ]
@@ -1134,23 +1134,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Close the file without saving",
-       "why": "First, protect the numbers in the file."
+       "why": "If you save the file now, you could damage it. Close it first, so that the numbers in it stay as they are."
       },
       {
        "t": "Find the original file from the sender",
-       "why": "It’s the cleanest copy that you can get."
+       "why": "The sender’s original is the cleanest copy that you can get."
       },
       {
        "t": "Open it again, and choose UTF-8",
-       "why": "Most newer files use it, so it’s the best first try."
+       "why": "Most newer files use UTF-8, so try it first."
       },
       {
        "t": "Check a few names that you know",
-       "why": "One glance at a known name shows whether the choice was right."
+       "why": "When you look at a name you know, you can see at once if you chose the right encoding."
       },
       {
        "t": "Save a clean copy for your colleague",
-       "why": "Only now, when you know that the text is right."
+       "why": "Save only now, when you know that the text is right."
       }
      ]
     },
@@ -1162,20 +1162,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Send the word again, more slowly, letter by letter",
-       "why": "The word arrived. Sending it again gives the same boxes."
+       "why": "The word did arrive. If you send it again, the students get the same boxes."
       },
       {
        "t": "Tell the students to change the encoding of the message",
-       "why": "Boxes aren’t an encoding problem. The numbers are right."
+       "why": "The numbers in the message are right, so changing the encoding won’t remove the boxes."
       },
       {
        "t": "Update these phones, or install a font for Adlam",
        "ok": true,
-       "why": "The characters are there. The phones only lack the drawings."
+       "why": "The characters are in the message. The phones just don’t have the drawings for them yet."
       },
       {
        "t": "Replace the script with one that every phone already has",
-       "why": "That gives up on the language’s own script, and a font solves the problem."
+       "why": "The language would lose its own script, and you can solve the problem with a font."
       }
      ]
     },
@@ -1188,19 +1188,19 @@ ICA.addUnit({
       {
        "t": "The same number meant different things in the two systems",
        "ok": true,
-       "why": "A font draws numbers. It can’t know which meaning the writer had in mind."
+       "why": "A font only sees the numbers. It can’t know which of the two meanings the writer had in mind."
       },
       {
        "t": "The Burmese script has too many letters for one font",
-       "why": "Fonts for Chinese hold many thousands of characters."
+       "why": "The number of letters can’t be the reason, because fonts for Chinese hold many thousands of characters."
       },
       {
        "t": "The two systems were made for two different languages",
-       "why": "Both were used for Burmese. Only Unicode also serves Shan, Mon and others."
+       "why": "Both systems were used for Burmese. Only Unicode also works for Shan, Mon and other languages."
       },
       {
        "t": "Fonts were forbidden on phones until October 2019",
-       "why": "Nobody forbade fonts. That was the official day for the change to Unicode."
+       "why": "Nobody forbade fonts. October 2019 was when the country officially changed to Unicode."
       }
      ]
     },
@@ -1507,20 +1507,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Four, because each country has its own shape",
-       "why": "Then a search in one country would never find the word from another."
+       "why": "If there were four numbers, a search in one country would never find the word from another."
       },
       {
        "t": "Two, because C and D look different from A and B",
-       "why": "The lower part does differ. It’s still a matter of drawing, not of identity."
+       "why": "The lower part does look different, but that’s only a matter of drawing. It’s still the same character."
       },
       {
        "t": "None, until somebody has chosen the right shape",
-       "why": "The number comes first. The shape is chosen when the text is drawn."
+       "why": "The character already has its number before anybody draws it. The shape is chosen later."
       },
       {
        "t": "One, as they’re four habits of one character",
        "ok": true,
-       "why": "All four are U+4EE4. The font decides which drawing appears."
+       "why": "All four are U+4EE4, and the font decides which drawing you see."
       }
      ],
      "fig": "<svg viewBox=\"0 0 340 94\"><text class=\"s\" x=\"48\" y=\"16\" text-anchor=\"middle\">A</text><text class=\"s\" x=\"128\" y=\"16\" text-anchor=\"middle\">B</text><text class=\"s\" x=\"208\" y=\"16\" text-anchor=\"middle\">C</text><text class=\"s\" x=\"288\" y=\"16\" text-anchor=\"middle\">D</text><path class=\"d-inkf\" d=\"M41.6 44.6C45.2 47.5 49.4 51.7 51.3 54.5L55 51.5C53 48.7 48.6 44.6 45.1 41.9ZM26.8 56.1V60.7H61.6C57.9 64.6 53.2 69.2 48.8 73.4C45.5 71.2 42 69.1 39 67.3L35.6 70.7C42.8 75 52 81.5 56.3 85.8L60 81.7C58.2 80.1 55.7 78.1 52.9 76.2C59.1 70.1 66 63 70.8 58L67.2 55.8L66.4 56.1ZM48.6 26.3C42 35.4 29.9 44 18.2 48.9C19.6 50 21 51.7 21.8 52.9C31.3 48.4 41 41.7 48.3 34.1C55.5 41.5 66.1 48.8 74.8 52.8C75.5 51.5 77.2 49.5 78.3 48.4C69.2 44.9 57.9 37.7 51.3 30.8L53 28.6Z\"/><path class=\"d-inkf\" d=\"M115.3 44.9V49.4H139.5V44.9ZM107.1 54.6V59.3H141.4C137.4 63.3 132.3 68.3 127.7 72.7C124.5 70.4 121.2 68.2 118.3 66.4L114.9 69.8C121.9 74.3 130.7 81 134.8 85.2L138.4 81.3C136.8 79.7 134.4 77.7 131.8 75.7C138.2 69.4 145.5 62 150.6 56.4L147 54.3L146.2 54.6ZM127.1 26.2C120.8 34.8 109.3 43.1 98.6 48C99.8 49.2 101.3 50.8 102.1 52.1C111.2 47.6 120.5 40.8 127.5 33.3C134.6 40.7 145.2 48 153.7 51.8C154.4 50.5 156.1 48.5 157.3 47.4C148.2 43.9 137 36.7 130.4 29.9L131.5 28.5Z\"/><path class=\"d-inkf\" d=\"M207.7 31.3C213.7 39.2 225 48.5 234.8 54.1C235.6 52.7 236.9 51 238 49.9C228 45 216.7 35.8 209.9 26.6H205.1C200.1 34.8 189.2 44.7 178.2 50.6C179.3 51.6 180.7 53.3 181.2 54.4C192.1 48.2 202.4 39 207.7 31.3ZM194.5 45.7V50.1H221.6V45.7ZM184.3 57.9V62.3H201.3V85.4H206.3V62.3H224.9V75.5C224.9 76.2 224.6 76.4 223.6 76.5C222.6 76.5 218.9 76.5 215.2 76.4C215.9 77.7 216.7 79.6 216.9 81C221.9 81 225.2 81 227.2 80.2C229.2 79.4 229.8 78 229.8 75.5V57.9Z\"/><path class=\"d-inkf\" d=\"M287.7 31.3C293.7 39.2 305 48.5 314.8 54.1C315.6 52.7 316.9 51 318 49.9C308 45 296.7 35.8 289.9 26.6H285.1C280.1 34.8 269.2 44.7 258.2 50.6C259.3 51.6 260.7 53.3 261.2 54.4C272.1 48.2 282.4 39 287.7 31.3ZM274.5 45.7V50.1H301.6V45.7ZM264.3 57.9V62.3H281.3V85.4H286.3V62.3H304.9V75.5C304.9 76.2 304.6 76.4 303.6 76.5C302.6 76.5 298.9 76.5 295.2 76.4C295.9 77.7 296.7 79.6 296.9 81C301.9 81 305.2 81 307.2 80.2C309.2 79.4 309.8 78 309.8 75.5V57.9Z\"/></svg>",
@@ -1540,32 +1540,32 @@ ICA.addUnit({
       {
        "t": "*Straight* with and without the line on its left side",
        "b": 0,
-       "why": "The small difference is a habit of the region."
+       "why": "The line on the left side is only a habit of the region, so the character stays the same."
       },
       {
        "t": "土 (earth) and 士 (scholar)",
        "b": 1,
-       "why": "They look alike, but they’re different words."
+       "why": "The two characters look alike, but they’re different words."
       },
       {
        "t": "国 and 國 (country)",
        "b": 1,
-       "why": "The simplified and the traditional form differ too much for one number."
+       "why": "The simplified and the traditional form look too different to share one number."
       },
       {
        "t": "The grass part with three or with four strokes",
        "b": 0,
-       "why": "People see the same character in both."
+       "why": "People see the same character, with three strokes or with four."
       },
       {
        "t": "高 and 髙 (tall)",
        "b": 1,
-       "why": "An older standard already kept them apart, and people use the second in names."
+       "why": "An older standard already kept these two apart, and people use the second one in names."
       },
       {
        "t": "雪 (snow) in a thin and in a bold font",
        "b": 0,
-       "why": "Thickness is never a new character."
+       "why": "A font can draw a character thin or bold, but that never makes it a new character."
       }
      ]
     },
@@ -1577,27 +1577,27 @@ ICA.addUnit({
      "items": [
       {
        "t": "Japan’s National Diet Library proposes a shared set",
-       "why": "1980. It was the first step on this list."
+       "why": "The library made its proposal in 1980. It was the first step on this list."
       },
       {
        "t": "Engineers in the United States compare the national sets",
-       "why": "1986 and 1988."
+       "why": "The engineers did this in 1986 and 1988."
       },
       {
        "t": "Experts meet in Beijing and then in Seoul",
-       "why": "October 1989 and February 1990."
+       "why": "The experts met in October 1989 and in February 1990."
       },
       {
        "t": "A meeting in Tokyo works with rules from the Japanese delegation",
-       "why": "July 1991."
+       "why": "They met in Tokyo in July 1991."
       },
       {
        "t": "The first shared list is finished",
-       "why": "March 1992."
+       "why": "The first shared list was ready in March 1992."
       },
       {
        "t": "Characters from Vietnam join the work",
-       "why": "From 1994."
+       "why": "Vietnamese characters were part of the work from 1994."
       }
      ]
     },
@@ -1610,22 +1610,22 @@ ICA.addUnit({
       [
        "A leaflet in Maasai",
        "`mas`",
-       "Three letters, because the two-letter labels cover only some languages."
+       "Maasai has a label with three letters, because the two-letter labels cover only some languages."
       ],
       [
        "A notice for readers in Taiwan and Hong Kong",
        "`zh-Hant`",
-       "Traditional characters are used in both places."
+       "`Hant` stands for traditional characters, which are used in both places."
       ],
       [
        "A form in Azerbaijani with Latin letters",
        "`az-Latn`",
-       "The script matters here, because the language is written in more than one."
+       "Azerbaijani is written in more than one script, so the label has to say which one you mean."
       ],
       [
        "A letter for readers in all of Latin America",
        "`es-419`",
-       "419 stands for the whole region."
+       "`es` is Spanish, and 419 stands for the whole region of Latin America."
       ]
      ]
     },
@@ -1642,17 +1642,17 @@ ICA.addUnit({
       {
        "v": 7,
        "tol": 0,
-       "why": "That’s the Japanese count. The grass part has one more stroke in Taiwan."
+       "why": "Seven is the Japanese count. In Taiwan, the grass part has one more stroke."
       },
       {
        "v": 11,
        "tol": 0,
-       "why": "You added four strokes to the whole. The four strokes replace the three."
+       "why": "You added four strokes to the whole character. In Taiwan, the four strokes of the grass part replace the three, so they aren’t extra ones."
       },
       {
        "v": 4,
        "tol": 0,
-       "why": "That’s only the lower part, or only the grass part."
+       "why": "You counted only one part of the character. Add the grass part and the lower part together."
       }
      ]
     },
@@ -1667,31 +1667,31 @@ ICA.addUnit({
       {
        "t": "`jp`",
        "flag": true,
-       "why": "That’s the country in web addresses. The language is `ja`."
+       "why": "`jp` is the ending for the country in web addresses. The label for the language is `ja`."
       },
       ". The French one has ",
       {
        "t": "`fr`",
        "flag": false,
-       "why": "Short and correct."
+       "why": "`fr` is the short, correct label for French."
       },
       ". The Korean page has ",
       {
        "t": "`kr`",
        "flag": true,
-       "why": "Korean is `ko`. The label `kr` belongs to Kanuri, a language spoken around Lake Chad."
+       "why": "The label for Korean is `ko`. `kr` belongs to Kanuri, a language spoken around Lake Chad."
       },
       ". The page in traditional Chinese has ",
       {
        "t": "`zh-Hant`",
        "flag": false,
-       "why": "Language and script: exactly what a font needs to know."
+       "why": "The label gives the language and the script, so the device can choose a fitting font."
       },
       ", and the English one has ",
       {
        "t": "`en`",
        "flag": false,
-       "why": "No region is needed."
+       "why": "`en` is enough for an English text. You don’t need to add a region."
       },
       "."
      ]
@@ -1961,20 +1961,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "The program turns every Hebrew word around before it searches",
-       "why": "It doesn’t need to. The word is already stored from first to last."
+       "why": "The program doesn’t need to turn anything around. The word is already stored from first to last."
       },
       {
        "t": "The letters are stored in the order in which people read them",
        "ok": true,
-       "why": "Your two letters match the first two drawers of the word."
+       "why": "The first two letters that you typed are also the first two that are stored."
       },
       {
        "t": "Hebrew letters are stored from the left side of the screen",
-       "why": "Memory has no left side. If the end came first, your search would fail."
+       "why": "Memory has no left side. And if the end of the word came first, your search would fail."
       },
       {
        "t": "The program translates the Hebrew word into English first",
-       "why": "Search compares numbers. It doesn’t need to know the meaning."
+       "why": "A search only compares numbers, so the program doesn’t need to know what the word means."
       }
      ]
     },
@@ -1986,20 +1986,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "`I like RICE a lot`",
-       "why": "That’s the order in memory. A right-to-left word is drawn from the right."
+       "why": "The line looks like this in memory. On the screen, a right-to-left word is drawn from the right."
       },
       {
        "t": "`tol a ECIR ekil I`",
-       "why": "The English words keep their own direction."
+       "why": "The English words are still drawn from left to right, so they don’t turn around."
       },
       {
        "t": "`a lot RICE I like`",
-       "why": "The parts of the line don’t change places in an English line."
+       "why": "In an English line, the parts stay in their places."
       },
       {
        "t": "`I like ECIR a lot`",
        "ok": true,
-       "why": "Only the piece in capitals turns around."
+       "why": "Only the word in capitals is drawn from right to left. The English words stay as they are."
       }
      ]
     },
@@ -2011,22 +2011,22 @@ ICA.addUnit({
      "answer": 4,
      "tol": 0,
      "unit": "numbers",
-     "why": "One number for each letter. Joining is a matter of drawing, so it changes nothing in memory.",
+     "why": "Each letter has one number. The font joins the letters when it draws them, but nothing changes in memory.",
      "wrongs": [
       {
        "v": 2,
        "tol": 0,
-       "why": "That’s the number of connected pieces on the screen."
+       "why": "You counted the connected pieces on the screen. The memory holds letters."
       },
       {
        "v": 16,
        "tol": 0,
-       "why": "A letter can have up to four shapes, but the shapes aren’t stored."
+       "why": "An Arabic letter can have up to four shapes, but the shapes aren’t stored."
       },
       {
        "v": 1,
        "tol": 0,
-       "why": "The word is a row of letters, and each has its number."
+       "why": "The word is stored as a row of letters, and each letter has its own number."
       }
      ]
     },
@@ -2038,23 +2038,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "क, the consonant k",
-       "why": "It’s said first, so it’s stored first."
+       "why": "You say the k first, so it’s stored first."
       },
       {
        "t": "ि, the sign for short i",
-       "why": "It’s *drawn* to the left of क, but it’s said and stored after it."
+       "why": "The sign is *drawn* to the left of क, but you say it after the k, and it’s stored after it too."
       },
       {
        "t": "त, the consonant t",
-       "why": "The second syllable begins."
+       "why": "The second syllable begins with this consonant."
       },
       {
        "t": "ा, the sign for long ā",
-       "why": "This one is stored and drawn after its consonant."
+       "why": "This vowel sign is stored after its consonant, and it’s drawn after it too."
       },
       {
        "t": "ब, the consonant b",
-       "why": "The last sound."
+       "why": "The b is the last sound of the word, so it’s stored last."
       }
      ]
     },
@@ -2073,42 +2073,42 @@ ICA.addUnit({
       {
        "t": "Most letters join the next one, and their shape changes",
        "b": 0,
-       "why": "That’s why the software has to pick each shape."
+       "why": "Because the shapes change, the software has to pick the right one for each letter."
       },
       {
        "t": "It runs from right to left, and its printed letters stand apart",
        "b": 1,
-       "why": "The same direction as Arabic, without the joining."
+       "why": "Hebrew runs in the same direction as Arabic, but its letters don’t join."
       },
       {
        "t": "A vowel is stored after its consonant and drawn before it",
        "b": 2,
-       "why": "The short i, as in किताब."
+       "why": "The short i in Hindi works like this, for example in किताब."
       },
       {
        "t": "There are no spaces between the words",
        "b": 3,
-       "why": "Spaces come at the end of phrases or sentences."
+       "why": "In Thai, spaces come at the end of phrases or sentences."
       },
       {
        "t": "Two certain letters nearly always become one shape, لا",
        "b": 0,
-       "why": "Lām and alif: two numbers and one drawing."
+       "why": "The two letters are lām and alif. They have two numbers, but you see one drawing."
       },
       {
        "t": "Two consonants can melt into one new shape",
        "b": 2,
-       "why": "A conjunct, such as क्ष."
+       "why": "A shape like this is called a conjunct, for example क्ष."
       },
       {
        "t": "Five letters have a second form with its own number",
        "b": 1,
-       "why": "They’re used at the end of a word."
+       "why": "Hebrew uses these second forms at the end of a word."
       },
       {
        "t": "A vowel on the left is stored first, just as you see it",
        "b": 3,
-       "why": "As in ไทย. An older Thai standard already worked that way."
+       "why": "You can see this in ไทย. An older Thai standard already worked that way."
       }
      ]
     },
@@ -2123,37 +2123,37 @@ ICA.addUnit({
       {
        "t": "the Hebrew letters stand apart",
        "flag": false,
-       "why": "That’s how printed Hebrew looks."
+       "why": "Printed Hebrew letters do stand apart, so this is fine."
       },
       ", and ",
       {
        "t": "the Arabic letters stand apart too",
        "flag": true,
-       "why": "Arabic letters have to join."
+       "why": "Arabic letters have to join, so this is a mistake."
       },
       ". In the Hindi line, ",
       {
        "t": "there’s a small dotted circle under one mark",
        "flag": true,
-       "why": "The mark has lost its letter."
+       "why": "The dotted circle shows that the mark has lost its letter."
       },
       ". ",
       {
        "t": "The Thai line has no spaces between the words",
        "flag": false,
-       "why": "That’s correct in Thai."
+       "why": "Thai is written without spaces between words, so this is correct."
       },
       ". In the Arabic line, ",
       {
        "t": "the digits of the year run from left to right",
        "flag": false,
-       "why": "Digits do that in Arabic as well."
+       "why": "Digits run from left to right in Arabic too, so this is correct."
       },
       ", and ",
       {
        "t": "the final exclamation mark is at the right end",
        "flag": true,
-       "why": "The sentence ends on the left, so its final mark belongs there."
+       "why": "The sentence ends on the left, so the exclamation mark belongs there."
       },
       "."
      ]
@@ -2411,12 +2411,12 @@ ICA.addUnit({
      "options": [
       {
        "t": "Collecting another 20,000 signatures before the summer",
-       "why": "Petitions don’t count, however long they are."
+       "why": "The guidelines don’t count petitions, however long they are."
       },
       {
        "t": "Showing how often people search for the cake, next to *elephant*",
        "ok": true,
-       "why": "That’s the kind of evidence that the guidelines ask for."
+       "why": "The guidelines ask for this kind of evidence, because it shows how many people might use the emoji."
       },
       {
        "t": "Explaining that the cake is 200 years old and loved by everybody in town",
@@ -2442,37 +2442,37 @@ ICA.addUnit({
       {
        "t": "The picture can mean *growth*, *a garden* or *patience*",
        "b": 0,
-       "why": "Several meanings are a plus."
+       "why": "People can use this picture for several meanings, and the guidelines like that."
       },
       {
        "t": "A famous coffee company’s sign",
        "b": 2,
-       "why": "Logos and brands are excluded."
+       "why": "The guidelines don’t allow logos and brands."
       },
       {
        "t": "Two existing emoji already say the same",
        "b": 1,
-       "why": "Then a new one adds little."
+       "why": "If two emoji already say the same thing, a new one doesn’t add much."
       },
       {
        "t": "The statue in front of one city hall",
        "b": 2,
-       "why": "It’s a particular thing in a particular place."
+       "why": "The statue is one particular thing in one particular place, and the guidelines don’t allow that."
       },
       {
        "t": "“There’s a red one, so we need a green one”",
        "b": 1,
-       "why": "That argument never ends, so it counts against you."
+       "why": "You could go on like that with every color, so this argument counts against you."
       },
       {
        "t": "It’s still clear at 18 by 18 pixels",
        "b": 0,
-       "why": "People see emoji small."
+       "why": "People see emoji at a small size, so the picture has to be clear there."
       },
       {
        "t": "A dance that became popular this summer",
        "b": 1,
-       "why": "It may be forgotten soon, and the number stays forever."
+       "why": "People may soon forget the dance, but the emoji’s number stays forever."
       }
      ]
     },
@@ -2484,27 +2484,27 @@ ICA.addUnit({
      "items": [
       {
        "t": "Somebody checks that the idea isn’t on the list yet",
-       "why": "It saves everybody time."
+       "why": "Check this first. If the emoji already exists, nobody has to do the rest of the work."
       },
       {
        "t": "They send a proposal with pictures and search data",
-       "why": "Only while the window is open."
+       "why": "They can only send it during the time when proposals are open."
       },
       {
        "t": "A working group compares the ideas",
-       "why": "It gives advice, and it doesn’t have the last word."
+       "why": "The working group gives advice, but it doesn’t have the last word."
       },
       {
        "t": "The technical committee votes",
-       "why": "Members with a vote decide."
+       "why": "In this step, the members with a vote decide."
       },
       {
        "t": "The new version of the standard gives it a number",
-       "why": "Now it’s official, and it stays."
+       "why": "Now the emoji is official, and it stays on the list."
       },
       {
        "t": "Phone makers draw it and send out an update",
-       "why": "Only now can people use it."
+       "why": "People can only use the emoji once their phones have a picture for it."
       }
      ]
     },
@@ -2521,17 +2521,17 @@ ICA.addUnit({
       {
        "v": 12,
        "tol": 0,
-       "why": "That’s the number of members. Four of them have only half a vote."
+       "why": "There are 12 members in all, but four of them have only half a vote."
       },
       {
        "v": 8,
        "tol": 0,
-       "why": "You left out the supporting members."
+       "why": "You counted only the full members. The supporting members have votes too."
       },
       {
        "v": 6,
        "tol": 0,
-       "why": "That gives everybody half a vote."
+       "why": "You gave every member half a vote, but the full members have one each."
       }
      ]
     },
@@ -2544,22 +2544,22 @@ ICA.addUnit({
       [
        "☕",
        "One character",
-       "It has a single number of its own."
+       "The cup of coffee has a single number of its own."
       ],
       [
        "👍🏽",
        "A picture plus a skin tone",
-       "The color is a second character after the thumb."
+       "The skin tone is a second character that comes after the thumb."
       ],
       [
        "🇰🇪",
        "Two letters of a country code",
-       "K and E, for Kenya."
+       "The two letters are K and E, for Kenya."
       ],
       [
        "👩‍🚒",
        "Two pictures and an invisible joining character",
-       "A woman, the joining character and a fire engine."
+       "This emoji is made of a woman, the joining character and a fire engine."
       ]
      ]
     },
@@ -2571,20 +2571,20 @@ ICA.addUnit({
      "options": [
       {
        "t": "Emoji are useless, because nobody understands them",
-       "why": "Three times in four, the two people agreed."
+       "why": "In the study, the two people still agreed three times in four, so most of the time they understood an emoji the same way."
       },
       {
        "t": "People with the same phone always read a face the same way",
-       "why": "They looked at the same picture and still disagreed at times."
+       "why": "In the study, people looked at the same picture and still disagreed at times."
       },
       {
        "t": "Everybody should change to phones from one company, so that the pictures match",
-       "why": "The disagreement was there with one picture, too."
+       "why": "Matching pictures wouldn’t be enough, because people also disagreed about one and the same picture."
       },
       {
        "t": "For an important message, put the feeling into words as well",
        "ok": true,
-       "why": "Then nobody has to guess, whichever picture appears."
+       "why": "If you also write how you feel, nobody has to guess, whichever picture appears."
       }
      ]
     },
@@ -2672,20 +2672,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A drawing that looks the same on every device",
-     "why": "Drawings come from fonts, and they differ."
+     "why": "The drawings come from fonts, and they can look different on every device."
     },
     {
      "t": "One number that’s the same everywhere",
      "ok": true,
-     "why": "That number is called a code point."
+     "why": "The number that Unicode gives to a character is called a code point."
     },
     {
      "t": "A sound, so that computers can read it aloud",
-     "why": "Sounds depend on the language. The list doesn’t hold them."
+     "why": "The same character can have different sounds in different languages, so Unicode doesn’t list them."
     },
     {
      "t": "A place in the alphabet of each language",
-     "why": "Alphabetical order is decided elsewhere, language by language."
+     "why": "Every language has its own alphabetical order, and Unicode’s numbers don’t decide it."
     }
    ]
   },
@@ -2698,19 +2698,19 @@ ICA.addUnit({
     {
      "t": "It was built on seven bits",
      "ok": true,
-     "why": "Seven bits can be set in 128 ways."
+     "why": "Each bit can be 0 or 1, so seven bits give you 128 different numbers."
     },
     {
      "t": "It holds the letters of 128 languages",
-     "why": "It covers English and some signs."
+     "why": "ASCII doesn’t cover 128 languages. It has the letters for English and some signs."
     },
     {
      "t": "Early screens could show 128 letters in one line",
-     "why": "The length of a line has nothing to do with it."
+     "why": "The length of a line on the screen has nothing to do with the 128 places."
     },
     {
      "t": "Its makers counted all the letters of the world at that time",
-     "why": "They planned for the United States, and the world has far more letters."
+     "why": "The makers planned the list for the United States, and the world has far more letters than that."
     }
    ]
   },
@@ -2722,20 +2722,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Five, one for each character",
-     "why": "That works only for the 128 characters of ASCII. The ñ isn’t one of them."
+     "why": "One byte is only enough for the 128 characters of ASCII, and the ñ isn’t one of them."
     },
     {
      "t": "Ten, because each character takes two",
-     "why": "The plain letters take one byte each."
+     "why": "The plain letters take only one byte each."
     },
     {
      "t": "Six, because the ñ takes two",
      "ok": true,
-     "why": "Four plain letters and one with two bytes: 4 + 2 = 6."
+     "why": "The four plain letters take one byte each and the ñ takes two, so 4 + 2 = 6."
     },
     {
      "t": "Seven, because the ñ takes three",
-     "why": "Latin letters with one common mark, such as ñ, take two."
+     "why": "The ñ takes only two bytes, like other Latin letters with one common mark."
     }
    ]
   },
@@ -2747,20 +2747,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Greece asked for its own number for each letter in Europe’s lists",
-     "why": "No country owns a letter in Unicode."
+     "why": "Letters in Unicode don’t belong to a country."
     },
     {
      "t": "One of them is a little wider in most fonts",
-     "why": "Width is a matter of drawing."
+     "why": "The width of a letter is a matter of drawing, so it’s up to the font."
     },
     {
      "t": "Unicode made a mistake that it can’t repair",
-     "why": "It was a decision, with good reasons."
+     "why": "It wasn’t a mistake. Unicode decided this on purpose and had good reasons."
     },
     {
      "t": "Their small forms differ, so a program must know which it has",
      "ok": true,
-     "why": "Small a and small α are different letters."
+     "why": "The small forms are a and α. If both capitals had the same number, a program couldn’t know which small letter to use."
     }
    ]
   },
@@ -2772,20 +2772,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Somebody whose name has 15 plain Latin letters",
-     "why": "That’s 15 bytes, so there’s still room."
+     "why": "Fifteen plain letters take 15 bytes, so there’s still room."
     },
     {
      "t": "Somebody whose name has 8 letters in Thai",
      "ok": true,
-     "why": "8 × 3 = 24 bytes. The form is too short for them."
+     "why": "Thai letters take three bytes each, and 8 × 3 = 24. That’s more than the form allows."
     },
     {
      "t": "Somebody whose name has 9 letters in Greek",
-     "why": "9 × 2 = 18 bytes. It just fits."
+     "why": "Greek letters take two bytes each, and 9 × 2 = 18. The name just fits."
     },
     {
      "t": "Somebody whose name has 5 Chinese characters",
-     "why": "5 × 3 = 15 bytes, so it fits."
+     "why": "These characters take three bytes each, and 5 × 3 = 15, so the name fits."
     }
    ]
   },
@@ -2797,20 +2797,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "People can’t write it by hand anymore",
-     "why": "Pen and paper don’t need a number."
+     "why": "People can still write with pen and paper, because that doesn’t need any numbers."
     },
     {
      "t": "Nobody is allowed to print books in it",
-     "why": "Printing is possible with special tools. It’s only harder."
+     "why": "People can still print books with special tools. It’s only harder."
     },
     {
      "t": "Texts can be sent as pictures, but not typed, searched or copied as text",
      "ok": true,
-     "why": "Without numbers, a computer sees only a photo."
+     "why": "The characters have no numbers, so a computer sees only a picture and no text."
     },
     {
      "t": "The language disappears from schools, because lessons need a script with numbers",
-     "why": "People can teach with pen, paper and chalk."
+     "why": "Teachers can still use the script with pen, paper and chalk."
     }
    ]
   },
@@ -2823,19 +2823,19 @@ ICA.addUnit({
     {
      "t": "The device has no font for this character",
      "ok": true,
-     "why": "The number arrived, and only the drawing is missing."
+     "why": "The character’s number arrived, but your device has no drawing for it."
     },
     {
      "t": "The sender has deleted a letter",
-     "why": "A deleted letter leaves nothing behind."
+     "why": "If the sender deletes a letter, you don’t see anything in its place."
     },
     {
      "t": "The message contains a virus that should be removed",
-     "why": "A box is a harmless sign."
+     "why": "A box is a harmless sign. It has nothing to do with a virus."
     },
     {
      "t": "The text was saved in the wrong language",
-     "why": "A language label can’t produce boxes."
+     "why": "A wrong language label can’t turn characters into boxes."
     }
    ]
   },
@@ -2847,20 +2847,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "When it was typed",
-     "why": "Nobody types Ã and © by accident in that place."
+     "why": "Nobody would type Ã and © there by accident."
     },
     {
      "t": "When it was drawn by the font",
-     "why": "A missing drawing would give a box."
+     "why": "If the font didn’t have a drawing, you’d see a box."
     },
     {
      "t": "When it was opened with the wrong list",
      "ok": true,
-     "why": "The two bytes of é were read as two characters."
+     "why": "The é is saved as two bytes, and the wrong list turned them into two characters."
     },
     {
      "t": "When it was translated from French into English",
-     "why": "Translation doesn’t split letters in two."
+     "why": "A translation doesn’t split one letter into two."
     }
    ]
   },
@@ -2872,20 +2872,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Replace each Ã© with é and save the file",
-     "why": "Other names may hide other signs, and you could make it worse."
+     "why": "Other names may have other wrong signs in them, and you could make the file worse."
     },
     {
      "t": "Close it without saving, and open it again as UTF-8",
      "ok": true,
-     "why": "The file is probably fine. Only the view is wrong."
+     "why": "The file itself is probably fine, and it was only opened with the wrong list."
     },
     {
      "t": "Ask José to write the name without the accent",
-     "why": "The name is right. The program has to adapt."
+     "why": "José’s name is spelled correctly, so the program has to change and not José."
     },
     {
      "t": "Install a new font for French and Spanish names, and restart",
-     "why": "A font can’t help, because the wrong characters are being drawn."
+     "why": "The font is already drawing Ã and ©, and those are the wrong characters. A new font would draw them too."
     }
    ]
   },
@@ -2897,20 +2897,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "A row of empty boxes in a chat",
-     "why": "Another device can show it."
+     "why": "The characters are still there, and another device can show them."
     },
     {
      "t": "*KrakÃ³w* on a web page",
-     "why": "The right bytes are there, read with the wrong list."
+     "why": "The right bytes are still there. They were only read with the wrong list."
     },
     {
      "t": "*Ðóññêèé* in an old file from another office",
-     "why": "One old list was read as another. That can be undone."
+     "why": "This text was saved with one old list and read with another, and you can undo that."
     },
     {
      "t": "*?????* in a saved database of names",
      "ok": true,
-     "why": "The letters were never stored. Only question marks were."
+     "why": "The letters were never stored in the database. It only has question marks."
     }
    ]
   },
@@ -2923,19 +2923,19 @@ ICA.addUnit({
     {
      "t": "Its numbers clashed with the shared standard, so texts and searches failed elsewhere",
      "ok": true,
-     "why": "The same number had two meanings."
+     "why": "The same number meant one thing in Zawgyi and another in Unicode."
     },
     {
      "t": "It could show Burmese only in black and white",
-     "why": "Color wasn’t the question."
+     "why": "The problem had nothing to do with color."
     },
     {
      "t": "It was written from right to left, unlike the standard, so readers had to learn a second way",
-     "why": "Burmese runs from left to right in both."
+     "why": "Burmese runs from left to right in both systems."
     },
     {
      "t": "It cost money for each message that people sent or received",
-     "why": "It spread because it was easy to get."
+     "why": "Zawgyi was easy to get, and that’s why so many people used it."
     }
    ]
   },
@@ -2947,20 +2947,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The phone company has refused the script",
-     "why": "It may simply need more time."
+     "why": "You can’t tell that from the boxes. The company may only need more time."
     },
     {
      "t": "The number exists now, and fonts and updates come later",
      "ok": true,
-     "why": "Adlam waited from 2016 to 2019 for one large system."
+     "why": "This can take years. Adlam waited from 2016 to 2019 for one large system."
     },
     {
      "t": "The new characters are too large for a phone screen",
-     "why": "Size isn’t the problem."
+     "why": "New characters aren’t larger than others, so they fit on the screen."
     },
     {
      "t": "The sender forgot to save the text as UTF-8",
-     "why": "Then you’d see strange letters, and not boxes."
+     "why": "If the encoding were wrong, you’d see strange letters and not boxes."
     }
    ]
   },
@@ -2972,20 +2972,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The same font",
-     "why": "Different fonts, or parts of one, draw them."
+     "why": "The drawings come from different fonts, or from different parts of one font."
     },
     {
      "t": "The same number in Unicode",
      "ok": true,
-     "why": "One number, several habits of drawing."
+     "why": "All four have one number, and each region has its own habit of drawing it."
     },
     {
      "t": "The same pronunciation in four languages",
-     "why": "Each language has its own way to say it."
+     "why": "Each language has its own way to say the word."
     },
     {
      "t": "The same meaning as the English letter I",
-     "why": "They’re words, not a Latin letter."
+     "why": "The character is a word, not a Latin letter."
     }
    ]
   },
@@ -2997,20 +2997,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "`jp`",
-     "why": "That’s the ending for Japan in web addresses."
+     "why": "`jp` is the ending for Japan in web addresses, not the label for the language."
     },
     {
      "t": "`jpn-JP-kanji`",
-     "why": "A label should be as short as possible."
+     "why": "This label is much too long. It should be as short as possible."
     },
     {
      "t": "`zh-Hant`",
-     "why": "That’s Chinese in traditional characters."
+     "why": "`zh-Hant` means Chinese in traditional characters."
     },
     {
      "t": "`ja`",
      "ok": true,
-     "why": "Two letters are enough."
+     "why": "`ja` stands for Japanese, and these two letters are enough."
     }
    ]
   },
@@ -3022,20 +3022,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "As one number, and the font shows the right one",
-     "why": "The forms differ too much, so a font can’t switch between them."
+     "why": "The two forms are too different, so a font can’t switch between them."
     },
     {
      "t": "As one number with a label for each region, which the font then reads",
-     "why": "Labels don’t create new numbers."
+     "why": "A label only says which language a text is in. It doesn’t decide how many numbers there are."
     },
     {
      "t": "As two numbers, because the basic forms are different",
      "ok": true,
-     "why": "To change one into the other, the text has to be converted."
+     "why": "Because they’re two characters, the text has to be converted to change one into the other."
     },
     {
      "t": "It holds only the older one of them",
-     "why": "Both are in the list."
+     "why": "Both characters are in Unicode, the older one and the simplified one."
     }
    ]
   },
@@ -3048,19 +3048,19 @@ ICA.addUnit({
     {
      "t": "The number alone doesn’t tell you which language a text is in",
      "ok": true,
-     "why": "So programs need extra information."
+     "why": "A program that sees only the number needs extra information to know the language."
     },
     {
      "t": "The list had too few characters for Japanese newspapers",
-     "why": "His point was about shared numbers."
+     "why": "Ohta criticized the shared numbers, not the size of the list."
     },
     {
      "t": "Computers were too slow for Chinese characters",
-     "why": "Speed wasn’t his argument."
+     "why": "Ohta didn’t say anything about speed. His criticism was about the numbers."
     },
     {
      "t": "Each country should give up its own fonts and use a single one",
-     "why": "He worried about the opposite: losing the right shapes."
+     "why": "Ohta worried about the opposite: he feared that the right shapes would get lost."
     }
    ]
   },
@@ -3072,20 +3072,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Write the page in English instead",
-     "why": "That takes the text away from its readers."
+     "why": "The readers wanted the text in their own languages, and you’d be taking it away from them."
     },
     {
      "t": "Use pictures of the text, one for each language",
-     "why": "Then nobody can search, copy or listen to it."
+     "why": "Nobody can search or copy a picture of a text, or listen to it."
     },
     {
      "t": "Look for other characters that have the right shape, and type the whole text again",
-     "why": "The characters are right already."
+     "why": "The characters are already right, so you’d type the same ones again."
     },
     {
      "t": "Label each paragraph with its own language, and give each a fitting font",
      "ok": true,
-     "why": "Then the device can choose the right habits."
+     "why": "With the labels, the device knows which shapes the readers of each language are used to."
     }
    ]
   },
@@ -3097,20 +3097,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Xerox was already comparing the sets in 1986",
-     "why": "That’s about an American company, so it doesn’t answer the claim."
+     "why": "Xerox is an American company, so this fact doesn’t answer the claim."
     },
     {
      "t": "A Japanese library proposed a shared set in 1980, and experts from the region helped to build it",
      "ok": true,
-     "why": "The idea and the work came from the region too."
+     "why": "The fact shows that the idea and the work came from the region too."
     },
     {
      "t": "Chinese characters are more than a thousand years old",
-     "why": "It’s true, and it says nothing about who decided."
+     "why": "It’s true that they’re very old, but that doesn’t tell you who decided about the list."
     },
     {
      "t": "The list now has more than 100,000 of them",
-     "why": "Size doesn’t show who was asked."
+     "why": "The size of the list doesn’t show who was asked."
     }
    ]
   },
@@ -3122,20 +3122,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "From the left side of the screen to the right",
-     "why": "Memory doesn’t know the screen."
+     "why": "The memory doesn’t know where a letter appears on the screen."
     },
     {
      "t": "In alphabetical order, to save room",
-     "why": "Then the word couldn’t be put together again."
+     "why": "If the letters were in alphabetical order, nobody could put the word together again."
     },
     {
      "t": "From the last letter to the first",
-     "why": "That’s the common mistake about Arabic."
+     "why": "Many people believe this about Arabic, but it isn’t true."
     },
     {
      "t": "In the order in which people read them",
      "ok": true,
-     "why": "First read, first stored."
+     "why": "The letter that you read first is also stored first."
     }
    ]
   },
@@ -3148,19 +3148,19 @@ ICA.addUnit({
     {
      "t": "Software picks and joins the right shapes of the letters",
      "ok": true,
-     "why": "Arabic and Hindi couldn’t be read without it."
+     "why": "Without text shaping, nobody could read Arabic or Hindi on a screen."
     },
     {
      "t": "Writing a text so that it has a clear beginning, middle and end",
-     "why": "That’s good writing, and not a job for the font."
+     "why": "A clear beginning, middle and end make a good text, but that’s up to the writer and not the software."
     },
     {
      "t": "Making a text narrower so that it fits the screen",
-     "why": "That’s layout."
+     "why": "When software fits a text to the screen, it’s called layout."
     },
     {
      "t": "Changing a printed text into a digital one",
-     "why": "That’s text recognition, a topic of the next unit."
+     "why": "Turning a printed text into a digital one is called text recognition. It’s a topic of the next unit."
     }
    ]
   },
@@ -3172,20 +3172,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "`Bus to PORT leaves`",
-     "why": "The piece in capitals has to turn."
+     "why": "The word in capitals runs from right to left, so it can’t look the same as in memory."
     },
     {
      "t": "`sevael PORT ot suB`",
-     "why": "The English words keep their direction."
+     "why": "The English words still run from left to right."
     },
     {
      "t": "`Bus to TROP leaves`",
      "ok": true,
-     "why": "Only the right-to-left piece is drawn from the right."
+     "why": "Only the word in capitals is drawn from the right, so PORT becomes TROP."
     },
     {
      "t": "`leaves PORT to Bus`",
-     "why": "The parts stay in their places."
+     "why": "In an English line, the parts stay in their places."
     }
    ]
   },
@@ -3197,20 +3197,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Hindi stores no vowels at all",
-     "why": "It does. The short i has its own number."
+     "why": "Hindi does store its vowels. The short i, for example, has its own number."
     },
     {
      "t": "Hindi stores the vowel after the consonant, and Thai stores it before",
      "ok": true,
-     "why": "Each follows the habits of older standards in its country."
+     "why": "Each language follows the habits of older standards in its country."
     },
     {
      "t": "Thai stores vowels in a separate file",
-     "why": "They’re in the same row as the other characters."
+     "why": "The vowels are in the same row as the other characters."
     },
     {
      "t": "Both store the vowel twice, once on each side of the consonant, to be safe",
-     "why": "One vowel, one number."
+     "why": "Each vowel has one number and is stored only once."
     }
    ]
   },
@@ -3222,20 +3222,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "It’s fine, since separate letters are only another style of writing",
-     "why": "Printed and handwritten Arabic both join the letters."
+     "why": "In Arabic, the letters join in print and in handwriting, so this word isn’t written correctly."
     },
     {
      "t": "Turn the word around, and the letters will join",
-     "why": "Turning breaks the order and doesn’t join anything."
+     "why": "If you turn the word around, the order is wrong and the letters still don’t join."
     },
     {
      "t": "Choose a bolder font from the same program",
-     "why": "The program lacks a step, so another font may not help."
+     "why": "The program itself doesn’t join the letters, so another font may not help."
     },
     {
      "t": "Stop, use a program that joins them, and ask a reader",
      "ok": true,
-     "why": "It’s a mistake that stays on the skin."
+     "why": "A tattoo stays on the skin, so it’s worth asking somebody who can read it."
     }
    ]
   },
@@ -3247,20 +3247,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Thai words are much longer than English ones",
-     "why": "Length isn’t the difficulty."
+     "why": "The length of the words doesn’t make the search difficult."
     },
     {
      "t": "Nothing marks the end of a word, so the program has to work it out",
      "ok": true,
-     "why": "It uses dictionaries and the whole sentence."
+     "why": "The program has to use dictionaries and look at the whole sentence."
     },
     {
      "t": "Thai is written from right to left, and the program has to turn it",
-     "why": "Thai runs from left to right."
+     "why": "Thai runs from left to right, just like English."
     },
     {
      "t": "Each Thai letter has four different numbers",
-     "why": "Each letter has one."
+     "why": "Each Thai letter has only one number."
     }
    ]
   },
@@ -3272,20 +3272,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Only members of the Unicode Consortium",
-     "why": "Members vote, but proposals are open."
+     "why": "The members vote, but other people can send in proposals too."
     },
     {
      "t": "Only companies that make phones",
-     "why": "They draw the pictures later."
+     "why": "Phone makers draw the pictures later, when the emoji is already on the list."
     },
     {
      "t": "Only artists with a finished drawing in the right size",
-     "why": "The proposal needs sample pictures, and anybody may make them."
+     "why": "A proposal needs sample pictures, but you don’t have to be an artist to make them."
     },
     {
      "t": "Anybody, while the yearly window is open",
      "ok": true,
-     "why": "Pupils have done it, too."
+     "why": "Even pupils have sent in proposals."
     }
    ]
   },
@@ -3297,20 +3297,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "The person who proposed it",
-     "why": "Their picture is only a sample."
+     "why": "The person who proposes an emoji sends only a sample picture."
     },
     {
      "t": "The technical committee of Unicode",
-     "why": "It decides on the number and the name."
+     "why": "The committee decides on the number and the name, but not on the picture you see."
     },
     {
      "t": "The maker of your phone or app",
      "ok": true,
-     "why": "That’s why the same emoji looks different elsewhere."
+     "why": "Each company draws its own, so the same emoji looks different on other phones."
     },
     {
      "t": "A museum that keeps the original drawings",
-     "why": "Museums collect them. They don’t supply phones."
+     "why": "Museums only collect emoji. Your phone doesn’t get its pictures from them."
     }
    ]
   },
@@ -3322,20 +3322,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "“There’s already a cat, so we need a hamster and a rabbit.”",
-     "why": "“X exists, so Y” counts against an idea."
+     "why": "In the guidelines, “X exists, so we need Y” counts against an idea."
     },
     {
      "t": "“People could use it for *patience*, *slow* and *old*.”",
      "ok": true,
-     "why": "Several meanings are a plus."
+     "why": "If people can use an emoji for several meanings, its chances are better."
     },
     {
      "t": "“Our charity would be very happy.”",
-     "why": "A cause isn’t accepted as a reason."
+     "why": "The guidelines don’t accept a good cause as a reason."
     },
     {
      "t": "“It’s the most popular song of this summer.”",
-     "why": "Next summer it may be forgotten."
+     "why": "By next summer, people may have forgotten the song."
     }
    ]
   },
@@ -3347,20 +3347,20 @@ ICA.addUnit({
    "options": [
     {
      "t": "Its inventor has a right to it",
-     "why": "Nobody owns the number."
+     "why": "Nobody owns the number of an emoji, not even its inventor."
     },
     {
      "t": "The committee has no time to check old emoji",
-     "why": "It’s a rule, and not a lack of time."
+     "why": "The committee has a rule about this, so it isn’t a question of time."
     },
     {
      "t": "Phone companies have paid for the drawings",
-     "why": "Money isn’t the reason."
+     "why": "The rule has nothing to do with money."
     },
     {
      "t": "Old messages must stay readable",
      "ok": true,
-     "why": "A number that lost its meaning would leave holes in old texts."
+     "why": "If a number lost its meaning, old texts would have holes in them."
     }
    ]
   },
@@ -3372,7 +3372,7 @@ ICA.addUnit({
    "options": [
     {
      "t": "Yes, because the numbers are the same in every country, so everybody understands the same thing",
-     "why": "The numbers are shared. The meanings aren’t always."
+     "why": "The numbers are the same everywhere, but people don’t always understand the same thing."
     },
     {
      "t": "Yes, because a picture means the same to everybody",
@@ -3380,12 +3380,12 @@ ICA.addUnit({
     },
     {
      "t": "No, because each country has a list of its own",
-     "why": "That was so in the days before Unicode."
+     "why": "There’s only one shared list now. Different lists were used before Unicode."
     },
     {
      "t": "No, because people read the same picture differently, and it can’t replace sentences",
      "ok": true,
-     "why": "Unicode’s own standard says that emoji don’t replace written language."
+     "why": "Even Unicode’s own standard says that emoji don’t replace written language."
     }
    ]
   },
@@ -3398,19 +3398,19 @@ ICA.addUnit({
     {
      "t": "A number can’t be taken back, so the letters should be settled first",
      "ok": true,
-     "why": "Otherwise the list fills with forms that nobody uses."
+     "why": "If the letters change later, the old forms stay on the list even though nobody uses them."
     },
     {
      "t": "It wants to choose the most beautiful form of each letter",
-     "why": "Beauty isn’t a factor. The community decides on its letters."
+     "why": "It doesn’t matter how beautiful the letters are, and the community decides on them itself."
     },
     {
      "t": "New scripts have to look like the Latin alphabet",
-     "why": "Adlam, N’Ko and many others don’t."
+     "why": "Adlam, N’Ko and many other scripts don’t look like the Latin alphabet."
     },
     {
      "t": "The members have to learn the script before they can vote",
-     "why": "They rely on experts and on the community."
+     "why": "The members don’t have to learn the script. They rely on experts and on the community."
     }
    ]
   }
