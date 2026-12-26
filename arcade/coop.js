@@ -1283,7 +1283,7 @@ function playCoops(now){
 }
 /* the chick in the porch, looking out at the row, with a gold timer bar on the house that runs down to the hop out */
 function hiding(b, now){
-  var spr = b.fh < 0 ? SP.f0 : SP.c1, bob = RM ? 0 : Math.floor(now / 400) % 2 * .5;
+  var spr = root.ChickPix && root.ChickPix.idle ? root.ChickPix.idle(now / 1000) : b.fh < 0 ? SP.f0 : SP.c1, bob = RM ? 0 : Math.floor(now / 400) % 2 * .5;
   worn(spr, b.tx - 1, b.fv > 0 ? b.ty - 2 - bob : b.ty + bob, 10);   /* the 2 px over the tile go on the fence side, off the door tile's seed */
   var w = 9 * Math.max(0, G.hide.t) / TUNE.hideSecs, hx = b.fh > 0 ? b.tx - 8 : b.tx + T - 1, by = b.fv > 0 ? b.ty + 8.5 : b.ty - 6;
   g.fillStyle = P.ink; g.fillRect(hx, by, 9, 2); g.fillStyle = P.gold; g.fillRect(b.fh > 0 ? hx : hx + 9 - w, by, w, 2);
@@ -1334,14 +1334,19 @@ function spark(x, y, n){ var PZ = root.ICAPrizes; if (PZ && PZ.sparkle) try { PZ
 function sparks(){ var PZ = root.ICAPrizes; if (PZ && PZ.sparkles) try { PZ.sparkles(g); } catch(e){} }
 function chick(now){
   if (G.hide) return;   /* drawn in the coop door (hiding()) */
-  var c = G.chick, x = px(c.x) - 5, y = py(c.y) - 6, f = c.face < 0, spr;
+  var c = G.chick, x = px(c.x) - 5, y = py(c.y) - 6, f = c.face < 0, spr, up = 0, CP = root.ChickPix;
   if (G.knock > 0 || c.dizzy > 0) spr = f ? SP.f3 : SP.cd;
+  /* since 27 Dec 2026 she looks where she goes: side, away or toward you; on the run she only ducks for a seed, standing she pecks */
+  else if (CP && CP.walk){ var d = c.dir;
+    if (d < 0) spr = c.peck > 0 ? CP.pose("peck", c.peck > .07 ? 1 : 2, f) : CP.idle(now / 1000);
+    else if (c.peck > .06 && (d === 1 || d === 3)) spr = CP.pose("peck", 0, d === 3);
+    else { var m = CP.walk(["up", "right", "down", "left"][d], c.anim, 13); spr = m.im; up = m.up * .5; } }
   else if (c.peck > 0) spr = f ? SP.f2 : SP.cp;
   else spr = (RM || c.dir < 0 || Math.floor(c.anim * 8) % 2 === 0) ? (f ? SP.f0 : SP.c1) : (f ? SP.f1 : SP.c2);
   g.fillStyle = "rgba(59,36,25,.22)"; g.fillRect(x + 2, y + 10, 6, 1);
   /* can't be bonked for a moment: a soft ring instead of blinking (no flashing) */
   if (c.inv > 0 && G.sub === "chase" && !(G.knock > 0)){ g.fillStyle = "rgba(124,196,194,.55)"; g.fillRect(x - 1, y + 10, 12, 1); g.fillRect(x - 1, y - 1, 12, 1); g.fillRect(x - 1, y, 1, 10); g.fillRect(x + 10, y, 1, 10); }
-  worn(spr, x, y, 10);
+  worn(spr, x, y - up, 10);
   if (G.knock > 0 || c.dizzy > 0){ var a = (RM ? 0 : now / 120) % 4; txt("*", x + 1 + (a < 2 ? 0 : 6), y - 7, P.gold, {shadow: P.ink}); }
 }
 function pad6(n){ var s = String(n); while (s.length < 6) s = "0" + s; return s; }
@@ -1439,7 +1444,8 @@ function drawTitle(now){
   /* grain along the path, the chick pecking her way right, Mochi behind; a yarn ball and a napping Soba at the bottom */
   var cyc = RM ? .45 : (t % 6) / 6, chx = TBX + 14 + cyc * 108, pyy = TBY + 40;
   for (var sx = TBX + 14; sx < TBX + TBW - 6; sx += 8) if (sx > chx + 4) grainAt(sx + 1, pyy, .65);
-  if (SP.chick) worn(RM || Math.floor(now / 250) % 2 ? SP.chick : SP.step, Math.round(chx) - 8, pyy - 15, 16);
+  if (SP.chick){ var CP = root.ChickPix, wk = CP && CP.walk && CP.walk("right", t, 8), at = (chx - TBX - 14) % 8, pk = !RM && chx > TBX + 20 && chx < TBX + TBW - 12 && (at > 6 || at < 2);   /* she pecks each grain on her way */
+    worn(!wk ? SP.chick : pk ? CP.pose("peck", at > 7 || at < 1 ? 2 : 1) : wk.im, Math.round(chx) - 8, pyy - 15 - (wk && !pk ? wk.up * .8 : 0), 16); }
   var gx = Math.round(chx) - 30, cf = RM ? 0 : Math.floor(now / 130) % 4;
   if (gx - 9 >= TBX && SP.cat) g.drawImage(SP.cat[0].right[cf], gx - 9, pyy - 15, 18, 15);
   if (SP.cat){ g.drawImage(SP.cat[1].nap, TBX + 70, TBY + 92, 18, 9.75); if (!RM && Math.floor(now / 600) % 2) txt("z", TBX + 88, TBY + 84, P.cream, {shadow: P.ink}); }

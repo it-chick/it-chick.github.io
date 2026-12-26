@@ -575,8 +575,9 @@ function chick(t){
   else if (G.cheer > 0) spr = SP.happy || SP.chick;
   else if (G.sub === "fly") spr = SP.wings || SP.chick;
   else if (!RM && G.sub === "type" && Math.floor(t * 2) % 2) spr = SP.step || SP.chick;
-  if (!spr) return;
+  if (!spr) return; var CP = root.ChickPix;
   var hop = RM ? 0 : G.hop > 0 ? Math.sin((1 - G.hop / .22) * Math.PI) * 5 : G.cheer > 0 ? Math.abs(Math.sin(G.cheer * 10)) * 4 : 0;
+  if (CP && CP.pose && !(G.bonk > 0) && !(G.cheer > 0)) spr = G.sub === "fly" ? CP.pose("sideJump", hop > .5 ? 1 : 2) : CP.idle(t, "right");   /* she watches the fox */
   worn(spr, CX - 6, PATH - 20 - Math.round(hop));
 }
 function big(t, sub, y){ g.fillStyle = "rgba(34,20,14,.88)"; g.fillRect(0, y - 6, W, sub ? 34 : 24); R.text(g, t, W / 2, y, P.gold, {align: "center", scale: 2, shadow: P.ink}); if (sub) txt(sub, W / 2, y + 17, P.cream, {align: "center"}); }
@@ -607,6 +608,7 @@ function drawTitle(t){
   if (!RM && cyc > 2.7 && cyc < 2.75 && !title.burst){ title.burst = 1; burst(106, PATH - 10, 14); } if (cyc < 1) title.burst = 0;
   for (var k = 0; k < PARTS.length; k++){ var q = PARTS[k]; if (q.life <= 0) continue; q.life -= 1 / 60; q.x += q.vx / 60; q.y += q.vy / 60; q.vy += 2; g.fillStyle = q.c; g.fillRect(Math.round(q.x), Math.round(q.y), 2, 2); }
   var spr = title.cheer ? (SP.happy || SP.chick) : cyc > 2.3 && cyc < 2.7 ? (SP.wings || SP.chick) : SP.chick, hop = !RM && cyc > 2.4 && cyc < 2.62 ? Math.sin((cyc - 2.4) / .22 * Math.PI) * 5 : 0;
+  var CP = root.ChickPix; if (CP && CP.pose && !title.cheer) spr = cyc > 2.3 && cyc < 2.7 ? CP.pose("sideJump", hop > .5 ? 1 : cyc < 2.45 ? 0 : 2) : CP.idle(t, "right");
   if (spr) worn(spr, CX - 6, PATH - 20 - Math.round(hop));
   titleLabels();
 }

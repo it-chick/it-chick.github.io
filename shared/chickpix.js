@@ -6,7 +6,7 @@
 "use strict";
 var W = 160, H = 120, T = 20;
 var RM = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
-var C = {K:"#3b2419", F:"#8c5c3e", Y:"#ffd65c", y:"#ecaa3e", O:"#f28434", P:"#f6968c", W:"#fffcf0",
+var C = {K:"#3b2419", F:"#8c5c3e", Y:"#ffd65c", y:"#ecaa3e", o:"#c9622a", O:"#f28434", P:"#f6968c", W:"#fffcf0",
   g1:"#a9d18e", g2:"#9fca85", gd:"#7fb26c", gl:"#c6e4ab",
   p1:"#f0e2c4", pe:"#dcc59c", pd:"#c4a77c", pl:"#fff6e0",
   bd:"#3f7a46", bm:"#5e9e58", bl:"#86c072", bs:"#b9e19c", trunk:"#8c5c3e",
@@ -118,6 +118,39 @@ var CHICK_HAPPY = variant(CHICK, [[8, 5, "WKY"], [9, 5, "KYK"], [8, 12, "WKY"], 
 var CHICK_WINGS = variant(CHICK_HAPPY, [[9, 0, "K"], [10, 0, "KY"], [9, 19, "K"], [10, 18, "YK"], [11, 0, ".K"], [11, 18, "K."]]);
 var CHICK_BONK = variant(CHICK, [[8, 5, "YKY"], [9, 5, "KYK"], [8, 12, "YKY"], [9, 12, "KYK"]]);
 
+/* She really moves (27 Dec 2026, the owner's yes): from the side (looking right), toward you and away, pecking, blinking, asleep, jumping.
+   Written by dev/arcade/look/chick-moves/export.py (drawings: chick.py). Rows are joined with "/", dots at the end left out.
+   Use CP.pose(name, frame, left) for one picture, or CP.walk / CP.idle / CP.jumping, which pick it. ICAPrizes.dress() knows where the hat sits. */
+/* <moves> */
+var MOVES = {
+  side: ["........KK.K/.......KYYKYK/........KYYK/......KKKYYKK/....KKYYYYYYYKK/...KYYYYYYYYYYYK/..KYYYYYYYYYYYYYK/..KYYYYYYYYFFFYYK/..KYYYYFFFFYWKFFKK/..KYYYYYYYFYYKFYOOK/..KYYYYYYYYFFFYYOK/KKYYYyyyyyYYPPYYK/KYYYFyyyyyYYYYYYK/.KYYYFyyyyYYYYYYK/..KYYYFFFFYYYYYYK/..KyYYYYYYYYYYYyK/...KyYYYYYYYYYyK/....KyyYYYYYyyK/.....KKKKKKKKK/......KOOKoK"],
+  sideWalk: [".......KK.K/......KYYKYK/........KYYK/......KKKYYKK/....KKYYYYYYYKK/...KYYYYYYYYYYYK/..KYYYYYYYYYYYYYK/..KYYYYYYYYFFFYYK/..KYYYYFFFFYWKFFKK/..KYYYYYYYFYYKFYOOK/..KYYYYYYYYFFFYYOK/KKYYYyyyyyYYPPYYK/KYYYFyyyyyYYYYYYK/.KYYYFyyyyYYYYYYK/..KYYYFFFFYYYYYYK/..KyYYYYYYYYYYYyK/...KyYYYYYYYYYyK/....KyyYYYYYyyK/.....KKKKKKKKK/...KooK..KOOK",
+    "........KK.K/.......KYYKYK/........KYYK/......KKKYYKK/....KKYYYYYYYKK/...KYYYYYYYYYYYK/..KYYYYYYYYYYYYYK/..KYYYYYYYYFFFYYK/..KYYYYFFFFYWKFFKK/..KYYYYYYYFYYKFYOOK/..KYYYYYYYYFFFYYOK/KKYYYyyyyyYYPPYYK/KYYYFyyyyyYYYYYYK/.KYYYFyyyyYYYYYYK/..KYYYFFFFYYYYYYK/..KyYYYYYYYYYYYyK/...KyYYYYYYYYYyK/....KyyYYYYYyyK/.....KKKKKKKKK/......KOOK",
+    ".......KK.K/......KYYKYK/........KYYK/......KKKYYKK/....KKYYYYYYYKK/...KYYYYYYYYYYYK/..KYYYYYYYYYYYYYK/..KYYYYYYYYFFFYYK/..KYYYYFFFFYWKFFKK/..KYYYYYYYFYYKFYOOK/..KYYyyyyyYFFFYYOK/KKYYFyyyyyYYPPYYK/KYYYYFyyyyYYYYYYK/.KYYYYFFFFYYYYYYK/..KYYYYYYYYYYYYYK/..KyYYYYYYYYYYYyK/...KyYYYYYYYYYyK/....KyyYYYYYyyK/.....KKKKKKKKK/...KOOK..KooK",
+    "........KK.K/.......KYYKYK/........KYYK/......KKKYYKK/....KKYYYYYYYKK/...KYYYYYYYYYYYK/..KYYYYYYYYYYYYYK/..KYYYYYYYYFFFYYK/..KYYYYFFFFYWKFFKK/..KYYYYYYYFYYKFYOOK/..KYYYYYYYYFFFYYOK/KKYYYyyyyyYYPPYYK/KYYYFyyyyyYYYYYYK/.KYYYFyyyyYYYYYYK/..KYYYFFFFYYYYYYK/..KyYYYYYYYYYYYyK/...KyYYYYYYYYYyK/....KyyYYYYYyyK/.....KKKKKKKKK/......KooK"],
+  frontWalk: [".......KK.K/......KYYKYK/.......KYYK/.....KKKYYKKK/...KKYYYYYYYYKK/..KYYYYYYYYYYYYK/.KYYYYYYYYYYYYYYK/.KYYFFFYYYYFFFYYK/KYYFWKYFFFFWKYFYYK/KYYFYKYFYYFYKYFYYK/KPYYFFFYOOYFFFYYPK/KYKYYYYYOOYYYYYYYKYK/.KYKYYYYYYYYYYYYYKYK/..KKYYYYYYYYYYYYKK/..KYYYYYYYYYYYYYYK/..KyYYYYYYYYYYYYyK/...KyYYYYYYYYYYyK/....KyyYYYYYYyyK/.....KKKKKKKKKK/......KOK",
+    "........KK.K/.......KYYKYK/........KYYK/......KKKYYKKK/....KKYYYYYYYYKK/...KYYYYYYYYYYYYK/..KYYYYYYYYYYYYYYK/..KYYFFFYYYYFFFYYK/.KYYFWKYFFFFWKYFYYK/.KYYFYKYFYYFYKYFYYK/.KPYYFFFYOOYFFFYYPK/KYKYYYYYYOOYYYYYYKYK/.KYKYYYYYYYYYYYYYKYK/..KKYYYYYYYYYYYYKK/..KYYYYYYYYYYYYYYK/..KyYYYYYYYYYYYYyK/...KyYYYYYYYYYYyK/....KyyYYYYYYyyK/.....KKKKKKKKKK/......KOK..KOK",
+    ".........KK.K/........KYYKYK/.........KYYK/.......KKKYYKKK/.....KKYYYYYYYYKK/....KYYYYYYYYYYYYK/...KYYYYYYYYYYYYYYK/...KYYFFFYYYYFFFYYK/..KYYFWKYFFFFWKYFYYK/..KYYFYKYFYYFYKYFYYK/..KPYYFFFYOOYFFFYYPK/KYKYYYYYYYOOYYYYYKYK/.KYKYYYYYYYYYYYYYKYK/..KKYYYYYYYYYYYYKK/..KYYYYYYYYYYYYYYK/..KyYYYYYYYYYYYYyK/...KyYYYYYYYYYYyK/....KyyYYYYYYyyK/.....KKKKKKKKKK/...........KOK",
+    "........KK.K/.......KYYKYK/........KYYK/......KKKYYKKK/....KKYYYYYYYYKK/...KYYYYYYYYYYYYK/..KYYYYYYYYYYYYYYK/..KYYFFFYYYYFFFYYK/.KYYFWKYFFFFWKYFYYK/.KYYFYKYFYYFYKYFYYK/.KPYYFFFYOOYFFFYYPK/KYKYYYYYYOOYYYYYYKYK/.KYKYYYYYYYYYYYYYKYK/..KKYYYYYYYYYYYYKK/..KYYYYYYYYYYYYYYK/..KyYYYYYYYYYYYYyK/...KyYYYYYYYYYYyK/....KyyYYYYYYyyK/.....KKKKKKKKKK/......KOK..KOK"],
+  back: ["........K.KK/.......KYKYYK/........KYYK/......KKKYYKKK/....KKYYYYYYYYKK/...KYYYYYYYYYYYYK/..KYYYYYYYYYYYYYYK/..KYYYYYYYYYYYYYYK/.KFFYYYYYYYYYYYYFFK/.KYYYYYYYYYYYYYYYYK/.KYYYYYYYYYYYYYYYYK/KYKYYYYYYYYYYYYYYKYK/.KYKYYYYYYYYYYYYYKYK/..KKYYYYYyyYYYYYKK/..KYYYYYyyyyYYYYYK/..KyYYYFyyyyFYYYyK/...KyYYYFFFFYYYyK/....KyyYYYYYYyyK/.....KKKKKKKKKK/......KOK..KOK"],
+  backWalk: [".......K.KK/......KYKYYK/.......KYYK/.....KKKYYKKK/...KKYYYYYYYYKK/..KYYYYYYYYYYYYK/.KYYYYYYYYYYYYYYK/.KYYYYYYYYYYYYYYK/KFFYYYYYYYYYYYYFFK/KYYYYYYYYYYYYYYYYK/KYYYYYYYYYYYYYYYYK/KYKYYYYYYYYYYYYYYKYK/.KYKYYYYYYYYYYYYYKYK/..KKYYYYYyyYYYYYKK/..KYYYYYyyyyYYYYYK/..KyYYYFyyyyFYYYyK/...KyYYYFFFFYYYyK/....KyyYYYYYYyyK/.....KKKKKKKKKK/......KOK",
+    "........K.KK/.......KYKYYK/........KYYK/......KKKYYKKK/....KKYYYYYYYYKK/...KYYYYYYYYYYYYK/..KYYYYYYYYYYYYYYK/..KYYYYYYYYYYYYYYK/.KFFYYYYYYYYYYYYFFK/.KYYYYYYYYYYYYYYYYK/.KYYYYYYYYYYYYYYYYK/KYKYYYYYYYYYYYYYYKYK/.KYKYYYYYYYYYYYYYKYK/..KKYYYYYyyYYYYYKK/..KYYYYYyyyyYYYYYK/..KyYYYFyyyyFYYYyK/...KyYYYFFFFYYYyK/....KyyYYYYYYyyK/.....KKKKKKKKKK/......KOK..KOK",
+    ".........K.KK/........KYKYYK/.........KYYK/.......KKKYYKKK/.....KKYYYYYYYYKK/....KYYYYYYYYYYYYK/...KYYYYYYYYYYYYYYK/...KYYYYYYYYYYYYYYK/..KFFYYYYYYYYYYYYFFK/..KYYYYYYYYYYYYYYYYK/..KYYYYYYYYYYYYYYYYK/KYKYYYYYYYYYYYYYYKYK/.KYKYYYYYYYYYYYYYKYK/..KKYYYYYyyYYYYYKK/..KYYYYYyyyyYYYYYK/..KyYYYFyyyyFYYYyK/...KyYYYFFFFYYYyK/....KyyYYYYYYyyK/.....KKKKKKKKKK/...........KOK",
+    "........K.KK/.......KYKYYK/........KYYK/......KKKYYKKK/....KKYYYYYYYYKK/...KYYYYYYYYYYYYK/..KYYYYYYYYYYYYYYK/..KYYYYYYYYYYYYYYK/.KFFYYYYYYYYYYYYFFK/.KYYYYYYYYYYYYYYYYK/.KYYYYYYYYYYYYYYYYK/KYKYYYYYYYYYYYYYYKYK/.KYKYYYYYYYYYYYYYKYK/..KKYYYYYyyYYYYYKK/..KYYYYYyyyyYYYYYK/..KyYYYFyyyyFYYYyK/...KyYYYFFFFYYYyK/....KyyYYYYYYyyK/.....KKKKKKKKKK/......KOK..KOK"],
+  peck: ["//.........KKK.K/........KYYYKYK/.........KKYYK/......KKKKYYYKK/....KKYYYYYYYYYK/...KYYYYYYYYYYYYK/.KKYYYYYYYYYYYYYYK/KYYYYYYYYYYYFFFYYK/KYYYYYYYYFFFYWKFFK/.KKYYyyyyyYFYYKFYKK/..KYFyyyyyYYFFFYYOOK/..KYYFyyyyYYYPPYYOK/..KYYYFFFFYYYYYYYK/..KyYYYYYYYYYYYYyK/...KyYYYYYYYYYYyK/....KyyYYYYYYyyK/.....KKKKKKKKKK/......KOOK.KOOK",
+    "////..........KKK.K/.........KYYYKYK/..........KKYYK/.KK..KKKKKKYYYKK/KYYKKYYYYYYYYYYYK/KYYYYYYYYYYYYYYYYK/.KYYYYYYYYYYYYYYYYK/..KYYyyyyyYYYFFFYYK/..KYFyyyyyYFFYWKFFK/..KYYFyyyyYYFYYKFYK/..KyYYFFFFYYYFFFYYKK/..KyYYYYYYYYYPPYYOOK/...KyYYYYYYYYYYyKOOK/....KyyYYYYYyyyK.OK/.....KKKKKKKKKK..K/......KOOK.KOoK",
+    "/////..........KKK.K/.........KYYYKYK/..........KKYYK/.KK..KKKKKKYYYKK/KYYKKYYYYYYYYYYYK/KYYYYYYYYYYYYYYYYK/.KYYYYYYYYYYYYYYYYK/..KYYyyyyyYYYFFFYYK/..KYFyyyyyYFFYYYFFK/..KYYFyyyyYYFKKKFYK/..KyYYFFFFYYYFFFYYKK/..KyYYYYYYYYYPPYYOOK/....KyyYYYYYyyyKOOK/.....KKKKKKKKKK..OK/......KOOK.KOoK..K"],
+  blink: ["........KK.K/.......KYYKYK/........KYYK/......KKKYYKKK/....KKYYYYYYYYKK/...KYYYYYYYYYYYYK/..KYYYYYYYYYYYYYYK/..KYYFFFYYYYFFFYYK/.KYYFYYYFFFFYYYFYYK/.KYYFKKKFYYFKKKFYYK/.KPYYFFFYOOYFFFYYPK/KYKYYYYYYOOYYYYYYKYK/.KYKYYYYYYYYYYYYYKYK/..KKYYYYYYYYYYYYKK/..KYYYYYYYYYYYYYYK/..KyYYYYYYYYYYYYyK/...KyYYYYYYYYYYyK/....KyyYYYYYYyyK/.....KKKKKKKKKK/......KOK..KOK"],
+  sideBlink: ["........KK.K/.......KYYKYK/........KYYK/......KKKYYKK/....KKYYYYYYYKK/...KYYYYYYYYYYYK/..KYYYYYYYYYYYYYK/..KYYYYYYYYFFFYYK/..KYYYYFFFFYYYFFKK/..KYYYYYYYFKKKFYOOK/..KYYYYYYYYFFFYYOK/KKYYYyyyyyYYPPYYK/KYYYFyyyyyYYYYYYK/.KYYYFyyyyYYYYYYK/..KYYYFFFFYYYYYYK/..KyYYYYYYYYYYYyK/...KyYYYYYYYYYyK/....KyyYYYYYyyK/.....KKKKKKKKK/......KOOKoK"],
+  sleep: ["/........KK.K/.......KYYKYK/........KYYK/......KKKYYKKK/....KKYYYYYYYYKK/...KYYYYYYYYYYYYK/..KYYYYYYYYYYYYYYK/..KYYFFFYYYYFFFYYK/.KYYFYYYFFFFYYYFYYK/.KYYFKKKFYYFKKKFYYK/.KPYYFFFYOOYFFFYYPK/KYKYYYYYYOOYYYYYYKYK/.KYKYYYYYYYYYYYYYKYK/..KKYYYYYYYYYYYYKK/..KYYYYYYYYYYYYYYK/..KyYYYYYYYYYYYYyK/...KyYYYYYYYYYYyK/....KyyYYYYYYyyK/.....KKKKKKKKKK",
+    "//........KK.K/.......KYYKYK/........KYYK/......KKKYYKKK/....KKYYYYYYYYKK/...KYYYYYYYYYYYYK/..KYYYYYYYYYYYYYYK/..KYYFFFYYYYFFFYYK/.KYYFYYYFFFFYYYFYYK/.KYYFKKKFYYFKKKFYYK/.KPYYFFFYOOYFFFYYPK/KYKYYYYYYOOYYYYYYKYK/..KKYYYYYYYYYYYYKK/..KYYYYYYYYYYYYYYK/..KyYYYYYYYYYYYYyK/...KyYYYYYYYYYYyK/....KyyYYYYYYyyK/.....KKKKKKKKKK"],
+  jump: ["//........KK.K/.......KYYKYK/........KYYK/......KKKYYKKK/....KKYYYYYYYYKK/..KYYYYYYYYYYYYYYK/..KYYFFFYYYYFFFYYK/.KYYFWKYFFFFWKYFYYK/.KYYFYKYFYYFYKYFYYK/.KPYYFFFYOOYFFFYYPK/KYKYYYYYYOOYYYYYYKYK/.KYKYYYYYYYYYYYYYKYK/..KKYYYYYYYYYYYYKK/..KyYYYYYYYYYYYYyK/...KyYYYYYYYYYYyK/....KyyYYYYYYyyK/.....KKKKKKKKKK/......KOK..KOK",
+    "........KK.K/.......KYYKYK/........KYYK/......KKKYYKKK/....KKYYYYYYYYKK/...KYYYYYYYYYYYYK/..KYYYYYYYYYYYYYYK/..KYYFFFYYYYFFFYYK/KKYYFWKYFFFFWKYFYYKK/KYYYFKYKFYYFKYKFYYYK/.KPYYFFFYOOYFFFYYPK/..KYYYYYYOOYYYYYYK/..KKYYYYYYYYYYYYYK/..KYYYYYYYYYYYYYYK/..KYYYYYYYYYYYYYYK/..KyYYYYYYYYYYYYyK/...KyYYYYYYYYYYyK/....KyyYYYYYYyyK/.....KKKKKKKKKK/.......KO..OK",
+    "///........KK.K/.......KYYKYK/........KYYK/......KKKYYKKK/....KKYYYYYYYYKK/..KYYYYYYYYYYYYYYK/..KYYFFFYYYYFFFYYK/.KYYFYYYFFFFYYYFYYK/.KYYFKKKFYYFKKKFYYK/.KPYYFFFYOOYFFFYYPK/KYKYYYYYYOOYYYYYYKYK/.KYKYYYYYYYYYYYYYKYK/..KyYYYYYYYYYYYYyK/...KyYYYYYYYYYYyK/....KyyYYYYYYyyK/.....KKKKKKKKKK/......KOK..KOK"],
+  sideJump: ["//........KK.K/.......KYYKYK/........KYYK/......KKKYYKK/....KKYYYYYYYKK/...KYYYYYYYYYYYK/..KYYYYYYYYFFFYYK/..KYYYYFFFFYWKFFKK/..KYYYYYYYFYYKFYOOK/..KYYYYYYYYFFFYYOK/KKYYYyyyyyYYPPYYK/KYYYFyyyyyYYYYYYK/.KYYYFyyyyYYYYYYK/..KYYYFFFFYYYYYYK/...KyYYYYYYYYYyK/....KyyYYYYYyyK/.....KKKKKKKKK/......KOOKoK",
+    "........KK.K/.......KYYKYK/........KYYK/......KKKYYKK/....KKYYYYYYYKK/...KYYYYYYYYYYYK/..KYYYYYYYYYYYYYK/..KYYYYYYYYFFFYYK/..KYYYYFFFFYWKFFKK/..KYFyyYYYFYYKFYOOK/..KYFyyyyYYFFFYYOK/KKYYYFyyyyYYPPYYK/KYYYYYFFFFYYYYYYK/.KYYYYYYYYYYYYYYK/..KYYYYYYYYYYYYYK/..KyYYYYYYYYYYYyK/...KyYYYYYYYYYyK/....KyyYYYYYyyK/.....KKKKKKKKK/....KooKKOOK",
+    "///........KK.K/.......KYYKYK/........KYYK/......KKKYYKK/....KKYYYYYYYKK/..KYYYYYYYYFFFYYK/..KYYYYFFFFYWKFFKK/..KYYYYYYYFYYKFYOOK/..KYYYYYYYYFFFYYOK/KKYYYyyyyyYYPPYYK/KYYYFyyyyyYYYYYYK/.KYYYFyyyyYYYYYYK/..KYYYFFFFYYYYYYK/...KyYYYYYYYYYyK/....KyyYYYYYyyK/.....KKKKKKKKK/.....KOOKoooK"]};
+/* </moves> */
 function sprite(rows){
   var c = document.createElement("canvas"); c.width = rows[0].length; c.height = rows.length; var x = c.getContext("2d");
   rows.forEach(function(r, j){ for (var i = 0; i < r.length; i++){ var k = r[i]; if (k === ".") continue; var col = k === "C" ? C.Cr : C[k]; if (!col) continue; x.fillStyle = col; x.fillRect(i, j, 1, 1); } });
@@ -129,6 +162,19 @@ function sprites(){
   SP.chick = sprite(CHICK); SP.step = sprite(CHICK_STEP); SP.happy = sprite(CHICK_HAPPY); SP.wings = sprite(CHICK_WINGS); SP.bonk = sprite(CHICK_BONK);
   SP.mugi = sprite(MUGI); SP.mugiBlink = sprite(MUGI_BLINK); SP.mugiHappy = sprite(MUGI_HAPPY); SP.mugiHi = sprite(MUGI_HI); SP.mugiWave = MUGI_HI_WAVE.map(function(d){ return sprite(MUGI_HI.map(function(r, i){ var e = d.filter(function(q){ return q[0] === i; })[0]; return e ? e[2] : r; })); });
 }
+
+/* one picture of a move, 20 x 20, painted once. left: mirrored (side moves only). c.move = {n, i, left} tells ICAPrizes.dress() which hat to use. */
+var POSE = {};
+function pose(n, i, left){ var F = MOVES[n]; if (!F){ sprites(); return SP.chick; } i = ((i || 0) % F.length + F.length) % F.length; left = !!left && /^(side|peck)/.test(n); var k = n + i + (left ? "l" : ""), c = POSE[k]; if (c) return c;
+  c = sprite(F[i].split("/").map(function(r){ return (r + "....................").slice(0, 20); }));
+  if (left){ var o = document.createElement("canvas"), q; o.width = o.height = 20; q = o.getContext("2d"); q.translate(20, 0); q.scale(-1, 1); q.drawImage(c, 0, 0); c = o; }
+  c.move = {n: n, i: i, left: left}; return POSE[k] = c; }
+/* walking: d = "right", "left", "down" (toward you) or "up" (away); t = seconds of walking. Gives {im, up}: up = the little bounce in art px */
+function walk(d, t, speed){ var k = RM ? 1 : Math.floor((t || 0) * (speed || 10)) % 4; return {im: d === "up" ? pose("backWalk", k) : d === "down" ? pose("frontWalk", k) : pose("sideWalk", k, d === "left"), up: RM ? 0 : k % 2}; }
+/* standing: she looks at you and blinks now and then. d = "right" / "left": seen from the side */
+function idle(t, d){ var b = !RM && (t || 0) % 3.7 > 3.55; if (d === "right" || d === "left") return pose(b ? "sideBlink" : "side", 0, d === "left"); sprites(); return b ? pose("blink", 0) : SP.chick; }
+/* a jump: p = 0..1 from the ground to the ground. d as in walk() */
+function jumping(p, d){ var i = p < .1 ? 0 : p > .92 ? 2 : 1; return d === "right" || d === "left" ? pose("sideJump", i, d === "left") : pose("jump", i); }
 
 /* ---------- tiles, drawn with a tiny pixel pen ---------- */
 var g, lvlRef = {map: []};
@@ -298,7 +344,7 @@ function yarn(col, size, flat, outline){
 }
 window.ChickPix = {bigTree: bigTree, academy: academy, W: W, YARN12: YARN12, YARN10: YARN10, yarn: yarn, H: H, T: T, RM: RM, C: C, SP: SP, CHICK: CHICK, MUGI: MUGI, PATHS: null,
   use: function(ctx, map){ g = ctx; if (map) lvlRef = {map: map}; }, setMap: function(map){ lvlRef = {map: map}; },
-  sprite: sprite, sprites: function(){ sprites(); return SP; }, variant: variant,
+  sprite: sprite, sprites: function(){ sprites(); return SP; }, variant: variant, pose: pose, walk: walk, idle: idle, jumping: jumping,
   px: px, blob: blob, shadow: shadow, hash: hash, grass: grass, pathTile: pathTile, bush: bush, tree: tree, flowers: flowers,
   puddle: puddle, pond: pond, building: building, crest: crest, goal: goal, grain: grain};
 })();

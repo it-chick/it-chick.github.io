@@ -135,7 +135,7 @@ ICA.intro = function(done){
     if (showHint && lvl.hint) lvl.hint.forEach(function(p, i){ if (RM || Math.floor(t / 220) % (lvl.hint.length + 3) >= i) { px(p[0] * T + 8, p[1] * T + 8, 4, 4, C.F); px(p[0] * T + 9, p[1] * T + 9, 2, 2, C.Y); } });
     if (outro && outro.mugi){ var mb = RM ? 0 : (Math.floor(t / 420) % 2); shadow(5 * T + 10, 2 * T + 18, 7, 2); g.drawImage(SP.mugi, 5 * T, 2 * T - 12 - mb); }
     var bob = RM ? 0 : (running || mode === "talk" ? Math.round(Math.sin(t / 160)) : 0), hop = hopT > now ? -Math.round(Math.sin((hopT - now) / 300 * Math.PI) * 6) : 0;
-    var img = SP[pose] || SP.chick; if (pose === "chick" && running && Math.floor(t / 150) % 2) img = SP.step;
+    var img = SP[pose] || SP.chick; if (pose === "chick"){ var go = pos.dx || pos.dy; if (window.ChickPix.walk && go) img = window.ChickPix.walk(Math.abs(pos.dx) >= Math.abs(pos.dy) ? pos.dx < 0 ? "left" : "right" : pos.dy < 0 ? "up" : "down", t / 1000).im; else if (window.ChickPix.idle && !running) img = window.ChickPix.idle(t / 1000); else if (running && Math.floor(t / 150) % 2) img = SP.step; }
     var cx = Math.round(pos.x * T + pos.dx), cy = Math.round(pos.y * T + pos.dy);
     shadow(cx + 10, cy + 18, 7, 2);
     g.drawImage(img, cx, cy + bob + hop - 3);

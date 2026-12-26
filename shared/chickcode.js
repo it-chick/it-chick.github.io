@@ -481,7 +481,7 @@ CC.mount = function(app){
       if (dots) dots.forEach(function(p, i){ if (RM || Math.floor(t / 220) % (dots.length + 3) >= i){ P.px(p[0] * T + 8, p[1] * T + 8, 4, 4, C.F); P.px(p[0] * T + 9, p[1] * T + 9, 2, 2, C.Y); } });
       if (mugiOn){ var mt = null; m.forEach(function(r, y){ var x = r.indexOf("m"); if (x > -1) mt = [x, y]; }); if (mt){ P.shadow(mt[0] * T + 10, mt[1] * T + 18, 7, 2); g.drawImage(P.SP.mugi, mt[0] * T, mt[1] * T - 12 - (RM ? 0 : Math.floor(t / 420) % 2)); } }
       var bob = RM ? 0 : (running && !stepGo ? Math.round(Math.sin(t / 160)) : 0), hop = hopT > now ? -Math.round(Math.sin((hopT - now) / 300 * Math.PI) * 6) : 0;
-      var img = P.SP[pose] || P.SP.chick; if (pose === "chick" && running && !stepGo && Math.floor(t / 150) % 2) img = P.SP.step;
+      var img = P.SP[pose] || P.SP.chick; if (pose === "chick"){ if (P.walk && (pos.dx || pos.dy)) img = P.walk(Math.abs(pos.dx) >= Math.abs(pos.dy) ? pos.dx < 0 ? "left" : "right" : pos.dy < 0 ? "up" : "down", t / 1000).im; else if (P.idle && !running) img = P.idle(t / 1000); else if (running && !stepGo && Math.floor(t / 150) % 2) img = P.SP.step; }
       var cx = Math.round(pos.x * T + pos.dx), cy = Math.round(pos.y * T + pos.dy);
       P.shadow(cx + 10, cy + 18, 7, 2); g.drawImage(img, cx, cy + bob + hop - 3);
       if (!bub.hidden){ bub.style.left = (pos.x * T + pos.dx + 10) * scale + "px"; bub.style.top = Math.max(26, (pos.y * T + pos.dy - 4) * scale) + "px"; }

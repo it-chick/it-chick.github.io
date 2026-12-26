@@ -828,7 +828,7 @@ function particles(dt){
    back to the path; a beetle on a line that works hops off the bed */
 function looks(dt){
   var v = G.vis; v.t += dt;
-  var walking = v.mode === "ground" && Math.abs(G.cx - v.lx) > .15; v.walk = walking ? v.walk + dt : 0; v.lx = G.cx;
+  var walking = v.mode === "ground" && Math.abs(G.cx - v.lx) > .15; if (walking) v.left = G.cx < v.lx; v.walk = walking ? v.walk + dt : 0; v.lx = G.cx;
   if (G.pk) G.pk.t += dt;
   for (var i = G.away.length - 1; i >= 0; i--){ G.away[i].t += dt; if (G.away[i].t > .9) G.away.splice(i, 1); }
   if (G.bullet.on){ v.mode = "hop"; v.x = G.bullet.x; v.y = Math.max(G.fy - 8, G.bullet.y - 12); return; }
@@ -1066,10 +1066,11 @@ function worn(spr, x, y){ var PZ = root.ICAPrizes; if (PZ && PZ.drawWorn) PZ.dra
 function spark(q, x, y, n){ var PZ = root.ICAPrizes; if (PZ && PZ.sparkle) try { PZ.sparkle(q, x, y, {n: n}); } catch(e){} }
 function sparks(){ var PZ = root.ICAPrizes; if (PZ && PZ.sparkles) try { PZ.sparkles(g); } catch(e){} }
 function chick(now){
-  var v = G.vis, x = Math.round(v.x) - 10, y = Math.round(v.y), spr = SP.chick;
-  if (v.mode === "ground"){ if (v.walk > 0 && !RM){ var ph = Math.floor(v.walk * 8) % 2; y -= ph ? 2 : 0; spr = ph ? SP.step : SP.chick; } if (G.frozen > 0) spr = SP.bonk; }
+  var v = G.vis, x = Math.round(v.x) - 10, y = Math.round(v.y), spr = SP.chick, CP = root.ChickPix;
+  if (v.mode === "ground"){ if (v.walk > 0 && !RM){ var ph = Math.floor(v.walk * 8) % 2; y -= ph ? 2 : 0; spr = ph ? SP.step : SP.chick; if (CP && CP.walk){ var w = CP.walk(v.left ? "left" : "right", v.walk, 12); y = Math.round(v.y) - w.up; spr = w.im; } } else if (CP && CP.idle) spr = CP.idle(now / 1000); if (G.frozen > 0) spr = SP.bonk; }
   else { g.globalAlpha = .25; g.fillStyle = INK; g.fillRect(Math.round(G.vis.x) - 6, CHY + 19, 12, 1); g.globalAlpha = 1;
-    if (v.mode === "hop" || v.mode === "fall") spr = SP.wings; else { spr = SP.happy; if (!RM && Math.floor(v.t * 10) % 2) y += 2; } }
+    if (v.mode === "hop" || v.mode === "fall") spr = SP.wings; else if (CP && CP.pose) spr = CP.pose("peck", RM ? 1 : 1 + Math.floor(v.t * 10) % 2, true);   /* the beetle is in front of her feet */
+    else { spr = SP.happy; if (!RM && Math.floor(v.t * 10) % 2) y += 2; } }
   worn(spr, x, y);
   if (G.frozen > 0 && v.mode === "ground") txt("WAIT", x + 10, y - 16, P.cream, {align: "center", shadow: P.ink});
 }
@@ -1123,7 +1124,7 @@ function drawTitle(now){
   bed(sy, 0); crops(16, 130, sy, 0, X0 + sw + 20); sign(X0 + 6, sy, sw, 0); hq(code, X0 + 10, sy + 6, z, CODE, {code: true, cols: codeCols(code, CODE)});
   var peck = !RM && Math.floor(t * 3) % 3 === 0;
   g.drawImage(SP.lady[peck ? 3 : tf], X0 + 6 + sw + 6, sy + BDY);
-  worn(peck ? SP.happy : SP.chick, X0 + 6 + sw + 16, sy - 6 + (peck ? 2 : 0));
+  var CP = root.ChickPix; worn(CP && CP.pose ? peck ? CP.pose("peck", Math.floor(t * 9) % 3 ? 2 : 1, true) : CP.idle(t, "left") : peck ? SP.happy : SP.chick, X0 + 6 + sw + 16, sy - 6 + (peck && !(CP && CP.pose) ? 2 : 0));
   if (peck){ g.fillStyle = INK; g.fillRect(X0 + sw + 27, sy - 14, 25, 10); g.fillStyle = PAPER; g.fillRect(X0 + sw + 28, sy - 13, 23, 8); txt("PECK!", X0 + sw + 30, sy - 13, INK); }
   note(14, 138, W - 28, 24);
   txt("One line is broken.", W / 2, 141, INK, {align: "center"});

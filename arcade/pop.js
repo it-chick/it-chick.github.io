@@ -482,12 +482,14 @@ function chick(t){
   else if (G.cheer > 0) spr = SP.happy || SP.chick;
   else if (G.sub === "fly") spr = SP.wings || SP.chick;
   else if (!RM && G.sub === "aim" && Math.floor(t * 2) % 2) spr = SP.step || SP.chick;
+  var CP = root.ChickPix, side = false;
   if (!spr) return;
   /* she turns toward the bubble she's aiming at and hops when she fires; a little hop of joy when it's right */
   var f = focusIdx(), face = G.sub === "fly" || G.sub === "result" ? (G.face || 0) : f > -1 && G.bubbles[f] ? (G.bubbles[f].x < CX - 4 ? -1 : 1) : 0;
   var hop = RM ? 0 : G.hop > 0 ? Math.sin((1 - G.hop / .22) * Math.PI) * 5 : G.cheer > 0 ? Math.abs(Math.sin(G.cheer * 10)) * 4 : 0;
   var x = CX - 10, y = GY - 18 - Math.round(hop);
-  if (face < 0){ g.save(); g.translate(x + 20, y); g.scale(-1, 1); worn(spr, 0, 0); g.restore(); } else worn(spr, x, y);
+  if (CP && CP.pose && !(G.bonk > 0) && !(G.cheer > 0)){ side = true; spr = face ? G.sub === "fly" ? CP.pose("sideJump", hop > .5 ? 1 : 2, face < 0) : CP.idle(t, face < 0 ? "left" : "right") : G.sub === "fly" ? CP.pose("jump", 1) : CP.idle(t); }
+  if (face < 0 && !side){ g.save(); g.translate(x + 20, y); g.scale(-1, 1); worn(spr, 0, 0); g.restore(); } else worn(spr, x, y);
   if (G.sub === "aim" && f > -1 && G.bubbles[f] && !RM){ var b = G.bubbles[f], by = bob(b); g.fillStyle = "rgba(255,214,92,.75)"; for (var k = 1; k < 8; k++){ var ff = k / 8; g.fillRect(Math.round(CX + (bx(b) - CX) * ff), Math.round(GY - 14 + (by - GY + 14) * ff), 1, 1); } }
 }
 function focusIdx(){ var a = document.activeElement; return a && a.classList && a.classList.contains("pp-b") ? +a.getAttribute("data-i") : -1; }
@@ -523,7 +525,8 @@ function drawTitle(t){
   if (!RM && cyc > 1.55 && cyc < 1.6 && !title.burst){ title.burst = 1; burst(62, 152, 14); } if (cyc < 1) title.burst = 0;
   for (var k = 0; k < PARTS.length; k++){ var q = PARTS[k]; if (q.life <= 0) continue; q.life -= 1 / 60; q.x += q.vx / 60; q.y += q.vy / 60; q.vy += 2; g.fillStyle = q.c; g.fillRect(Math.round(q.x), Math.round(q.y), 2, 2); }
   var spr = gone && cyc < 2.4 ? (SP.happy || SP.chick) : cyc > 1.1 && cyc < 1.55 ? (SP.wings || SP.chick) : SP.chick, hop = !RM && cyc > 1.2 && cyc < 1.45 ? Math.sin((cyc - 1.2) / .25 * Math.PI) * 5 : 0;
-  if (spr){ g.save(); g.translate(CX + 10, GY - 18 - Math.round(hop)); g.scale(-1, 1); worn(spr, 0, 0); g.restore(); }
+  if (root.ChickPix && root.ChickPix.pose && !(gone && cyc < 2.4)) worn(cyc > 1.1 && cyc < 1.55 ? root.ChickPix.pose("sideJump", hop > .5 ? 1 : cyc < 1.25 ? 0 : 2, true) : root.ChickPix.idle(t, "left"), CX - 10, GY - 18 - Math.round(hop));
+  else if (spr){ g.save(); g.translate(CX + 10, GY - 18 - Math.round(hop)); g.scale(-1, 1); worn(spr, 0, 0); g.restore(); }
   titleLabels();
 }
 /* the title bubbles' particles are HTML (a crisp Japanese font); they follow the bubbles */

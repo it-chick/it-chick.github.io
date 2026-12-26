@@ -398,6 +398,7 @@ function floorFolk(ck, mugiUp){
   if (!SP.chick) return;
   var hop = RM ? 0 : Math.round(Math.sin(Math.min(1, (.3 - ck.hop) / .3) * Math.PI) * (ck.hop > 0 ? 6 : 0)) + (ck.cheer > 0 ? Math.round(Math.abs(Math.sin(title.t * 18)) * 4) : 0);
   var spr = ck.sur > 0 ? (SP.bonk || SP.chick) : ck.cheer > 0 ? (SP.happy || SP.chick) : SP.chick;
+  var CP = root.ChickPix; if (CP && CP.walk && !(ck.sur > 0) && !(ck.cheer > 0)){ var dx = ck.tx == null ? 0 : ck.tx - ck.x, wk = !RM && Math.abs(dx) > 1.5 ? CP.walk(dx < 0 ? "left" : "right", title.t, 12) : null; if (hop > 1) spr = Math.abs(dx) > 1.5 ? CP.pose("sideJump", 1, dx < 0) : CP.pose("jump", 1); else if (wk){ spr = wk.im; hop += wk.up; } else spr = CP.idle(title.t); }
   worn(spr, Math.round(Math.max(2, Math.min(W - 22, ck.x - 10))), FLOOR - 20 - hop);
 }
 function draw(now){

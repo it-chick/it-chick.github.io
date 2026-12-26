@@ -61,8 +61,17 @@ var P = {
   star: function(x, y, c){ box(x + 1, y, 1, 3, c); box(x, y + 1, 3, 1, c); },
   /* the chick, with the hat the player wears. mode: "rest" (it blinks), "walk", "happy", "cheer" (wings up, hopping), "sad" (dizzy). x = its middle, base = its feet; o.dy lifts it */
   chick: function(S, mode, x, base, o){ o = o || {}; var s = CP.sprites(), t = S.t, im = s.chick, dy = o.dy || 0;
-    if (mode === "walk"){ im = Math.floor(t * 7) % 2 ? s.step : s.chick; dy += Math.floor(t * 7) % 2; }
-    else if (mode === "happy") im = s.happy; else if (mode === "sad") im = s.bonk;
+    if (CP.walk){ /* since 27 Dec 2026 she looks where she goes. way: worked out from her last places in this scene (o.cam: how far the camera has moved down), or o.dir */
+      var q = S._way || (S._way = {t: -9, x: x, y: 0, vx: 0, vy: 0, d: "right"}), wy = base + (o.cam || 0), dt = t - q.t, way = o.dir, flipped = false;
+      if (!way){ if (dt > 0 && dt < .3){ q.vx += ((x - q.x) / dt - q.vx) * .6; q.vy += ((wy - q.y) / dt - q.vy) * .6; } else if (dt) q.vx = q.vy = 0;
+        if (dt){ q.t = t; q.x = x; q.y = wy; } var ax = Math.abs(q.vx), ay = Math.abs(q.vy); if (Math.max(ax, ay) > 5) q.d = ax >= ay * .8 ? q.vx < 0 ? "left" : "right" : q.vy < 0 ? "up" : "down"; way = q.d; }
+      S.chickWay = way; try { flipped = g.getTransform().a < 0; } catch(e){}   /* drawn in a mirrored picture (the mail round): she already looks left there */
+      if (flipped) way = "right";
+      if (mode === "walk"){ var w = CP.walk(way, t); im = w.im; dy += w.up; }
+      else if (dy > 2 && (mode === "rest" || mode === "happy")) im = !o.dir && Math.abs(q.vx) > 12 && !flipped ? CP.pose("sideJump", 1, q.vx < 0) : CP.pose("jump", 1);
+      else if (mode === "rest") im = CP.idle(t); }
+    else if (mode === "walk"){ im = Math.floor(t * 7) % 2 ? s.step : s.chick; dy += Math.floor(t * 7) % 2; }
+    if (mode === "happy" && !(im.move)) im = s.happy; else if (mode === "sad") im = s.bonk;
     else if (mode === "cheer"){ im = Math.floor(t * 6) % 2 ? s.wings : s.happy; if (!S.rm) dy += Math.round(Math.abs(Math.sin(t * 9)) * 5); }
     CP.shadow(Math.round(x), base - 1, Math.max(3, 7 - Math.floor(dy / 4)), 2); var X = Math.round(x) - 10, Y = Math.round(base - 20 - dy), PZ = root.ICAPrizes;
     if (PZ && PZ.drawWorn) PZ.drawWorn(g, im, X, Y); else g.drawImage(im, X, Y); },

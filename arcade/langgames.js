@@ -155,9 +155,9 @@ add("sprint", ["Word Sprint", "Race Dash the stoat!"], function(S, st, H){
   G.step = function(dt){ if (it) r.tick(dt); me.mv = !S.go(me, dt, me.tx > S.W ? 420 : 190); sp = Math.max(0, sp - dt * 1.6); if (!S.rm) scroll += dt * (26 + sp * 150);
     var a = mode === "relaxed" ? r.right / N : mode === "timed" ? r.right / 25 : .8, b = mode === "relaxed" ? r.seen / N * .8 : mode === "timed" ? (60 - Math.max(0, r.left)) / 60 * .8 : .8 - (r.eggs || 0) * .22; meP += (Math.min(1, a) - meP) * Math.min(1, dt * 4); dashP += (Math.min(1, b) - dashP) * Math.min(1, dt * 4); r.ahead = a > b; };
   G.draw = function(g){ var W = S.W, k, x; A.box(0, 0, W, 34, "#a6daf3"); P.hill(-10, 30, 90, 14, "#9ad080"); P.hill(W - 100, 30, 120, 11, "#86c072"); A.box(0, 26, W, 8, "#7fae66"); A.box(0, 27, W, 5, "#dcc188"); A.box(W - 13, 8, 2, 22, K); for (k = 0; k < 8; k++) A.box(W - 11 + k % 4 * 2, 8 + (k >> 2) * 3 + 0, 2, 3, (k + (k >> 2)) % 2 ? "#fffcf0" : K);
-    S.critter("stoat", "move", 14 + dashP * (W - 34), 31, {fx: false}); P.chick(S, "walk", 14 + meP * (W - 34), 32); A.use(g);
+    S.critter("stoat", "move", 14 + dashP * (W - 34), 31, {fx: false}); P.chick(S, "walk", 14 + meP * (W - 34), 32, {dir: "right"}); A.use(g);
     A.box(0, 34, W, S.H, "#7fae66"); for (k = 0; k < 4; k++){ var y = top + lh * k; A.box(0, y + 2, W, lh - 4, k % 2 ? "#d8ba84" : "#dcc188"); A.box(0, y + 1, W, 1, "#b8935a"); A.box(0, y + lh - 2, W, 1, "#b8935a"); for (x = 0; x < 9; x++) A.box(((x * 41 + k * 17 - scroll * 1.6) % (W + 14) + W + 14) % (W + 14) - 10, y + 6 + (x * 13 + k * 5) % Math.max(4, lh - 12), 6, 1, "#c8a870"); }
-    if (pick && !pick.o.ok && S.t - sad < 1.4) A.hay(me.x + 8, pick.y - 3); S.chick(S.t - sad < 1.2 ? "sad" : "walk", me.x, me.y); A.use(g); r.draw(); };
+    if (pick && !pick.o.ok && S.t - sad < 1.4) A.hay(me.x + 8, pick.y - 3); S.chick(S.t - sad < 1.2 ? "sad" : "walk", me.x, me.y, {dir: "right"}); A.use(g); r.draw(); };
   return G;
 });
 

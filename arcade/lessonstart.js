@@ -224,9 +224,9 @@ GAMES.rain = {name: ["KANA", "RAIN"], line: ["Catch the drop", "with the right k
 MAKE.sprint = function(N, N2){
   var WD = N || [["ねこ", ["dog", "cat", "bird"], 1], ["みず", ["water", "tea", "rice"], 0], ["やま", ["river", "sea", "mountain"], 2], ["本", ["book", "tree", "rest"], 0]], STEP = 2.8;
   return function(S){ var A = S.A, k = Math.floor(S.t / STEP) % 4, u = S.t % STEP, w = WD[k], y0 = WD[(k + 3) % 4][2], i, x, top = 42, lh = 26, go = u > 1.2; A.box(0, 0, S.W, 30, "#a6daf3"); S.P.hill(-10, 26, 70, 11, "#9ad080"); S.P.hill(60, 26, 90, 9, "#86c072"); A.box(0, 22, S.W, 8, "#dcc188"); A.box(0, 30, S.W, S.H, "#7fae66");
-    A.box(122, 4, 2, 20, K); for (i = 0; i < 6; i++) A.box(124 + i % 3 * 2, 4 + (i >> 1) * 3, 2, 3, i % 2 ? K : "#fffcf0"); S.cr("stoat", "move", 52 + Math.sin(S.t * .9) * 10, 27, {fx: false}); S.P.chick(S, "walk", 78 + Math.sin(S.t * .7 + 1) * 14, 28); A.use(S.g);
+    A.box(122, 4, 2, 20, K); for (i = 0; i < 6; i++) A.box(124 + i % 3 * 2, 4 + (i >> 1) * 3, 2, 3, i % 2 ? K : "#fffcf0"); S.cr("stoat", "move", 52 + Math.sin(S.t * .9) * 10, 27, {fx: false}); S.P.chick(S, "walk", 78 + Math.sin(S.t * .7 + 1) * 14, 28, {dir: "right"}); A.use(S.g);
     for (i = 0; i < 3; i++){ A.box(0, top + i * lh + 1, S.W, lh - 3, i % 2 ? "#d8ba84" : "#dcc188"); for (x = 0; x < 6; x++) A.box(((x * 29 + i * 13 - S.t * (go ? 120 : 40)) % 146 + 146) % 146 - 8, top + i * lh + 5 + x * 7 % 14, 6, 1, "#c0a068"); board(S, w[1][i], 84, top + i * lh + 12, 74, 17, go && i === w[2] ? "#c8e6b0" : "#fff6e0", N ? 8.5 : 9); }
-    plate(S, w[0], 66, 34, 40); chick(S, "walk", go && u > 1.6 ? 18 + (u - 1.6) * 150 : 18, lerp(top + y0 * lh + 21, top + w[2] * lh + 21, (u - .8) / .4)); }; };
+    plate(S, w[0], 66, 34, 40); chick(S, "walk", go && u > 1.6 ? 18 + (u - 1.6) * 150 : 18, lerp(top + y0 * lh + 21, top + w[2] * lh + 21, (u - .8) / .4), {dir: "right"}); }; };
 GAMES.sprint = {name: ["WORD", "SPRINT"], line: ["Run down the path with", "the right meaning!"], still: 1.1, scene: MAKE.sprint()};
 GAMES.match = {name: ["KANJI", "MATCH"], line: ["One kanji is real.", "The rest are Poko!"], still: 1.2, scene: (function(){
   var Q = [["もつ", ["待", "持", "特", "時"], 1], ["うみ", ["毎", "梅", "海", "悔"], 2], ["ひと", ["人", "入", "八", "大"], 0], ["とり", ["馬", "島", "黒", "鳥"], 3]], STEP = 3.2;

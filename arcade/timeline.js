@@ -633,10 +633,11 @@ function signs(now){
   var step = !RM && Math.floor(now / 140) % 2, ty = Math.round(C.y);
   if (carry){ var bob = moving ? (step ? 1 : 0) : (!RM && Math.floor(now / 500) % 2 ? 1 : 0), cx = Math.round(C.x);
     g.fillStyle = P.ink; g.fillRect(cx - 2, ty - 12 - bob, 5, 18); g.fillStyle = POST; g.fillRect(cx - 1, ty - 12 - bob, 3, 17);
-    chickAt(C.x, ty, moving && step ? SP.step : SP.chick);
+    var CP = root.ChickPix, to = slots(L.length)[L.indexOf(carry)], w = CP && CP.walk && moving ? CP.walk(Math.abs(to.x - C.x) > 3 ? to.x < C.x ? "left" : "right" : to.y < C.y ? "up" : "down", now / 1000) : null;
+    chickAt(C.x, ty - (w ? w.up : 0), w ? w.im : CP && CP.idle ? CP.idle(now / 1000) : moving && step ? SP.step : SP.chick);
     sign(carry.e, C.x, ty, "carry", 5 + bob); return; }
   if (judge){ var J = G.judge, spr = J.ok ? (G.t < .6 ? SP.wings : SP.happy) : SP.bonk; chickAt(C.x, Math.round(C.y), spr); return; }
-  if (G.sub !== "end") chickAt(C.x, ty, SP.chick);
+  if (G.sub !== "end") chickAt(C.x, ty, root.ChickPix && root.ChickPix.idle ? root.ChickPix.idle(now / 1000) : SP.chick);
 }
 /* the strip under the field: the OLDER / NEWER buttons (HTML, over it) and, between them, the years around the spot */
 function strip(now){
@@ -707,7 +708,8 @@ function drawTitle(now){
   var C = P2.chick, ty = Math.round(C.y);
   if (!planted){ var step = !RM && Math.floor(now / 140) % 2, cx = Math.round(C.x);
     g.fillStyle = P.ink; g.fillRect(cx - 2, ty - 12 - step, 5, 18); g.fillStyle = POST; g.fillRect(cx - 1, ty - 12 - step, 3, 17);
-    chickAt(C.x, ty, step ? SP.step : SP.chick); sign(gute, C.x, ty, "carry", 5 + step); }
+    var to = S[L.indexOf(null)], CP = root.ChickPix, far = to ? Math.abs(to.x - C.x) + Math.abs(to.y - C.y) : 0, w = CP && CP.walk && far > 1.5 ? CP.walk(Math.abs(to.x - C.x) > 3 ? to.x < C.x ? "left" : "right" : to.y < C.y ? "up" : "down", now / 1000) : null;
+    chickAt(C.x, ty - (w ? w.up : 0), w ? w.im : CP && CP.idle ? CP.idle(now / 1000) : step ? SP.step : SP.chick); sign(gute, C.x, ty, "carry", 5 + step); }
   else chickAt(C.x + 12, ty, cyc < 4.4 ? SP.wings : SP.happy);
   for (i = 0; i < PARTS.length; i++){ var p = PARTS[i]; if (p.life <= 0) continue; p.life -= 1 / 60; p.x += p.vx / 60; p.y += p.vy / 60; p.vy += 110 / 60; g.fillStyle = p.c; g.fillRect(Math.round(p.x), Math.round(p.y), 2, 2); }
   /* the strip under the field: the game's one-line hook */

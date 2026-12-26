@@ -352,7 +352,7 @@ function draw(now){
   CHUTE.forEach(function(c){ plank(c, true); });
   loft(LOFT, G.lay, G.cheer > 0 || sub === "party" || sub === "card", G.mugi > 0 ? G.mugi : sub === "party" ? G.t : 0);
   hangSign(36, 14, 97, 21); trayDraw(LOFT);
-  shelf(Math.max(-1, Math.min(1, Math.cos(G.ang) * 1.3)), G.bonk > 0 ? SP.bonk : G.cheer > 0 || sub === "party" ? SP.happy : SP.chick, sub === "party" ? hop(G.t, 4, 11) : up);
+  shelf(Math.max(-1, Math.min(1, Math.cos(G.ang) * 1.3)), G.bonk > 0 ? SP.bonk : G.cheer > 0 || sub === "party" ? SP.happy : root.ChickPix && root.ChickPix.idle ? root.ChickPix.idle(t) : SP.chick, sub === "party" ? hop(G.t, 4, 11) : up);
   spout(G.ang); pivot();
   G.set.b.forEach(function(b, i){ if (!G.off) babies(G.res[i], bx(i), bw(), sub === "party"); });
   if (E && fall) eggAt(E.x, E.y, E.shade, sub === "note" ? "still" : "roll");
@@ -404,7 +404,7 @@ function drawTitle(){
   basket(93, RIM, 37, 0, drop || (inb && c < 2.5)); basket(134, RIM, 37, 1, false);
   if (inb && c < 2.1 && !title.burst){ title.burst = 1; burst(93, RIM - 4, 10, ["#fffcf0", P.gold, "#ffd65c"]); } if (c < 1) title.burst = 0;
   var joy = inb && c < 3 && !RM ? c : 0; g.fillStyle = "rgba(59,36,25,.18)"; g.fillRect(8, 231, 18, 2); g.fillRect(36, 231, 18, 2);
-  if (SP.mugi) g.drawImage(SP.mugi, 7, 200 - hop(joy, 3, 9), 20, 32); folk(joy ? SP.happy : SP.chick, 35, 212 - hop(joy, 4, 10), false);
+  if (SP.mugi) g.drawImage(SP.mugi, 7, 200 - hop(joy, 3, 9), 20, 32); folk(joy ? SP.happy : root.ChickPix && root.ChickPix.idle ? root.ChickPix.idle(title.t) : SP.chick, 35, 212 - hop(joy, 4, 10), false);
   extras(); titleLabels();
 }
 function titleLabels(){

@@ -99,6 +99,40 @@ P.HATS = [
   {id: "h-bow", name: "Big bow", price: 30, rows: ["KKK.....KKK", "KPPK...KPPK", "KPpPKKKPpPK", "KPPpKPKpPPK", "KPpPKKKPpPK", "KPPK...KPPK", "KKK.....KKK"]},
   {id: "h-pirate", name: "Pirate hat", price: 60, rows: ["...KKKKKKKK...", ".KKNNNNNNNNKK.", "KNNNNNWWNNNNNK", "KNNNNWKKWNNNNK", "KYNNNNWWNNNNYK", ".KYYYYYYYYYYK.", "..KKKKKKKKKK.."]}
 ];
+/* the hats from the side (looking right) and from behind, and where they sit in each move of the chick (27 Dec 2026): written by
+   dev/arcade/look/chick-moves/export.py (drawings: hats.py). HAT_SIT: per picture [middle of the head, the hat's bottom row, tuft rows that go, tilt] */
+/* <hats> */
+var HAT_SIDE = {
+  "h-flowers": [".KYK.KPK.KYK.", "KYWYKPYPKYWYK", "KgGGGGGGGGGgK", ".KKKKKKKKKKK."],
+  "h-crown": ["K....K....K", "KYK.KYK.KYK", "KYYKYYYKYYK", "KYYYYRYYYYK", "KyyyyyyyyyK", "KKKKKKKKKKK"],
+  "h-grad": ["......KK......", "...KKKnnKKK...", ".KKnnnYnnnnKK.", "KNNNNNYNNNNNNK", ".KKNNNYNNNNKK.", "..KNNNYNNNNK..", "..KKKKyKKKKK.."],
+  "h-cowboy": ["....KKK.KKK...", "...KFFFKFFFK..", "...KFFFFFFFK..", "...KMMMMMMMK..", "KKKFFFFFFFFKKK", "KFFFFFFFFFFFFK", ".KKKKKKKKKKKK."],
+  "h-witch": ["..KKK..........", ".KVvvKK........", "..KKVVvK.......", "....KVVvK......", "....KVVVvK.....", "...KYYYYYYK....", "KKKVVVVVVVVVKKK", ".KKKKKKKKKKKKK."],
+  "h-bunny": ["..KK.KK....", ".KWWKccK...", ".KWWKccK...", ".KWWKccK...", ".KWWKccK...", "..KWWKcKKK.", "..KPPPPPPPK"],
+  "h-shroom": ["....KKKKKK....", "..KKRRRRRRKK..", ".KRWWRRRRWWRK.", "KRRWWRRRRWWRRK", "KRRRRRWWRRRRRK", "KKKKKKKKKKKKKK"],
+  "h-frog": ["......KKKKK..", "...KKKWWWWK..", "..KGGKWWKWK..", ".KGGGGKKKKGK.", ".KGGGGGGGGGGK", ".KgGGGGGGPGgK", "..KKKKKKKKKK."],
+  "h-winter": [".KK..........", "KWWKKK.......", "KWWKRRKKK....", ".KKRRRRRRK...", "..KRRRRRRRK..", ".KWWWWWWWWWK.", "KWWWWWWWWWWWK", ".KKKKKKKKKKK."],
+  "h-chef": ["..KK.KKK.KK..", ".KWWKWWWKWWK.", "KWWWWWWWWWWWK", "KWcWWWWWWWWWK", ".KcWWWWWWWWK.", "..KccccccccK.", "..KKKKKKKKKK."],
+  "h-prop": ["..KKKKKKKKK..", "..KRRRKBBBK..", "..KKKKYKKKK..", "....KKyKK....", "..KKRRRBBKK..", ".KRRRRRBBBBK.", "KRRRRRRBBBBBKK", "KKKKKKKKKKKKKK"],
+  "h-berry": ["......KK......", "..KK..Kg..KK..", ".KGGKKGGKKGGK.", "..KgGGGGGGgK..", ".KRKKKKKKKKRK.", "KRYRRRYRRRRYRK", "KRRRYRRRRYRRRK", "KKKKKKKKKKKKKK"],
+  "h-bow": ["KKKK...KK.", "KPPPK.KPPK", "KPpPPKKpPK", "KPPppKPppK", "KPpPPKKpPK", "KPPPKKKPPK", "KKKKKKKKK."],
+  "h-pirate": ["....KKKKKK....", "..KKNNNNNNKK..", ".KNNNNNNWWNNK.", "KNNNNNNWKKWNNK", "KYNNNNNNWWNNYK", ".KYYYYYYYYYYK.", "..KKKKKKKKKK.."]};
+var HAT_BACK = {
+  "h-flowers": [".KYK.KPK.KYK.", "KYWYKPYPKYWYK", "KgGGGGGGGGGgK", ".KKKKKKKKKKK."],
+  "h-crown": ["K....KK....K", "KYK.KYYK.KYK", "KYYKYYYYKYYK", "KYYYYYYYYYYK", "KyyyyyyyyyyK", "KKKKKKKKKKKK"],
+  "h-grad": ["......KK......", "...KKKnnKKK...", ".KKnnnnnnnnKK.", "KNNNNNNNNNNNNK", "YKKNNNNNNNNKK.", "yKKNNNNNNNNK..", "Y.KKKKKKKKKK.."],
+  "h-witch": [".......KK......", "......KvVK.....", "......KVVK.....", ".....KVvVVK....", ".....KvVVVK....", "....KYYYYYYK...", "KKKVVVVVVVVVKKK", ".KKKKKKKKKKKKK."],
+  "h-shroom": ["....KKKKKK....", "..KKRRRRRRKK..", ".KRWWRRRRWWRK.", "KRRWWRRRRWWRRK", "KRRRRRWWRRRRRK", "KKKKKKKKKKKKKK"],
+  "h-bunny": [".KK......KK.", "KWWK....KWWK", "KWWK....KWWK", "KWWK....KWWK", "KWWK....KWWK", ".KWKKKKKKWK.", "..KPPPPPPK.."],
+  "h-frog": [".KKK......KKK.", "KGGGK....KGGGK", "KGGGKKKKKKGGGK", "KGGGGGGGGGGGGK", "KGGGGGGGGGGGGK", "KgGGGGGGGGGGgK", ".KKKKKKKKKKKK."],
+  "h-winter": [".KK..........", "KWWKKK.......", "KWWKRRKKK....", ".KKRRRRRRK...", "..KRRRRRRRK..", ".KWWWWWWWWWK.", "KWWWWWWWWWWWK", ".KKKKKKKKKKK."],
+  "h-chef": ["..KK.KKK.KK..", ".KWWKWWWKWWK.", "KWWWWWWWWWWWK", "KWcWWWWWWWWWK", ".KcWWWWWWWWK.", "..KccccccccK.", "..KKKKKKKKKK."],
+  "h-prop": [".KKKK...KKKK.", "KBBBBKKKRRRRK", ".KKKKKYKKKKK.", "....KKyKK....", "..KKBBYRRKK..", ".KBBBBYRRRRK.", "KBBBBBYRRRRRK", "KKKKKKKKKKKKK"],
+  "h-berry": ["......KK......", "..KK..Kg..KK..", ".KGGKKGGKKGGK.", "..KgGGGGGGgK..", ".KRKKKKKKKKRK.", "KRYRRRYRRRRYRK", "KRRRYRRRRYRRRK", "KKKKKKKKKKKKKK"],
+  "h-pirate": ["...KKKKKKKK...", ".KKNNNNNNNNKK.", "KNNNNNNNNNNNNK", "KNNNNNNNNNNNNK", "KYNNNNNNNNNNYK", ".KYYYYYYYYYYK.", "..KKKKKKKKKK.."]};
+var HAT_SPIN = ["....KKKKK....", "....KRKBK....", "....KKYKK...."];
+var HAT_SIT = {side: [[9, 4, 3, 0]], sideWalk: [[9, 4, 3, 0], [9, 4, 3, 0], [9, 4, 3, 0], [9, 4, 3, 0]], sideBlink: [[9, 4, 3, 0]], frontWalk: [[9, 4, 3, 0], [10, 4, 3, 0], [11, 4, 3, 0], [10, 4, 3, 0]], back: [[10, 4, 3, 0]], backWalk: [[9, 4, 3, 0], [10, 4, 3, 0], [11, 4, 3, 0], [10, 4, 3, 0]], peck: [[11, 6, 5, 0], [12, 8, 7, 1], [12, 9, 8, 1]], blink: [[10, 4, 3, 0]], sleep: [[10, 5, 4, 0], [10, 6, 5, 0]], jump: [[10, 6, 5, 0], [10, 4, 3, 0], [10, 7, 6, 0]], sideJump: [[9, 6, 5, 0], [9, 4, 3, 0], [9, 7, 6, 0]]};
+/* </hats> */
 /* chick colors (Dec 2026): one at a time; "Yellow chick" is the normal chick, free and always owned. A color is a palette
    swap of the chick's body only: Y body, y body shade. The round glasses (F, the brown frames round the eyes) stay the
    normal brown in every color (owner, 14 Dec 2026), so no color swaps F. The black chick's body is a cool charcoal a
@@ -471,6 +505,7 @@ var dressed = typeof WeakMap === "function" ? new WeakMap() : null;
 P.dress = function(spr, hatId){
   var id = hatId !== undefined ? hatId : P.load().wear.hat, it = id && BY[id];
   if (!it || it.kind !== "hat" || !spr || !spr.width || !root.document) return null;
+  if (spr.move && HAT_SIT[spr.move.n]) return dressMove(spr, it);
   spr = P.tint(spr);
   var m = dressed && dressed.get(spr); if (m && m[id]) return m[id];
   var pad = P.dress.PAD, c = document.createElement("canvas"); c.width = spr.width; c.height = spr.height + pad; var q = c.getContext("2d");
@@ -481,6 +516,21 @@ P.dress = function(spr, hatId){
   return c;
 };
 P.dress.PAD = 6;
+/* the same for a picture of a move (ChickPix.pose): the hat from that side, on the head where it is now, leaning when she pecks. Same size: 20 x 26 */
+function dressMove(spr, it){
+  var mv = spr.move, id = it.id, base = P.tint(spr), m = dressed && dressed.get(base); if (m && m[id]) return m[id];
+  var pad = P.dress.PAD, side = /^(side|peck)/.test(mv.n), at = HAT_SIT[mv.n][mv.i], rows = side ? HAT_SIDE[id] || it.rows : /^back/.test(mv.n) ? HAT_BACK[id] || it.rows : it.rows, w = 0, X, Y;
+  if (id === "h-prop" && mv.i % 2) rows = HAT_SPIN.concat(rows.slice(3));
+  var c = document.createElement("canvas"); c.width = 20; c.height = 20 + pad; var q = c.getContext("2d");
+  if (mv.left){ q.translate(20, 0); q.scale(-1, 1); }
+  q.save(); if (mv.left){ q.translate(20, 0); q.scale(-1, 1); } q.drawImage(base, 0, pad); q.restore();
+  if (mv.n === "peck" && mv.i) q.clearRect(8, 0, 12, pad + at[2]); else q.clearRect(0, 0, 20, pad + at[2]);
+  rows.forEach(function(r){ w = Math.max(w, r.length); }); X = at[0] - Math.floor(w / 2); Y = pad + at[1] + 1 - rows.length;
+  if (!at[3]) P.sprite(q, rows, X, Y);
+  else rows.forEach(function(r, j){ for (var i = 0; i < r.length; i++) if (PAL[r[i]]){ q.fillStyle = PAL[r[i]]; q.fillRect(X + i, Y + j + (i >= w * .66 ? 1 : i < w * .33 ? -1 : 0), 1, 1); } });
+  if (dressed){ if (!m){ m = {}; dressed.set(base, m); } m[id] = c; }
+  return c;
+}
 /* draw a chick sprite at (x, y), s px wide and tall (the plain 20 x 20 size), in its color, with the worn hat if there is one */
 P.drawWorn = function(g, spr, x, y, s){
   s = s || spr.width; var d = P.dress(spr), k = s / spr.width;

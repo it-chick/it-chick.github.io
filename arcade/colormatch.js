@@ -567,7 +567,7 @@ function drawTitle(now){
   /* Mugi on the straw, the demo seed and the chick with its basket */
   if (SP.mugi){ ChickPix.shadow(18, FY + 2, 9, 2); g.drawImage(SP.mugi, 8, FY - SP.mugi.height + 1); }
   var t = title, px = Math.round(R.clamp(t.px, 30, W - 32));
-  chickBasket(px, 28, RM || Math.floor(now / 400) % 2 ? SP.chick : (SP.step || SP.chick), null);
+  chickBasket(px, 28, root.ChickPix.walk && !RM ? root.ChickPix.walk("down", now / 1000, 8).im : SP.chick, null);
   g.drawImage(SP.ball, Math.round(t.bx), Math.round(t.by));
 }
 function bestNow(){ return AFX.top(store(), boardOf(modeOf(), kindOf() === "play")); }
@@ -678,7 +678,7 @@ function draw(now){
   }
   /* yarn balls, the chick and its basket, the seed, particles, popups */
   for (i = 0; i < CAPS.length; i++) if (CAPS[i].on) capsule(CAPS[i]);
-  var pose = G.sad > 0 ? SP.bonk : G.joy > 0 ? SP.happy : G.walk > 0 && !RM && Math.floor(now / 140) % 2 ? SP.step : SP.chick;
+  var pose = G.sad > 0 ? SP.bonk : G.joy > 0 ? SP.happy : G.walk > 0 && !RM && root.ChickPix.walk ? root.ChickPix.walk("down", now / 1000, 12).im : G.walk > 0 && !RM && Math.floor(now / 140) % 2 ? SP.step : root.ChickPix.idle ? root.ChickPix.idle(now / 1000) : SP.chick;
   chickBasket(Math.round(G.padX), G.padW, pose, G.pile);
   for (i = 0; i < PARTS.length; i++){ var p = PARTS[i]; if (p.life <= 0) continue; g.fillStyle = p.c; g.fillRect(Math.round(p.x), Math.round(p.y), 2, 2); }
   sparks();
