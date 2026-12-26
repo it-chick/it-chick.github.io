@@ -157,17 +157,35 @@ P.DEVICE = [
   {id: "ds-flip", slot: "dstyle", name: "Flip handheld", price: 100, style: "flip"},
   {id: "ds-cart", slot: "dstyle", name: "Retro console", price: 100, style: "cart"}
 ];
-/* colorful animals for the meadow (25 Dec 2026; shared/friends.js draws them): of = the animal, c = fur [dark, middle, light], lo and hi = how bright the fur is that changes. The player gives them a name */
+/* colorful animals for Cheep Town (25 Dec 2026, new colors and 18 more on 26 Dec; owner: soft and deep, not bright, not muddy; shared/friends.js draws them): of = the animal, m = its colors in pairs (the color in the drawing, then the new one: fur, shade, belly, paws, outline #3b2419, cheeks #f6968c). Each has its own dark outline and a cream or pale belly, so it does not look dyed. The player gives them a name */
 P.PALS = [
-  {id: "p-cat", of: "cat1", name: "Pistachio", what: "Mint cat", price: 150, c: ["#76b09c", "#a9d6c4", "#e2f5ed"], lo: .42, hi: .86},
-  {id: "p-rabbit", of: "rabbitw", name: "Bluebell", what: "Sky blue rabbit", price: 150, c: ["#86b2cc", "#b8d8ea", "#eef8fd"], lo: .5, hi: 1},
-  {id: "p-shiba", of: "shiba", name: "Matcha", what: "Green tea Shiba", price: 200, c: ["#8aa878", "#aec79a", "#dce9cd"], lo: .3, hi: .8, warm: 60},
-  {id: "p-sheep", of: "sheep", name: "Plum", what: "Lavender sheep", price: 250, c: ["#a692c4", "#cabbe0", "#f0e9f9"], lo: .72, hi: 1, cool: 36},
-  {id: "p-fox", of: "fox", name: "Sherbet", what: "Pink fox", price: 300, c: ["#d2899c", "#ecb0bc", "#fadbe0"], lo: .3, hi: .78, warm: 60, pink: 1},
-  {id: "p-owl", of: "owl", name: "Twilight", what: "Night sky owl", price: 300, c: ["#4f5a86", "#7c89b8", "#ccd4ec"], lo: .24, hi: .84, warm: 12},
-  {id: "p-bear", of: "bear", name: "Marshmallow", what: "Pastel pink bear", price: 400, c: ["#d6a0ac", "#ecc3ca", "#fae8ea"], lo: .2, hi: .72, warm: 12, pink: 1},
-  {id: "p-cow", of: "cow", name: "Sundae", what: "Strawberry cow", price: 400, c: ["#d78a98", "#eaabb3", "#f6cdd1"], lo: .2, hi: .62, warm: 12, pink: 1},
-  {id: "p-goose", of: "goose", name: "Goldie", what: "Golden goose", price: 500, c: ["#d6ab5a", "#eed28c", "#fdf4d2"], lo: .66, hi: 1, cool: 60}
+  {id: "p-cat", of: "cat1", name: "Pistachio", what: "Mint cat", price: 150, group: "Sweets", m: "a8a4b4 8bc8ad 8a8598 5b9982 f4f0f8 fffdf4 3b2419 384037 f6968c ef958d"},
+  {id: "p-pig", of: "pig", name: "Blueberry", what: "Periwinkle pig", price: 200, group: "Sweets", m: "f9c6bc a4abe0 f3b5aa 888fc5 e68c83 606aac d98f86 5761a4 fbd4c9 b8bde5 fde2d8 e7eafb 8a5149 374074 f6968c e792b5 3b2419 312e44"},
+  {id: "p-corgi", of: "corgi", name: "Fizz", what: "Blue soda corgi", price: 200, group: "Sweets", m: "dd9146 47b3c6 fffaf0 fffdf7 f3b9a0 e7a9b3 3b2419 333d42 f6968c ee939f"},
+  {id: "p-sheep", of: "sheep", name: "Plum", what: "Lavender sheep", price: 250, group: "Sweets", m: "fffcf4 cdbde5 e3d3b8 9d86c1 ebd1b0 fdf1e5 6b4a3a 6d5594 b87e74 a2607d 3b2419 44324c f6968c f097ae"},
+  {id: "p-poodle", of: "poodle", name: "Taffy", what: "Cotton candy poodle", price: 250, group: "Sweets", m: "b8794e 95c4dd 925a38 db88ab e2b48a fef4f8 d9644a eac869 3b2419 3f4251 f6968c e68faa"},
+  {id: "p-fox", of: "fox", name: "Sherbet", what: "Pink sherbet fox", price: 300, group: "Sweets", m: "ec7a3c d57f98 fff6e0 f6e8c4 5a3328 cd8d4e f0b48a e8b9c3 cf5f2a ba6578 f6968c ce7787 3b2419 562c34"},
+  {id: "p-redpanda", of: "redpanda", name: "Jam", what: "Raspberry red panda", price: 300, group: "Sweets", m: "d4703a c97382 fff8ea fef6f0 4a302c 571f3b f3b67e e79cad a84f26 a65465 3b2419 45212b f6968c e68ea0"},
+  {id: "p-bear", of: "bear", name: "Marshmallow", what: "Pastel pink bear", price: 400, group: "Sweets", m: "8a5a3a e7a2b2 6b4229 c87d90 e0b88c fdf1e8 3b2419 5f363c f6968c ce788a"},
+  {id: "p-cow", of: "cow", name: "Sundae", what: "Strawberry cow", price: 400, group: "Sweets", m: "fffcf4 fefaf6 7d5544 cb7985 61402f a95664 fad0c6 f6cfcb d9644a 55945f e8cf9c e8d198 c07f74 a65364 3b2419 562d32 f6968c d57d87"},
+  {id: "p-frog", of: "frog", name: "Peony", what: "Rose pink frog", price: 150, group: "Garden", m: "7fb95c e08aa7 5a9440 b1607e f0f3cc fdf1f3 f6968c d57e91 3b2419 582e39"},
+  {id: "p-shiba", of: "shiba", name: "Matcha", what: "Green tea Shiba", price: 200, group: "Garden", m: "d98a45 96b467 fff4dc fefbe6 f0b48a c1d28e 3b2419 414328 f6968c ee958a"},
+  {id: "p-hedgehog", of: "hedgehog", name: "Prickles", what: "Cactus hedgehog", price: 200, group: "Garden", m: "8d6549 5a965f 5f3f2d 447a4d c39a75 d47f95 ffe6c4 f6e9cb d9a878 dfb784 3b2419 34402e"},
+  {id: "p-uribo", of: "uribo", name: "Melon", what: "Watermelon boar", price: 250, group: "Garden", m: "a8703f 4e8e55 f0cf96 9bc77e f6dfb4 fdf2e0 4a3024 325d39 f6968c de858a 3b2419 2f3727"},
+  {id: "p-squirrel", of: "squirrel", name: "Wisteria", what: "Violet squirrel", price: 250, group: "Garden", m: "c4743c 8e77ba 9a5428 6f5a9e fff0d8 fef5fa e2a068 b7a1e0 94502a 5d4a8c f0b48a e7adc3 3b2419 3b2d49 f6968c e891ae"},
+  {id: "p-duck", of: "duck", name: "Papaya", what: "Tropical duck", price: 300, group: "Garden", m: "3f8a5c 7a62a7 5fae7a 9379bf 9a5b3a ce7d5d cfc6ba eed79e a89c8e e0b665 4f78b8 489991 4a4048 4e3979 3b2419 3a283c"},
+  {id: "p-beaver", of: "beaver", name: "Poppy", what: "Coral red beaver", price: 300, group: "Garden", m: "9a6239 d07c64 6f4226 a85647 ecc99a f6e6cd 5d463e 984753 806458 a85a60 3b2419 562c27 f6968c d37b7f"},
+  {id: "p-tanuki", of: "tanuki", name: "Jade", what: "Teal tanuki", price: 350, group: "Garden", m: "a57a50 5fa494 fbe9c8 f6ecd1 473329 2c5c59 5e9e58 d8a359 86c072 edc973 3b2419 2e3734 f6968c ef958d"},
+  {id: "p-goose", of: "goose", name: "Goldie", what: "Golden goose", price: 500, group: "Garden", m: "fffcf4 eed171 efe6da e1b85c cfc2b2 c6933b b8aca0 af791f e0604a 469488 b84634 39776e 3b2419 573a22"},
+  {id: "p-tit", of: "shimaenaga", name: "Dawn", what: "Sunrise shimaenaga", price: 150, group: "Sky", m: "fffcf4 f6d5dc 3f3740 835d9e ece2d0 e7a082 d9b3a4 a886bd 3b2419 4f334b f6968c de8595"},
+  {id: "p-rabbit", of: "rabbitw", name: "Bluebell", what: "Sky blue rabbit", price: 150, group: "Sky", m: "fffcf4 aac8e5 f3e9d8 7ba9d8 f6968c f399ad 8a6250 495f87 3b2419 383c50"},
+  {id: "p-momonga", of: "momonga", name: "Twinkle", what: "Starlight flying squirrel", price: 250, group: "Sky", m: "b7a898 eed584 94857a dba350 fff8ea fffdf4 e8a79a e79e82 3b2419 503924 f6968c ee9684"},
+  {id: "p-owl", of: "owl", name: "Twilight", what: "Night sky owl", price: 300, group: "Sky", m: "a97a50 5b62a5 80583a 3e4482 fdeccb d4d2f3 ffcb45 eacb6b 3b2419 2a2639"},
+  {id: "p-otter", of: "otter", name: "Marina", what: "Ocean blue otter", price: 300, group: "Sky", m: "8f6242 409193 74492f 36777c f3d9b4 eafaf0 f6b59a e79982 d9644a c87366 3b2419 303c3c"},
+  {id: "p-dachshund", of: "dachshund", name: "Dusk", what: "Sunset dachshund", price: 300, group: "Sky", m: "a35d34 ce7d5d 74401f 935181 e0ab74 edc375 d9644a 575da0 3b2419 45283d f6968c ce7780"},
+  {id: "p-husky", of: "husky", name: "Aurora", what: "Northern lights husky", price: 400, group: "Sky", m: "9ba1b0 56bc9c 6b7185 5069a9 474b5c 6a569a f6f6fa f4fbfe e8a9a4 e79cb7 3b2419 303149"},
+  {id: "p-wolf", of: "wolf", name: "Comet", what: "Midnight wolf", price: 400, group: "Sky", m: "a39a8f 605699 6a625c 393065 ece2d0 bdafe4 cf9a8c c87ea1 f0b23c eacb6b 3b2419 292032"},
+  {id: "p-moonbear", of: "moonbear", name: "Eclipse", what: "Moonlit bear", price: 500, group: "Sky", m: "4a4048 344074 332b32 212953 d8b48c a4b1e4 fff8e6 ecd070 3b2419 23202e f6968c d98dac"}
 ];
 /* the house in the meadow (owner: 1,000 tickets, 25 Dec 2026) with the room inside */
 P.PLACES = [{id: "house", name: "IT CHICK Academy", price: 1000}];

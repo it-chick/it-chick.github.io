@@ -12,17 +12,17 @@
 <link rel="stylesheet" href="../shared/fonts.css?v=h5ff7570131">
 <link rel="stylesheet" href="../shared/style.css?v=hf844dcb1e1">
 <link rel="stylesheet" href="../shared/device.css?v=h252e914b33">
-<link rel="stylesheet" href="prizes.css?v=heaa1032a49">
-<script src="../shared/engine.js?v=h3d6a7bd4d1"></script>
+<link rel="stylesheet" href="prizes.css?v=h5e956910fa">
+<script src="../shared/engine.js?v=h318712666c"></script>
 <script src="../shared/icons.js?v=hf4cc389c02"></script>
 <script src="../shared/chipmusic.js?v=hdef1c7fbf1"></script>
 <script src="../shared/chipmusic-styles.js?v=hd8deddb4ed"></script>
-<script src="../shared/arcadefx.js?v=h35b912b188"></script>
+<script src="../shared/arcadefx.js?v=hfa8dd86578"></script>
 <script src="clicks.js?v=hd98b90dc2a"></script>
 <script src="../shared/chickpix.js?v=h21f3bbd73d"></script>
-<script src="../shared/prizes.js?v=h8ab43c47a7"></script>
+<script src="../shared/prizes.js?v=h49e53e240d"></script>
 <script src="../shared/critters.js?v=h66c6faf01c"></script>
-<script src="../shared/friends.js?v=hfca9cf11e4"></script>
+<script src="../shared/friends.js?v=h7fdd737cb9"></script>
 <script src="skins.js?v=he5c92be279"></script>
 <link rel="stylesheet" href="os.css?v=ha00b0c2827">
 </head>
@@ -258,7 +258,7 @@ function paintTiles(box, list){
 function paintPals(){
   FR.secrets();
   function tile(id, btn, own){ return '<div class="pz-tile pal'+(own ? ' worn' : '')+'"><canvas width="90" height="90" data-pal="'+id+'" aria-hidden="true"></canvas><b>'+esc(FR.name(id))+'</b><span class="pz-what">'+esc(FR.kind(id))+'</span>'+btn+'</div>'; }
-  $("pals").innerHTML = PZ.PALS.map(function(it){ return tile(it.id, act(it), PZ.owns(it.id)); }).join("");
+  var grp = ""; $("pals").innerHTML = PZ.PALS.map(function(it){ var h = it.group !== grp ? '<h3 class="pz-fam">'+(grp = it.group)+'</h3>' : ""; return h + tile(it.id, act(it), PZ.owns(it.id)); }).join("");
   var N = FR.named(), got = 0;
   $("named").innerHTML = N.map(function(id){ var f = FR.has(id); if (f) got++; return tile(id, '<button type="button" class="pz-act'+(f ? ' on' : '')+'" data-meet="'+id+'" aria-label="'+esc(FR.name(id))+(f ? ', your friend' : ', how to make friends')+'">'+(f ? '♥ Friend' : 'Meet')+'</button>', f); }).join("");
   var c = PZ.PALS.filter(function(p){ return PZ.owns(p.id); }).length; $("palcount").textContent = got + c ? (got + c) + (got + c === 1 ? " friend lives" : " friends live") + " there" : "Nobody lives there yet";
