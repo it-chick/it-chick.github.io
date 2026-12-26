@@ -243,9 +243,9 @@ MAKE.listen = function(N, N2){
   var A3 = N || [["はい、どうぞ。", "はい、そうです。"], ["またあした。", "またあとで。"], ["おはよう！", "ありがとう！"]], STEP = 4;
   return function(S){ var A = S.A, k = Math.floor(S.t / STEP) % 3, u = S.t % STEP, on = u < 1.9, ok = k % 2, i; D().barnBg(S, A, S.P, S.W, S.H, 62); A.use(S.g); D().radio(S, A, 66, 22, on); S.cr("hen", on ? "rest" : "happy", 16, 68, {fx: false}); chick(S, on ? "happy" : "cheer", 116, 69); for (i = 0; i < 2; i++) board(S, A3[k][i], 66, 82 + i * 20, 92, 15, !on && i === ok ? "#c8e6b0" : "#fff6e0", 9); S.cr("cat0", "rest", 14, 117, {fx: false}); S.cr("baby0", "rest", 122, 117, {fx: false}); }; };
 GAMES.listen = {name: ["LISTENING", "BOOTH"], line: ["Listen to the radio,", "find what it said!"], still: 1, scene: MAKE.listen()};
-MAKE.echo = function(N, N2){
+MAKE.echo = function(N, dog){
   var W = N || ["おーい！", "げんき？", "やっほー！"], STEP = 4.4;
-  return function(S){ var A = S.A, k = Math.floor(S.t / STEP) % 3, u = S.t % STEP, a = u < 1.8, i, q; D().valley(S, A, S.P, S.W, S.H, 88); A.use(S.g); S.cr("shiba", a ? "happy" : "rest", 108, 110, {flip: true, fx: false}); chick(S, a ? "rest" : u < 3.4 ? "happy" : "cheer", 22, 111);
+  return function(S){ var A = S.A, k = Math.floor(S.t / STEP) % 3, u = S.t % STEP, a = u < 1.8, i, q; D().valley(S, A, S.P, S.W, S.H, 88); A.use(S.g); S.cr(dog || "shiba", a ? "happy" : "rest", 108, 110, {flip: true, fx: false}); chick(S, a ? "rest" : u < 3.4 ? "happy" : "cheer", 22, 111);
     for (i = 0; i < 3; i++){ var v = S.rm ? .25 + i * .28 : (u * .9 + i / 3) % 1, x = a ? 92 - v * 52 : 36 + v * 52, h = 5 + v * 10; S.g.globalAlpha = 1 - v * .7; for (q = -h; q <= h; q += 2) A.box(x + (a ? -1 : 1) * Math.sqrt(1 - q * q / (h * h + 1)) * 5, 100 + q, 2, 2, a ? "#fff" : "#ffd65c"); S.g.globalAlpha = 1; } board(S, W[k], a ? 92 : 42, 40, 62, 18, a ? "#fff6e0" : "#ffe9a8", 11); A.box(a ? 98 : 34, 50, 4, 4, a ? "#fff6e0" : "#ffe9a8"); }; };
 GAMES.echo = {name: ["ECHO", "BOOTH"], line: ["Listen, then call it", "across the valley!"], still: .8, scene: MAKE.echo()};
 MAKE.beat = function(N, N2){
