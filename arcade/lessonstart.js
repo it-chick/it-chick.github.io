@@ -9,7 +9,7 @@
 var R = root.Retro, W = 160, H = 240, PX = 14, PY = 68, PW = 132, PH = 120, K = "#3b2419", GAMES = {};
 
 /* ---------- helpers for the scenes ---------- */
-function lerp(a, b, k){ return a + (b - a) * k; }
+function lerp(a, b, k){ k = k < 0 ? 0 : k > 1 ? 1 : k; return a + (b - a) * k; }
 function clamp(k){ return k < 0 ? 0 : k > 1 ? 1 : k; }
 function ease(k){ k = clamp(k); return k * k * (3 - 2 * k); }
 /* where a point is on a path of legs, k = 0 to 1 over the whole length */
