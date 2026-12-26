@@ -76,7 +76,13 @@ var P = {
     CP.shadow(Math.round(x), base - 1, Math.max(3, 7 - Math.floor(dy / 4)), 2); var X = Math.round(x) - 10, Y = Math.round(base - 20 - dy), PZ = root.ICAPrizes;
     if (PZ && PZ.drawWorn) PZ.drawWorn(g, im, X, Y); else g.drawImage(im, X, Y); },
   /* an animal, with its hearts, notes or stars around it */
-  critter: function(S, name, mode, x, base, o){ o = o || {}; var f = o.f != null ? o.f : S.rm ? ({happy: 4, oops: 3}[mode] || 0) : Math.floor((S.t + (o.phase || 0)) / .08), a = root.Critters.draw(g, name, mode, 0, Math.round(x), Math.round(base), {f: f, flip: o.flip, shadow: o.shadow}); g = S.g; CP.use(g);
+  critter: function(S, name, mode, x, base, o){ o = o || {};
+    if (o.way && root.Critters.turns && root.Critters.turns(name)){ /* o.way (a name for this one): it turns around when it walks up or down the screen, worked out from its last places; o.cam = how far the camera has moved down */
+      var H = S._ways || (S._ways = {}), q = H[o.way] || (H[o.way] = {t: -9, x: x, y: 0, vx: 0, vy: 0, d: ""}), wy = base + (o.cam || 0), dt = S.t - q.t;
+      if (dt > 0 && dt < .3){ q.vx += ((x - q.x) / dt - q.vx) * .4; q.vy += ((wy - q.y) / dt - q.vy) * .4; } else if (dt){ q.vx = q.vy = 0; q.d = ""; }
+      if (dt){ q.t = S.t; q.x = x; q.y = wy; } var ax = Math.abs(q.vx), ay = Math.abs(q.vy); if (Math.max(ax, ay) > 5) q.d = ay > ax * (q.d ? .9 : 1.3) ? q.vy < 0 ? "up" : "down" : "";
+      if (mode === "move" && q.d && !S.rm){ mode = q.d; o = {f: o.f, phase: o.phase, shadow: o.shadow, fx: o.fx}; } }
+    var f = o.f != null ? o.f : S.rm ? ({happy: 4, oops: 3}[mode] || 0) : Math.floor((S.t + (o.phase || 0)) / .08), a = root.Critters.draw(g, name, mode, 0, Math.round(x), Math.round(base), {f: f, flip: o.flip, shadow: o.shadow}); g = S.g; CP.use(g);
     if (o.fx === false || S.rm) return a; var w = root.Critters.size(name), l = Math.round(x - w[0] / 2) - 6, r = Math.round(x + w[0] / 2) + 1, top = Math.round(base - w[1]), u = f % 16, v = (f + 8) % 16;
     if (mode === "happy" && a.hearts){ if (u < 13) P.heart(l, top + 8 - (u >> 1), "#e0503a"); if (v < 13) P.heart(r, top + 11 - (v >> 1), "#f6968c"); }
     if (mode === "happy" && a.notes){ if (u < 13) P.note(r, top + 8 - (u >> 1), "#3b2419"); if (v < 13) P.note(l, top + 10 - (v >> 1), "#5b4a8a"); }

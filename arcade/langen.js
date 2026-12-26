@@ -64,7 +64,7 @@ T.add("herd", ["Word Herd", "Bring the right sheep home!"], function(S, st, H){
     var n = Math.min(r.right - (pick && pick.ok && !pick.inn ? 1 : 0), Math.floor((W - 24) / 17)); for (k = 0; k < n; k++) S.critter("sheep", "rest", 15 + k * (W - 30) / Math.max(1, Math.floor((W - 24) / 17) - 1), fy - 4 - k % 2 * 2, {fx: false, shadow: false, flip: k % 2 === 1, phase: k}); A.use(g);
     fence(A, W, fy + 1, open);
     L.forEach(function(x){ if (x.inn) return; D.push([x.y, function(){ var bob = S.rm || !x.mv ? 0 : Math.abs(Math.sin(S.t * 16)) * 2; S.critter("sheep", x === pick && !x.ok && S.t - sad < 1.6 ? "oops" : x.ok && S.t - joy < 1.5 ? "happy" : "rest", x.x, x.y - bob, {fx: false, flip: x.k % 2 === 1, phase: x.k}); A.use(g); }]); x.l.at(x.x, x.y + x.l.ah() / 2 + 3); });
-    D.push([dog.y, function(){ S.critter("corgi", dog.mv ? "move" : S.t - joy < 1.4 ? "happy" : "rest", dog.x, dog.y, {fx: false, flip: dog.mv ? dog.tx < dog.x : pick && pick.x < dog.x}); A.use(g); }]); D.push([me.y, function(){ S.chick(S.t - sad < 1.4 ? "sad" : S.t - joy < 1.2 ? "cheer" : "rest", me.x, me.y); A.use(g); }]);
+    D.push([dog.y, function(){ S.critter("corgi", dog.mv ? "move" : S.t - joy < 1.4 ? "happy" : "rest", dog.x, dog.y, {fx: false, way: "dog", flip: dog.mv ? dog.tx < dog.x : pick && pick.x < dog.x}); A.use(g); }]); D.push([me.y, function(){ S.chick(S.t - sad < 1.4 ? "sad" : S.t - joy < 1.2 ? "cheer" : "rest", me.x, me.y); A.use(g); }]);
     D.sort(function(a, b){ return a[0] - b[0]; }).forEach(function(d){ d[1](); }); if (S.t > bark && S.t - bark < .6) root.Retro.text(g, "WOOF!", clamp(dog.x, 18, W - 18), dog.y - 26, "#fffcf0", {align: "center", shadow: K}); r.draw(); };
   return G;
 }, true);

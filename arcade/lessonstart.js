@@ -51,7 +51,7 @@ GAMES.chicks = {name: ["RUNAWAY", "CHICKS"], line: ["Send each chick", "to the r
     else { i = Math.floor((t - 1) / STEP); var u = (t - 1) - i * STEP; if (i < 0) dog = along([REST, spot(0)], t); else if (i > 3) dog = {x: goal(3)[0], y: goal(3)[1], dir: 0, stay: true}; else if (u < 1.7) dog = along([spot(i), goal(i)], u / 1.3); else dog = i < 3 ? along([goal(i), spot(i + 1)], (u - 1.7) / .6) : {x: goal(3)[0], y: goal(3)[1], dir: 0, stay: true}; }
     var all = t > 1 + 3 * STEP + 1.7 && t < OUT;
     L = pos.filter(function(p){ return p.y > PB; }).map(function(p){ return {y: p.y, f: function(){ draw(p); }}; });
-    L.push({y: dog.y, f: function(){ S.cr("collie", all ? "happy" : dog.stay ? "rest" : "move", dog.x, dog.y, {flip: dog.dir < 0, fx: false}); }});
+    L.push({y: dog.y, f: function(){ S.cr("collie", all ? "happy" : dog.stay ? "rest" : "move", dog.x, dog.y, {flip: dog.dir < 0, fx: false, way: "dog"}); }});
     L.push({y: 114, f: function(){ P.chick(S, all ? "cheer" : t >= OUT && t < OUT + 1.6 ? "sad" : "happy", 56, 114); }});
     L.sort(function(a, b){ return a.y - b.y; }).forEach(function(q){ q.f(); }); };
 })()};
@@ -68,7 +68,7 @@ GAMES.swing = {name: ["SWING", "GATE"], line: ["Swing the gate to", "the right f
     function fence(x, w){ [F - 9, F - 4].forEach(function(y){ A.ob(x, y, w, 2, "#a87650"); A.box(x, y, w, 1, "#dcae7c"); }); for (var i = 2; i < w; i += 11){ A.ob(x + i, F - 12, 3, 13, "#c08a5c"); A.box(x + i, F - 12, 1, 13, "#dcae7c"); } }
     function one(q, i){ var a = i * STEP + .2, v = t - a, p; if (t > OUT && i < 4){ p = {x: q[2], y: q[3], dir: 0}; p.x += q[1] * (t - OUT) * 130; return {x: p.x, y: p.y, mv: true, dir: q[1], up: true}; } if (v < 0) return null; p = along([[CX - q[1] * 4, S.H + 24], [CX + q[1] * 3, F + 28], [CX + q[1] * 17, F + 2], [q[2], q[3]]], v / 2.1); return {x: p.x, y: p.y, dir: p.dir, mv: v < 2.1, up: p.y < F - 1}; }
     var AN = WHO.map(function(q, i){ var p = one(q, i); if (p) p.n = q[0]; return p; }).filter(Boolean);
-    function draw(p){ S.cr(p.n, p.mv ? "move" : all ? "happy" : "rest", p.x, p.y, {flip: p.dir < 0, fx: false}); }
+    function draw(p){ S.cr(p.n, p.mv ? "move" : all ? "happy" : "rest", p.x, p.y, {flip: p.dir < 0, fx: false, way: p.n}); }
     AN.filter(function(p){ return p.up; }).sort(function(a, b){ return a.y - b.y; }).forEach(draw);
     fence(0, CX - L - 2); fence(CX + L + 3, S.W); [CX - L - 2, CX + L + 2].forEach(function(x){ A.ob(x - 2, F - 15, 5, 17, "#8c5c3e"); A.box(x - 2, F - 15, 2, 17, "#b5835a"); });
     /* the gate stands across the closed side */

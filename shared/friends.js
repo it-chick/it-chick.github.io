@@ -50,6 +50,7 @@ var made = {};
 function tint(p, key, im){ var k = p.id + key; if (made[k]) return made[k]; var c = document.createElement("canvas"), z, d, a, i, f = p.fn || (p.fn = dye(p)), q; c.width = im.width; c.height = im.height; z = c.getContext("2d"); z.drawImage(im, 0, 0); d = z.getImageData(0, 0, c.width, c.height); a = d.data; for (i = 0; i < a.length; i += 4) if (a[i + 3]){ q = f(a[i], a[i + 1], a[i + 2]); if (q){ a[i] = q[0]; a[i + 1] = q[1]; a[i + 2] = q[2]; } } z.putImageData(d, 0, 0); return made[k] = c; }
 F.pose = function(id, k){ var p = pal(id); return p ? tint(p, "|" + k, CR.pose(p.of, k)) : CR.pose(id, k); };
 F.still = function(id){ var p = pal(id); return p ? tint(p, "still", CR.still(p.of)) : CR.still(id); };
+F.turns = function(id){ var p = pal(id); return !!(CR.turns && CR.turns(p ? p.of : id)); };
 F.size = function(id){ var p = pal(id); return CR.size(p ? p.of : id); };
 F.draw = function(g, id, mode, t, x, base, o){ var p = pal(id); if (!p) return CR.draw(g, id, mode, t, x, base, o); o = o || {}; var f = (Math.floor((t || 0) / .08) % 48 + 48) % 48, a = CR.frame(p.of, mode, f), im = tint(p, mode + f, a.img), dx = o.flip ? -a.dx : a.dx, w = F.size(id)[0], X = Math.round(x - im.width / 2 + dx), Y = Math.round(base - im.height + 1 - a.dy);
   if (o.shadow !== false && root.ChickPix){ root.ChickPix.use(g); root.ChickPix.shadow(Math.round(x + dx), base - 1, Math.max(3, Math.round(w / 2) - 3), 2); }
