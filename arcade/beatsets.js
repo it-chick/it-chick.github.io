@@ -14,6 +14,22 @@ var BSETS = {
   body:["✋ Body", [["👁️","め","eye"],["👂","みみ","ear"],["👃","はな","nose"],["👄","くち","mouth"],["✋","て","hand"],["🦶","あし","foot"],["🦷","は","tooth"],["💪","うで","arm"]]],
   town:["🏙️ Around town", [["🏠","いえ","house"],["🏫","がっこう","school"],["🚉","えき","station"],["🏥","びょういん","hospital"],["🏦","ぎんこう","bank"],["🏪","コンビニ","konbini"],["🏞️","こうえん","park"],["🚌","バス","bus"],["🚃","でんしゃ","train"],["📚","としょかん","library"]]]
 };
+/* the English game's sets (26 Dec 2026): everyday words, A1 to A2, with things people know everywhere; the Japanese is small print when it is switched on */
+var ESETS = {
+  num: BSETS.num, col: BSETS.col, ani: BSETS.ani,
+  food:["🍕 Food and drinks", [["🍎","りんご","apple"],["🍌","バナナ","banana"],["🍞","パン","bread"],["🧀","チーズ","cheese"],["🥚","たまご","egg"],["🍕","ピザ","pizza"],["🍗","とり肉","chicken"],["🥗","サラダ","salad"],["☕","コーヒー","coffee"],["🥛","牛乳","milk"]]],
+  wx:["⛅ Weather", [["☀️","はれ","sunny"],["🌧️","雨","rainy"],["☁️","くもり","cloudy"],["❄️","雪","snowy"],["💨","風が強い","windy"],["⛈️","あらし","stormy"],["🥵","暑い","hot"],["🥶","寒い","cold"]]],
+  body:BSETS.body,
+  town:["🏙️ Around town", [["🏠","家","house"],["🏫","学校","school"],["🚉","駅","station"],["🏥","病院","hospital"],["🏦","銀行","bank"],["🏪","店","store"],["🏞️","公園","park"],["✈️","空港","airport"],["📚","図書館","library"],["🏨","ホテル","hotel"]]],
+  home:["🛋️ At home", [["🛏️","ベッド","bed"],["🪑","いす","chair"],["🚪","ドア","door"],["🪟","窓","window"],["🔑","かぎ","key"],["☂️","かさ","umbrella"],["📱","スマホ","phone"],["💻","パソコン","laptop"],["⏰","時計","clock"],["🛁","おふろ","bath"]]],
+  job:["🧑‍🍳 Jobs", [["🧑‍🏫","先生","teacher"],["🧑‍⚕️","医者","doctor"],["🧑‍🍳","料理人","cook"],["🧑‍🌾","農家","farmer"],["🧑‍🎨","画家","artist"],["🧑‍✈️","パイロット","pilot"],["🧑‍🚒","消防士","firefighter"],["🧑‍🔧","整備士","mechanic"],["🧑‍🔬","科学者","scientist"],["🧑‍💼","会社員","manager"]]],
+  verb:["🏃 Actions", [["🏃","走る","run"],["🏊","泳ぐ","swim"],["💃","踊る","dance"],["🎤","歌う","sing"],["😴","寝る","sleep"],["🍽️","食べる","eat"],["📖","読む","read"],["✍️","書く","write"],["🚶","歩く","walk"],["🛒","買い物をする","shop"]]],
+  feel:["😊 Feelings", [["😊","うれしい","happy"],["😢","悲しい","sad"],["😡","怒っている","angry"],["😴","眠い","sleepy"],["😨","こわい","scared"],["😲","おどろいた","surprised"],["🤒","具合が悪い","sick"],["🥱","たいくつな","bored"]]]
+};
+function eKeys(){ return Object.keys(ESETS); }
+function enSet(k){ if (ESETS[k]) return ESETS[k]; var c = mine(k); return c ? [(c.icon || "⭐") + " " + c.name, c.words.map(function(w){ return [w[0], w[1], w[2] || w[1]]; })] : ESETS.num; }
+function enList(){ return eKeys().map(function(k){ return [k, ESETS[k][0]]; }).concat(beatCustom().map(function(x){ return [x.id, (x.icon || "⭐") + " " + x.name]; })); }
+function lvKey(){ return root.LangGames && root.LangGames.en ? "beaten" : "beat"; }
 var BEAT_MAXSETS = 12, BEAT_MAXWORDS = 30;
 function beatCustom(){ var j = jp(); if (!Array.isArray(j.beatCustom)) j.beatCustom = []; return j.beatCustom; }
 function beatSet(k){ if (BSETS[k]) return BSETS[k]; var c = beatCustom().filter(function(x){ return x.id === k; })[0]; return c ? [(c.icon || "⭐") + " " + c.name, c.words] : BSETS.num; }
@@ -69,7 +85,7 @@ function beatBuilder(edit, done){
     if (words.length < 2){ err.textContent = "Add at least two words, each with its Japanese or English."; return; }
     var j = jp(), list = beatCustom(), set = {id: edit ? edit.id : "c-" + Date.now().toString(36), name: name, icon: icon, words: words};
     if (edit) list[list.map(function(x){ return x.id; }).indexOf(edit.id)] = set; else list.push(set);
-    j.lv2 = j.lv2 || {}; j.lv2.beat = set.id; ICA.save();
+    j.lv2 = j.lv2 || {}; j.lv2[lvKey()] = set.id; ICA.save();
     try { localStorage.setItem("itchick-academy-v1", JSON.stringify(ICA.load())); } catch(e2){ err.textContent = "There isn’t room to save that. Try fewer or smaller photos."; if (!edit) list.pop(); return; }
     close(); if (done) done(); ICA.toast("Saved “" + name + "”.");
   };
@@ -77,9 +93,9 @@ function beatBuilder(edit, done){
 }
 
 function mine(k){ return beatCustom().filter(function(x){ return x.id === k; })[0] || null; }
-root.BeatSets = {get: beatSet, list: beatLevels, pic: beatPic, mine: mine,
+root.BeatSets = {en: enSet, enList: enList, get: beatSet, list: beatLevels, pic: beatPic, mine: mine,
   make: function(done){ if (beatCustom().length >= BEAT_MAXSETS){ ICA.toast("You have " + BEAT_MAXSETS + " sets, the most there is room for. Delete one to make another."); return; } beatBuilder(null, done); },
   edit: function(k, done){ var s = mine(k); if (s) beatBuilder(s, done); },
-  del: function(k){ var j = jp(); j.beatCustom = beatCustom().filter(function(x){ return x.id !== k; }); j.lv2 = j.lv2 || {}; j.lv2.beat = "num"; ICA.save(); },
+  del: function(k){ var j = jp(); j.beatCustom = beatCustom().filter(function(x){ return x.id !== k; }); j.lv2 = j.lv2 || {}; ["beat", "beaten"].forEach(function(b){ if (j.lv2[b] === k) j.lv2[b] = "num"; }); ICA.save(); },
   speed: function(){ var j = jp(); return (j.sp2 && j.sp2.beat) || 1; }, setSpeed: function(v){ var j = jp(); j.sp2 = j.sp2 || {}; j.sp2.beat = +v; ICA.save(); }};
 })(window);

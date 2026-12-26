@@ -1,0 +1,102 @@
+/* The Kanji Lab and Chick Code in the Arcade's evening (owner, 26 Dec 2026). Colors come from arcade/os.css, so the player's skin works here, too. Scenes: shared/lantern.js */
+body.ll .wrap{max-width:720px;margin-inline:auto}
+.ll .cc .pi-tip{color:#f6ead2}
+.ll .ll-back{justify-self:start}
+.ll .ll-pic{border:3px solid var(--a-0c0918,#0c0918);border-radius:12px;overflow:hidden;box-shadow:0 0 0 2px var(--line2);background:var(--night2);aspect-ratio:180/104}
+.ll .ll-pic canvas{display:block;width:100%;height:100%;image-rendering:pixelated}
+.ll .pz-sign{position:relative;margin:4px 3px 6px;padding:22px 20px 18px;text-align:center}
+.ll .pz-sign::before{content:"";position:absolute;pointer-events:none}
+.ll .pz-sign h1{margin:0;font-family:var(--pixel);font-weight:700;line-height:1.2;letter-spacing:.04em;text-transform:uppercase;text-wrap:balance}
+.ll .pz-sign p{margin:6px 0 0;font:400 13.5px/1.35 var(--pixel);text-transform:uppercase}
+/* the one big button */
+.ll .ll-go{display:grid;gap:5px;width:100%;box-sizing:border-box;padding:14px 12px 18px;border:3px solid var(--a-0c0918,#0c0918);border-radius:12px;background:#ffd65c;color:#3b2419;text-align:center;text-decoration:none;box-shadow:inset 0 -5px 0 #e0a030,inset 0 3px 0 #fff0b0;cursor:pointer;font:700 17px/1.25 var(--pixel);text-transform:uppercase}
+.ll .ll-go small{font:700 15px/1.3 var(--body);text-transform:none;color:#5a3826}
+.ll .ll-go:hover{filter:brightness(1.05)}.ll .ll-go:active{transform:translateY(2px);box-shadow:inset 0 -3px 0 #e0a030}
+.ll .ll-go:focus-visible,.ll .ll-dk:focus-visible,.ll .ll-l:focus-visible{outline:3px solid #8fe0d8;outline-offset:3px}
+.ll .ll-go:disabled{opacity:1;filter:none;cursor:default;background:#c8b8e6;box-shadow:inset 0 -5px 0 #a08cc8}
+/* a window with a heading */
+.ll .ll-sec{display:grid;gap:11px;padding:13px 12px 15px;background:var(--night2);border:2px solid var(--line2);border-radius:12px;text-align:center;box-shadow:0 0 0 2px var(--a-0c0918,#0c0918)}
+.ll .ll-sec h2{margin:0;font:400 25px/1.05 VT323,var(--pixel);color:#ffe07a;letter-spacing:.01em}
+.ll .ll-sec h3{margin:4px 0 -4px;font:400 21px/1.05 VT323,var(--pixel);color:#8fe0d8}
+.ll .ll-sec p{margin:0;color:var(--soft);font-size:.97em;line-height:1.45;text-wrap:balance}
+.ll .ll-sec .row{justify-content:center}
+/* decks */
+.ll .ll-dks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.ll .ll-dks.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ll .ll-dk{display:grid;gap:4px;justify-items:center;align-content:start;padding:10px 6px 11px;background:var(--a-2a2250,#2a2250);border:2px solid var(--line2);border-radius:10px;color:#fff;text-decoration:none;text-align:center}
+.ll .ll-dk:hover{border-color:#ffd65c}.ll .ll-dk.cur{border-color:#ffd65c;box-shadow:0 0 0 1px #ffd65c}
+.ll .ll-dk .gl{display:grid;place-items:center;min-width:42px;height:38px;padding:0 9px;box-sizing:border-box;border-radius:13px/17px;border:2px solid #10132e;background:#565b80;color:#f0f0ff;font-size:21px;font-weight:700;line-height:1;box-shadow:inset 0 -4px 0 #40456a}
+.ll .ll-dk .gl.half{background:#a8683a;color:#fff6e0;box-shadow:inset 0 -4px 0 #8a5228}.ll .ll-dk .gl.on{background:#ffe08a;color:#3b2419;box-shadow:inset 0 -4px 0 #f0a848,0 0 14px 3px rgba(255,190,80,.4)}
+.ll .ll-dk b{font-size:1em;line-height:1.2}.ll .ll-dk span.n{font-size:.86em;color:var(--soft);line-height:1.3}.ll .ll-dk span.n strong{color:#ffd65c}
+.ll .ll-bar{width:100%;height:7px;border-radius:4px;background:var(--night);overflow:hidden}.ll .ll-bar i{display:block;height:100%;background:#ffd65c}
+/* lanterns (kanji, kana, words) and stones (levels): gray = new, brown = learning, gold = known */
+.ll .ll-ls{display:grid;grid-template-columns:repeat(auto-fill,minmax(54px,1fr));gap:9px 8px}
+.ll .ll-ls.words{display:flex;flex-wrap:wrap;justify-content:center}
+.ll .ll-l{position:relative;display:grid;place-items:center;min-height:52px;padding:0 4px 4px;box-sizing:border-box;border-radius:13px/17px;border:2px solid #10132e;background:#565b80;color:#f0f0ff;font-weight:700;font-size:23px;line-height:1.1;text-decoration:none;box-shadow:inset 0 -5px 0 #40456a;cursor:pointer;touch-action:manipulation}
+.ll .words .ll-l{font-size:17px;min-height:44px;padding:0 11px 4px}
+.ll .ll-l.half{background:#a8683a;color:#fff6e0;box-shadow:inset 0 -5px 0 #8a5228}
+.ll .ll-l.on{background:#ffe08a;color:#3b2419;box-shadow:inset 0 -5px 0 #f0a848,0 0 13px 2px rgba(255,190,80,.4)}
+.ll .ll-l.nw{border-style:dashed;border-color:#ffb79a}
+.ll .ll-l.sel{outline:3px solid #8fe0d8;outline-offset:2px}
+.ll .ll-l:active{transform:translateY(2px)}
+.ll .ll-l.lv{font-family:var(--pixel);font-size:19px;border-radius:9px}
+.ll .ll-l.lv.next{outline:3px solid #8fe0d8;outline-offset:2px}
+.ll .ll-key{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;font-size:.9em;color:var(--soft)}.ll .ll-key i{display:inline-block;width:14px;height:14px;margin-right:6px;vertical-align:-2px;border:2px solid #10132e;border-radius:50%;background:#565b80}.ll .ll-key i.half{background:#a8683a}.ll .ll-key i.on{background:#ffe08a}
+.ll .ll-nums{display:flex;flex-wrap:wrap;justify-content:center;gap:5px 16px;color:var(--soft)}.ll .ll-nums b{color:#ffd65c;font-family:var(--pixel);font-size:1.05em;margin-right:4px}
+.ll .ll-more{justify-self:center}
+/* the switch */
+.ll .seg3{border-color:var(--line2)}.ll .seg3 button{background:var(--night);color:#f6ead2;border-color:var(--line2)}.ll .seg3 button[aria-pressed="true"]{background:#ffd65c;color:#3b2419;box-shadow:none}
+/* a card is paper, as in the games */
+.ll .qcard,.ll .card,.sheet .full{--panel:#fffaf0;--panel2:#f6e4bf;--bg:#fff3d8;--ink:#3b2419;--soft:#6e4630;--line:#d9bb8c;--ok:#2f6a2a;--okTint:#d6ecbe;--bad:#a5341f;--badTint:#ffd9cf;--rose:#a5341f;--roseTint:#ffe0d6;--lupine:#1f5a5c;--gold:#7a4e00;--goldTint:#ffe8a8;color:#3b2419}
+.ll .qcard,.ll .card{background:#fffaf0;border:3px solid var(--a-0c0918,#0c0918);border-radius:14px;box-shadow:inset 0 -5px 0 #ecd6ac,0 4px 0 var(--a-0c0918,#0c0918);padding-bottom:20px}
+.ll .qcard .eyebrow,.ll .card .eyebrow{color:#a5341f}
+.ll .kopt{background:#fff3d8;border:2px solid #b98a58;box-shadow:0 3px 0 #b98a58;color:#3b2419}.ll .kopt:active{transform:translateY(2px);box-shadow:0 1px 0 #b98a58}
+.ll .kopt.right{background:#d6ecbe;border-color:#4f8a42;box-shadow:0 3px 0 #4f8a42}.ll .kopt.wrong{background:#ffd9cf;border-color:#c0503c;box-shadow:0 3px 0 #c0503c}
+.ll .qcard .btn,.ll .card .btn{background:#fff3d8;color:#3b2419;border:2px solid #3b2419;box-shadow:0 3px 0 #3b2419}.ll .qcard .btn.primary,.ll .card .btn.primary{background:#ffd65c;color:#3b2419}.ll .qcard .btn.primary small,.ll .rate .btn.primary small{color:#5a3826}.ll .qcard .btn.ghost{background:none;border-color:transparent;box-shadow:none;text-decoration:underline}
+.ll .qcard a{color:#1f5a5c}
+/* today's cards as a string of lanterns above the card */
+.ll .ll-run{display:flex;flex-wrap:wrap;justify-content:center;gap:5px;padding:9px 10px;background:var(--a-0c0918,#0c0918);border:2px solid var(--line2);border-radius:10px}
+.ll .ll-run i{width:15px;height:17px;box-sizing:border-box;border:2px solid #10132e;border-radius:7px/8px;background:#565b80}.ll .ll-run i.half{background:#c98f5c}.ll .ll-run i.on{background:#ffe08a;box-shadow:0 0 8px 1px rgba(255,190,80,.6)}.ll .ll-run i.now{outline:2px solid #8fe0d8;outline-offset:1px}
+.ll .hud{background:var(--night2);border-color:var(--line2);color:#f6ead2}
+.ll details.how,.ll div.how{background:var(--night2);border:2px solid var(--line2);color:var(--soft)}.ll .how b,.ll .how summary,.ll .howh{color:#fff3c4}
+.ll .credit{border-color:var(--line2)}.ll .how a,.ll .credit a,.ll .ll-foot a{color:#8fe0d8}
+.ll .selbar{background:var(--a-3a2f63,#3a2f63);border:2px solid var(--a-0c0918,#0c0918);color:#fff}
+.ll .ll-foot{margin:0;text-align:center;color:var(--soft);font-size:.95em}
+@media (max-width:359px){.ll .ll-dks.three{grid-template-columns:repeat(2,minmax(0,1fr))}.ll .ll-go{font-size:15px}}
+
+/* ---------- Chick Code's levels (shared/chickcode.css draws them as a brown console; here it's a window of the evening) ---------- */
+.ll .pintro.cc{background:none;box-shadow:none;border-radius:0;padding:0 0 18px;margin:0;min-height:0}
+.ll .cc .cc-task,.ll .cc .pi-learn,.ll .cc .pi-code{background:var(--night2);border:2px solid var(--line2);border-radius:12px;box-shadow:0 0 0 2px var(--a-0c0918,#0c0918)}
+.ll .cc .cc-task{padding:9px 13px 11px;text-align:center}.ll .cc .cc-task b,.ll .cc .pi-lt{color:#8fe0d8}.ll .cc .cc-task p{font:400 1em/1.45 var(--body);color:#f6ead2}
+/* the window around the map: wide and tall enough for the map's own frame and its shadow (9 px at the sides, 11 px below) */
+.ll .cc .pi-stage{box-sizing:border-box;padding:13px 10px 20px;background:var(--night2);border:2px solid var(--line2);border-radius:12px;box-shadow:0 0 0 2px var(--a-0c0918,#0c0918)}
+.ll .cc .pi-title{color:#ffe07a}.ll .cc .pi-top{align-items:center}
+.ll .cc .cc-back,.ll .cc .cc-row button,.ll .cc .cc-maps button{background:var(--night2);border:2px solid var(--line2);color:#f6ead2;border-radius:8px}
+.ll .cc .cc-line.sel{background:var(--a-3a2f63,#3a2f63)}.ll .cc .cc-edit,.ll .cc .cc-choose{background:var(--a-0c0918,#0c0918);border-color:var(--line2)}
+.ll .cc .cc-row [aria-pressed=true],.ll .cc .cc-maps button[aria-pressed=true]{background:#ffd65c;color:#3b2419;border-color:#ffd65c}
+.ll .cc-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.ll .pintro.cc.menu{display:block;font:inherit}
+.ll .cc .ll-foot,.ll .cc .ll-sec p{font-family:var(--body);font-size:.97em;line-height:1.45}
+/* the levels: a stone with its number, the name beside it */
+.ll .ll-lvs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;text-align:left}
+.ll .ll-lvs a{display:grid;grid-template-columns:48px minmax(0,1fr);gap:9px;align-items:center;padding:6px;border-radius:12px;color:#fff;text-decoration:none;background:var(--a-2a2250,#2a2250);border:2px solid var(--line2)}
+.ll .ll-lvs a:hover,.ll .ll-lvs a:focus-visible{border-color:#ffd65c;outline:none}
+.ll .ll-lvs b{display:block;font:700 .95em/1.2 var(--body)}.ll .ll-lvs em{display:block;font:400 .84em/1.3 var(--body);color:var(--soft)}
+.ll .ll-lvs .ll-l{min-height:46px}
+@media (min-width:640px){.ll .ll-lvs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:350px){.ll .ll-lvs{grid-template-columns:minmax(0,1fr)}}
+.ll .cc .cc-task p{font-size:17px}.ll .cc .pi-stage{margin:0}
+@media (prefers-reduced-motion:reduce){.ll .pz-sign::before{animation:none!important}}
+/* text that would stand on the sky itself gets a panel: some worlds are bright (cherry blossom, lily pond, clouds) */
+.ll .ll-foot,.ll .credit,.ll .cc .pi-title,.ll .cc .pi-tip:not(:empty){background:var(--night2);border:2px solid var(--line2);border-radius:10px;padding:9px 12px;text-wrap:balance}
+.ll .cc .pi-title{padding:6px 10px;text-align:center}
+.ll .cc-head .volctl,.ll .cc .pi-top .volctl{background:var(--night2);border:2px solid var(--line2);border-radius:9px;padding:5px 9px;box-sizing:border-box}
+/* a card in the pop-up from below: the same paper as in a review, on the dark sheet */
+.sheet .full{background:#fffaf0;border:3px solid var(--a-0c0918,#0c0918);border-radius:14px;padding:14px 13px 18px;box-shadow:inset 0 -5px 0 #ecd6ac}
+.ll .btn.primary{background:#ffd65c;color:#3b2419;border-color:#3b2419}
+.ll code{background:var(--a-0c0918,#0c0918);color:#fff3c4;border-color:var(--line2)}
+.ll .cc .cc-line .ic{color:#c9b8a4}.ll .cc .cc-line.now .ic{color:#3b2419}
+.ll .sheet h2,.ll .sheet>p{text-align:center;text-wrap:balance}.ll .sheet .row{justify-content:center}
+.ll .cc .cc-line.sel:not(.now),.ll .cc .cc-line.sel:not(.now) .ic,.ll .cc .cc-line.sel:not(.now) .lk{color:#fff3e0}
+/* the map's outline would touch the window's edge on a 360 px phone; the window itself is dark, so the cream frame is enough */
+.ll .cc .pi-stage canvas{box-shadow:0 5px 0 0 var(--a-0c0918,#0c0918)}
+.ll .cc .pi-stage{align-self:center;width:100%;max-width:560px;padding-bottom:16px}

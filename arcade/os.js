@@ -64,3 +64,8 @@ function counter(){ var m = D.querySelector(".pz-me"), c, g, Z = 4, W, H = 48; i
 root.ArcadeOS = {doors: function(){ doors(); view(); mugi(); system(); }, boot: boot, skin: function(){ if (root.ICAPrizes) ICAPrizes.applySkin(); paintSky(); view(); }};
 D.body.classList.add("os"); paintSky(); counter(); if (!RM) setInterval(twinkle, 140); var rs; root.addEventListener("resize", function(){ clearTimeout(rs); rs = setTimeout(function(){ paintSky(); counter(); view(); }, 150); }); boot();
 })(window);
+/* the name of a game in its bar is never cut off (owner, 26 Dec 2026: "BEAT CHALLE…"): two lines if it has to, then smaller letters */
+(function(){
+  function fit(){ [].forEach.call(document.querySelectorAll(".rg-bar .gt"), function(e){ if (!e.offsetWidth) return; e.style.cssText = ""; if (e.scrollWidth <= e.clientWidth) return; e.style.whiteSpace = "normal"; e.style.lineHeight = "1.25"; e.style.letterSpacing = "0"; e.style.textOverflow = "clip"; e.style.paddingLeft = e.style.paddingRight = "6px"; var f = parseFloat(getComputedStyle(e).fontSize); while (e.scrollWidth > e.clientWidth && f > 7){ f -= .5; e.style.fontSize = f + "px"; } }); }
+  if (!document.querySelector(".og")) return; window.addEventListener("resize", fit); if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit); [60, 500, 1500].forEach(function(t){ setTimeout(fit, t); });
+})();

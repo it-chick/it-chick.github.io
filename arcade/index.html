@@ -21,8 +21,8 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=h5ff7570131">
 <link rel="stylesheet" href="../shared/style.css?v=hf844dcb1e1">
-<script src="../shared/catalog.js?v=h0c06e4dbec"></script>
-<script src="../shared/engine.js?v=h318712666c"></script>
+<script src="../shared/catalog.js?v=hbcce564427"></script>
+<script src="../shared/engine.js?v=h37f43a8268"></script>
 <script src="../shared/icons.js?v=hf4cc389c02"></script>
 <script src="../shared/music.js?v=h744a6a4efa"></script>
 <script src="../shared/score.js?v=hf36b87ed02"></script>
@@ -30,14 +30,14 @@
 <script src="../shared/jpgames.js"></script>
 <script src="../shared/theme.js?v=h86a89d2234"></script>
 <script src="../shared/chipmusic.js?v=hdef1c7fbf1"></script>
-<script src="../shared/arcadefx.js?v=hfa8dd86578"></script>
+<script src="../shared/arcadefx.js?v=h6692cae76e"></script>
 <script src="clicks.js?v=hd98b90dc2a"></script>
 <script src="../shared/chickpix.js?v=h21f3bbd73d"></script>
 <link rel="stylesheet" href="../shared/fonts.css?v=h5ff7570131">
 <link rel="stylesheet" href="prizes.css?v=h5e956910fa">
 
 <script src="../shared/gamesystem.js?v=h9bb481003e"></script>
-<script src="../shared/prizes.js?v=h49e53e240d"></script>
+<script src="../shared/prizes.js?v=h45c28721ee"></script>
 <script src="../shared/critters.js?v=h66c6faf01c"></script>
 <script src="../shared/friends.js?v=h7fdd737cb9"></script>
 <script src="../shared/arcadebank.js?v=h2d1fa90525"></script>
@@ -571,7 +571,7 @@ body.nofuri .stage ruby,body.nofuri .card ruby{cursor:help;text-decoration:under
 </head>
 <body class="os">
 <script src="skins.js?v=he5c92be279"></script>
-<script src="os.js?v=h4ea67f6dde"></script>
+<script src="os.js?v=hdc0fa6e7e8"></script>
 <main class="wrap" id="app" aria-live="polite"><p class="muted">Loading…</p></main>
 <script>
 (function(){
@@ -1105,6 +1105,20 @@ var TPIC = {
   sprint: function(CP, x, W, x0, J){ tday(CP, W, 15); var K = CP.C.K, i; CP.px(0, 17, W, 11, "#dcc188"); CP.px(0, 17, W, 1, "#b08d5c"); for (i = 2; i < W; i += 9) CP.px(i, 20 + i % 5, 4, 1, "#c0a068");
     CP.px(x0 + 12, 1, 18, 9, K); CP.px(x0 + 13, 2, 16, 7, "#fff6e0"); J("ねこ", x0 + 21, 5.5, 11); [[13, 7], [18, 5], [23, 8]].forEach(function(l){ CP.px(x0 - 5, l[0], l[1], 1, "#fffcf0"); });
     tcr(CP, x, "stoat", x0 + 34, 26); tchick(CP, x, x0 + 3, 8, CP.sprites().step); },
+  /* the English versions: the same pictures with English words */
+  sprinten: function(CP, x, W, x0, J){ tday(CP, W, 15); var K = CP.C.K, i; CP.px(0, 17, W, 11, "#dcc188"); CP.px(0, 17, W, 1, "#b08d5c"); for (i = 2; i < W; i += 9) CP.px(i, 20 + i % 5, 4, 1, "#c0a068");
+    CP.px(x0 + 12, 1, 18, 9, K); CP.px(x0 + 13, 2, 16, 7, "#fff6e0"); J("huge", x0 + 21, 5.5, 11); [[13, 7], [18, 5], [23, 8]].forEach(function(l){ CP.px(x0 - 5, l[0], l[1], 1, "#fffcf0"); });
+    tcr(CP, x, "stoat", x0 + 34, 26); tchick(CP, x, x0 + 3, 8, CP.sprites().step); },
+  rainen: function(CP, x, W, x0, J){ var K = CP.C.K, i, cx = x0 + 33; ["#6f9cb8", "#82aec6", "#96bfd2", "#a9cfdc"].forEach(function(c, j){ CP.px(0, j * 5, W, 5, c); }); for (i = 0; i < W; i += 9) CP.blob(i + 3, 19, 6, 5, i % 2 ? "#5f9468" : "#6ea574"); CP.px(0, 20, W, 8, "#7fae66"); CP.px(0, 20, W, 1, "#a9d18e");
+    for (i = 0; i < 16; i++) CP.px((i * 17 + 3) % W, (i * 11) % 24, 1, 3, "#d6ecf6"); CP.px(cx, 8, 1, 12, "#4f7a3c"); tcr(CP, x, "frog", cx, 27, false, true);
+    for (i = 0; i < 5; i++){ var h = [5, 8, 9, 9, 9][i]; CP.px(cx - h - 1, 3 + i, h * 2 + 3, 1, K); CP.px(cx - h, 3 + i, h * 2 + 1, 1, i ? "#6fae58" : "#a9d18e"); } CP.px(cx - 4, 2, 9, 1, K); CP.px(cx - 9, 8, 19, 1, K); CP.px(cx, 4, 1, 4, "#4f8a42");
+    for (i = 0; i < 13; i++){ var r = i < 6 ? i * .75 + .6 : Math.sqrt(Math.max(0, 31 - (i - 7) * (i - 7))); r = Math.round(r); CP.px(x0 + 17 - r - 1, i, r * 2 + 3, 1, "#2f6f9c"); } for (i = 1; i < 12; i++){ r = i < 6 ? i * .75 : Math.sqrt(Math.max(0, 25 - (i - 6.5) * (i - 6.5))); r = Math.round(r); CP.px(x0 + 17 - r, i, r * 2 + 1, 1, "#c4e8f8"); } J("ship", x0 + 17.5, 8, 9); tchick(CP, x, x0 - 5, 8, CP.sprites().happy); },
+  builden: function(CP, x, W, x0, J){ var K = CP.C.K, i; CP.px(0, 0, W, 28, "#262d58"); for (i = 0; i < 12; i++) CP.px((i * 23 + 4) % W, (i * 7) % 18, 1, 1, "#fff6d6"); CP.px(0, 22, W, 6, "#34584a"); CP.px(0, 22, W, 1, "#4f7a60"); for (i = 0; i < W; i++) CP.px(i, 1 + Math.round(Math.sin(i / W * Math.PI) * 2), 1, 1, "#c98f5c");
+    [["you", 4, 14], ["did", 20, 13], ["it!", 35, 12]].forEach(function(q){ var X = x0 + q[1], w = q[2]; x.globalAlpha = .3; CP.blob(X, 8, w / 2 + 3, 7, "#ffd65c"); x.globalAlpha = 1; CP.px(X - w / 2, 4, w, 9, K); CP.px(X - w / 2 + 1, 5, w - 2, 7, "#ffe08a"); CP.px(X - w / 2 + 1, 11, w - 2, 1, "#f0a848"); J(q[0], X, 8.5, 11); });
+    tchick(CP, x, x0 - 2, 14, CP.sprites().happy); tcr(CP, x, "momonga", x0 + 32, 27); },
+  /* Word Herd: a sheep with a word on its sign at the fence, Crumpet the corgi runs around it */
+  herd: function(CP, x, W, x0, J){ lgrass(CP, W); var K = CP.C.K, i; CP.px(0, 5, W, 3, K); CP.px(0, 6, W, 1, "#c98f5c"); CP.px(0, 11, W, 3, K); CP.px(0, 12, W, 1, "#c98f5c"); for (i = 4; i < W; i += 14){ CP.px(i - 1, 2, 4, 14, K); CP.px(i, 3, 2, 12, "#a5562e"); }
+    tcr(CP, x, "sheep", x0 + 8, 23); CP.px(x0 - 5, 17, 27, 11, K); CP.px(x0 - 4, 18, 25, 9, "#fff6e0"); J("quiet", x0 + 8.5, 22.5, 11); tcr(CP, x, "corgi", x0 + 35, 27, false, true); },
   /* Kanji Match: the real kanji on its card; the other one was Poko the tanuki */
   match: function(CP, x, W, x0, J){ lgrass(CP, W); var K = CP.C.K, i; [[-4, 3], [17, 5], [20, 24], [44, 20], [1, 25]].forEach(function(q, i){ CP.px(x0 + q[0], q[1], 3, 2, i % 2 ? "#e08a3c" : "#d9644a"); });
     CP.px(x0 - 2, 3, 20, 22, K); CP.px(x0 - 1, 4, 18, 20, "#c8e6b0"); CP.px(x0 - 1, 22, 18, 2, "#9ac880"); J("海", x0 + 8, 13, 26);
@@ -1171,6 +1185,7 @@ var TPIC = {
     tsign(CP, x0 + 1, 2, 21, 20); J("漢", x0 + 11.5, 12, 22);
     tegg(CP, x0 + 28, 10, T_CRACK, 3); tspark(CP, x0 + 35, 2); }
 };
+TPIC.listenen = TPIC.listen; TPIC.echoen = TPIC.echo; TPIC.beaten = TPIC.beat;
 function drawTile(CP, c){
   var box = c.parentNode, bw = box && box.clientWidth, f = TPIC[c.getAttribute("data-tile")], x = c.getContext && c.getContext("2d");
   if (!bw || !f || !x) return;
@@ -1230,7 +1245,7 @@ function todayCost(){ var PZ = window.ICAPrizes; if (!PZ || !PZ.challengeFree) r
    target language; the choice is kept in the settings store (settings.lang, "ja" or "en"; Japanese if never set).
    Japanese shows the eleven Japanese games; English shows Syllable Stomp and the English versions of the Japanese games. The Hide/Show button folds the whole grid and counts the chosen language's games. */
 function langNow(){ return ICA.load().settings.lang === "en" ? "en" : "ja"; }
-var LANG_N = {ja: 11, en: 5};
+var LANG_N = {ja: 11, en: 12};
 function grpLabel(open){ var n = LANG_N[langNow()]; return open ? "Hide" : "Show " + n + (n === 1 ? " game" : " games"); }
 function langSwitch(){ var l = langNow();
   return '<div class="lsw"><div class="lseg" role="group" aria-label="Language to learn">'+
@@ -1241,7 +1256,14 @@ function langTiles(){
       card("prep","Preposition Pop","prep","in, on or at? Pop the word that fits","c3",{href:"preps.html"})+
       card("spell","Spelling Keys","spell","Read the meaning, type the word","c1",{href:"spelling.html"})+
       card("pairen","Pair Up","pairen","Match words that mean the same","c4",{href:"pairs-en.html"})+
-      card("partner","Word Partners","partner","make, do or take a decision?","c5",{href:"partners.html"});
+      card("partner","Word Partners","partner","make, do or take a decision?","c5",{href:"partners.html"})+
+      card("sprinten","Word Sprint","sprinten","Read a word, run to its meaning","c2",{href:"lang.html#sprinten"})+
+      card("herd","Word Herd","herd","quiet, quite or quit? Find the right sheep","c6",{href:"lang.html#herd"})+
+      card("builden","Sentence Builder","builden","Put the words in order","c1",{href:"lang.html#builden"})+
+      card("rainen","Word Rain","rainen","light or right? Catch what you hear","c3",{href:"lang.html#rainen"})+
+      card("listenen","Listening Booth","listenen","can or can’t? Find what was said","c5",{href:"lang.html#listenen"})+
+      card("echoen","Echo Booth","echoen","Hear a sentence, say it back","c4",{href:"lang.html#echoen"})+
+      card("beaten","Beat Challenge",null,"Say the words on the beat","c2",{href:"lang.html#beaten"});
   return card("rain","Kana Rain","rain","Hear a sound, catch its kana","c1",{href:"lang.html#rain"})+
       card("type","Kana Keys","type","Type how each word is read","c3",{href:"keys.html"})+
       card("sprint","Word Sprint","sprint","Read a word, run to its meaning","c5",{href:"lang.html#sprint"})+
@@ -1353,6 +1375,10 @@ var MODES = {
   /* Preposition Pop (arcade/preps.html): Particle Pop for English, on the same engine */
   prep:     {def:"relaxed", list:[["relaxed","Normal","15 sentences, no clock.","Normal"],["timed","Time Attack","60 seconds of aiming.","Time Attack"],["endless","Endless","The bubbles sink; 3 eggs.","Endless"]], board:{relaxed:"prep.relaxed", timed:"prep", endless:"prep.endless"}},
   rain:     {def:"relaxed", list:[["relaxed","Normal","25 kana. They wait at the bottom.","Normal"],["timed","Time Attack","90 seconds. A kana that lands is a miss.","90 sec"],["endless","Endless","3 eggs. A kana that lands costs one.","Endless"]], board:{relaxed:"rain.relaxed", timed:"rain.timed", endless:"rain"}},
+  /* the English language games (arcade/langen.js) */
+  sprinten: {def:"relaxed", list:[["relaxed","Normal","20 words. No time limit.","Normal"],["timed","Time Attack","60 seconds.","60 sec"],["endless","Endless","3 misses and it’s over.","Endless"]], board:{relaxed:"sprinten.relaxed", timed:"sprinten.timed", endless:"sprinten.endless"}},
+  rainen:   {def:"relaxed", list:[["relaxed","Normal","20 words. The drops wait for you.","Normal"],["timed","Time Attack","90 seconds.","90 sec"],["endless","Endless","3 eggs.","Endless"]], board:{relaxed:"rainen.relaxed", timed:"rainen.timed", endless:"rainen.endless"}},
+  herd:     {def:"relaxed", list:[["relaxed","Normal","15 sentences. No time limit.","Normal"],["timed","Time Attack","20 sentences against the gold bar.","Time Attack"],["endless","Endless","3 misses and it’s over.","Endless"]], board:{relaxed:"herd.relaxed", timed:"herd.timed", endless:"herd.endless"}},
   /* Color Match (arcade/color.html, a retro game on arcade/retro.js): its chips live on its own title screen */
   color:    {def:"relaxed", list:[["relaxed","Normal","No time limit. 3 balls a round. A wrong catch shows you why.","Normal"],["timed","Time Attack","200 seconds for 5 rounds. Beat the clock!","Time Attack"],["endless","Endless","Rounds keep coming until your eggs run out.","Endless"]], board:{relaxed:"color.relaxed", timed:"color.timed", endless:"color.endless"}},
   colorplay:{def:"endless", list:[["relaxed","Normal","No time limit. 3 balls a round. A wrong catch shows you why.","Normal"],["timed","Time Attack","200 seconds for 5 rounds. Beat the clock!","Time Attack"],["endless","Endless","Rounds keep coming until your eggs run out.","Endless"]], board:{relaxed:"colorplay.relaxed", timed:"colorplay.timed", endless:"colorplay.endless"}},

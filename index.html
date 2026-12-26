@@ -28,8 +28,8 @@
 <link rel="stylesheet" href="shared/style.css?v=hf844dcb1e1">
 <!-- coming back from the Arcade: dark until the game system flies to its place (shared/gamesystem.js: land) -->
 <style>.gs-dark body>*{visibility:hidden}.gs-dark,.gs-dark body{background:var(--gsn,#17132b)!important}.gs-dark .gs,.gs-dark .gs *{visibility:visible}</style><script>try{if(sessionStorage.getItem("itchick-gs-off")){document.documentElement.classList.add("gs-dark");document.documentElement.style.setProperty("--gsn",sessionStorage.getItem("itchick-gs-dark")||"#17132b");setTimeout(function(){document.documentElement.classList.remove("gs-dark")},4000)}}catch(e){}</script>
-<script src="shared/catalog.js?v=h0c06e4dbec"></script>
-<script src="shared/engine.js?v=h318712666c"></script>
+<script src="shared/catalog.js?v=hbcce564427"></script>
+<script src="shared/engine.js?v=h37f43a8268"></script>
 <script src="shared/icons.js?v=hf4cc389c02"></script>
 <script src="shared/studyroom.js?v=hdf62641cdf"></script>
 <script src="shared/theme.js?v=h86a89d2234"></script>
@@ -488,10 +488,10 @@ document.addEventListener("pointerdown", function(){ var m = (ICA.load().setting
 function setupWithIntro(){
   var go = function(){ try { ICA.intro(setup); } catch(e){ setup(); } };
   if (ICA.intro) return go();
-  var css = document.createElement("link"); css.rel = "stylesheet"; css.href = "shared/intro.css?v=hf6487546cf"; document.head.appendChild(css);
+  var css = document.createElement("link"); css.rel = "stylesheet"; css.href = "shared/intro.css?v=h896beec0bb"; document.head.appendChild(css);
   var font = document.createElement("link"); font.rel = "stylesheet"; font.href = "https://fonts.googleapis.com/css2?family=DotGothic16&display=swap"; document.head.appendChild(font);
   var n = 0, fail = false, ready = function(){ if (++n === 3 && !fail) go(); };
-  ["shared/arcadefx.js?v=hfa8dd86578", "shared/chickpix.js?v=h21f3bbd73d", "shared/intro.js?v=h718508696b"].forEach(function(src){ var s = document.createElement("script"); s.src = src; s.async = false; s.onload = ready; s.onerror = function(){ if (!fail){ fail = true; setup(); } }; document.head.appendChild(s); });
+  ["shared/arcadefx.js?v=h6692cae76e", "shared/chickpix.js?v=h21f3bbd73d", "shared/intro.js?v=h718508696b"].forEach(function(src){ var s = document.createElement("script"); s.src = src; s.async = false; s.onload = ready; s.onerror = function(){ if (!fail){ fail = true; setup(); } }; document.head.appendChild(s); });
 }
 /* ---------- Progress: tracks, lessons done, bars and stats (no settings) ---------- */
 function progressSheet(){
@@ -540,7 +540,7 @@ ICA.loadPart("./", ["audio-listen", "listen-credits"], function(){
 </script>
 <!-- the game device's color and style from the Prize Counter; without prizes.js it stays the lilac handheld -->
 <script src="shared/gamesystem.js?v=h9bb481003e"></script>
-<script src="shared/prizes.js?v=h49e53e240d"></script>
+<script src="shared/prizes.js?v=h45c28721ee"></script>
 <script>
 (function(){
   function paint(){ try { if (window.ICAPrizes){ ICAPrizes._reset(); ICAPrizes.paintDevice(document.getElementById("device")); } } catch(e){} }

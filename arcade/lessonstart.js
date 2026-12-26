@@ -209,41 +209,49 @@ GAMES.any = {name: ["SURPRISE", "ME!"], line: ["A little of everything.", "What 
 })()};
 
 /* ================= the seven language games (arcade/langgames.js draws the places) ================= */
+/* MAKE[game](words) = the same picture with other words (the English games, langen.js) */
+var MAKE = {};
 function D(){ return root.LangGames.DRAW; }
 function plate(S, s, x, y, w){ S.A.ob(x - w / 2, y - 7, w, 14, "#c98f5c"); S.A.box(x - w / 2 + 1, y - 6, w - 2, 12, "#2b1a12"); S.jp(s, x, y, 10, "#ffe9b0"); }
 function board(S, s, x, y, w, h, c, px, ink){ S.A.ob(x - w / 2, y - h / 2, w, h, c || "#fff6e0"); S.A.box(x - w / 2, y + h / 2 - 2, w, 2, "rgba(59,36,25,.18)"); S.jp(s, x, y, px || 11, ink || K); }
-GAMES.rain = {name: ["KANA", "RAIN"], line: ["Catch the drop", "with the right kana!"], still: 1.3, scene: (function(){
-  var RO = [["ra", 0], ["ne", 3], ["ki", 1], ["mo", 2]], KA = [["ら", "る", "り", "ろ"], ["わ", "れ", "ぬ", "ね"], ["さ", "き", "ち", "け"], ["し", "ま", "も", "ほ"]], STEP = 2.6;
+MAKE.rain = function(N, N2){
+  var RO = N || [["ra", 0], ["ne", 3], ["ki", 1], ["mo", 2]], KA = N2 || [["ら", "る", "り", "ろ"], ["わ", "れ", "ぬ", "ね"], ["さ", "き", "ち", "け"], ["し", "ま", "も", "ほ"]], STEP = 2.6;
   return function(S){ var A = S.A, k = Math.floor(S.t / STEP) % 4, u = S.t % STEP, ok = RO[k][1], from = RO[(k + 3) % 4][1], X = function(i){ return 17 + i * 32.6; }, got = u > 1.75, i, x = lerp(X(from), X(ok), (u - .9) / .5); D().rainBg(S, A, S.P, S.W, S.H, 84); A.use(S.g); D().streaks(S, A, S.W, 96, 16);
     S.cr("frog", got ? "happy" : "rest", 118, 102, {flip: true, fx: false}); D().umbrella(A, 118, 78);
-    for (i = 0; i < 4; i++){ var y = 32 + u * 13 + (i * 37 % 4) * 3; if (u > 1.4 && i !== ok) continue; if (i === ok && u > 1.4) y = Math.min(88, y + (u - 1.4) * 150); if (i === ok && u > 2.3) continue; D().dropArt(A, X(i), y, i === ok && got ? ["#c8f0b0", "#f4fff0", "#86c072"] : D().BLUE, .86); S.jp(KA[k][i], X(i), y + 1, 13, "#123a5c"); }
-    plate(S, RO[k][0], 66, 12, 34); chick(S, got ? "cheer" : u > .9 && u < 1.4 ? "walk" : "rest", x, 114); }; })()};
-GAMES.sprint = {name: ["WORD", "SPRINT"], line: ["Run down the path with", "the right meaning!"], still: 1.1, scene: (function(){
-  var WD = [["ねこ", ["dog", "cat", "bird"], 1], ["みず", ["water", "tea", "rice"], 0], ["やま", ["river", "sea", "mountain"], 2], ["本", ["book", "tree", "rest"], 0]], STEP = 2.8;
+    for (i = 0; i < 4; i++){ var y = 32 + u * 13 + (i * 37 % 4) * 3; if (u > 1.4 && i !== ok) continue; if (i === ok && u > 1.4) y = Math.min(88, y + (u - 1.4) * 150); if (i === ok && u > 2.3) continue; D().dropArt(A, X(i), y, i === ok && got ? ["#c8f0b0", "#f4fff0", "#86c072"] : D().BLUE, .86); S.jp(KA[k][i], X(i), y + 1, N ? 9 : 13, "#123a5c"); }
+    plate(S, RO[k][0], 66, 12, N ? 48 : 34); chick(S, got ? "cheer" : u > .9 && u < 1.4 ? "walk" : "rest", x, 114); }; };
+GAMES.rain = {name: ["KANA", "RAIN"], line: ["Catch the drop", "with the right kana!"], still: 1.3, scene: MAKE.rain()};
+MAKE.sprint = function(N, N2){
+  var WD = N || [["ねこ", ["dog", "cat", "bird"], 1], ["みず", ["water", "tea", "rice"], 0], ["やま", ["river", "sea", "mountain"], 2], ["本", ["book", "tree", "rest"], 0]], STEP = 2.8;
   return function(S){ var A = S.A, k = Math.floor(S.t / STEP) % 4, u = S.t % STEP, w = WD[k], y0 = WD[(k + 3) % 4][2], i, x, top = 42, lh = 26, go = u > 1.2; A.box(0, 0, S.W, 30, "#a6daf3"); S.P.hill(-10, 26, 70, 11, "#9ad080"); S.P.hill(60, 26, 90, 9, "#86c072"); A.box(0, 22, S.W, 8, "#dcc188"); A.box(0, 30, S.W, S.H, "#7fae66");
     A.box(122, 4, 2, 20, K); for (i = 0; i < 6; i++) A.box(124 + i % 3 * 2, 4 + (i >> 1) * 3, 2, 3, i % 2 ? K : "#fffcf0"); S.cr("stoat", "move", 52 + Math.sin(S.t * .9) * 10, 27, {fx: false}); S.P.chick(S, "walk", 78 + Math.sin(S.t * .7 + 1) * 14, 28); A.use(S.g);
-    for (i = 0; i < 3; i++){ A.box(0, top + i * lh + 1, S.W, lh - 3, i % 2 ? "#d8ba84" : "#dcc188"); for (x = 0; x < 6; x++) A.box(((x * 29 + i * 13 - S.t * (go ? 120 : 40)) % 146 + 146) % 146 - 8, top + i * lh + 5 + x * 7 % 14, 6, 1, "#c0a068"); board(S, w[1][i], 84, top + i * lh + 12, 74, 17, go && i === w[2] ? "#c8e6b0" : "#fff6e0", 9); }
-    plate(S, w[0], 66, 34, 40); chick(S, "walk", go && u > 1.6 ? 18 + (u - 1.6) * 150 : 18, lerp(top + y0 * lh + 21, top + w[2] * lh + 21, (u - .8) / .4)); }; })()};
+    for (i = 0; i < 3; i++){ A.box(0, top + i * lh + 1, S.W, lh - 3, i % 2 ? "#d8ba84" : "#dcc188"); for (x = 0; x < 6; x++) A.box(((x * 29 + i * 13 - S.t * (go ? 120 : 40)) % 146 + 146) % 146 - 8, top + i * lh + 5 + x * 7 % 14, 6, 1, "#c0a068"); board(S, w[1][i], 84, top + i * lh + 12, 74, 17, go && i === w[2] ? "#c8e6b0" : "#fff6e0", N ? 8.5 : 9); }
+    plate(S, w[0], 66, 34, 40); chick(S, "walk", go && u > 1.6 ? 18 + (u - 1.6) * 150 : 18, lerp(top + y0 * lh + 21, top + w[2] * lh + 21, (u - .8) / .4)); }; };
+GAMES.sprint = {name: ["WORD", "SPRINT"], line: ["Run down the path with", "the right meaning!"], still: 1.1, scene: MAKE.sprint()};
 GAMES.match = {name: ["KANJI", "MATCH"], line: ["One kanji is real.", "The rest are Poko!"], still: 1.2, scene: (function(){
   var Q = [["もつ", ["待", "持", "特", "時"], 1], ["うみ", ["毎", "梅", "海", "悔"], 2], ["ひと", ["人", "入", "八", "大"], 0], ["とり", ["馬", "島", "黒", "鳥"], 3]], STEP = 3.2;
   return function(S){ var A = S.A, k = Math.floor(S.t / STEP) % 4, u = S.t % STEP, q = Q[k], i, x, y, got = u > 1.7, tx = q[2] % 2 ? 98 : 34, ty = 46 + (q[2] >> 1) * 38; S.P.lawn(S); for (i = 0; i < 5; i++) S.P.tree(i * 31 - 12, -10 + i % 2 * 4); A.use(S.g); for (i = 0; i < 12; i++) A.leaf((i * 47) % 130, 34 + (i * 29) % 80, i % 2);
     for (i = 0; i < 4; i++){ x = i % 2 ? 98 : 34; y = 46 + (i >> 1) * 38; if (got && i !== q[2]){ if (i === (q[2] + 1) % 4 && u > 1.85) S.cr("tanuki", "oops", x, y + 12, {fx: false}); A.use(S.g); A.puff(x, y, (u - 1.7) / .6); } else { S.CP.shadow(x, y + 16, 15, 2); A.use(S.g); board(S, q[1][i], x, y, 32, 28, got ? "#c8e6b0" : "#fff6e0", 21); } }
     plate(S, q[0], 66, 12, 40); chick(S, got ? "cheer" : u > .9 ? "walk" : "rest", lerp(66, tx + (tx < 66 ? 24 : -24), (u - .9) / .6), lerp(116, ty + 14, (u - .9) / .6)); }; })()};
-GAMES.build = {name: ["SENTENCE", "BUILDER"], line: ["Hang the words in order", "and light the lanterns!"], still: 5.2, scene: (function(){
-  var T = [["ねこが", 26], ["ミルクを", 67], ["のむ。", 108]], FROM = [[92, 82], [26, 90], [58, 74]], STEP = 1.15, OUT = 4.4, LOOP = 8.2;
+MAKE.build = function(N, N2){
+  var T = N || [["ねこが", 26], ["ミルクを", 67], ["のむ。", 108]], FROM = [[92, 82], [26, 90], [58, 74]], STEP = 1.15, OUT = 4.4, LOOP = 8.2;
   return function(S){ var A = S.A, t = S.t % LOOP, i, L = [], bx = 20, by = 30; D().nightBg(S, A, S.P, S.W, S.H, 92); A.use(S.g); for (i = 0; i < S.W; i += 2) A.box(i, 20 + Math.sin(i / S.W * Math.PI) * 7, 2, 1, "#c98f5c"); A.box(1, 14, 3, 80, "#6e4630"); A.box(128, 14, 3, 80, "#6e4630");
-    T.forEach(function(q, i){ var a = .5 + i * STEP, v = ease((t - a) / .7), on = t > OUT + i * .25 && t < LOOP - .5, x = lerp(FROM[i][0], q[1], v), y = lerp(FROM[i][1], 40, v), w = q[0].length * 9 + 5; if (t > LOOP - .5){ v = ease((t - LOOP + .5) / .5); x = lerp(q[1], FROM[i][0], v); y = lerp(40, FROM[i][1], v); } if (v > .95 && t < LOOP - .5) A.box(x, 28, 1, 6, "#c98f5c"); q.d = [x, y, w, on]; if (on) L.push([x, y, 26]); if (t > a && t < a + .75){ bx = x; by = y - 9; } });
-    L.push([66, 104, 34]); A.light(S, .3, L); A.use(S.g); T.forEach(function(q){ var d = q.d; board(S, q[0], d[0], d[1], d[2], 15, d[3] ? "#ffe08a" : d[1] < 50 ? "#7b80a8" : "#fff6e0", 9); }); S.cr("momonga", t > OUT ? "happy" : "rest", bx + 2, by, {fx: false, shadow: false}); chick(S, t > OUT ? "cheer" : "rest", 66, 114); S.cr("owl", "rest", 112, 114, {fx: false}); }; })()};
-GAMES.listen = {name: ["LISTENING", "BOOTH"], line: ["Listen to the radio,", "find what it said!"], still: 1, scene: (function(){
-  var A3 = [["はい、どうぞ。", "はい、そうです。"], ["またあした。", "またあとで。"], ["おはよう！", "ありがとう！"]], STEP = 4;
-  return function(S){ var A = S.A, k = Math.floor(S.t / STEP) % 3, u = S.t % STEP, on = u < 1.9, ok = k % 2, i; D().barnBg(S, A, S.P, S.W, S.H, 62); A.use(S.g); D().radio(S, A, 66, 22, on); S.cr("hen", on ? "rest" : "happy", 16, 68, {fx: false}); chick(S, on ? "happy" : "cheer", 116, 69); for (i = 0; i < 2; i++) board(S, A3[k][i], 66, 82 + i * 20, 92, 15, !on && i === ok ? "#c8e6b0" : "#fff6e0", 9); S.cr("cat0", "rest", 14, 117, {fx: false}); S.cr("baby0", "rest", 122, 117, {fx: false}); }; })()};
-GAMES.echo = {name: ["ECHO", "BOOTH"], line: ["Listen, then call it", "across the valley!"], still: .8, scene: (function(){
-  var W = ["おーい！", "げんき？", "やっほー！"], STEP = 4.4;
+    T.forEach(function(q, i){ var a = .5 + i * STEP, v = ease((t - a) / .7), on = t > OUT + i * .25 && t < LOOP - .5, x = lerp(FROM[i][0], q[1], v), y = lerp(FROM[i][1], 40, v), w = N ? q[0].length * 5 + 9 : q[0].length * 9 + 5; if (t > LOOP - .5){ v = ease((t - LOOP + .5) / .5); x = lerp(q[1], FROM[i][0], v); y = lerp(40, FROM[i][1], v); } if (v > .95 && t < LOOP - .5) A.box(x, 28, 1, 6, "#c98f5c"); q.d = [x, y, w, on]; if (on) L.push([x, y, 26]); if (t > a && t < a + .75){ bx = x; by = y - 9; } });
+    L.push([66, 104, 34]); A.light(S, .3, L); A.use(S.g); T.forEach(function(q){ var d = q.d; board(S, q[0], d[0], d[1], d[2], 15, d[3] ? "#ffe08a" : d[1] < 50 ? "#7b80a8" : "#fff6e0", 9); }); S.cr("momonga", t > OUT ? "happy" : "rest", bx + 2, by, {fx: false, shadow: false}); chick(S, t > OUT ? "cheer" : "rest", 66, 114); S.cr("owl", "rest", 112, 114, {fx: false}); }; };
+GAMES.build = {name: ["SENTENCE", "BUILDER"], line: ["Hang the words in order", "and light the lanterns!"], still: 5.2, scene: MAKE.build()};
+MAKE.listen = function(N, N2){
+  var A3 = N || [["はい、どうぞ。", "はい、そうです。"], ["またあした。", "またあとで。"], ["おはよう！", "ありがとう！"]], STEP = 4;
+  return function(S){ var A = S.A, k = Math.floor(S.t / STEP) % 3, u = S.t % STEP, on = u < 1.9, ok = k % 2, i; D().barnBg(S, A, S.P, S.W, S.H, 62); A.use(S.g); D().radio(S, A, 66, 22, on); S.cr("hen", on ? "rest" : "happy", 16, 68, {fx: false}); chick(S, on ? "happy" : "cheer", 116, 69); for (i = 0; i < 2; i++) board(S, A3[k][i], 66, 82 + i * 20, 92, 15, !on && i === ok ? "#c8e6b0" : "#fff6e0", 9); S.cr("cat0", "rest", 14, 117, {fx: false}); S.cr("baby0", "rest", 122, 117, {fx: false}); }; };
+GAMES.listen = {name: ["LISTENING", "BOOTH"], line: ["Listen to the radio,", "find what it said!"], still: 1, scene: MAKE.listen()};
+MAKE.echo = function(N, N2){
+  var W = N || ["おーい！", "げんき？", "やっほー！"], STEP = 4.4;
   return function(S){ var A = S.A, k = Math.floor(S.t / STEP) % 3, u = S.t % STEP, a = u < 1.8, i, q; D().valley(S, A, S.P, S.W, S.H, 88); A.use(S.g); S.cr("shiba", a ? "happy" : "rest", 108, 110, {flip: true, fx: false}); chick(S, a ? "rest" : u < 3.4 ? "happy" : "cheer", 22, 111);
-    for (i = 0; i < 3; i++){ var v = S.rm ? .25 + i * .28 : (u * .9 + i / 3) % 1, x = a ? 92 - v * 52 : 36 + v * 52, h = 5 + v * 10; S.g.globalAlpha = 1 - v * .7; for (q = -h; q <= h; q += 2) A.box(x + (a ? -1 : 1) * Math.sqrt(1 - q * q / (h * h + 1)) * 5, 100 + q, 2, 2, a ? "#fff" : "#ffd65c"); S.g.globalAlpha = 1; } board(S, W[k], a ? 92 : 42, 40, 62, 18, a ? "#fff6e0" : "#ffe9a8", 11); A.box(a ? 98 : 34, 50, 4, 4, a ? "#fff6e0" : "#ffe9a8"); }; })()};
-GAMES.beat = {name: ["BEAT", "CHALLENGE"], line: ["Say each word", "right on the beat!"], still: 1.55, scene: (function(){
-  var W = [["ねこ", "cat0"], ["いぬ", "corgi"], ["とり", "shimaenaga"], ["くま", "bear"]];
-  return function(S){ var A = S.A, b = Math.floor(S.t * 2.2) % 6, lit = b < 4 ? b : -1, i; D().stageBg(S, A, S.P, S.W, S.H, 78); A.use(S.g); for (i = 0; i < 4; i++){ var x = 18 + i * 32, on = i <= lit; A.ob(x - 14, 12, 28, 46, on ? "#ffd65c" : "#f3e4c4"); S.g.save(); S.g.beginPath(); S.g.rect(x - 14, 12, 28, 32); S.g.clip(); S.cr(W[i][1], "rest", x, 42, {f: 0, shadow: false, fx: false}); S.g.restore(); A.use(S.g); S.jp(W[i][0], x, 51, 9, K); } S.cr2 = S.cr; D().band(S, A, S.W, 102, lit); chick(S, "happy", 66, 119); }; })()};
+    for (i = 0; i < 3; i++){ var v = S.rm ? .25 + i * .28 : (u * .9 + i / 3) % 1, x = a ? 92 - v * 52 : 36 + v * 52, h = 5 + v * 10; S.g.globalAlpha = 1 - v * .7; for (q = -h; q <= h; q += 2) A.box(x + (a ? -1 : 1) * Math.sqrt(1 - q * q / (h * h + 1)) * 5, 100 + q, 2, 2, a ? "#fff" : "#ffd65c"); S.g.globalAlpha = 1; } board(S, W[k], a ? 92 : 42, 40, 62, 18, a ? "#fff6e0" : "#ffe9a8", 11); A.box(a ? 98 : 34, 50, 4, 4, a ? "#fff6e0" : "#ffe9a8"); }; };
+GAMES.echo = {name: ["ECHO", "BOOTH"], line: ["Listen, then call it", "across the valley!"], still: .8, scene: MAKE.echo()};
+MAKE.beat = function(N, N2){
+  var W = N || [["ねこ", "cat0"], ["いぬ", "corgi"], ["とり", "shimaenaga"], ["くま", "bear"]];
+  return function(S){ var A = S.A, b = Math.floor(S.t * 2.2) % 6, lit = b < 4 ? b : -1, i; D().stageBg(S, A, S.P, S.W, S.H, 78); A.use(S.g); for (i = 0; i < 4; i++){ var x = 18 + i * 32, on = i <= lit; A.ob(x - 14, 12, 28, 46, on ? "#ffd65c" : "#f3e4c4"); S.g.save(); S.g.beginPath(); S.g.rect(x - 14, 12, 28, 32); S.g.clip(); S.cr(W[i][1], "rest", x, 42, {f: 0, shadow: false, fx: false}); S.g.restore(); A.use(S.g); S.jp(W[i][0], x, 51, 9, K); } S.cr2 = S.cr; D().band(S, A, S.W, 102, lit); chick(S, "happy", 66, 119); }; };
+GAMES.beat = {name: ["BEAT", "CHALLENGE"], line: ["Say each word", "right on the beat!"], still: 1.55, scene: MAKE.beat()};
 
 /* ---------- Practice and Flashcards: their living scenes (lesson-scenes.js), playing by themselves; under them the answers, or the cards ---------- */
 function live(name, d, play){ var ctl = null, box, last = 0, k = 0; return function(S){ if (!ctl){ box = document.createElement("div"); box.style.cssText = "position:absolute;left:-9999px;top:0;width:276px;height:168px;overflow:hidden"; box.setAttribute("aria-hidden", "true"); document.body.appendChild(box); ctl = root.LessonScenes.mount(box, name, d()); play(ctl, 0); k = 1; last = S.t; }
@@ -297,7 +305,7 @@ function mount(kind, title, o){
   function mus(){ var on = AFX.musicOn(); return '<button class="iconbtn' + (on ? "" : " off") + '" id="mus" aria-pressed="' + on + '" aria-label="Music" title="Music ' + (on ? "on" : "off") + '"><span aria-hidden="true">♪</span></button>'; }
   function snd(){ var on = AFX.soundOn(); return '<button class="iconbtn" id="snd" aria-pressed="' + on + '" aria-label="Sound effects" title="Sound ' + (on ? "on" : "off") + '"><span aria-hidden="true">' + (on ? "🔊" : "🔇") + "</span></button>" + (MU ? mus() : ""); }
   app.className = "wrap rg lsw"; app.id = "app";
-  app.innerHTML = '<h1 class="sr-only">' + title + '</h1><div class="rg-bar"><a class="btn small bk" href="index.html" id="back"><span aria-hidden="true">‹ </span>Arcade</a><span class="gt' + (title.length > 14 ? " lt" : "") + '" aria-hidden="true">' + title.toUpperCase() + '</span><span id="sndw" style="display:contents">' + snd() + "</span></div>" +
+  app.innerHTML = '<h1 class="sr-only">' + title + '</h1><div class="rg-bar"><a class="btn small bk" href="index.html" id="back"><span aria-hidden="true">‹ </span>Arcade</a><span class="gt' + (title.length > 11 ? " lt" : "") + '" aria-hidden="true">' + title.toUpperCase() + '</span><span id="sndw" style="display:contents">' + snd() + "</span></div>" +
     '<div class="rg-cab" id="cab"><div class="rg-scr" id="scr" style="cursor:default"><canvas id="cv" role="img" aria-label="' + title + ". " + GM.line.join(" ") + '"></canvas></div></div><p class="sr-only" id="res" role="status"></p>';
   document.getElementById("lg").insertAdjacentElement("beforebegin", app);
   cv = app.querySelector("#cv"); scr = app.querySelector("#scr"); live = app.querySelector("#res");
@@ -345,5 +353,5 @@ function mount(kind, title, o){
     result: function(r){ live.textContent = (r.big ? r.big + " " : r.first ? "Perfect! " : "Well done! ") + r.say + (r.tickets ? " " + r.tickets + "." : ""); card.refresh(); panel(); lines(); root.scrollTo(0, 0); tune(); },
     _t: function(v){ S.t = v; draw(); }};
 }
-root.LessonStart = {GAMES: GAMES, ABOUT: ABOUT, pausing: pausing, has: function(k){ return !!GAMES[k]; }, mount: function(){ return (root.LessonStart.ui = mount.apply(null, arguments)); }, ui: null};
+root.LessonStart = {GAMES: GAMES, MAKE: MAKE, ABOUT: ABOUT, pausing: pausing, has: function(k){ return !!GAMES[k]; }, mount: function(){ return (root.LessonStart.ui = mount.apply(null, arguments)); }, ui: null};
 })(window);

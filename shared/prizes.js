@@ -296,7 +296,7 @@ P.today = today;
 /* ---------- earning ---------- */
 /* score points for one ticket, by board family (the part before the dot) */
 var UNIT = {practice: 2, today: 400, blitz: 400, survival: 400, boss: 400, mix: 400,
-  sprint: 80, match: 80, rain: 80, type: 80, pop: 80, prep: 80, spell: 80, pairs: 80, pairen: 80, partner: 80, build: 80, listen: 80, echo: 80, beat: 300,
+  sprint: 80, match: 80, rain: 80, type: 80, pop: 80, prep: 80, spell: 80, pairs: 80, pairen: 80, partner: 80, build: 80, listen: 80, echo: 80, beat: 300, sprinten: 80, rainen: 80, herd: 80, builden: 80, listenen: 80, echoen: 80, beaten: 300,
   color: 1500, colorplay: 1500, bug: 1500, timeline: 1500, coop: 1500, coopplay: 1500, stress: 1000, lesson: 100};
 P.UNIT = UNIT;
 function fam(key){ return String(key || "").split(".")[0]; }
@@ -431,7 +431,7 @@ P.skin = function(){ return BY[P.load().wear.skin] || BY[DEF.skin]; };
 P.shade = function(hex, k){ k = k || P.skin(); if (k.h === undefined) return hex; var n = parseInt(hex.slice(1), 16), r = (n >> 16) / 255, g = (n >> 8 & 255) / 255, b = (n & 255) / 255, M = Math.max(r, g, b), m = Math.min(r, g, b), L = (M + m) / 2, S = M === m ? 0 : (M - m) / (1 - Math.abs(2 * L - 1));
   S = Math.min(1, S * k.s); L = L < .6 ? L * k.l : L; var c = (1 - Math.abs(2 * L - 1)) * S, h = k.h / 60, x = c * (1 - Math.abs(h % 2 - 1)), q = h < 1 ? [c, x, 0] : h < 2 ? [x, c, 0] : h < 3 ? [0, c, x] : h < 4 ? [0, x, c] : h < 5 ? [x, 0, c] : [c, 0, x]; return "#" + q.map(function(v){ v = Math.round((v + L - c / 2) * 255); return (v < 16 ? "0" : "") + v.toString(16); }).join(""); };
 P.applySkin = function(k){ var R = root.document && document.documentElement, t; if (!R) return; k = k || P.skin(); P.TINT.forEach(function(x){ if (k.h === undefined) R.style.removeProperty("--a-" + x); else R.style.setProperty("--a-" + x, P.shade("#" + x, k)); }); R.setAttribute("data-skin", k.id.slice(5)); t = document.querySelector('meta[name="theme-color"]'); if (t) t.setAttribute("content", P.shade("#120e24", k)); };
-if (root.location && /\/arcade\//.test(location.pathname)) try { P.applySkin(); } catch(e){}
+if (root.location && /\/arcade\/|\/labs\/(kanji|chick)\.html/.test(location.pathname)) try { P.applySkin(); } catch(e){}
 /* the data hook for the games (Coop Corners): the hat the chick wears, or null */
 P.hat = function(){ var id = P.load().wear.hat, it = id && BY[id]; return it ? {id: it.id, name: it.name, rows: it.rows, pal: PAL, anchor: {headRow: 4, centerX: 10}} : null; };
 

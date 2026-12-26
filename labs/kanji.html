@@ -13,9 +13,15 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=h5ff7570131">
 <link rel="stylesheet" href="../shared/style.css?v=hf844dcb1e1">
-<script src="../shared/engine.js?v=h318712666c"></script>
+<script src="../shared/engine.js?v=h37f43a8268"></script>
 <script src="../shared/icons.js?v=hf4cc389c02"></script>
 <script src="../shared/kanjilab.js?v=hdce0828619"></script>
+<script src="../shared/arcadefx.js?v=h6692cae76e"></script>
+<script src="../shared/chickpix.js?v=h21f3bbd73d"></script>
+<script src="../shared/prizes.js?v=h45c28721ee"></script>
+<script src="../shared/critters.js?v=h66c6faf01c"></script>
+<script src="../shared/advart.js?v=he7c4737057"></script>
+<script src="../shared/lantern.js?v=hbe13ce56bf"></script>
 <script src="../data/lab-kanji.js?v=h6dae0c5bb4"></script>
 <style>
 [lang="ja"]{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic UI","Yu Gothic","Meiryo",var(--body);font-feature-settings:normal}
@@ -62,23 +68,30 @@ a.deck:hover{border-color:var(--lupine)}
 .rate .btn.primary small{color:var(--bg)}
 .keyhint{font-size:.8em;color:var(--soft);text-align:center}
 @media (hover:none){.keyhint{display:none}}
-.full{display:grid;gap:10px;border-top:1px dashed var(--line);padding-top:12px}
-.full .head{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.full{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;border-top:1px dashed var(--line);padding-top:12px}
+.full .head{display:grid;gap:4px;justify-items:center;text-align:center}
+/* one speaker per card (no lang on .bigw: md() marks the Japanese itself, and marking it twice gave two speakers); the reading has the same sound, so it has none; the empty space on the left keeps the word itself in the middle */
+.full .head .ttsb{font-size:21px;margin:0 0 0 9px}
+.full .head .big:has(.ttsb),.full .head .bigw:has(.ttsb){padding-left:44px}
+.full .head:has(.bigw .ttsb) .rd .ttsb,.full .head:has(.big .ttsb) .rd .ttsb{display:none}
+.full .head .rd{font-size:1.12em}
+.full .tags{justify-content:center}.full>p{text-align:center;text-wrap:balance}
 .full .big{font-size:64px;line-height:1.1}
-.full .bigw{font-size:40px;line-height:1.6}
+.full .bigw{font-size:max(21px,min(40px,calc((min(100vw,620px) - 168px)/var(--n,4))));line-height:1.6}
 .full .means{font-weight:700;font-size:1.08em}
-.full dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;align-items:baseline}
+.full dl{margin:0;max-width:100%;justify-self:center;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;align-items:baseline}
 .full dt{font-size:.82em;color:var(--soft)}
 .full dd{margin:0;overflow-wrap:anywhere}
 .full dd [lang="ja"]{font-size:1.12em}
 .exs{display:grid;gap:6px;margin:0;padding:0;list-style:none}
-.exs li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;align-items:baseline;background:var(--bg);border-radius:10px;padding:6px 10px}
+.exs li{display:grid;grid-template-columns:fit-content(58%) minmax(0,1fr);gap:4px 12px;align-items:baseline;background:var(--bg);border-radius:10px;padding:6px 10px}
 .exs .w{font-size:1.45em;line-height:1.7}
 .exs .w rt{font-size:.5em}
 .exs .g{font-size:.92em}
 .exs .g [lang="ja"]{color:var(--soft)}
+.fb,#after .qcard>div>b,.report{text-align:center}#after .qcard>div:has(>b){text-align:center}.report{justify-self:center}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
-.senses{margin:0;padding-left:22px;display:grid;gap:3px}
+.senses{justify-self:center;margin:0;padding-left:22px;display:grid;gap:3px}
 .browse{display:flex;flex-wrap:wrap;gap:6px}
 .browse button{border:1.5px solid var(--line);background:var(--panel);border-radius:10px;padding:4px 9px;font-size:1.2em;line-height:1.4;color:var(--ink)}
 .browse button.b1,.browse button.b2{border-color:var(--gold)}
@@ -104,8 +117,10 @@ div.how>p{margin:0 0 8px}
 .seg3 button:focus-visible{outline:2px solid var(--lupine);outline-offset:-2px}
 .big2{font-family:var(--display);font-size:clamp(40px,10vw,64px);font-weight:800;line-height:1}
 </style>
+<link rel="stylesheet" href="../arcade/os.css?v=ha00b0c2827">
+<link rel="stylesheet" href="../shared/lantern.css?v=h9f44ef03f5">
 </head>
-<body>
+<body class="os ll">
 <main class="wrap" id="app" aria-live="polite"><p class="muted">Loading…</p></main>
 <script>
 (function(){
@@ -140,43 +155,54 @@ var HOW = '<div class="how"><h2 class="howh">How this works</h2>'+
   '<p><b>Keys.</b> On a keyboard: <kbd>1</kbd>–<kbd>4</kbd> to answer, <kbd>Space</kbd> to show the answer, then <kbd>A</kbd> Again, <kbd>G</kbd> Good, <kbd>E</kbd> Easy, <kbd>K</kbd> Known well. For kana, type the rōmaji and press <kbd>Enter</kbd>.</p>'+
   '</div></details></div>';
 
+/* ---------- lanterns (owner, 26 Dec 2026): gray = new, brown = learning, gold = known well ---------- */
+var LN = window.Lantern;
+function face(it){ return it.kind === "kana" ? it.q : it.kind === "kanji" ? it.c : it.w; }
+function lit(s, it){ return KL.isKnown(s, it.key) ? 2 : s.c[it.key] ? 1 : 0; }
+var LIT = ["", "half", "on"], LITS = ["new", "learning", "known well"];
+/* twelve of a deck for the picture: the last ones you know, then what comes next */
+function twelve(s, id){ var L = KL.deckById[id].items.filter(function(it){ return face(it).length < 3; }), n = 0; while (n < L.length && KL.isKnown(s, L[n].key)) n++; var a = Math.max(0, Math.min(L.length - 12, n - 7)); return L.slice(a, a + 12).map(function(it){ return {t: face(it), s: lit(s, it)}; }); }
+/* the deck for the big button: the last one you used, if it still has cards today; or else the first one with cards that you have started; a new learner starts with Hiragana */
+function current(s){ var ids = SECTIONS.reduce(function(a, x){ return a.concat(x[2]); }, []), now = Date.now(), td = today(), C = {}; ids.forEach(function(id){ C[id] = KL.counts(s, id, now, td); }); function open(id){ return C[id] && C[id].due + C[id].newToday > 0; }
+  if (open(s.set.last)) return s.set.last; var started = ids.filter(function(id){ return C[id].seen > 0; }); return started.filter(function(id){ return C[id].due > 0; })[0] || started.filter(open)[0] || s.set.last || started[0] || "kl-hiragana"; }
+function todayText(c){ return [c.due ? c.due + " to review" : "", c.newToday ? c.newToday + " new" : ""].filter(Boolean).join(", "); }
+
 /* ---------- home: deck picker ---------- */
 function home(){
   setTitle("Kanji Lab");
-  var s = ks(), now = Date.now(), td = today(), dueAll = 0;
-  var h = '<div class="stack">'+(FROMARC ? '<a class="small" href="../arcade/">← Arcade</a>' : '<a class="small" href="index.html">← All labs</a>')+'<div><div class="eyebrow">Labs</div><h1>Kanji Lab</h1>'+
-    '<p class="lead">A short review each day for kana, kanji and words, JLPT N5 to N3. Cards come back just before you’d forget them.</p><p>New to Japanese? Start with <b>Hiragana</b>.</p></div>';
-  h += '<div class="grpdecks">'+SECTIONS.map(function(sec){
-    return '<section><h2>'+esc(sec[0])+'</h2><p class="small muted" style="margin-bottom:8px">'+esc(sec[1])+'</p><div class="decks">'+sec[2].map(function(id){
-      var dk = KL.deckById[id], c = KL.counts(s, id, now, td); dueAll += c.due;
-      return '<a class="deck" href="#'+id+'" data-deck="'+id+'"><span class="top"><span class="gl" lang="ja" aria-hidden="true">'+esc(GLYPH[id])+'</span><b>'+esc(dk.t)+'</b></span>'+
-        '<span class="small">'+esc(dk.blurb)+'</span>'+
-        '<span class="nums">'+plural(c.total, "card")+' · <strong>'+c.due+' due today</strong> · '+c.newToday+' new'+(c.learned ? ' · '+c.learned+' known well' : '')+'</span>'+
-        '<span class="bar" aria-hidden="true"><i style="width:'+Math.round(100 * c.learned / Math.max(1, c.total))+'%"></i></span></a>';
-    }).join("")+'</div></section>';
-  }).join("")+'</div>';
+  var s = ks(), now = Date.now(), td = today(), id = current(s), cur = KL.counts(s, id, now, td), n = cur.due + cur.newToday, first = !Object.keys(s.c).length;
+  var h = '<div class="stack">'+(FROMARC ? '<a class="btn small pz-back ll-back" href="../arcade/">‹ Back to the Arcade</a>' : '<a class="btn small pz-back ll-back" href="index.html">‹ All labs</a>')+LN.sign("Kanji Lab", "Light the lanterns!")+'<div class="ll-pic" id="pic"></div>'+
+    (n ? '<button type="button" class="ll-go" data-today="'+id+'">'+(first ? "Start here" : "Today’s cards")+' ▶<small>'+esc(KL.deckById[id].t)+': '+todayText(cur)+'</small></button>' : '<button type="button" class="ll-go" disabled>All done for today!<small>Come back tomorrow, or choose another deck.</small></button>')+
+    '<p class="ll-foot">A short review each day for kana, kanji and words. Every card you know well lights a lantern.</p>';
+  h += '<section class="ll-sec"><h2>Choose a deck</h2>'+SECTIONS.map(function(sec){
+    return '<h3>'+esc(sec[0])+'</h3><div class="ll-dks'+(sec[2].length > 2 ? " three" : "")+'">'+sec[2].map(function(id2){
+      var dk = KL.deckById[id2], c = KL.counts(s, id2, now, td), g = c.learned === c.total ? "on" : c.seen ? "half" : "";
+      return '<a class="ll-dk'+(id2 === id ? " cur" : "")+'" href="#'+id2+'" data-deck="'+id2+'"><span class="gl '+g+'" lang="ja" data-nosay aria-hidden="true">'+esc(GLYPH[id2])+'</span><b>'+esc(dk.t)+'</b><span class="n">'+c.learned+' of '+c.total+(c.due ? '<br><strong>'+c.due+' due today</strong>' : '')+'</span><span class="ll-bar" aria-hidden="true"><i style="width:'+Math.round(100 * c.learned / Math.max(1, c.total))+'%"></i></span></a>'; }).join("")+'</div>';
+  }).join("")+'</section>';
   h += HOW + CREDIT + '</div>';
-  app.innerHTML = h;
+  app.innerHTML = h; LN.lanterns(document.getElementById("pic"), twelve(s, id));
   window.scrollTo(0, 0);
 }
 
 /* ---------- one deck ---------- */
+var MANY = 60, allOf = null;
 function deckView(id){
-  var dk = KL.deckById[id], s = ks(), c = KL.counts(s, id, Date.now(), today());
+  var dk = KL.deckById[id], s = ks(), c = KL.counts(s, id, Date.now(), today()), n = c.due + c.newToday;
   setTitle(dk.t);
-  var h = '<div class="stack"><a class="small" href="#">← All decks</a><div><div class="eyebrow">Kanji Lab · '+esc(dk.kind === "kana" ? "Kana" : dk.kind === "kanji" ? "Kanji" : "Words")+'</div><h1>'+esc(dk.t)+'</h1><p class="muted">'+esc(dk.blurb)+'</p></div>'+
-    '<div class="tiles"><div><b>'+c.due+'</b><span>due today</span></div><div><b>'+c.newToday+'</b><span>new today</span></div><div><b>'+c.learned+'</b><span>known well</span></div><div><b>'+c.total+'</b><span>cards</span></div></div>';
-  var n = c.due + c.newToday;
-  h += n ? '<div class="row"><button class="btn primary" id="start">Start today’s review ('+plural(n, "card")+')</button></div>'
-         : '<div class="card stack"><b>All done for today 🎉</b><span class="small">'+(c.fresh ? 'You’ve had today’s new cards. ' : 'You’ve met every card in this deck. ')+'Reviews come back on their own schedule, so come back tomorrow.</span>'+(c.fresh ? '<div class="row"><button class="btn small" id="extra">Learn 5 more new cards now</button></div>' : '')+'</div>';
-  h += '<div class="row small"><span>New cards a day (each deck):</span><div class="seg3" role="group" aria-label="New cards a day">'+KL.NEW_CHOICES.map(function(v){ return '<button type="button" data-nw="'+v+'" aria-pressed="'+(s.set.nw === v)+'">'+v+'</button>'; }).join("")+'</div></div>';
+  var h = '<div class="stack"><a class="btn small pz-back ll-back" href="#">‹ All decks</a>'+LN.sign(dk.t, c.learned + " of " + c.total + " lanterns lit")+
+    (n ? '<button type="button" class="ll-go" id="start">Today’s cards ▶<small>'+todayText(c)+'</small></button>'
+       : '<button type="button" class="ll-go" disabled>All done for today!<small>'+(c.fresh ? 'You’ve had today’s new cards.' : 'You’ve met every card in this deck.')+' Reviews come back on their own days.</small></button>'+(c.fresh ? '<button class="btn small ll-more" id="extra">Learn 5 more new cards now</button>' : ''));
+  var sorted = dk.items, cut = sorted.length > MANY + 20 && allOf !== id, shown = cut ? sorted.slice(0, MANY) : sorted, words = dk.kind === "vocab";
+  if (cut){ var seenTo = 0; sorted.forEach(function(it, i){ if (s.c[it.key]) seenTo = i + 1; }); shown = sorted.slice(0, Math.max(MANY, Math.min(sorted.length, seenTo + 10))); cut = shown.length < sorted.length; }
+  h += '<section class="ll-sec browsebox" aria-labelledby="bh"><h2 id="bh">Your lanterns</h2><div class="ll-key"><span><i class="on"></i>Known well</span><span><i class="half"></i>Learning</span><span><i></i>New</span></div><p>'+esc(dk.blurb)+' Tap one to see its card.'+(words ? ' A dashed line marks a news word.' : '')+'</p><div class="browse ll-ls'+(words ? " words" : "")+'">'+shown.map(function(it){
+    var k = lit(s, it);
+    return '<button type="button" data-show="'+esc(it.key)+'" lang="ja" class="ll-l '+LIT[k]+(it.nw ? " nw" : "")+'" title="'+LITS[k]+(it.nw ? ', news word' : '')+'">'+esc(face(it))+'<span class="sr-only" lang="en">, '+LITS[k]+'</span></button>';
+  }).join("")+'</div>'+(cut ? '<button type="button" class="btn small ll-more" id="showall">Show all '+c.total+'</button>' : '')+
+    '<div class="row"><button type="button" class="btn small" id="selmode" aria-pressed="false">Select several</button></div><div class="selbar" id="selbar" hidden><span class="n" id="seln">0 selected</span><button type="button" class="btn small" id="selnew">Select all not known</button><button type="button" class="btn small" id="selclear">Clear</button><button type="button" class="btn small primary" id="selmark" disabled>Mark known well</button></div></section>';
   var fr = s.full && s.full[id], unknown = dk.items.filter(function(it){ return !KL.isKnown(s, it.key); }).length;
-  h += '<div class="card fullrun"><b>Go through every card</b><span class="small">No schedule and no daily limit: see every card in this deck once, in order. Mark the ones you know well as you go, and leave whenever you like; it saves your place.'+(unknown < c.total ? ' Cards already known well are skipped.' : '')+'</span><div class="row">'+
-    (fr && fr.pos > 0 && fr.pos < dk.items.length ? '<button class="btn primary" id="fullgo">Continue (card '+(fr.pos + 1)+' of '+dk.items.length+')</button><button class="btn small" id="fullnew">Start over</button>' : '<button class="btn" id="fullgo">Start a full run ('+plural(unknown, "card")+')</button>')+'</div></div>';
-  h += '<section class="stack browsebox" aria-labelledby="bh"><div class="row" style="justify-content:space-between;align-items:center"><h2 id="bh" style="margin:0">All cards</h2><button type="button" class="btn small" id="selmode" aria-pressed="false">Select several</button></div><p class="small muted" style="margin:0">'+plural(c.seen, "card")+' started. Tap a card to see it and mark it known well, or use <b>Select several</b> to mark many at once. Gold border: learning; green: known well.'+(dk.kind === "vocab" ? ' A dashed border marks a news word.' : '')+'</p><div class="browse'+(dk.kind === "vocab" ? " words" : "")+'">'+dk.items.map(function(it){
-    var cc = s.c[it.key], lab = it.kind === "kana" ? it.q : it.kind === "kanji" ? it.c : it.w;
-    return '<button type="button" data-show="'+esc(it.key)+'" lang="ja" class="'+(cc ? "b" + cc.b : "")+(it.nw ? " nw" : "")+'"'+(it.nw ? ' title="News word"' : '')+'>'+esc(lab)+'</button>';
-  }).join("")+'</div><div class="selbar" id="selbar" hidden><span class="n" id="seln">0 selected</span><button type="button" class="btn small" id="selnew">Select all not known</button><button type="button" class="btn small" id="selclear">Clear</button><button type="button" class="btn small primary" id="selmark" disabled>Mark known well</button></div></section>';
+  h += '<section class="ll-sec fullrun"><h2>Go through every card</h2><p>See every card in this deck once, in order, with no daily limit. It saves your place.'+(unknown < c.total ? ' Cards you know well are skipped.' : '')+'</p><div class="row">'+
+    (fr && fr.pos > 0 && fr.pos < dk.items.length ? '<button class="btn" id="fullgo">Go on (card '+(fr.pos + 1)+' of '+dk.items.length+')</button><button class="btn small" id="fullnew">Start over</button>' : '<button class="btn" id="fullgo">Start ('+plural(unknown, "card")+')</button>')+'</div></section>';
+  h += '<section class="ll-sec"><h2>New cards a day</h2><p>For each deck.</p><div class="row"><div class="seg3" role="group" aria-label="New cards a day">'+KL.NEW_CHOICES.map(function(v){ return '<button type="button" data-nw="'+v+'" aria-pressed="'+(s.set.nw === v)+'">'+v+'</button>'; }).join("")+'</div></div></section>';
   h += HOW + CREDIT + '</div>';
   app.innerHTML = h;
   window.scrollTo(0, 0);
@@ -188,9 +214,9 @@ function kanaRow(r){ return r.map(function(x){ return ja(x); }).join("、"); }
 function fullCard(it){
   var h = '<div class="full">';
   if (it.kind === "kana"){
-    h += '<div class="head"><span class="big" lang="ja">'+esc(it.q)+'</span><span><span class="means">'+esc(it.ro)+'</span>'+(it.also.length ? ' <span class="small muted">(also '+esc(it.also.join(", "))+')</span>' : '')+'<br><span class="small muted">'+esc(KL.GROUP[it.grp])+' · '+(it.script === "h" ? "katakana" : "hiragana")+': '+ja(it.pair)+'</span></span></div>';
+    h += '<div class="head"><span class="big"><span lang="ja">'+esc(it.q)+'</span></span><span><span class="means">'+esc(it.ro)+'</span>'+(it.also.length ? ' <span class="small muted">(also '+esc(it.also.join(", "))+')</span>' : '')+'<br><span class="small muted">'+esc(KL.GROUP[it.grp])+' · '+(it.script === "h" ? "katakana" : "hiragana")+': <span class="rd" style="font-size:1em">'+ja(it.pair)+'</span></span></span></div>';
   } else if (it.kind === "kanji"){
-    h += '<div class="head"><span class="big" lang="ja">'+esc(it.c)+'</span><span><span class="means">'+esc(it.m.join("; "))+'</span><br><span class="small muted">'+esc(it.l)+' · '+plural(it.s, "stroke")+'</span></span></div><dl>';
+    h += '<div class="head"><span class="big"><span lang="ja">'+esc(it.c)+'</span></span><span><span class="means">'+esc(it.m.join("; "))+'</span><br><span class="small muted">'+esc(it.l)+' · '+plural(it.s, "stroke")+'</span></span></div><dl>';
     if (it.on.length) h += '<dt>On</dt><dd>'+kanaRow(it.on)+'</dd>';
     if (it.kun.length) h += '<dt>Kun</dt><dd>'+kanaRow(it.kun)+'</dd>';
     if (it.xo.length || it.xk.length) h += '<dt>Also</dt><dd class="small">'+kanaRow(it.xo.concat(it.xk))+'</dd>';
@@ -198,7 +224,7 @@ function fullCard(it){
     if (it.ex.length) h += '<ul class="exs" aria-label="Example words">'+it.ex.map(function(e){ return '<li><span class="w">'+md(e[0])+'</span><span class="g">'+ja(e[1])+'<br>'+esc(e[2])+'</span></li>'; }).join("")+'</ul>';
   } else {
     var tags = KL.posLabel(it.pt).map(function(t){ return '<span class="chip">'+esc(t)+'</span>'; });
-    h += '<div class="head"><span class="bigw" lang="ja">'+md(it.f)+'</span><span>'+ja(it.r)+'<br><span class="small muted">'+esc(it.l)+'</span></span></div>';
+    h += '<div class="head"><span class="bigw" style="--n:'+Math.max(it.w.length, it.r.length * .7)+'">'+md(it.f)+'</span><span><span class="rd">'+ja(it.r)+'</span><br><span class="small muted">'+esc(it.l)+'</span></span></div>';
     h += '<ol class="senses">'+it.m.map(function(m){ return '<li>'+esc(m)+'</li>'; }).join("")+'</ol>';
     if (it.nw) tags.unshift('<span class="chip nwchip">News word</span>');
     if (tags.length) h += '<div class="tags">'+tags.join("")+'</div>';
@@ -216,18 +242,22 @@ function fullCard(it){
 }
 
 /* ---------- review session ---------- */
+var GO = null;   // a deck whose cards start at once (the big button on the first page)
 var S = null;   // {deck, queue:[keys], i, again:{}, done, q, answered, right}
 function startSession(id, extra){
   var s = ks(), td = today(), qu = KL.queue(s, id, Date.now(), td, ICA.shuffle);
   if (extra){ var dk = KL.deckById[id]; qu = {due:[], fresh:dk.items.filter(function(it){ return !s.c[it.key]; }).slice(0, 5).map(function(it){ return it.key; })}; }
+  s.set.last = id; ICA.save();
   S = {deck:id, queue:qu.due.concat(qu.fresh), nDue:qu.due.length, nNew:qu.fresh.length, i:0, again:{}, done:0, right:0};
   if (!S.queue.length){ deckView(id); return; }
   setTitle(KL.deckById[id].t + " · review");
   show();
 }
+/* today's cards as a string of lanterns: right ones are gold, the others brown */
+function hud(){ var L = S.queue.length, h = ""; S.lamps = S.lamps || []; if (L < 41) for (var i = 0; i < L; i++) h += '<i class="'+(i === S.i ? "now" : i < S.i ? S.lamps[i] ? "on" : "half" : "")+'"></i>'; return (h ? '<div class="ll-run" aria-hidden="true">'+h+'</div>' : '')+'<div class="hud"><span>Card '+(S.i + 1)+' / '+L+'</span><span class="small">'+S.nDue+' to review · '+S.nNew+' new</span></div>'; }
 /* a new card: first see it with its answer, then a quiz a few cards later */
 function meet(key, it){
-  app.innerHTML = '<div class="stack"><div class="hud"><span>Card '+(S.i + 1)+' / '+S.queue.length+'</span><span class="small">'+S.nDue+' review · '+S.nNew+' new</span></div><div class="qcard"><div class="eyebrow" style="text-align:center">New card: take a look first</div>'+fullCard(it)+'<div class="row" style="justify-content:center"><button class="btn primary" id="metit">Got it: quiz me soon →</button><button class="btn small ghost" id="metknow">I know this: quiz me now</button></div></div></div>';
+  app.innerHTML = '<div class="stack">'+hud()+'<div class="qcard"><div class="eyebrow" style="text-align:center">New card: take a look first</div>'+fullCard(it)+'<div class="row" style="justify-content:center"><button class="btn primary" id="metit">Got it: quiz me soon →</button><button class="btn small ghost" id="metknow">I know this: quiz me now</button></div></div></div>';
   document.getElementById("metit").focus({preventScroll:true});
 }
 function show(){
@@ -235,7 +265,7 @@ function show(){
   if (!c && !S.full && !(S.met = S.met || {})[key]){ S.meeting = key; meet(key, it); return; }
   S.meeting = null;
   S.q = KL.question(it, c ? c.n : 0); S.answered = false; S.ok = null;
-  var q = S.q, h = '<div class="stack"><div class="hud"><span>Card '+(S.i + 1)+' / '+S.queue.length+'</span><span class="small">'+S.nDue+' review · '+S.nNew+' new</span></div>';
+  var q = S.q, h = '<div class="stack">'+hud()+'';
   h += '<div class="qcard"><div class="eyebrow" style="text-align:center">'+(c ? "Review" : "New card")+'</div><div class="ask">'+esc(askText(q))+'</div>';
   if (q.type === "wword"){
     h += '<div class="prompt kana" lang="ja">'+esc(it.r)+'</div><div class="subprompt">'+esc(it.m[0])+'</div>';
@@ -273,7 +303,7 @@ function answer(i){
     if (i === null) ok = false;
     else { ok = !!q.opts[i].ok; if (!ok) btns[i].classList.add("wrong"); }
   }
-  S.answered = true; S.ok = ok; if (ok) S.right++;
+  S.answered = true; S.ok = ok; if (ok) S.right++; if (!S.full){ S.lamps = S.lamps || []; S.lamps[S.i] = ok; var lamp = document.querySelectorAll(".ll-run i")[S.i]; if (lamp) lamp.className = "now " + (ok ? "on" : "half"); }
   document.getElementById("reveal").hidden = true;
   var c = ks().c[it.key];
   var h = '<div class="qcard"><div class="fb '+(ok ? "ok" : "no")+'"><b>'+(ok ? "✓ Correct." : i === null ? "Here’s the answer." : "Not quite.")+'</b>'+
@@ -301,14 +331,16 @@ function rate(r){
   S.done++; S.i++;
   if (S.i < S.queue.length){ show(); window.scrollTo(0, 0); return; }
   var id = S.deck, c = KL.counts(ks(), id, Date.now(), today());
-  app.innerHTML = '<div class="stack"><div class="card stack" style="text-align:center;justify-items:center"><div class="eyebrow">Session done</div><div class="big2">'+S.done+'</div><p>cards reviewed. Each one comes back when it’s due: soon if it was tricky, later if it was easy.</p><p class="small muted">Known well in this deck: '+c.learned+' of '+c.total+'</p><div class="row" style="justify-content:center"><button type="button" class="btn primary" id="backdeck" data-deck="'+id+'">Back to the deck</button><a class="btn" href="#">All decks</a></div></div></div>';
-  S = null;
-  document.getElementById("backdeck").focus();
+  app.innerHTML = '<div class="stack">'+LN.sign("Well done!", c.learned + " of " + c.total + " lanterns lit")+'<div class="ll-pic" id="pic"></div><div class="card stack" style="text-align:center;justify-items:center"><div class="eyebrow">Today’s cards are done</div><div class="big2">'+S.done+'</div><p>cards reviewed. Each one comes back when it’s due: soon if it was tricky, later if it was easy.</p><p class="small muted">Known well in this deck: '+c.learned+' of '+c.total+'</p><div class="row" style="justify-content:center"><button type="button" class="btn primary" id="backdeck" data-deck="'+id+'">Back to the deck</button><a class="btn" href="#">All decks</a></div></div></div>';
+  S = null; LN.lanterns(document.getElementById("pic"), twelve(ks(), id), {party: true});
+  document.getElementById("backdeck").focus({preventScroll:true});
   window.scrollTo(0, 0);
 }
 
 /* ---------- events ---------- */
 app.addEventListener("click", function(e){
+  var go = e.target.closest("[data-today]"); if (go){ GO = go.getAttribute("data-today"); location.hash = GO; return; }
+  if (e.target.closest("#showall")){ allOf = location.hash.slice(1); var y = window.scrollY; deckView(allOf); window.scrollTo(0, y); return; }
   if (S && S.meeting && e.target.closest("#metit,#metknow")){ var mk = S.meeting; S.met[mk] = 1; if (e.target.closest("#metit")){ S.queue.splice(S.i, 1); S.queue.splice(Math.min(S.i + 3, S.queue.length), 0, mk); } show(); window.scrollTo(0, 0); return; }
   var t;
   if ((t = e.target.closest("[data-o]"))){ answer(+t.getAttribute("data-o")); return; }
@@ -405,17 +437,21 @@ function fullNext(knew){
 function fullEnd(){
   var id = S.deck, s = ks(), c = KL.counts(s, id, Date.now(), today()), done = S.done, known = S.known;
   s.full[id].pos = 0; ICA.save(); S = null;
-  app.innerHTML = '<div class="stack"><div class="card stack" style="text-align:center;justify-items:center"><div class="eyebrow">Full run complete</div><div class="big2">'+done+'</div><p>cards seen this time, '+known+' marked known well. Cards you didn’t know stay in the normal reviews, a few a day.</p><p class="small muted">Known well in this deck: '+c.learned+' of '+c.total+'</p><div class="row" style="justify-content:center"><button type="button" class="btn primary" id="backdeck" data-deck="'+id+'">Back to the deck</button><a class="btn" href="#">All decks</a></div></div></div>';
+  app.innerHTML = '<div class="stack">'+LN.sign("Well done!", c.learned + " of " + c.total + " lanterns lit")+'<div class="ll-pic" id="pic"></div><div class="card stack" style="text-align:center;justify-items:center"><div class="eyebrow">Full run complete</div><div class="big2">'+done+'</div><p>cards seen this time, '+known+' marked known well. Cards you didn’t know stay in the normal reviews, a few a day.</p><p class="small muted">Known well in this deck: '+c.learned+' of '+c.total+'</p><div class="row" style="justify-content:center"><button type="button" class="btn primary" id="backdeck" data-deck="'+id+'">Back to the deck</button><a class="btn" href="#">All decks</a></div></div></div>';
+  LN.lanterns(document.getElementById("pic"), twelve(ks(), id), {party: true});
   window.scrollTo(0, 0);
 }
 function route(){
   var id = location.hash.slice(1);
   S = null; SEL = null;
+  if (GO && GO === id){ GO = null; startSession(id); return; }
   if (id && KL.deckById[id]) deckView(id); else home();
 }
 window.addEventListener("hashchange", route);
 route();
 })();
 </script>
+<script src="../arcade/skins.js?v=he5c92be279"></script>
+<script src="../arcade/os.js?v=1"></script>
 </body>
 </html>

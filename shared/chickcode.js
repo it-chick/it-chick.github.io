@@ -393,20 +393,20 @@ CC.mount = function(app){
     clear(); document.title = "Chick Code · IT CHICK Academy"; host.className = "pintro cc";
     var st = store(), nextId = null; LAB.levels.forEach(function(l){ if (!nextId && !(st[l.id] && st[l.id].done)) nextId = l.id; });
     var doneN = LAB.levels.filter(function(l){ return st[l.id] && st[l.id].done; }).length;
-    var h = '<div class="pi-top"><a class="pi-skip cc-back" href="index.html">‹ All labs</a><span class="pi-title">CHICK CODE</span></div>' +
-      '<div class="cc-hero"><canvas width="60" height="24" aria-hidden="true"></canvas><div><h1>Chick Code</h1><p>Learn how programs work by guiding the IT Chick around town. You watch first, then fix, finish and write your own, and you end by typing real Python.</p></div></div>' +
-      '<div class="pi-box cc-still"><div class="pi-who">MUGI</div><img class="pi-face" alt="" src="' + ICA.base + 'shared/mascot/pixel/mugi-px-' + (doneN === LAB.levels.length ? "yay" : doneN ? "tip" : "hello") + '.webp"><p class="pi-text">' +
-        esc(doneN === LAB.levels.length ? "You finished every level! Play any of them again whenever you like." : doneN ? "Welcome back! You’ve finished " + doneN + " of " + LAB.levels.length + " levels. There’s no clock here, so take your time." : "Each new idea starts with a level where you just watch it run, one line at a time. Then you try it yourself. No clock, no score.") + '</p></div>';
+    var ARC = /[?&]from=arcade/.test(location.search), nx = LAB.levels.filter(function(l){ return l.id === nextId; })[0], all = doneN === LAB.levels.length, dn = {}, LN = root.Lantern; LAB.levels.forEach(function(l){ if (st[l.id] && st[l.id].done) dn[l.n] = 1; });
+    /* the lantern look (owner, 26 Dec 2026; shared/lantern.js): the levels are stones on the path, a finished one glows */
+    host.className = "pintro cc menu";
+    var h = '<div class="stack"><div class="cc-head"><a class="btn small pz-back ll-back" href="' + (ARC ? ICA.base + 'arcade/index.html">‹ Back to the Arcade' : 'index.html">‹ All labs') + '</a></div>' + LN.sign("Chick Code", "Your code moves the chick") + '<div class="ll-pic"></div>' +
+      '<a class="ll-go" href="#' + (nx || LAB.levels[0]).id + '">' + (all ? "Play again" : doneN ? "Go on" : "Start") + ' ▶<small>' + (nx ? "Level " + nx.n + ": " + esc(nx.title) : "You finished every level!") + '</small></a>' +
+      '<p class="ll-foot">' + (doneN ? doneN + " of " + LAB.levels.length + " levels done. There’s no clock here, so take your time." : "Learn how programs work, one step at a time. First you watch, then you fix and write your own, and at the end you type real Python. No clock, no score.") + '</p>';
     LAB.chapters.forEach(function(ch, ci){
       var ls = LAB.levels.filter(function(l){ return l.ch === ci; });
-      h += '<section class="cc-ch" aria-labelledby="cch' + ci + '"><h2 id="cch' + ci + '"><span>' + (ci + 1) + '</span> ' + esc(ch.t) + '</h2><p class="cc-chs">' + esc(ch.s) + '</p><div class="cc-lv">' +
-        ls.map(function(l){ var d = st[l.id] && st[l.id].done; return '<a href="#' + l.id + '" class="' + (d ? "done" : "") + (l.id === nextId ? " next" : "") + '"><b>' + l.n + '</b><span>' + esc(l.title) + '<em>' + KIND[CC.kind(l)] + '</em></span>' + (d ? '<i aria-label="done">✓</i>' : l.id === nextId ? '<i aria-label="next up">▶</i>' : '') + '</a>'; }).join("") + '</div></section>';
+      h += '<section class="ll-sec" aria-labelledby="cch' + ci + '"><h2 id="cch' + ci + '">' + (ci + 1) + ' · ' + esc(ch.t) + '</h2><p>' + esc(ch.s) + '</p><div class="ll-lvs">' +
+        ls.map(function(l){ var d = st[l.id] && st[l.id].done, nxt = l.id === nextId; return '<a href="#' + l.id + '"><span class="ll-l lv' + (d ? " on" : "") + (nxt ? " next" : "") + '">' + l.n + '</span><span class="tx"><b>' + esc(l.title) + '</b><em>' + KIND[CC.kind(l)] + (d ? " · done" : nxt ? " · next" : "") + '</em></span></a>'; }).join("") + '</div></section>';
     });
-    if (/[?&]from=arcade/.test(location.search)) h += '<p class="cc-foot"><a href="' + ICA.base + 'arcade/index.html">‹ Back to the Arcade</a></p>';
-    h += '<p class="cc-foot">' + doneN + ' / ' + LAB.levels.length + ' levels done · Your progress is saved on this device.</p>';
-    host.innerHTML = h;
-    host.querySelector(".pi-top").appendChild(soundControl());
-    var hc = host.querySelector(".cc-hero canvas"), x = hc.getContext("2d"); x.imageSmoothingEnabled = false; x.drawImage(P.SP.happy, 2, 2); x.drawImage(P.SP.mugi, 0, 0, 20, 22, 36, 2, 20, 22);
+    h += '<p class="ll-foot">Your progress is saved on this device.</p></div>';
+    host.innerHTML = h; host.querySelector(".cc-head").appendChild(soundControl());
+    LN.path(host.querySelector(".ll-pic"), {n: LAB.levels.length, done: dn, next: nx ? nx.n : LAB.levels.length + 1});
   }
 
   /* ---------------- one level ---------------- */

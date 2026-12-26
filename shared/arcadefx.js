@@ -209,6 +209,9 @@ AFX.MUGI["type"] = 6901; AFX.MUGI["type.timed"] = 9401; AFX.MUGI["type.endless"]
    the egg's flight) = 60 pairs: 2,200 + 300 × 49 = 16,900. Endless has no end. The old Time Attack board "pairs" kept
    times; it stays as it was, and the new one is pairs.timed (points). */
 AFX.MUGI["pairs.relaxed"] = 4301; AFX.MUGI["pairs.timed"] = 16901; AFX.MUGI["pairs.endless"] = 99999;
+/* The English language games (26 Dec 2026, arcade/langen.js), scored like the Japanese ones. Timed boards count a strong human pace: a meaning takes 2.2 s to read (27 right), a word 2.2 s to hear (41 caught).
+   Word Herd: 15 × (10 + 2 a streak step, max +10) = 270; Time Attack adds the whole seconds left (14 down to 9): 595. */
+(function(M){ for (var k in M) AFX.MUGI[k] = M[k]; })({"sprinten.relaxed": 471, "sprinten.timed": 661, "sprinten.endless": 99999, "rainen.relaxed": 1121, "rainen.timed": 1901, "rainen.endless": 99999, "herd.relaxed": 271, "herd.timed": 596, "herd.endless": 99999, builden: 1034, listenen: 1001, echoen: 801});
 AFX.LOWER = {pairs:true};
 AFX.num = function(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ","); };
 /* Practice shows "7/10"; Mugi's 11 (one more than a round holds) shows as a plain number */
@@ -236,7 +239,7 @@ AFX.add = function(st, key, score){
 /* Arcade prizes: every page with the Arcade's effects also gets shared/prizes.js (tickets), from next to this file */
 (function(){ try {
   var me = document.currentScript && document.currentScript.src; if (!me) return;
-  var src = me.replace(/arcadefx\.js(\?.*)?$/, "prizes.js?v=h49e53e240d");
+  var src = me.replace(/arcadefx\.js(\?.*)?$/, "prizes.js?v=h45c28721ee");
   var go = function(){ if (root.ICAPrizes || document.querySelector('script[src*="prizes.js"]')) return; var s = document.createElement("script"); s.src = src; document.head.appendChild(s); };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", go); else go();
 } catch(err){} })();
@@ -258,6 +261,9 @@ AFX.LADDER = {
   "timeline.endless":  [12499, 24999, 49999, 99999, 249999, 499999, 999999],
   "stress.endless":    [4999, 9999, 24999, 49999, 99999, 249999, 499999, 999999],
   "sprint.endless":    [799, 1499, 2999, 4999, 9999, 24999, 49999, 99999],
+  "sprinten.endless":  [799, 1499, 2999, 4999, 9999, 24999, 49999, 99999],
+  "herd.endless":      [749, 1499, 2999, 4999, 9999, 24999, 49999, 99999],
+  "rainen.endless":    [999, 1999, 3999, 7499, 14999, 29999, 49999, 99999],
   match:               [749, 1499, 2999, 4999, 9999, 24999, 49999, 99999],
   rain:                [1999, 3999, 7499, 14999, 29999, 49999, 99999, 249999],
   survival:            [9999, 24999, 49999, 99999, 249999, 499999, 999999, 2850101],   /* Endless: the pool's end is the top */
